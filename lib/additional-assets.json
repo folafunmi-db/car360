@@ -1,0 +1,3929 @@
+[
+  {
+    "id": "piston",
+    "title": "Piston",
+    "package": "engineComponent_cylinder_piston_a01",
+    "category": "Engine internals",
+    "short": "Piston",
+    "eyebrow": "Understand the engine internals",
+    "description": "A piston transfers pressure from combustion to the connecting rod.",
+    "function": "A piston transfers pressure from combustion to the connecting rod.",
+    "principle": "It slides inside a cylinder; piston rings seal the chamber and help control oil.",
+    "connection": "A connecting rod links the piston to the crankshaft.",
+    "facts": [
+      [
+        "System",
+        "Engine internals"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A piston transfers pressure from combustion to the connecting rod."
+      },
+      {
+        "title": "How it works",
+        "body": "It slides inside a cylinder; piston rings seal the chamber and help control oil."
+      },
+      {
+        "title": "Where it connects",
+        "body": "A connecting rod links the piston to the crankshaft."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.22,
+        0.62,
+        0
+      ],
+      "yaw": 0,
+      "label": "Inside the engine",
+      "detail": "Approximate teaching position in a generic vehicle. A connecting rod links the piston to the crankshaft."
+    }
+  },
+  {
+    "id": "crankshaft",
+    "title": "Crankshaft",
+    "package": "engineComponent_crankshaft_b01",
+    "category": "Engine internals",
+    "short": "Crankshaft",
+    "eyebrow": "Understand the engine internals",
+    "description": "The crankshaft converts the pistons\u2019 reciprocating motion into rotation.",
+    "function": "The crankshaft converts the pistons\u2019 reciprocating motion into rotation.",
+    "principle": "Offset crankpins receive connecting-rod forces and create torque around the main shaft axis.",
+    "connection": "Main bearings support it in the engine block; its output drives the transmission.",
+    "facts": [
+      [
+        "System",
+        "Engine internals"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "The crankshaft converts the pistons\u2019 reciprocating motion into rotation."
+      },
+      {
+        "title": "How it works",
+        "body": "Offset crankpins receive connecting-rod forces and create torque around the main shaft axis."
+      },
+      {
+        "title": "Where it connects",
+        "body": "Main bearings support it in the engine block; its output drives the transmission."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.22,
+        0.62,
+        0
+      ],
+      "yaw": 0,
+      "label": "Inside the engine",
+      "detail": "Approximate teaching position in a generic vehicle. Main bearings support it in the engine block; its output drives the transmission."
+    }
+  },
+  {
+    "id": "camshaft",
+    "title": "Camshaft",
+    "package": "engineComponent_camshaft_a01",
+    "category": "Engine internals",
+    "short": "Camshaft",
+    "eyebrow": "Understand the engine internals",
+    "description": "A camshaft controls when the engine valves open.",
+    "function": "A camshaft controls when the engine valves open.",
+    "principle": "Rotating cam lobes push followers or rocker arms; valve springs provide the closing force.",
+    "connection": "A timing drive synchronizes the camshaft with the crankshaft.",
+    "facts": [
+      [
+        "System",
+        "Engine internals"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A camshaft controls when the engine valves open."
+      },
+      {
+        "title": "How it works",
+        "body": "Rotating cam lobes push followers or rocker arms; valve springs provide the closing force."
+      },
+      {
+        "title": "Where it connects",
+        "body": "A timing drive synchronizes the camshaft with the crankshaft."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.22,
+        0.62,
+        0
+      ],
+      "yaw": 0,
+      "label": "Inside the engine",
+      "detail": "Approximate teaching position in a generic vehicle. A timing drive synchronizes the camshaft with the crankshaft."
+    }
+  },
+  {
+    "id": "cylinder-head",
+    "title": "Cylinder head",
+    "package": "engineComponent_cylinder_head_a01",
+    "category": "Engine internals",
+    "short": "Cylinder head",
+    "eyebrow": "Understand the engine internals",
+    "description": "The cylinder head closes the top of the cylinders and carries intake and exhaust passages.",
+    "function": "The cylinder head closes the top of the cylinders and carries intake and exhaust passages.",
+    "principle": "Valves control gas exchange while coolant and oil passages support temperature control and lubrication.",
+    "connection": "The head bolts to the engine block with a gasket sealing their interface.",
+    "facts": [
+      [
+        "System",
+        "Engine internals"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "The cylinder head closes the top of the cylinders and carries intake and exhaust passages."
+      },
+      {
+        "title": "How it works",
+        "body": "Valves control gas exchange while coolant and oil passages support temperature control and lubrication."
+      },
+      {
+        "title": "Where it connects",
+        "body": "The head bolts to the engine block with a gasket sealing their interface."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.22,
+        0.62,
+        0
+      ],
+      "yaw": 0,
+      "label": "Inside the engine",
+      "detail": "Approximate teaching position in a generic vehicle. The head bolts to the engine block with a gasket sealing their interface."
+    }
+  },
+  {
+    "id": "flywheel",
+    "title": "Flywheel",
+    "package": "engineComponent_flywheel_a01",
+    "category": "Engine internals",
+    "short": "Flywheel",
+    "eyebrow": "Understand the engine internals",
+    "description": "A flywheel stores rotational energy to smooth changes in engine speed.",
+    "function": "A flywheel stores rotational energy to smooth changes in engine speed.",
+    "principle": "Its rotating mass resists changes in angular velocity; many designs also provide a clutch friction surface.",
+    "connection": "It mounts at the crankshaft output, between the engine and transmission.",
+    "facts": [
+      [
+        "System",
+        "Engine internals"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A flywheel stores rotational energy to smooth changes in engine speed."
+      },
+      {
+        "title": "How it works",
+        "body": "Its rotating mass resists changes in angular velocity; many designs also provide a clutch friction surface."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It mounts at the crankshaft output, between the engine and transmission."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.22,
+        0.62,
+        0
+      ],
+      "yaw": 0,
+      "label": "Inside the engine",
+      "detail": "Approximate teaching position in a generic vehicle. It mounts at the crankshaft output, between the engine and transmission."
+    }
+  },
+  {
+    "id": "rocker-arm",
+    "title": "Valve rocker arm",
+    "package": "engineComponent_valve_rocker_arm_a01",
+    "category": "Engine internals",
+    "short": "Valve rocker arm",
+    "eyebrow": "Understand the engine internals",
+    "description": "A rocker arm transfers valve-train movement to a valve.",
+    "function": "A rocker arm transfers valve-train movement to a valve.",
+    "principle": "It pivots as the cam or pushrod acts on one end, pressing the valve at the other.",
+    "connection": "It operates in the cylinder-head valve train; the precise arrangement depends on engine design.",
+    "facts": [
+      [
+        "System",
+        "Engine internals"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A rocker arm transfers valve-train movement to a valve."
+      },
+      {
+        "title": "How it works",
+        "body": "It pivots as the cam or pushrod acts on one end, pressing the valve at the other."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It operates in the cylinder-head valve train; the precise arrangement depends on engine design."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.22,
+        0.62,
+        0
+      ],
+      "yaw": 0,
+      "label": "Inside the engine",
+      "detail": "Approximate teaching position in a generic vehicle. It operates in the cylinder-head valve train; the precise arrangement depends on engine design."
+    }
+  },
+  {
+    "id": "valve-lifter",
+    "title": "Valve lifter",
+    "package": "engineComponent_valve_lifter_a01",
+    "category": "Engine internals",
+    "short": "Valve lifter",
+    "eyebrow": "Understand the engine internals",
+    "description": "A valve lifter follows the camshaft profile and transfers its movement through the valve train.",
+    "function": "A valve lifter follows the camshaft profile and transfers its movement through the valve train.",
+    "principle": "The lifter rises and falls with the cam lobe; some designs use hydraulic adjustment to control clearance.",
+    "connection": "It connects the cam to a pushrod or another valve-actuation component, depending on the engine.",
+    "facts": [
+      [
+        "System",
+        "Engine internals"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A valve lifter follows the camshaft profile and transfers its movement through the valve train."
+      },
+      {
+        "title": "How it works",
+        "body": "The lifter rises and falls with the cam lobe; some designs use hydraulic adjustment to control clearance."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the cam to a pushrod or another valve-actuation component, depending on the engine."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.22,
+        0.62,
+        0
+      ],
+      "yaw": 0,
+      "label": "Inside the engine",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the cam to a pushrod or another valve-actuation component, depending on the engine."
+    }
+  },
+  {
+    "id": "head-gasket",
+    "title": "Cylinder head gasket",
+    "package": "engine_gasket_head_b01",
+    "category": "Engine internals",
+    "short": "Cylinder head gasket",
+    "eyebrow": "Understand the engine internals",
+    "description": "A head gasket seals the joint between the engine block and cylinder head.",
+    "function": "A head gasket seals the joint between the engine block and cylinder head.",
+    "principle": "Clamping force compresses sealing features around combustion chambers and fluid passages.",
+    "connection": "It separates combustion pressure, oil, and coolant at the block-to-head interface.",
+    "facts": [
+      [
+        "System",
+        "Engine internals"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A head gasket seals the joint between the engine block and cylinder head."
+      },
+      {
+        "title": "How it works",
+        "body": "Clamping force compresses sealing features around combustion chambers and fluid passages."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It separates combustion pressure, oil, and coolant at the block-to-head interface."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.22,
+        0.62,
+        0
+      ],
+      "yaw": 0,
+      "label": "Inside the engine",
+      "detail": "Approximate teaching position in a generic vehicle. It separates combustion pressure, oil, and coolant at the block-to-head interface."
+    }
+  },
+  {
+    "id": "oil-pump",
+    "title": "Oil pump",
+    "package": "engineComponent_oil_pump_a01",
+    "category": "Engine accessories",
+    "short": "Oil pump",
+    "eyebrow": "Understand the engine accessories",
+    "description": "An oil pump circulates lubricating oil through the engine.",
+    "function": "An oil pump circulates lubricating oil through the engine.",
+    "principle": "Driven pumping elements draw oil from the sump and deliver flow into the lubrication circuit.",
+    "connection": "It supplies bearings and other lubricated components through oil galleries and the filter circuit.",
+    "facts": [
+      [
+        "System",
+        "Engine accessories"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An oil pump circulates lubricating oil through the engine."
+      },
+      {
+        "title": "How it works",
+        "body": "Driven pumping elements draw oil from the sump and deliver flow into the lubrication circuit."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It supplies bearings and other lubricated components through oil galleries and the filter circuit."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.2
+      ],
+      "yaw": 0,
+      "label": "Engine bay",
+      "detail": "Approximate teaching position in a generic vehicle. It supplies bearings and other lubricated components through oil galleries and the filter circuit."
+    }
+  },
+  {
+    "id": "oil-filter",
+    "title": "Oil filter",
+    "package": "engineComponent_oil_filter_a01",
+    "category": "Engine accessories",
+    "short": "Oil filter",
+    "eyebrow": "Understand the engine accessories",
+    "description": "An oil filter removes suspended particles from circulating engine oil.",
+    "function": "An oil filter removes suspended particles from circulating engine oil.",
+    "principle": "Oil passes through a filter medium that traps contaminants; bypass arrangements vary by design.",
+    "connection": "It forms part of the pressurized lubrication circuit.",
+    "facts": [
+      [
+        "System",
+        "Engine accessories"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An oil filter removes suspended particles from circulating engine oil."
+      },
+      {
+        "title": "How it works",
+        "body": "Oil passes through a filter medium that traps contaminants; bypass arrangements vary by design."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It forms part of the pressurized lubrication circuit."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.2
+      ],
+      "yaw": 0,
+      "label": "Engine bay",
+      "detail": "Approximate teaching position in a generic vehicle. It forms part of the pressurized lubrication circuit."
+    }
+  },
+  {
+    "id": "oil-pan",
+    "title": "Engine oil pan",
+    "package": "engineComponent_engine_oil_pan_a01",
+    "category": "Engine accessories",
+    "short": "Engine oil pan",
+    "eyebrow": "Understand the engine accessories",
+    "description": "The oil pan encloses the bottom of the engine and collects returning oil.",
+    "function": "The oil pan encloses the bottom of the engine and collects returning oil.",
+    "principle": "In a wet-sump engine, gravity drains oil into the pan for recirculation by the oil pump.",
+    "connection": "It seals to the lower engine block and typically contains or surrounds the oil pickup.",
+    "facts": [
+      [
+        "System",
+        "Engine accessories"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "The oil pan encloses the bottom of the engine and collects returning oil."
+      },
+      {
+        "title": "How it works",
+        "body": "In a wet-sump engine, gravity drains oil into the pan for recirculation by the oil pump."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It seals to the lower engine block and typically contains or surrounds the oil pickup."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.2
+      ],
+      "yaw": 0,
+      "label": "Engine bay",
+      "detail": "Approximate teaching position in a generic vehicle. It seals to the lower engine block and typically contains or surrounds the oil pickup."
+    }
+  },
+  {
+    "id": "spark-plug",
+    "title": "Spark plug",
+    "package": "engineComponent_spark_plug_b01",
+    "category": "Engine accessories",
+    "short": "Spark plug",
+    "eyebrow": "Understand the engine accessories",
+    "description": "A spark plug initiates combustion in a spark-ignition engine.",
+    "function": "A spark plug initiates combustion in a spark-ignition engine.",
+    "principle": "High voltage creates a discharge across the electrode gap, igniting the compressed air-fuel mixture.",
+    "connection": "It threads into the cylinder head and receives high voltage from the ignition system.",
+    "facts": [
+      [
+        "System",
+        "Engine accessories"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A spark plug initiates combustion in a spark-ignition engine."
+      },
+      {
+        "title": "How it works",
+        "body": "High voltage creates a discharge across the electrode gap, igniting the compressed air-fuel mixture."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It threads into the cylinder head and receives high voltage from the ignition system."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.2
+      ],
+      "yaw": 0,
+      "label": "Engine bay",
+      "detail": "Approximate teaching position in a generic vehicle. It threads into the cylinder head and receives high voltage from the ignition system."
+    }
+  },
+  {
+    "id": "timing-chain",
+    "title": "Timing chain",
+    "package": "engineComponent_timing_chain_a01",
+    "category": "Engine accessories",
+    "short": "Timing chain",
+    "eyebrow": "Understand the engine accessories",
+    "description": "A timing chain synchronizes the crankshaft and camshaft.",
+    "function": "A timing chain synchronizes the crankshaft and camshaft.",
+    "principle": "Its links engage sprocket teeth to transmit rotation at the required speed ratio.",
+    "connection": "It runs between crankshaft and camshaft sprockets, supported by guides and a tensioner.",
+    "facts": [
+      [
+        "System",
+        "Engine accessories"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A timing chain synchronizes the crankshaft and camshaft."
+      },
+      {
+        "title": "How it works",
+        "body": "Its links engage sprocket teeth to transmit rotation at the required speed ratio."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It runs between crankshaft and camshaft sprockets, supported by guides and a tensioner."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.2
+      ],
+      "yaw": 0,
+      "label": "Engine bay",
+      "detail": "Approximate teaching position in a generic vehicle. It runs between crankshaft and camshaft sprockets, supported by guides and a tensioner."
+    }
+  },
+  {
+    "id": "cam-sprocket",
+    "title": "Camshaft timing sprocket",
+    "package": "engineComponent_timing_chain_camSprocket_a01",
+    "category": "Engine accessories",
+    "short": "Camshaft timing sprocket",
+    "eyebrow": "Understand the engine accessories",
+    "description": "The camshaft sprocket receives rotation from the timing chain.",
+    "function": "The camshaft sprocket receives rotation from the timing chain.",
+    "principle": "Its teeth mesh with chain links; the tooth count contributes to the timing-drive ratio.",
+    "connection": "It attaches to a camshaft at the timing-drive end of the engine.",
+    "facts": [
+      [
+        "System",
+        "Engine accessories"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "The camshaft sprocket receives rotation from the timing chain."
+      },
+      {
+        "title": "How it works",
+        "body": "Its teeth mesh with chain links; the tooth count contributes to the timing-drive ratio."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It attaches to a camshaft at the timing-drive end of the engine."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.2
+      ],
+      "yaw": 0,
+      "label": "Engine bay",
+      "detail": "Approximate teaching position in a generic vehicle. It attaches to a camshaft at the timing-drive end of the engine."
+    }
+  },
+  {
+    "id": "crank-sprocket",
+    "title": "Crankshaft timing sprocket",
+    "package": "engineComponent_timing_chain_crankSprocket_a01",
+    "category": "Engine accessories",
+    "short": "Crankshaft timing sprocket",
+    "eyebrow": "Understand the engine accessories",
+    "description": "The crankshaft sprocket drives the engine timing chain.",
+    "function": "The crankshaft sprocket drives the engine timing chain.",
+    "principle": "Its teeth transmit crankshaft rotation into the chain without relying on friction alone.",
+    "connection": "It connects the crankshaft to the timing chain and camshaft drive.",
+    "facts": [
+      [
+        "System",
+        "Engine accessories"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "The crankshaft sprocket drives the engine timing chain."
+      },
+      {
+        "title": "How it works",
+        "body": "Its teeth transmit crankshaft rotation into the chain without relying on friction alone."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the crankshaft to the timing chain and camshaft drive."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.2
+      ],
+      "yaw": 0,
+      "label": "Engine bay",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the crankshaft to the timing chain and camshaft drive."
+    }
+  },
+  {
+    "id": "intermediate-sprocket",
+    "title": "Intermediate timing sprocket",
+    "package": "engineComponent_timing_chain_interSprocket_a01",
+    "category": "Engine accessories",
+    "short": "Intermediate timing sprocket",
+    "eyebrow": "Understand the engine accessories",
+    "description": "An intermediate timing sprocket redirects or transfers motion within a timing drive.",
+    "function": "An intermediate timing sprocket redirects or transfers motion within a timing drive.",
+    "principle": "The chain engages its teeth as it turns about its support shaft; the exact arrangement varies.",
+    "connection": "It belongs within the engine timing-chain assembly.",
+    "facts": [
+      [
+        "System",
+        "Engine accessories"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An intermediate timing sprocket redirects or transfers motion within a timing drive."
+      },
+      {
+        "title": "How it works",
+        "body": "The chain engages its teeth as it turns about its support shaft; the exact arrangement varies."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It belongs within the engine timing-chain assembly."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.2
+      ],
+      "yaw": 0,
+      "label": "Engine bay",
+      "detail": "Approximate teaching position in a generic vehicle. It belongs within the engine timing-chain assembly."
+    }
+  },
+  {
+    "id": "belt-tensioner",
+    "title": "Belt tensioner",
+    "package": "engineComponent_belt_tensioner_a01",
+    "category": "Engine accessories",
+    "short": "Belt tensioner",
+    "eyebrow": "Understand the engine accessories",
+    "description": "A belt tensioner maintains tension in an accessory drive belt.",
+    "function": "A belt tensioner maintains tension in an accessory drive belt.",
+    "principle": "A loaded pulley bears against the belt to take up slack and support reliable traction.",
+    "connection": "It mounts near the accessory belt and driven pulleys.",
+    "facts": [
+      [
+        "System",
+        "Engine accessories"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A belt tensioner maintains tension in an accessory drive belt."
+      },
+      {
+        "title": "How it works",
+        "body": "A loaded pulley bears against the belt to take up slack and support reliable traction."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It mounts near the accessory belt and driven pulleys."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.2
+      ],
+      "yaw": 0,
+      "label": "Engine bay",
+      "detail": "Approximate teaching position in a generic vehicle. It mounts near the accessory belt and driven pulleys."
+    }
+  },
+  {
+    "id": "idler-pulley",
+    "title": "Idler pulley",
+    "package": "engineComponent_idler_pulley_a01",
+    "category": "Engine accessories",
+    "short": "Idler pulley",
+    "eyebrow": "Understand the engine accessories",
+    "description": "An idler pulley guides a drive belt along its intended path.",
+    "function": "An idler pulley guides a drive belt along its intended path.",
+    "principle": "It rotates with the moving belt and changes belt routing or pulley wrap without powering an accessory.",
+    "connection": "It is mounted within the accessory-drive belt path.",
+    "facts": [
+      [
+        "System",
+        "Engine accessories"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An idler pulley guides a drive belt along its intended path."
+      },
+      {
+        "title": "How it works",
+        "body": "It rotates with the moving belt and changes belt routing or pulley wrap without powering an accessory."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It is mounted within the accessory-drive belt path."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.2
+      ],
+      "yaw": 0,
+      "label": "Engine bay",
+      "detail": "Approximate teaching position in a generic vehicle. It is mounted within the accessory-drive belt path."
+    }
+  },
+  {
+    "id": "engine-mount",
+    "title": "Engine mount",
+    "package": "engineComponent_engine_mount_a01",
+    "category": "Engine accessories",
+    "short": "Engine mount",
+    "eyebrow": "Understand the engine accessories",
+    "description": "An engine mount supports the engine and helps limit vibration transmitted to the body.",
+    "function": "An engine mount supports the engine and helps limit vibration transmitted to the body.",
+    "principle": "A compliant element deforms under load while brackets constrain engine movement.",
+    "connection": "It joins the engine or powertrain to the vehicle structure.",
+    "facts": [
+      [
+        "System",
+        "Engine accessories"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An engine mount supports the engine and helps limit vibration transmitted to the body."
+      },
+      {
+        "title": "How it works",
+        "body": "A compliant element deforms under load while brackets constrain engine movement."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It joins the engine or powertrain to the vehicle structure."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.2
+      ],
+      "yaw": 0,
+      "label": "Engine bay",
+      "detail": "Approximate teaching position in a generic vehicle. It joins the engine or powertrain to the vehicle structure."
+    }
+  },
+  {
+    "id": "turbocharger",
+    "title": "Turbocharger",
+    "package": "engineComponent_turbocompressor_a01",
+    "category": "Forced induction",
+    "short": "Turbocharger",
+    "eyebrow": "Understand the forced induction",
+    "description": "A turbocharger uses exhaust energy to increase the pressure of incoming air.",
+    "function": "A turbocharger uses exhaust energy to increase the pressure of incoming air.",
+    "principle": "An exhaust turbine drives a compressor through a shared shaft.",
+    "connection": "The turbine connects to the exhaust manifold; the compressor feeds the intake system.",
+    "facts": [
+      [
+        "System",
+        "Forced induction"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A turbocharger uses exhaust energy to increase the pressure of incoming air."
+      },
+      {
+        "title": "How it works",
+        "body": "An exhaust turbine drives a compressor through a shared shaft."
+      },
+      {
+        "title": "Where it connects",
+        "body": "The turbine connects to the exhaust manifold; the compressor feeds the intake system."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.3,
+        0.75,
+        -0.3
+      ],
+      "yaw": 0,
+      "label": "Engine intake / exhaust side",
+      "detail": "Approximate teaching position in a generic vehicle. The turbine connects to the exhaust manifold; the compressor feeds the intake system."
+    }
+  },
+  {
+    "id": "supercharger",
+    "title": "Supercharger",
+    "package": "engineComponent_supercharger_a01",
+    "category": "Forced induction",
+    "short": "Supercharger",
+    "eyebrow": "Understand the forced induction",
+    "description": "A supercharger compresses intake air using mechanical drive from the engine.",
+    "function": "A supercharger compresses intake air using mechanical drive from the engine.",
+    "principle": "Driven compressor elements increase intake pressure and consume some engine power.",
+    "connection": "It connects to the engine drive and the intake-air path.",
+    "facts": [
+      [
+        "System",
+        "Forced induction"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A supercharger compresses intake air using mechanical drive from the engine."
+      },
+      {
+        "title": "How it works",
+        "body": "Driven compressor elements increase intake pressure and consume some engine power."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects to the engine drive and the intake-air path."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.3,
+        0.75,
+        -0.3
+      ],
+      "yaw": 0,
+      "label": "Engine intake / exhaust side",
+      "detail": "Approximate teaching position in a generic vehicle. It connects to the engine drive and the intake-air path."
+    }
+  },
+  {
+    "id": "manual-transmission",
+    "title": "Manual transmission",
+    "package": "drivetrain_transmission_manual_a01",
+    "category": "Drivetrain",
+    "short": "Manual transmission",
+    "eyebrow": "Understand the drivetrain",
+    "description": "A manual transmission provides selectable ratios between engine and drivetrain.",
+    "function": "A manual transmission provides selectable ratios between engine and drivetrain.",
+    "principle": "Selected gear pairs change the relationship between input speed, output speed, and torque.",
+    "connection": "A clutch connects it to the engine; its output drives the rest of the drivetrain.",
+    "facts": [
+      [
+        "System",
+        "Drivetrain"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A manual transmission provides selectable ratios between engine and drivetrain."
+      },
+      {
+        "title": "How it works",
+        "body": "Selected gear pairs change the relationship between input speed, output speed, and torque."
+      },
+      {
+        "title": "Where it connects",
+        "body": "A clutch connects it to the engine; its output drives the rest of the drivetrain."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.65,
+        0.4,
+        0
+      ],
+      "yaw": 0,
+      "label": "Behind the engine",
+      "detail": "Approximate teaching position in a generic vehicle. A clutch connects it to the engine; its output drives the rest of the drivetrain."
+    }
+  },
+  {
+    "id": "automatic-transmission",
+    "title": "Automatic transmission",
+    "package": "drivetrain_transmission_auto_a01",
+    "category": "Drivetrain",
+    "short": "Automatic transmission",
+    "eyebrow": "Understand the drivetrain",
+    "description": "An automatic transmission changes drive ratios without manual gear selection at every shift.",
+    "function": "An automatic transmission changes drive ratios without manual gear selection at every shift.",
+    "principle": "Depending on design, controlled clutches and gearsets select the power path; internal architecture varies.",
+    "connection": "It receives engine torque and passes it toward the differential and driven wheels.",
+    "facts": [
+      [
+        "System",
+        "Drivetrain"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An automatic transmission changes drive ratios without manual gear selection at every shift."
+      },
+      {
+        "title": "How it works",
+        "body": "Depending on design, controlled clutches and gearsets select the power path; internal architecture varies."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It receives engine torque and passes it toward the differential and driven wheels."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.65,
+        0.4,
+        0
+      ],
+      "yaw": 0,
+      "label": "Behind the engine",
+      "detail": "Approximate teaching position in a generic vehicle. It receives engine torque and passes it toward the differential and driven wheels."
+    }
+  },
+  {
+    "id": "clutch-plate",
+    "title": "Clutch plate",
+    "package": "drivetrain_clutch_plate_a01",
+    "category": "Drivetrain",
+    "short": "Clutch plate",
+    "eyebrow": "Understand the drivetrain",
+    "description": "A clutch plate helps connect or disconnect engine rotation from a manual transmission.",
+    "function": "A clutch plate helps connect or disconnect engine rotation from a manual transmission.",
+    "principle": "Clamping friction surfaces together transmits torque; releasing the clamp allows relative rotation.",
+    "connection": "It sits between the flywheel and pressure plate, with its hub coupled to the transmission input.",
+    "facts": [
+      [
+        "System",
+        "Drivetrain"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A clutch plate helps connect or disconnect engine rotation from a manual transmission."
+      },
+      {
+        "title": "How it works",
+        "body": "Clamping friction surfaces together transmits torque; releasing the clamp allows relative rotation."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It sits between the flywheel and pressure plate, with its hub coupled to the transmission input."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.8,
+        0.48,
+        0
+      ],
+      "yaw": 0,
+      "label": "Engine / transmission interface",
+      "detail": "Approximate teaching position in a generic vehicle. It sits between the flywheel and pressure plate, with its hub coupled to the transmission input."
+    }
+  },
+  {
+    "id": "differential",
+    "title": "Differential",
+    "package": "drivetrain_differential_a01",
+    "category": "Drivetrain",
+    "short": "Differential",
+    "eyebrow": "Understand the drivetrain",
+    "description": "A differential lets driven wheels rotate at different speeds while receiving torque.",
+    "function": "A differential lets driven wheels rotate at different speeds while receiving torque.",
+    "principle": "Its gear arrangement accommodates the different wheel paths needed when cornering.",
+    "connection": "It connects the drivetrain input to the left and right axle shafts.",
+    "facts": [
+      [
+        "System",
+        "Drivetrain"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A differential lets driven wheels rotate at different speeds while receiving torque."
+      },
+      {
+        "title": "How it works",
+        "body": "Its gear arrangement accommodates the different wheel paths needed when cornering."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the drivetrain input to the left and right axle shafts."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -1.35,
+        0.4,
+        0
+      ],
+      "yaw": 0,
+      "label": "Rear axle centre",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the drivetrain input to the left and right axle shafts."
+    }
+  },
+  {
+    "id": "front-differential",
+    "title": "Front axle differential",
+    "package": "drivetrain_front_axle_differential_a01",
+    "category": "Drivetrain",
+    "short": "Front axle differential",
+    "eyebrow": "Understand the drivetrain",
+    "description": "A front axle differential distributes drive to the front wheels while allowing different wheel speeds.",
+    "function": "A front axle differential distributes drive to the front wheels while allowing different wheel speeds.",
+    "principle": "Differential gearing accommodates wheel-speed differences, especially during turns.",
+    "connection": "It connects the incoming drivetrain to the front axle shafts.",
+    "facts": [
+      [
+        "System",
+        "Drivetrain"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A front axle differential distributes drive to the front wheels while allowing different wheel speeds."
+      },
+      {
+        "title": "How it works",
+        "body": "Differential gearing accommodates wheel-speed differences, especially during turns."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the incoming drivetrain to the front axle shafts."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.4,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front axle centre",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the incoming drivetrain to the front axle shafts."
+    }
+  },
+  {
+    "id": "drive-shaft",
+    "title": "Drive shaft",
+    "package": "drivetrain_drive_shaft_b01",
+    "category": "Drivetrain",
+    "short": "Drive shaft",
+    "eyebrow": "Understand the drivetrain",
+    "description": "A drive shaft carries rotation between separated drivetrain units.",
+    "function": "A drive shaft carries rotation between separated drivetrain units.",
+    "principle": "A rotating shaft transmits torque; joints accommodate alignment and suspension-related angle changes.",
+    "connection": "It commonly links a transmission or transfer case to an axle differential.",
+    "facts": [
+      [
+        "System",
+        "Drivetrain"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A drive shaft carries rotation between separated drivetrain units."
+      },
+      {
+        "title": "How it works",
+        "body": "A rotating shaft transmits torque; joints accommodate alignment and suspension-related angle changes."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It commonly links a transmission or transfer case to an axle differential."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.15,
+        0.4,
+        0
+      ],
+      "yaw": 0,
+      "label": "Underbody drivetrain",
+      "detail": "Approximate teaching position in a generic vehicle. It commonly links a transmission or transfer case to an axle differential."
+    }
+  },
+  {
+    "id": "axle-shaft",
+    "title": "Axle shaft",
+    "package": "drivetrain_axle_shaft_a01",
+    "category": "Drivetrain",
+    "short": "Axle shaft",
+    "eyebrow": "Understand the drivetrain",
+    "description": "An axle shaft carries drive torque toward a wheel.",
+    "function": "An axle shaft carries drive torque toward a wheel.",
+    "principle": "The shaft transmits torsion, with end connections and joints determined by the axle design.",
+    "connection": "It connects the differential output to a driven wheel hub.",
+    "facts": [
+      [
+        "System",
+        "Drivetrain"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An axle shaft carries drive torque toward a wheel."
+      },
+      {
+        "title": "How it works",
+        "body": "The shaft transmits torsion, with end connections and joints determined by the axle design."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the differential output to a driven wheel hub."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.15,
+        0.4,
+        0
+      ],
+      "yaw": 0,
+      "label": "Underbody drivetrain",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the differential output to a driven wheel hub."
+    }
+  },
+  {
+    "id": "transfer-case",
+    "title": "Transfer case",
+    "package": "drivetrain_transfer_case_a01",
+    "category": "Drivetrain",
+    "short": "Transfer case",
+    "eyebrow": "Understand the drivetrain",
+    "description": "A transfer case routes drivetrain power to additional driven axles.",
+    "function": "A transfer case routes drivetrain power to additional driven axles.",
+    "principle": "Gears or chains distribute rotation; some designs also offer a lower drive ratio.",
+    "connection": "It sits downstream of the transmission in many four-wheel-drive layouts.",
+    "facts": [
+      [
+        "System",
+        "Drivetrain"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A transfer case routes drivetrain power to additional driven axles."
+      },
+      {
+        "title": "How it works",
+        "body": "Gears or chains distribute rotation; some designs also offer a lower drive ratio."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It sits downstream of the transmission in many four-wheel-drive layouts."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.1,
+        0.4,
+        0
+      ],
+      "yaw": 0,
+      "label": "Transmission output area",
+      "detail": "Approximate teaching position in a generic vehicle. It sits downstream of the transmission in many four-wheel-drive layouts."
+    }
+  },
+  {
+    "id": "radiator",
+    "title": "Radiator",
+    "package": "coolingSystem_radiator_a01",
+    "category": "Cooling",
+    "short": "Radiator",
+    "eyebrow": "Understand the cooling",
+    "description": "A radiator transfers heat from engine coolant to the surrounding air.",
+    "function": "A radiator transfers heat from engine coolant to the surrounding air.",
+    "principle": "Coolant passes through tubes while fins increase the surface area available for heat transfer.",
+    "connection": "It connects to the engine cooling circuit through coolant hoses.",
+    "facts": [
+      [
+        "System",
+        "Cooling"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A radiator transfers heat from engine coolant to the surrounding air."
+      },
+      {
+        "title": "How it works",
+        "body": "Coolant passes through tubes while fins increase the surface area available for heat transfer."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects to the engine cooling circuit through coolant hoses."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.85,
+        0.65,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front cooling circuit",
+      "detail": "Approximate teaching position in a generic vehicle. It connects to the engine cooling circuit through coolant hoses."
+    }
+  },
+  {
+    "id": "water-pump",
+    "title": "Water pump",
+    "package": "engineComponent_water_pump_a01",
+    "category": "Cooling",
+    "short": "Water pump",
+    "eyebrow": "Understand the cooling",
+    "description": "A water pump circulates coolant through the engine cooling circuit.",
+    "function": "A water pump circulates coolant through the engine cooling circuit.",
+    "principle": "A rotating impeller moves coolant through passages and hoses.",
+    "connection": "It links coolant flow through the engine, radiator, and other cooling-circuit branches.",
+    "facts": [
+      [
+        "System",
+        "Cooling"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A water pump circulates coolant through the engine cooling circuit."
+      },
+      {
+        "title": "How it works",
+        "body": "A rotating impeller moves coolant through passages and hoses."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It links coolant flow through the engine, radiator, and other cooling-circuit branches."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.85,
+        0.65,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front cooling circuit",
+      "detail": "Approximate teaching position in a generic vehicle. It links coolant flow through the engine, radiator, and other cooling-circuit branches."
+    }
+  },
+  {
+    "id": "thermostat",
+    "title": "Thermostat",
+    "package": "coolingSystem_thermostat_a01",
+    "category": "Cooling",
+    "short": "Thermostat",
+    "eyebrow": "Understand the cooling",
+    "description": "A thermostat regulates coolant routing as the engine warms up.",
+    "function": "A thermostat regulates coolant routing as the engine warms up.",
+    "principle": "In a typical mechanical design, a temperature-sensitive element moves a valve to change flow.",
+    "connection": "It controls flow between engine coolant passages and the radiator circuit.",
+    "facts": [
+      [
+        "System",
+        "Cooling"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A thermostat regulates coolant routing as the engine warms up."
+      },
+      {
+        "title": "How it works",
+        "body": "In a typical mechanical design, a temperature-sensitive element moves a valve to change flow."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It controls flow between engine coolant passages and the radiator circuit."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.85,
+        0.65,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front cooling circuit",
+      "detail": "Approximate teaching position in a generic vehicle. It controls flow between engine coolant passages and the radiator circuit."
+    }
+  },
+  {
+    "id": "coolant-reservoir",
+    "title": "Coolant reservoir",
+    "package": "coolingSystem_coolant_reservoir_tank_a01",
+    "category": "Cooling",
+    "short": "Coolant reservoir",
+    "eyebrow": "Understand the cooling",
+    "description": "A coolant reservoir accommodates changes in coolant volume and provides a service fill point in many systems.",
+    "function": "A coolant reservoir accommodates changes in coolant volume and provides a service fill point in many systems.",
+    "principle": "Its role in expansion, recovery, and pressurization depends on the cooling-system layout.",
+    "connection": "Hoses connect it to the cooling circuit or radiator recovery path.",
+    "facts": [
+      [
+        "System",
+        "Cooling"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A coolant reservoir accommodates changes in coolant volume and provides a service fill point in many systems."
+      },
+      {
+        "title": "How it works",
+        "body": "Its role in expansion, recovery, and pressurization depends on the cooling-system layout."
+      },
+      {
+        "title": "Where it connects",
+        "body": "Hoses connect it to the cooling circuit or radiator recovery path."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.85,
+        0.65,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front cooling circuit",
+      "detail": "Approximate teaching position in a generic vehicle. Hoses connect it to the cooling circuit or radiator recovery path."
+    }
+  },
+  {
+    "id": "fan-shroud",
+    "title": "Fan shroud",
+    "package": "coolingSystem_fan_shroud_a01",
+    "category": "Cooling",
+    "short": "Fan shroud",
+    "eyebrow": "Understand the cooling",
+    "description": "A fan shroud helps direct fan airflow through the radiator.",
+    "function": "A fan shroud helps direct fan airflow through the radiator.",
+    "principle": "Its surrounding structure reduces air recirculation around the fan and guides the flow path.",
+    "connection": "It is fitted around the cooling fan near the radiator.",
+    "facts": [
+      [
+        "System",
+        "Cooling"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A fan shroud helps direct fan airflow through the radiator."
+      },
+      {
+        "title": "How it works",
+        "body": "Its surrounding structure reduces air recirculation around the fan and guides the flow path."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It is fitted around the cooling fan near the radiator."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.85,
+        0.65,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front cooling circuit",
+      "detail": "Approximate teaching position in a generic vehicle. It is fitted around the cooling fan near the radiator."
+    }
+  },
+  {
+    "id": "coolant-hose",
+    "title": "Coolant hose",
+    "package": "consumable_hose_coolant_a01",
+    "category": "Cooling",
+    "short": "Coolant hose",
+    "eyebrow": "Understand the cooling",
+    "description": "A coolant hose carries liquid between cooling-system components.",
+    "function": "A coolant hose carries liquid between cooling-system components.",
+    "principle": "A flexible reinforced wall contains the coolant while allowing movement and routing bends.",
+    "connection": "Hose connections join the engine, radiator, reservoir, or heater circuit as appropriate.",
+    "facts": [
+      [
+        "System",
+        "Cooling"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A coolant hose carries liquid between cooling-system components."
+      },
+      {
+        "title": "How it works",
+        "body": "A flexible reinforced wall contains the coolant while allowing movement and routing bends."
+      },
+      {
+        "title": "Where it connects",
+        "body": "Hose connections join the engine, radiator, reservoir, or heater circuit as appropriate."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.85,
+        0.65,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front cooling circuit",
+      "detail": "Approximate teaching position in a generic vehicle. Hose connections join the engine, radiator, reservoir, or heater circuit as appropriate."
+    }
+  },
+  {
+    "id": "fuel-injector",
+    "title": "Fuel injector",
+    "package": "fuelSystem_fuel_injector_a01",
+    "category": "Fuel & intake",
+    "short": "Fuel injector",
+    "eyebrow": "Understand the fuel & intake",
+    "description": "A fuel injector meters fuel into an engine\u2019s intake or combustion chamber.",
+    "function": "A fuel injector meters fuel into an engine\u2019s intake or combustion chamber.",
+    "principle": "A controlled valve releases pressurized fuel through a nozzle for a commanded duration.",
+    "connection": "It connects a fuel supply rail or line to the intake port or cylinder, depending on injection type.",
+    "facts": [
+      [
+        "System",
+        "Fuel & intake"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A fuel injector meters fuel into an engine\u2019s intake or combustion chamber."
+      },
+      {
+        "title": "How it works",
+        "body": "A controlled valve releases pressurized fuel through a nozzle for a commanded duration."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects a fuel supply rail or line to the intake port or cylinder, depending on injection type."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.2,
+        0.9,
+        0
+      ],
+      "yaw": 0,
+      "label": "Engine intake / fuel circuit",
+      "detail": "Approximate teaching position in a generic vehicle. It connects a fuel supply rail or line to the intake port or cylinder, depending on injection type."
+    }
+  },
+  {
+    "id": "fuel-pump",
+    "title": "Fuel pump assembly",
+    "package": "fuelSystem_fuel_pump_assembly_b01",
+    "category": "Fuel & intake",
+    "short": "Fuel pump assembly",
+    "eyebrow": "Understand the fuel & intake",
+    "description": "A fuel pump assembly supplies fuel from the tank toward the engine.",
+    "function": "A fuel pump assembly supplies fuel from the tank toward the engine.",
+    "principle": "A driven pump creates flow; associated hardware may include pickup, filtering, and level sensing.",
+    "connection": "It connects the fuel tank to the supply line; exact pressure regulation varies.",
+    "facts": [
+      [
+        "System",
+        "Fuel & intake"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A fuel pump assembly supplies fuel from the tank toward the engine."
+      },
+      {
+        "title": "How it works",
+        "body": "A driven pump creates flow; associated hardware may include pickup, filtering, and level sensing."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the fuel tank to the supply line; exact pressure regulation varies."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -1.2,
+        0.5,
+        0
+      ],
+      "yaw": 0,
+      "label": "Fuel tank area",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the fuel tank to the supply line; exact pressure regulation varies."
+    }
+  },
+  {
+    "id": "fuel-tank",
+    "title": "Fuel tank",
+    "package": "fuelSystem_fuel_tank_c01",
+    "category": "Fuel & intake",
+    "short": "Fuel tank",
+    "eyebrow": "Understand the fuel & intake",
+    "description": "A fuel tank stores the vehicle\u2019s fuel supply.",
+    "function": "A fuel tank stores the vehicle\u2019s fuel supply.",
+    "principle": "A sealed container, venting provisions, and pickup arrangement support controlled fuel storage and delivery.",
+    "connection": "It connects to the filler neck, delivery system, and evaporative-emissions system where fitted.",
+    "facts": [
+      [
+        "System",
+        "Fuel & intake"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A fuel tank stores the vehicle\u2019s fuel supply."
+      },
+      {
+        "title": "How it works",
+        "body": "A sealed container, venting provisions, and pickup arrangement support controlled fuel storage and delivery."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects to the filler neck, delivery system, and evaporative-emissions system where fitted."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -1.2,
+        0.45,
+        0
+      ],
+      "yaw": 0,
+      "label": "Rear underbody fuel storage",
+      "detail": "Approximate teaching position in a generic vehicle. It connects to the filler neck, delivery system, and evaporative-emissions system where fitted."
+    }
+  },
+  {
+    "id": "carburetor",
+    "title": "Carburetor",
+    "package": "fuelSystem_carburetor_a01",
+    "category": "Fuel & intake",
+    "short": "Carburetor",
+    "eyebrow": "Understand the fuel & intake",
+    "description": "A carburetor meters fuel into intake air in a carbureted engine.",
+    "function": "A carburetor meters fuel into intake air in a carbureted engine.",
+    "principle": "Airflow through a venturi creates a pressure difference that draws fuel through metering passages.",
+    "connection": "It sits in the intake path, supplying an air-fuel mixture toward the manifold.",
+    "facts": [
+      [
+        "System",
+        "Fuel & intake"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A carburetor meters fuel into intake air in a carbureted engine."
+      },
+      {
+        "title": "How it works",
+        "body": "Airflow through a venturi creates a pressure difference that draws fuel through metering passages."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It sits in the intake path, supplying an air-fuel mixture toward the manifold."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.2,
+        0.9,
+        0
+      ],
+      "yaw": 0,
+      "label": "Engine intake / fuel circuit",
+      "detail": "Approximate teaching position in a generic vehicle. It sits in the intake path, supplying an air-fuel mixture toward the manifold."
+    }
+  },
+  {
+    "id": "intake-manifold",
+    "title": "Intake manifold",
+    "package": "fuelSystem_intake_manifold_a01",
+    "category": "Fuel & intake",
+    "short": "Intake manifold",
+    "eyebrow": "Understand the fuel & intake",
+    "description": "An intake manifold distributes incoming air or mixture to the cylinders.",
+    "function": "An intake manifold distributes incoming air or mixture to the cylinders.",
+    "principle": "A plenum and runners guide flow toward the intake ports; geometry influences engine breathing.",
+    "connection": "It connects the upstream air path to the cylinder head intake ports.",
+    "facts": [
+      [
+        "System",
+        "Fuel & intake"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An intake manifold distributes incoming air or mixture to the cylinders."
+      },
+      {
+        "title": "How it works",
+        "body": "A plenum and runners guide flow toward the intake ports; geometry influences engine breathing."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the upstream air path to the cylinder head intake ports."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.2,
+        0.9,
+        0
+      ],
+      "yaw": 0,
+      "label": "Engine intake / fuel circuit",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the upstream air path to the cylinder head intake ports."
+    }
+  },
+  {
+    "id": "air-filter",
+    "title": "Engine air filter",
+    "package": "consumable_air_filter_engine_a01",
+    "category": "Fuel & intake",
+    "short": "Engine air filter",
+    "eyebrow": "Understand the fuel & intake",
+    "description": "An engine air filter removes airborne particles before air enters the engine.",
+    "function": "An engine air filter removes airborne particles before air enters the engine.",
+    "principle": "A porous medium traps dirt while allowing air to flow through it.",
+    "connection": "It is installed upstream of the engine intake, usually inside an air-filter housing.",
+    "facts": [
+      [
+        "System",
+        "Fuel & intake"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An engine air filter removes airborne particles before air enters the engine."
+      },
+      {
+        "title": "How it works",
+        "body": "A porous medium traps dirt while allowing air to flow through it."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It is installed upstream of the engine intake, usually inside an air-filter housing."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.2,
+        0.9,
+        0
+      ],
+      "yaw": 0,
+      "label": "Engine intake / fuel circuit",
+      "detail": "Approximate teaching position in a generic vehicle. It is installed upstream of the engine intake, usually inside an air-filter housing."
+    }
+  },
+  {
+    "id": "fuel-filter",
+    "title": "Fuel filter",
+    "package": "consumable_fuel_filter_canister_a01",
+    "category": "Fuel & intake",
+    "short": "Fuel filter",
+    "eyebrow": "Understand the fuel & intake",
+    "description": "A fuel filter removes contaminants from fuel before they reach sensitive components.",
+    "function": "A fuel filter removes contaminants from fuel before they reach sensitive components.",
+    "principle": "Fuel passes through a filtering medium that captures particles.",
+    "connection": "It forms part of the fuel supply circuit; its exact position depends on vehicle design.",
+    "facts": [
+      [
+        "System",
+        "Fuel & intake"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A fuel filter removes contaminants from fuel before they reach sensitive components."
+      },
+      {
+        "title": "How it works",
+        "body": "Fuel passes through a filtering medium that captures particles."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It forms part of the fuel supply circuit; its exact position depends on vehicle design."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -0.7,
+        0.4,
+        -0.25
+      ],
+      "yaw": 0,
+      "label": "Fuel supply path",
+      "detail": "Approximate teaching position in a generic vehicle. It forms part of the fuel supply circuit; its exact position depends on vehicle design."
+    }
+  },
+  {
+    "id": "exhaust-assembly",
+    "title": "Exhaust assembly",
+    "package": "exhaustSystem_exhaust_assembly_a01",
+    "category": "Exhaust",
+    "short": "Exhaust assembly",
+    "eyebrow": "Understand the exhaust",
+    "description": "An exhaust assembly carries combustion gases away from the engine and manages noise and emissions.",
+    "function": "An exhaust assembly carries combustion gases away from the engine and manages noise and emissions.",
+    "principle": "Connected pipes and treatment or silencing components guide gases toward the outlet.",
+    "connection": "It connects the engine exhaust outlet to downstream exhaust components and the tailpipe.",
+    "facts": [
+      [
+        "System",
+        "Exhaust"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An exhaust assembly carries combustion gases away from the engine and manages noise and emissions."
+      },
+      {
+        "title": "How it works",
+        "body": "Connected pipes and treatment or silencing components guide gases toward the outlet."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the engine exhaust outlet to downstream exhaust components and the tailpipe."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -0.3,
+        0.28,
+        -0.15
+      ],
+      "yaw": 0,
+      "label": "Underbody exhaust path",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the engine exhaust outlet to downstream exhaust components and the tailpipe."
+    }
+  },
+  {
+    "id": "exhaust-manifold",
+    "title": "Exhaust manifold",
+    "package": "exhaustSystem_exhaust_manifold_c01",
+    "category": "Exhaust",
+    "short": "Exhaust manifold",
+    "eyebrow": "Understand the exhaust",
+    "description": "An exhaust manifold collects exhaust gas from multiple cylinder ports.",
+    "function": "An exhaust manifold collects exhaust gas from multiple cylinder ports.",
+    "principle": "Branch passages merge the cylinder exhaust streams into a downstream flow path.",
+    "connection": "It attaches to the cylinder head and feeds the exhaust system or turbocharger turbine.",
+    "facts": [
+      [
+        "System",
+        "Exhaust"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An exhaust manifold collects exhaust gas from multiple cylinder ports."
+      },
+      {
+        "title": "How it works",
+        "body": "Branch passages merge the cylinder exhaust streams into a downstream flow path."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It attaches to the cylinder head and feeds the exhaust system or turbocharger turbine."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.2,
+        0.7,
+        -0.3
+      ],
+      "yaw": 0,
+      "label": "Engine exhaust outlet",
+      "detail": "Approximate teaching position in a generic vehicle. It attaches to the cylinder head and feeds the exhaust system or turbocharger turbine."
+    }
+  },
+  {
+    "id": "catalytic-converter",
+    "title": "Catalytic converter",
+    "package": "exhaustSystem_catalytic_converter_c01",
+    "category": "Exhaust",
+    "short": "Catalytic converter",
+    "eyebrow": "Understand the exhaust",
+    "description": "A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants.",
+    "function": "A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants.",
+    "principle": "Catalyst-coated surfaces support reactions as hot exhaust flows over them; chemistry depends on engine and catalyst type.",
+    "connection": "It sits in the exhaust stream downstream of the engine.",
+    "facts": [
+      [
+        "System",
+        "Exhaust"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants."
+      },
+      {
+        "title": "How it works",
+        "body": "Catalyst-coated surfaces support reactions as hot exhaust flows over them; chemistry depends on engine and catalyst type."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It sits in the exhaust stream downstream of the engine."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -0.3,
+        0.28,
+        -0.15
+      ],
+      "yaw": 0,
+      "label": "Underbody exhaust path",
+      "detail": "Approximate teaching position in a generic vehicle. It sits in the exhaust stream downstream of the engine."
+    }
+  },
+  {
+    "id": "muffler",
+    "title": "Muffler",
+    "package": "exhaustSystem_muffler_c01",
+    "category": "Exhaust",
+    "short": "Muffler",
+    "eyebrow": "Understand the exhaust",
+    "description": "A muffler reduces sound emitted by the exhaust system.",
+    "function": "A muffler reduces sound emitted by the exhaust system.",
+    "principle": "Internal chambers, perforated passages, or absorption material modify pressure waves; construction varies.",
+    "connection": "It forms part of the downstream exhaust path before the outlet.",
+    "facts": [
+      [
+        "System",
+        "Exhaust"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A muffler reduces sound emitted by the exhaust system."
+      },
+      {
+        "title": "How it works",
+        "body": "Internal chambers, perforated passages, or absorption material modify pressure waves; construction varies."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It forms part of the downstream exhaust path before the outlet."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -1.65,
+        0.3,
+        -0.2
+      ],
+      "yaw": 0,
+      "label": "Rear exhaust section",
+      "detail": "Approximate teaching position in a generic vehicle. It forms part of the downstream exhaust path before the outlet."
+    }
+  },
+  {
+    "id": "resonator",
+    "title": "Exhaust resonator",
+    "package": "exhaustSystem_resonator_b01",
+    "category": "Exhaust",
+    "short": "Exhaust resonator",
+    "eyebrow": "Understand the exhaust",
+    "description": "A resonator modifies selected sound frequencies in an exhaust system.",
+    "function": "A resonator modifies selected sound frequencies in an exhaust system.",
+    "principle": "Its geometry creates acoustic interactions that reduce or reshape particular pressure-wave frequencies.",
+    "connection": "It is installed along the exhaust piping, often alongside a muffler.",
+    "facts": [
+      [
+        "System",
+        "Exhaust"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A resonator modifies selected sound frequencies in an exhaust system."
+      },
+      {
+        "title": "How it works",
+        "body": "Its geometry creates acoustic interactions that reduce or reshape particular pressure-wave frequencies."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It is installed along the exhaust piping, often alongside a muffler."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -0.6,
+        0.3,
+        -0.2
+      ],
+      "yaw": 0,
+      "label": "Underbody exhaust section",
+      "detail": "Approximate teaching position in a generic vehicle. It is installed along the exhaust piping, often alongside a muffler."
+    }
+  },
+  {
+    "id": "brake-booster",
+    "title": "Brake booster",
+    "package": "brakeSystem_brake_booster_a01",
+    "category": "Braking",
+    "short": "Brake booster",
+    "eyebrow": "Understand the braking",
+    "description": "A brake booster reduces the pedal effort needed to apply the brakes.",
+    "function": "A brake booster reduces the pedal effort needed to apply the brakes.",
+    "principle": "A typical vacuum booster uses a pressure difference across a diaphragm to assist the pushrod.",
+    "connection": "It sits between the brake pedal linkage and master cylinder.",
+    "facts": [
+      [
+        "System",
+        "Braking"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A brake booster reduces the pedal effort needed to apply the brakes."
+      },
+      {
+        "title": "How it works",
+        "body": "A typical vacuum booster uses a pressure difference across a diaphragm to assist the pushrod."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It sits between the brake pedal linkage and master cylinder."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.72,
+        0.86,
+        -0.4
+      ],
+      "yaw": 0,
+      "label": "Engine bay firewall",
+      "detail": "Approximate teaching position in a generic vehicle. It sits between the brake pedal linkage and master cylinder."
+    }
+  },
+  {
+    "id": "master-cylinder",
+    "title": "Brake master cylinder",
+    "package": "brakeSystem_brake_master_cylinder_a01",
+    "category": "Braking",
+    "short": "Brake master cylinder",
+    "eyebrow": "Understand the braking",
+    "description": "A brake master cylinder converts pedal input into hydraulic pressure.",
+    "function": "A brake master cylinder converts pedal input into hydraulic pressure.",
+    "principle": "Pistons displace brake fluid into the braking circuits as the driver applies the pedal.",
+    "connection": "It connects the pedal or booster to the brake lines and fluid reservoir.",
+    "facts": [
+      [
+        "System",
+        "Braking"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A brake master cylinder converts pedal input into hydraulic pressure."
+      },
+      {
+        "title": "How it works",
+        "body": "Pistons displace brake fluid into the braking circuits as the driver applies the pedal."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the pedal or booster to the brake lines and fluid reservoir."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.85,
+        0.86,
+        -0.4
+      ],
+      "yaw": 0,
+      "label": "Brake booster / firewall",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the pedal or booster to the brake lines and fluid reservoir."
+    }
+  },
+  {
+    "id": "brake-caliper",
+    "title": "Brake caliper",
+    "package": "brakeSystem_caliper_b01",
+    "category": "Braking",
+    "short": "Brake caliper",
+    "eyebrow": "Understand the braking",
+    "description": "A brake caliper applies brake pads against a rotating disc.",
+    "function": "A brake caliper applies brake pads against a rotating disc.",
+    "principle": "Hydraulic pressure acts on pistons, generating clamping force across the rotor.",
+    "connection": "It mounts at the wheel assembly and connects to a hydraulic brake hose.",
+    "facts": [
+      [
+        "System",
+        "Braking"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A brake caliper applies brake pads against a rotating disc."
+      },
+      {
+        "title": "How it works",
+        "body": "Hydraulic pressure acts on pistons, generating clamping force across the rotor."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It mounts at the wheel assembly and connects to a hydraulic brake hose."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.36,
+        0.86
+      ],
+      "yaw": 0,
+      "label": "Front wheel brake circuit",
+      "detail": "Approximate teaching position in a generic vehicle. It mounts at the wheel assembly and connects to a hydraulic brake hose."
+    }
+  },
+  {
+    "id": "brake-pad",
+    "title": "Brake pad",
+    "package": "brakeSystem_brake_pad_a01",
+    "category": "Braking",
+    "short": "Brake pad",
+    "eyebrow": "Understand the braking",
+    "description": "A brake pad provides the friction surface that presses against the rotor.",
+    "function": "A brake pad provides the friction surface that presses against the rotor.",
+    "principle": "Clamping force creates friction, opposing rotor motion and converting kinetic energy into heat.",
+    "connection": "Pads are supported by the caliper and work against the rotor faces.",
+    "facts": [
+      [
+        "System",
+        "Braking"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A brake pad provides the friction surface that presses against the rotor."
+      },
+      {
+        "title": "How it works",
+        "body": "Clamping force creates friction, opposing rotor motion and converting kinetic energy into heat."
+      },
+      {
+        "title": "Where it connects",
+        "body": "Pads are supported by the caliper and work against the rotor faces."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.36,
+        0.86
+      ],
+      "yaw": 0,
+      "label": "Front wheel brake circuit",
+      "detail": "Approximate teaching position in a generic vehicle. Pads are supported by the caliper and work against the rotor faces."
+    }
+  },
+  {
+    "id": "brake-rotor",
+    "title": "Brake rotor",
+    "package": "brakeSystem_rotor_b01",
+    "category": "Braking",
+    "short": "Brake rotor",
+    "eyebrow": "Understand the braking",
+    "description": "A brake rotor provides the rotating friction surface for a disc brake.",
+    "function": "A brake rotor provides the rotating friction surface for a disc brake.",
+    "principle": "Brake pads press against its faces, producing braking torque and heat.",
+    "connection": "It rotates with the wheel hub and runs between the brake pads.",
+    "facts": [
+      [
+        "System",
+        "Braking"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A brake rotor provides the rotating friction surface for a disc brake."
+      },
+      {
+        "title": "How it works",
+        "body": "Brake pads press against its faces, producing braking torque and heat."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It rotates with the wheel hub and runs between the brake pads."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.36,
+        0.86
+      ],
+      "yaw": 0,
+      "label": "Front wheel brake circuit",
+      "detail": "Approximate teaching position in a generic vehicle. It rotates with the wheel hub and runs between the brake pads."
+    }
+  },
+  {
+    "id": "brake-hose",
+    "title": "Braided brake hose",
+    "package": "brakeSystem_hose_braided_b01",
+    "category": "Braking",
+    "short": "Braided brake hose",
+    "eyebrow": "Understand the braking",
+    "description": "A flexible brake hose carries hydraulic pressure to a moving wheel assembly.",
+    "function": "A flexible brake hose carries hydraulic pressure to a moving wheel assembly.",
+    "principle": "Its reinforced wall contains pressurized fluid while accommodating steering or suspension movement.",
+    "connection": "It joins a rigid brake line to the caliper or wheel-end brake circuit.",
+    "facts": [
+      [
+        "System",
+        "Braking"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A flexible brake hose carries hydraulic pressure to a moving wheel assembly."
+      },
+      {
+        "title": "How it works",
+        "body": "Its reinforced wall contains pressurized fluid while accommodating steering or suspension movement."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It joins a rigid brake line to the caliper or wheel-end brake circuit."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.36,
+        0.86
+      ],
+      "yaw": 0,
+      "label": "Front wheel brake circuit",
+      "detail": "Approximate teaching position in a generic vehicle. It joins a rigid brake line to the caliper or wheel-end brake circuit."
+    }
+  },
+  {
+    "id": "steering-gearbox",
+    "title": "Steering gearbox",
+    "package": "steeringSystem_steering_gearbox_a01",
+    "category": "Steering",
+    "short": "Steering gearbox",
+    "eyebrow": "Understand the steering",
+    "description": "A steering gearbox converts steering input into movement of the steering linkage.",
+    "function": "A steering gearbox converts steering input into movement of the steering linkage.",
+    "principle": "Its gearing or rack mechanism changes the motion and mechanical advantage; architecture varies.",
+    "connection": "It connects steering-column input to the linkage that turns the wheels.",
+    "facts": [
+      [
+        "System",
+        "Steering"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A steering gearbox converts steering input into movement of the steering linkage."
+      },
+      {
+        "title": "How it works",
+        "body": "Its gearing or rack mechanism changes the motion and mechanical advantage; architecture varies."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects steering-column input to the linkage that turns the wheels."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.15,
+        0.45,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front steering linkage",
+      "detail": "Approximate teaching position in a generic vehicle. It connects steering-column input to the linkage that turns the wheels."
+    }
+  },
+  {
+    "id": "power-steering-pump",
+    "title": "Power steering pump",
+    "package": "steeringSystem_power_steering_pump_a01",
+    "category": "Steering",
+    "short": "Power steering pump",
+    "eyebrow": "Understand the steering",
+    "description": "A hydraulic power steering pump supplies flow for steering assistance.",
+    "function": "A hydraulic power steering pump supplies flow for steering assistance.",
+    "principle": "A driven pump sends fluid through a controlled hydraulic circuit to reduce steering effort.",
+    "connection": "It connects the fluid reservoir to the steering assist mechanism through hoses.",
+    "facts": [
+      [
+        "System",
+        "Steering"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A hydraulic power steering pump supplies flow for steering assistance."
+      },
+      {
+        "title": "How it works",
+        "body": "A driven pump sends fluid through a controlled hydraulic circuit to reduce steering effort."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the fluid reservoir to the steering assist mechanism through hoses."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.15,
+        0.45,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front steering linkage",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the fluid reservoir to the steering assist mechanism through hoses."
+    }
+  },
+  {
+    "id": "steering-wheel",
+    "title": "Steering wheel",
+    "package": "steeringSystem_steering_wheel_b01",
+    "category": "Steering",
+    "short": "Steering wheel",
+    "eyebrow": "Understand the steering",
+    "description": "The steering wheel gives the driver a rotating control for the steering system.",
+    "function": "The steering wheel gives the driver a rotating control for the steering system.",
+    "principle": "Force at its rim produces torque about the steering-column axis.",
+    "connection": "It connects to the steering column; electrical controls and airbag equipment vary by design.",
+    "facts": [
+      [
+        "System",
+        "Steering"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "The steering wheel gives the driver a rotating control for the steering system."
+      },
+      {
+        "title": "How it works",
+        "body": "Force at its rim produces torque about the steering-column axis."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects to the steering column; electrical controls and airbag equipment vary by design."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.2,
+        1.05,
+        -0.38
+      ],
+      "yaw": 0,
+      "label": "Driver position",
+      "detail": "Approximate teaching position in a generic vehicle. It connects to the steering column; electrical controls and airbag equipment vary by design."
+    }
+  },
+  {
+    "id": "inner-tie-rod",
+    "title": "Inner tie rod",
+    "package": "steering_tieRod_inner_a01",
+    "category": "Steering",
+    "short": "Inner tie rod",
+    "eyebrow": "Understand the steering",
+    "description": "An inner tie rod transmits steering movement toward the outer tie rod.",
+    "function": "An inner tie rod transmits steering movement toward the outer tie rod.",
+    "principle": "Its joint permits angular movement while its rod transmits push and pull forces.",
+    "connection": "It connects the steering rack or linkage to the outer tie rod.",
+    "facts": [
+      [
+        "System",
+        "Steering"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An inner tie rod transmits steering movement toward the outer tie rod."
+      },
+      {
+        "title": "How it works",
+        "body": "Its joint permits angular movement while its rod transmits push and pull forces."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the steering rack or linkage to the outer tie rod."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.15,
+        0.45,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front steering linkage",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the steering rack or linkage to the outer tie rod."
+    }
+  },
+  {
+    "id": "outer-tie-rod",
+    "title": "Outer tie rod",
+    "package": "steering_tieRod_outer_a01",
+    "category": "Steering",
+    "short": "Outer tie rod",
+    "eyebrow": "Understand the steering",
+    "description": "An outer tie rod transfers steering movement to the wheel\u2019s steering knuckle.",
+    "function": "An outer tie rod transfers steering movement to the wheel\u2019s steering knuckle.",
+    "principle": "A ball joint allows articulation while transmitting steering force.",
+    "connection": "It joins the inner tie rod to the steering knuckle; threaded adjustment contributes to toe alignment.",
+    "facts": [
+      [
+        "System",
+        "Steering"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An outer tie rod transfers steering movement to the wheel\u2019s steering knuckle."
+      },
+      {
+        "title": "How it works",
+        "body": "A ball joint allows articulation while transmitting steering force."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It joins the inner tie rod to the steering knuckle; threaded adjustment contributes to toe alignment."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.15,
+        0.45,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front steering linkage",
+      "detail": "Approximate teaching position in a generic vehicle. It joins the inner tie rod to the steering knuckle; threaded adjustment contributes to toe alignment."
+    }
+  },
+  {
+    "id": "steering-rack-boot",
+    "title": "Steering rack boot",
+    "package": "steering_rack_boot_a01",
+    "category": "Steering",
+    "short": "Steering rack boot",
+    "eyebrow": "Understand the steering",
+    "description": "A steering rack boot helps keep dirt and moisture away from the rack-end joint area.",
+    "function": "A steering rack boot helps keep dirt and moisture away from the rack-end joint area.",
+    "principle": "Its flexible bellows expand and contract as the rack moves.",
+    "connection": "It seals around the rack housing and inner tie-rod area.",
+    "facts": [
+      [
+        "System",
+        "Steering"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A steering rack boot helps keep dirt and moisture away from the rack-end joint area."
+      },
+      {
+        "title": "How it works",
+        "body": "Its flexible bellows expand and contract as the rack moves."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It seals around the rack housing and inner tie-rod area."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.15,
+        0.45,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front steering linkage",
+      "detail": "Approximate teaching position in a generic vehicle. It seals around the rack housing and inner tie-rod area."
+    }
+  },
+  {
+    "id": "upper-control-arm",
+    "title": "Upper control arm",
+    "package": "suspension_control_arm_upper_left_a01",
+    "category": "Suspension",
+    "short": "Upper control arm",
+    "eyebrow": "Understand the suspension",
+    "description": "An upper control arm helps constrain wheel movement and alignment.",
+    "function": "An upper control arm helps constrain wheel movement and alignment.",
+    "principle": "Its pivots permit suspension travel while the arm transmits loads between body and wheel-end joints.",
+    "connection": "It connects the chassis or subframe to the upper wheel-carrier attachment in compatible suspension designs.",
+    "facts": [
+      [
+        "System",
+        "Suspension"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An upper control arm helps constrain wheel movement and alignment."
+      },
+      {
+        "title": "How it works",
+        "body": "Its pivots permit suspension travel while the arm transmits loads between body and wheel-end joints."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the chassis or subframe to the upper wheel-carrier attachment in compatible suspension designs."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.72
+      ],
+      "yaw": 0,
+      "label": "Front wheel suspension",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the chassis or subframe to the upper wheel-carrier attachment in compatible suspension designs."
+    }
+  },
+  {
+    "id": "lower-control-arm",
+    "title": "Lower control arm",
+    "package": "suspension_control_arm_lower_left_a01",
+    "category": "Suspension",
+    "short": "Lower control arm",
+    "eyebrow": "Understand the suspension",
+    "description": "A lower control arm locates the wheel assembly and transfers suspension loads.",
+    "function": "A lower control arm locates the wheel assembly and transfers suspension loads.",
+    "principle": "Its articulated connections constrain the wheel path while allowing intended suspension travel.",
+    "connection": "It connects the chassis or subframe to the wheel carrier; spring and damper attachments vary.",
+    "facts": [
+      [
+        "System",
+        "Suspension"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A lower control arm locates the wheel assembly and transfers suspension loads."
+      },
+      {
+        "title": "How it works",
+        "body": "Its articulated connections constrain the wheel path while allowing intended suspension travel."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the chassis or subframe to the wheel carrier; spring and damper attachments vary."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.72
+      ],
+      "yaw": 0,
+      "label": "Front wheel suspension",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the chassis or subframe to the wheel carrier; spring and damper attachments vary."
+    }
+  },
+  {
+    "id": "control-arm-link",
+    "title": "Suspension control link",
+    "package": "suspension_control_arm_link_left_a01",
+    "category": "Suspension",
+    "short": "Suspension control link",
+    "eyebrow": "Understand the suspension",
+    "description": "A suspension control link helps locate the wheel carrier relative to the body.",
+    "function": "A suspension control link helps locate the wheel carrier relative to the body.",
+    "principle": "The link transmits tension and compression while joints permit intended articulation.",
+    "connection": "It forms one member of the suspension linkage between structure and wheel carrier.",
+    "facts": [
+      [
+        "System",
+        "Suspension"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A suspension control link helps locate the wheel carrier relative to the body."
+      },
+      {
+        "title": "How it works",
+        "body": "The link transmits tension and compression while joints permit intended articulation."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It forms one member of the suspension linkage between structure and wheel carrier."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.72
+      ],
+      "yaw": 0,
+      "label": "Front wheel suspension",
+      "detail": "Approximate teaching position in a generic vehicle. It forms one member of the suspension linkage between structure and wheel carrier."
+    }
+  },
+  {
+    "id": "shock-absorber",
+    "title": "Shock absorber",
+    "package": "suspension_shock_absorber_a01",
+    "category": "Suspension",
+    "short": "Shock absorber",
+    "eyebrow": "Understand the suspension",
+    "description": "A shock absorber damps suspension motion and reduces repeated bouncing.",
+    "function": "A shock absorber damps suspension motion and reduces repeated bouncing.",
+    "principle": "Movement forces fluid through restrictions, dissipating mechanical energy as heat.",
+    "connection": "It connects moving suspension members to the body or chassis.",
+    "facts": [
+      [
+        "System",
+        "Suspension"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A shock absorber damps suspension motion and reduces repeated bouncing."
+      },
+      {
+        "title": "How it works",
+        "body": "Movement forces fluid through restrictions, dissipating mechanical energy as heat."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects moving suspension members to the body or chassis."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.72
+      ],
+      "yaw": 0,
+      "label": "Front wheel suspension",
+      "detail": "Approximate teaching position in a generic vehicle. It connects moving suspension members to the body or chassis."
+    }
+  },
+  {
+    "id": "front-coilover",
+    "title": "Front coilover",
+    "package": "suspension_coilover_front_remoteReservoir_b01",
+    "category": "Suspension",
+    "short": "Front coilover",
+    "eyebrow": "Understand the suspension",
+    "description": "A front coilover combines a spring and damper in one suspension unit.",
+    "function": "A front coilover combines a spring and damper in one suspension unit.",
+    "principle": "The spring stores energy; the damper controls motion. A remote reservoir supports the damper fluid or gas arrangement.",
+    "connection": "It attaches between the front suspension and vehicle structure; exact mounting depends on the design.",
+    "facts": [
+      [
+        "System",
+        "Suspension"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A front coilover combines a spring and damper in one suspension unit."
+      },
+      {
+        "title": "How it works",
+        "body": "The spring stores energy; the damper controls motion. A remote reservoir supports the damper fluid or gas arrangement."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It attaches between the front suspension and vehicle structure; exact mounting depends on the design."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.72
+      ],
+      "yaw": 0,
+      "label": "Front wheel suspension",
+      "detail": "Approximate teaching position in a generic vehicle. It attaches between the front suspension and vehicle structure; exact mounting depends on the design."
+    }
+  },
+  {
+    "id": "rear-coilover",
+    "title": "Rear coilover",
+    "package": "suspension_coilover_rear_b01",
+    "category": "Suspension",
+    "short": "Rear coilover",
+    "eyebrow": "Understand the suspension",
+    "description": "A rear coilover combines spring support and damping at the rear suspension.",
+    "function": "A rear coilover combines spring support and damping at the rear suspension.",
+    "principle": "The coil spring carries load while the damper resists motion to control oscillation.",
+    "connection": "It joins the rear suspension to the vehicle structure.",
+    "facts": [
+      [
+        "System",
+        "Suspension"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A rear coilover combines spring support and damping at the rear suspension."
+      },
+      {
+        "title": "How it works",
+        "body": "The coil spring carries load while the damper resists motion to control oscillation."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It joins the rear suspension to the vehicle structure."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -1.35,
+        0.7,
+        0.72
+      ],
+      "yaw": 0,
+      "label": "Rear wheel suspension",
+      "detail": "Approximate teaching position in a generic vehicle. It joins the rear suspension to the vehicle structure."
+    }
+  },
+  {
+    "id": "stabilizer-link",
+    "title": "Front stabilizer link",
+    "package": "suspension_stabilizerLink_front_a01",
+    "category": "Suspension",
+    "short": "Front stabilizer link",
+    "eyebrow": "Understand the suspension",
+    "description": "A stabilizer link transfers suspension movement to an anti-roll bar.",
+    "function": "A stabilizer link transfers suspension movement to an anti-roll bar.",
+    "principle": "Its joints allow articulation as push and pull forces load the bar.",
+    "connection": "It connects a suspension member to the anti-roll bar.",
+    "facts": [
+      [
+        "System",
+        "Suspension"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A stabilizer link transfers suspension movement to an anti-roll bar."
+      },
+      {
+        "title": "How it works",
+        "body": "Its joints allow articulation as push and pull forces load the bar."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects a suspension member to the anti-roll bar."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.72
+      ],
+      "yaw": 0,
+      "label": "Front wheel suspension",
+      "detail": "Approximate teaching position in a generic vehicle. It connects a suspension member to the anti-roll bar."
+    }
+  },
+  {
+    "id": "adjustable-end-link",
+    "title": "Adjustable end link",
+    "package": "suspension_endLink_adjustable_a01",
+    "category": "Suspension",
+    "short": "Adjustable end link",
+    "eyebrow": "Understand the suspension",
+    "description": "An adjustable end link connects an anti-roll bar to a suspension member.",
+    "function": "An adjustable end link connects an anti-roll bar to a suspension member.",
+    "principle": "Threaded adjustment changes its effective length, while articulated joints permit movement.",
+    "connection": "It belongs in the anti-roll-bar linkage; the correct setting depends on suspension geometry.",
+    "facts": [
+      [
+        "System",
+        "Suspension"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An adjustable end link connects an anti-roll bar to a suspension member."
+      },
+      {
+        "title": "How it works",
+        "body": "Threaded adjustment changes its effective length, while articulated joints permit movement."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It belongs in the anti-roll-bar linkage; the correct setting depends on suspension geometry."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.72
+      ],
+      "yaw": 0,
+      "label": "Front wheel suspension",
+      "detail": "Approximate teaching position in a generic vehicle. It belongs in the anti-roll-bar linkage; the correct setting depends on suspension geometry."
+    }
+  },
+  {
+    "id": "wheel-hub",
+    "title": "Wheel hub / ABS assembly",
+    "package": "suspension_wheelHubABS_assembly_a01",
+    "category": "Suspension",
+    "short": "Wheel hub / ABS assembly",
+    "eyebrow": "Understand the suspension",
+    "description": "A wheel hub assembly supports wheel rotation and may provide a wheel-speed sensing interface.",
+    "function": "A wheel hub assembly supports wheel rotation and may provide a wheel-speed sensing interface.",
+    "principle": "Bearings permit rotation while the hub transmits loads; ABS sensing details depend on the assembly.",
+    "connection": "It connects the wheel and brake rotor to the suspension knuckle or carrier.",
+    "facts": [
+      [
+        "System",
+        "Suspension"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A wheel hub assembly supports wheel rotation and may provide a wheel-speed sensing interface."
+      },
+      {
+        "title": "How it works",
+        "body": "Bearings permit rotation while the hub transmits loads; ABS sensing details depend on the assembly."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the wheel and brake rotor to the suspension knuckle or carrier."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.65,
+        0.72
+      ],
+      "yaw": 0,
+      "label": "Front wheel suspension",
+      "detail": "Approximate teaching position in a generic vehicle. It connects the wheel and brake rotor to the suspension knuckle or carrier."
+    }
+  },
+  {
+    "id": "tire",
+    "title": "Tire",
+    "package": "wheelAssembly_tire_a01",
+    "category": "Wheels",
+    "short": "Tire",
+    "eyebrow": "Understand the wheels",
+    "description": "A tire provides the vehicle\u2019s contact surface with the road.",
+    "function": "A tire provides the vehicle\u2019s contact surface with the road.",
+    "principle": "Its compliant structure supports load, while tread and rubber generate forces at the contact patch.",
+    "connection": "It mounts on a wheel rim and transmits braking, driving, and cornering forces.",
+    "facts": [
+      [
+        "System",
+        "Wheels"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A tire provides the vehicle\u2019s contact surface with the road."
+      },
+      {
+        "title": "How it works",
+        "body": "Its compliant structure supports load, while tread and rubber generate forces at the contact patch."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It mounts on a wheel rim and transmits braking, driving, and cornering forces."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.36,
+        0.86
+      ],
+      "yaw": 0,
+      "label": "Front wheel",
+      "detail": "Approximate teaching position in a generic vehicle. It mounts on a wheel rim and transmits braking, driving, and cornering forces."
+    }
+  },
+  {
+    "id": "wheel-rim",
+    "title": "Wheel rim",
+    "package": "wheelAssembly_wheel_rim_a01",
+    "category": "Wheels",
+    "short": "Wheel rim",
+    "eyebrow": "Understand the wheels",
+    "description": "A wheel rim supports the tire and connects the wheel assembly to the hub.",
+    "function": "A wheel rim supports the tire and connects the wheel assembly to the hub.",
+    "principle": "Its bead seats retain the tire while the wheel structure carries loads toward the hub mounting face.",
+    "connection": "It bolts to the wheel hub and carries the tire.",
+    "facts": [
+      [
+        "System",
+        "Wheels"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A wheel rim supports the tire and connects the wheel assembly to the hub."
+      },
+      {
+        "title": "How it works",
+        "body": "Its bead seats retain the tire while the wheel structure carries loads toward the hub mounting face."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It bolts to the wheel hub and carries the tire."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.36,
+        0.86
+      ],
+      "yaw": 0,
+      "label": "Front wheel",
+      "detail": "Approximate teaching position in a generic vehicle. It bolts to the wheel hub and carries the tire."
+    }
+  },
+  {
+    "id": "starter",
+    "title": "Starter motor",
+    "package": "electricalSystem_starter_a01",
+    "category": "Electrical",
+    "short": "Starter motor",
+    "eyebrow": "Understand the electrical",
+    "description": "A starter motor turns the engine during starting.",
+    "function": "A starter motor turns the engine during starting.",
+    "principle": "Electrical energy drives a motor whose pinion engages the engine ring gear during cranking.",
+    "connection": "It connects to the battery circuit and mounts near the engine flywheel or drive plate.",
+    "facts": [
+      [
+        "System",
+        "Electrical"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A starter motor turns the engine during starting."
+      },
+      {
+        "title": "How it works",
+        "body": "Electrical energy drives a motor whose pinion engages the engine ring gear during cranking."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects to the battery circuit and mounts near the engine flywheel or drive plate."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.85,
+        0.5,
+        -0.3
+      ],
+      "yaw": 0,
+      "label": "Engine / transmission interface",
+      "detail": "Approximate teaching position in a generic vehicle. It connects to the battery circuit and mounts near the engine flywheel or drive plate."
+    }
+  },
+  {
+    "id": "battery",
+    "title": "Battery",
+    "package": "electricalSystem_battery_a01",
+    "category": "Electrical",
+    "short": "Battery",
+    "eyebrow": "Understand the electrical",
+    "description": "A vehicle battery stores electrical energy for starting and other electrical loads.",
+    "function": "A vehicle battery stores electrical energy for starting and other electrical loads.",
+    "principle": "Electrochemical reactions provide current; the charging system restores stored energy during operation.",
+    "connection": "It connects to the starter, charging circuit, and vehicle electrical network.",
+    "facts": [
+      [
+        "System",
+        "Electrical"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A vehicle battery stores electrical energy for starting and other electrical loads."
+      },
+      {
+        "title": "How it works",
+        "body": "Electrochemical reactions provide current; the charging system restores stored energy during operation."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects to the starter, charging circuit, and vehicle electrical network."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.3,
+        0.75,
+        -0.45
+      ],
+      "yaw": 0,
+      "label": "Engine bay electrical system",
+      "detail": "Approximate teaching position in a generic vehicle. It connects to the starter, charging circuit, and vehicle electrical network."
+    }
+  },
+  {
+    "id": "engine-control-module",
+    "title": "Engine control module",
+    "package": "electricalSystem_engine_control_module_a01",
+    "category": "Electrical",
+    "short": "Engine control module",
+    "eyebrow": "Understand the electrical",
+    "description": "An engine control module coordinates engine operation using sensor inputs.",
+    "function": "An engine control module coordinates engine operation using sensor inputs.",
+    "principle": "Control software calculates commands for actuators such as injectors and ignition hardware.",
+    "connection": "Wiring connects it to engine sensors, actuators, power supplies, and communication networks.",
+    "facts": [
+      [
+        "System",
+        "Electrical"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An engine control module coordinates engine operation using sensor inputs."
+      },
+      {
+        "title": "How it works",
+        "body": "Control software calculates commands for actuators such as injectors and ignition hardware."
+      },
+      {
+        "title": "Where it connects",
+        "body": "Wiring connects it to engine sensors, actuators, power supplies, and communication networks."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.7,
+        0.82,
+        -0.55
+      ],
+      "yaw": 0,
+      "label": "Engine bay electronics",
+      "detail": "Approximate teaching position in a generic vehicle. Wiring connects it to engine sensors, actuators, power supplies, and communication networks."
+    }
+  },
+  {
+    "id": "electric-motor",
+    "title": "Electric motor assembly",
+    "package": "engineAssembly_electric_engine_a01",
+    "category": "Electric drive",
+    "short": "Electric motor assembly",
+    "eyebrow": "Understand the electric drive",
+    "description": "An electric traction motor converts electrical energy into mechanical rotation.",
+    "function": "An electric traction motor converts electrical energy into mechanical rotation.",
+    "principle": "Electromagnetic interaction produces torque between stationary and rotating motor elements.",
+    "connection": "In an electric powertrain, an inverter controls its supply and its shaft drives reduction gearing or the drivetrain.",
+    "facts": [
+      [
+        "System",
+        "Electric drive"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An electric traction motor converts electrical energy into mechanical rotation."
+      },
+      {
+        "title": "How it works",
+        "body": "Electromagnetic interaction produces torque between stationary and rotating motor elements."
+      },
+      {
+        "title": "Where it connects",
+        "body": "In an electric powertrain, an inverter controls its supply and its shaft drives reduction gearing or the drivetrain."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.2,
+        0.55,
+        0
+      ],
+      "yaw": 0,
+      "label": "Illustrative electric drive location",
+      "detail": "Approximate teaching position in a generic vehicle. In an electric powertrain, an inverter controls its supply and its shaft drives reduction gearing or the drivetrain."
+    }
+  },
+  {
+    "id": "car-frame",
+    "title": "Car frame",
+    "package": "carFrame_car_frame_assembled_a01",
+    "category": "Body & structure",
+    "short": "Car frame",
+    "eyebrow": "Understand the body & structure",
+    "description": "A vehicle frame provides structural support and mounting locations for other systems.",
+    "function": "A vehicle frame provides structural support and mounting locations for other systems.",
+    "principle": "Its members carry bending, torsional, and attachment loads through the vehicle structure.",
+    "connection": "Suspension, powertrain, and body components attach to suitable structural mounting points.",
+    "facts": [
+      [
+        "System",
+        "Body & structure"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A vehicle frame provides structural support and mounting locations for other systems."
+      },
+      {
+        "title": "How it works",
+        "body": "Its members carry bending, torsional, and attachment loads through the vehicle structure."
+      },
+      {
+        "title": "Where it connects",
+        "body": "Suspension, powertrain, and body components attach to suitable structural mounting points."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0,
+        0.55,
+        0
+      ],
+      "yaw": 0,
+      "label": "Vehicle structural frame",
+      "detail": "Approximate teaching position in a generic vehicle. Suspension, powertrain, and body components attach to suitable structural mounting points."
+    }
+  },
+  {
+    "id": "side-mirror",
+    "title": "Side mirror",
+    "package": "bodyPart_car_side_mirror_a01",
+    "category": "Body & structure",
+    "short": "Side mirror",
+    "eyebrow": "Understand the body & structure",
+    "description": "A side mirror gives the driver a view along the side and behind the vehicle.",
+    "function": "A side mirror gives the driver a view along the side and behind the vehicle.",
+    "principle": "A reflective surface redirects light from the rearward scene toward the driver.",
+    "connection": "It mounts near a front door or body pillar; adjustment mechanisms vary.",
+    "facts": [
+      [
+        "System",
+        "Body & structure"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A side mirror gives the driver a view along the side and behind the vehicle."
+      },
+      {
+        "title": "How it works",
+        "body": "A reflective surface redirects light from the rearward scene toward the driver."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It mounts near a front door or body pillar; adjustment mechanisms vary."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.4,
+        1.1,
+        -0.95
+      ],
+      "yaw": 0,
+      "label": "Driver-side exterior mirror",
+      "detail": "Approximate teaching position in a generic vehicle. It mounts near a front door or body pillar; adjustment mechanisms vary."
+    }
+  },
+  {
+    "id": "rear-view-mirror",
+    "title": "Rear-view mirror",
+    "package": "bodyPart_car_view_mirror_a01",
+    "category": "Body & structure",
+    "short": "Rear-view mirror",
+    "eyebrow": "Understand the body & structure",
+    "description": "An interior rear-view mirror helps the driver observe the scene behind the car.",
+    "function": "An interior rear-view mirror helps the driver observe the scene behind the car.",
+    "principle": "Its reflective surface directs a view through the rear window toward the driver.",
+    "connection": "It mounts near the upper windshield or roof area in a conventional passenger car.",
+    "facts": [
+      [
+        "System",
+        "Body & structure"
+      ],
+      [
+        "Source",
+        "NVIDIA SimReady"
+      ],
+      [
+        "View",
+        "Original geometry"
+      ]
+    ],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An interior rear-view mirror helps the driver observe the scene behind the car."
+      },
+      {
+        "title": "How it works",
+        "body": "Its reflective surface directs a view through the rear window toward the driver."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It mounts near the upper windshield or roof area in a conventional passenger car."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.4,
+        1.3,
+        0
+      ],
+      "yaw": 0,
+      "label": "Upper cabin / windshield",
+      "detail": "Approximate teaching position in a generic vehicle. It mounts near the upper windshield or roof area in a conventional passenger car."
+    }
+  }
+]

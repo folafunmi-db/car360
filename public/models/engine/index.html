@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SimReady parts playground · Three.js</title><link rel="icon" href="data:,">
+<script>document.documentElement.classList.toggle('embedded',new URLSearchParams(location.search).get('embed')==='1');</script><style>
+:root{color-scheme:light;--paper:#f4f2ed;--ink:#242a28;--muted:#686e69;--line:#d6d8ce;--accent:#355e4b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:14px}button,input,select{font:inherit}button{cursor:pointer;color:inherit}button:disabled{opacity:.4;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #5d8b70;outline-offset:3px}a{color:var(--accent)}
+header{height:84px;padding:0 36px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-weight:600;letter-spacing:-.2px}.mark{width:28px;height:28px;border:1px solid var(--accent);transform:rotate(30deg);display:grid;place-items:center}.mark:after{content:'';width:13px;height:13px;border:1px solid var(--accent)}.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;font-weight:600;color:var(--muted)}header a{font-size:11px;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:4px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:calc(100vh - 84px)}.workspace{position:relative;min-width:0;padding:30px 36px 20px;display:flex;flex-direction:column}.intro{display:flex;justify-content:space-between;align-items:flex-end;gap:15px}.intro h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(32px,4vw,57px);letter-spacing:-2px;line-height:1.08;margin:12px 0}.intro p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}.edition{font-size:10px;letter-spacing:1px;white-space:nowrap;color:var(--muted);padding-bottom:5px}.viewer{height:calc(100vh - 372px);min-height:430px;position:relative;touch-action:none;margin:8px -20px 0;overflow:hidden}.viewer canvas{width:100%;height:100%;display:block}.viewtag{position:absolute;top:18px;left:20px;pointer-events:none;display:flex;gap:9px;align-items:center;font-size:10px;letter-spacing:1.4px}.dot{width:6px;height:6px;background:var(--accent);border-radius:50%}.hint{position:absolute;bottom:17px;left:20px;color:var(--muted);font-size:10px;letter-spacing:.4px;pointer-events:none}.scale{position:absolute;bottom:17px;right:20px;color:var(--muted);font-size:10px}.scale i{display:block;width:54px;border:solid var(--muted);border-width:0 1px 1px;height:5px;margin-bottom:7px}.status{position:absolute;inset:0;display:grid;place-items:center;background:var(--paper);padding:40px;text-align:center;font-size:14px;line-height:1.8;z-index:3}.status[hidden]{display:none}.status span{max-width:400px}.toolbar{border-top:1px solid var(--line);padding-top:20px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}.range-label{display:flex;justify-content:space-between;font-size:10px;letter-spacing:1.2px;text-transform:uppercase}.range-label output{font-variant-numeric:tabular-nums;font-weight:bold;color:var(--accent)}input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer;margin:15px 0 3px}.ends{display:flex;justify-content:space-between;font-size:10px;color:var(--muted)}.buttons{display:flex;gap:6px;flex-wrap:wrap}button.small{background:transparent;border:1px solid var(--line);border-radius:4px;padding:11px 12px;font-size:11px}.small:hover{background:#e8ebe3}.small[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white}.note{font-size:10px;color:var(--muted);line-height:1.6;margin-top:18px;max-width:790px}.sidebar{border-left:1px solid var(--line);padding:30px 24px;display:flex;flex-direction:column;gap:22px;max-height:calc(100vh - 84px);overflow:auto}.sidebar h2{font-family:Georgia,serif;font-weight:400;font-size:25px;margin:8px 0 0;letter-spacing:-.5px}.numbers{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-bottom:1px solid var(--line);padding-bottom:22px}.number{font-size:30px;font-family:Georgia,serif;font-weight:400;display:block;margin:9px 0 4px}.caption{font-size:10px;color:var(--muted)}.search{width:100%;padding:12px;background:transparent;border:1px solid var(--line);border-radius:4px;color:var(--ink);font-size:12px}.filter{width:100%;margin-top:8px;border:1px solid var(--line);border-radius:4px;background:transparent;padding:9px;font-size:11px;color:var(--muted)}.list{height:204px;min-height:150px;overflow:auto;margin-top:10px;border-bottom:1px solid var(--line)}.part{width:100%;display:flex;align-items:center;justify-content:space-between;border:0;border-top:1px solid var(--line);background:transparent;text-align:left;padding:11px 8px;font-size:11px;gap:8px}.part:hover{background:#e8ebe3}.part[aria-pressed=true]{background:#e1e7dc;color:#234f38}.part em{font-style:normal;font-size:9px;color:var(--muted);display:block;margin-top:4px}.part .seq{font:10px monospace;color:var(--muted)}.empty{font-size:12px;color:var(--muted);line-height:1.7}.detail{min-height:160px}.detail h3{font-family:Georgia,serif;font-size:23px;font-weight:400;margin:9px 0 10px}.detail p{font-size:12px;line-height:1.7;color:var(--muted);margin:8px 0}.badge{font-size:9px;letter-spacing:1px;text-transform:uppercase;border:1px solid var(--line);padding:4px 6px;display:inline-block;color:var(--accent)}.detail code{display:block;font-size:9px;line-height:1.6;overflow-wrap:anywhere;color:var(--muted);margin-top:10px}.detail .buttons{margin-top:14px}.provenance{margin-top:auto;border-top:1px solid var(--line);padding-top:15px;font-size:10px;color:var(--muted);line-height:1.7}.provenance summary{cursor:pointer;color:var(--ink);font-size:11px}.provenance p{margin:10px 0 0}.tour{padding:13px 15px;border:1px solid var(--line);border-radius:4px;background:#edeee7;color:var(--ink);font-size:11px;line-height:1.6}.tour strong{display:block;font-size:10px;letter-spacing:1px;margin-bottom:3px}.tour .buttons{margin-top:10px}.load-label{font-size:10px;color:var(--muted);margin-top:10px}.mono{font-family:monospace}
+@media(min-width:1600px){main{grid-template-columns:minmax(0,1fr) 390px}.workspace{padding-left:50px;padding-right:50px}.sidebar{padding:32px}.viewer{min-height:540px}}@media(max-width:920px){main{grid-template-columns:minmax(0,1fr) 285px}.workspace{padding:25px 22px}.sidebar{padding:25px 18px}.toolbar{grid-template-columns:1fr;gap:16px}.viewer{height:52vh;min-height:350px}.edition{display:none}.intro h1{font-size:40px}.note{margin-top:12px}header{padding:0 24px}}@media(max-width:680px){header{height:64px;padding:0 20px}.brand{font-size:12px}main{display:block}.workspace{padding:24px 20px 18px}.intro h1{font-size:39px}.intro p{font-size:12px}.viewer{height:410px;min-height:350px;margin:0 -12px}.sidebar{border-left:0;border-top:1px solid var(--line);max-height:none;padding:24px 20px;gap:20px}.numbers{grid-template-columns:repeat(4,1fr);padding-bottom:18px}.numbers .eyebrow{font-size:8px}.number{font-size:25px}.caption{font-size:9px}.sidebar h2{font-size:26px}.list{height:210px}.detail{min-height:0}.toolbar{padding-top:18px}.buttons{gap:6px}.small{flex:1}.hint{font-size:9px}.scale{display:none}.provenance{margin-top:0}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.manipulator-tools{position:absolute;z-index:2;top:48px;left:20px;right:20px;display:flex;gap:4px;flex-wrap:wrap;pointer-events:none}.manipulator-tools button{pointer-events:auto;border:1px solid #cfd4c8;background:#f4f2edf0;border-radius:5px;padding:9px 11px;font-size:11px;box-shadow:0 2px 5px #2221}.manipulator-tools button[aria-pressed=true]{background:#355e4b;color:white;border-color:#355e4b}.manipulator-tools kbd{font:9px monospace;margin-left:6px;opacity:.6}.transform-readout{position:absolute;bottom:43px;left:20px;right:20px;font:10px/1.6 monospace;color:#355e4b;pointer-events:none}.hint{font-size:9px}.viewer canvas{outline:none}@media(max-width:680px){.manipulator-tools{left:12px;right:12px;gap:3px}.manipulator-tools button{padding:8px;font-size:10px}.manipulator-tools kbd{display:none}.transform-readout{font-size:9px;bottom:46px;left:12px;right:12px}.hint{font-size:8px;left:12px}.brand{font-size:10px}.intro h1{font-size:36px}.viewer{height:470px}}
+.embedded header{display:none}.embedded main{min-height:100vh}.embedded .workspace{padding:18px 22px 12px}.embedded .intro h1{font-size:36px;letter-spacing:-1px}.embedded .edition{display:none}.embedded .viewer{height:calc(100vh - 255px);min-height:260px}.embedded .sidebar{max-height:100vh;padding-top:20px}.embedded .toolbar{gap:12px;padding-top:12px}.embedded .note{font-size:9px;margin-top:10px}@media(max-width:680px){.embedded .viewer{height:420px}.embedded .sidebar{max-height:none}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true"></span>SIMREADY / PARTS PLAYGROUND</div><a id="source-link" target="_blank" rel="noopener">Source asset ↗</a></header>
+<main>
+<section class="workspace">
+ <div class="intro"><div><div class="eyebrow">01 / SimReady parts playground</div><h1 id="title">Assembly explorer</h1><p id="subtitle">The original geometry, taken apart.</p></div><div class="edition">THREE.JS · PARTS PLAYGROUND</div></div>
+ <div class="viewer" id="viewer" aria-label="Interactive 3D assembly. Drag to orbit and scroll to zoom.">
+  <div class="viewtag"><span class="dot"></span><span id="view-name">ASSEMBLED</span></div>
+  <div class="manipulator-tools" role="group" aria-label="Selected part manipulation">
+   <button type="button" data-transform-mode="translate" aria-pressed="true" disabled>Move <kbd>G</kbd></button>
+   <button type="button" data-transform-mode="rotate" aria-pressed="false" disabled>Rotate <kbd>T</kbd></button>
+   <button type="button" data-transform-mode="scale" aria-pressed="false" disabled>Scale <kbd>S</kbd></button>
+   <button type="button" id="snap" aria-pressed="false">Snap</button>
+   <button type="button" id="focus-part" disabled>Focus</button>
+   <button type="button" id="reset-part" disabled>Reset part</button>
+  </div>
+  <output class="transform-readout" id="transform-readout" aria-live="polite">Loading part controls…</output>
+  <div class="hint">DRAG BACKGROUND TO ORBIT · CLICK A PART · DRAG ITS HANDLES</div>
+  <div class="scale">MODEL IN METRES</div>
+  <div class="status" id="status" role="status"><span id="status-text">Loading the assembly…<br><small>First load requires an internet connection for Three.js.</small></span></div>
+ </div>
+ <div class="toolbar"><div><label class="range-label" for="explode">Separate the geometry <output id="amount">0%</output></label><input id="explode" type="range" min="0" max="100" value="0" step="1" disabled><div class="ends"><span>Assembled</span><span>Exploded</span></div></div><div class="buttons"><button class="small" id="assemble" disabled>Assemble</button><button class="small" id="explode-all" disabled>Explode</button><button class="small" id="context" aria-pressed="false" disabled>Context</button><button class="small" id="reset" disabled>Reset view</button></div></div>
+ <p class="note">Select a region, then drag an arrow to move it, a ring to rotate it, or a box to scale it. Snap uses 10 mm / 15° / 10% steps. Reset part restores that region; Reset view restores every edit. Geometric islands and free transforms are inspection aids, not a mechanical disassembly simulation.</p>
+</section>
+<aside class="sidebar">
+ <div><div class="eyebrow">Read the assembly</div><h2>What’s inside the model</h2></div>
+ <div class="numbers"><div><span class="eyebrow">Islands</span><b class="number" id="islands">—</b><span class="caption">Derived from geometry</span></div><div><span class="eyebrow">Materials</span><b class="number" id="materials">—</b><span class="caption">Source finish groups</span></div><div><span class="eyebrow">Source meshes</span><b class="number" id="meshes">—</b><span class="caption">Authored assemblies</span></div><div><span class="eyebrow">Display faces</span><b class="number" id="faces">—</b><span class="caption" id="reduction">Simplified for viewing</span></div></div>
+ <div class="tour"><strong id="tour-title">HOW TO EXPLORE</strong><span id="tour-text">Start with the assembled silhouette, separate the geometry, then select an island to inspect its source.</span><div class="buttons"><button class="small" id="tour" disabled>Guided breakdown →</button></div></div>
+ <section><label class="eyebrow" for="search">Geometry index</label><input class="search" id="search" placeholder="Search island, finish or source ID" type="search"><select class="filter" id="filter" aria-label="Filter by material"><option value="">All material groups</option></select><div class="load-label" id="match-count"></div><div class="list" id="list" aria-label="Geometry islands"></div></section>
+ <section class="detail" id="detail" aria-live="polite"><div class="eyebrow">Inspection</div><h3>Select a region.</h3><p>Click the model or choose an island above. You can isolate its geometry and trace it to its original USD mesh.</p></section>
+ <details class="provenance"><summary>Source, method & limitations</summary><p>Reference catalog: <a href="https://huggingface.co/spaces/nvidia/simready-central" target="_blank" rel="noopener">NVIDIA SimReady Central ↗</a>. Built independently with Three.js; source attribution appears below.</p><p id="attribution"></p><p id="changes"></p><p id="revision" class="mono"></p><p>Functional labels are not supplied by this conversion. No hidden mechanisms, engine performance or service sequence are inferred.</p></details>
+</aside>
+</main>
+<noscript>This 3D example requires JavaScript and WebGL. See inventory.json for the source-linked geometry breakdown.</noscript>
+<script>
+window.__assemblyLoaded=false;
+window.__loadTimer=setTimeout(()=>{if(!window.__assemblyLoaded){document.getElementById('status-text').textContent='The 3D runtime could not finish loading. Check your connection to cdn.jsdelivr.net and serve this folder over HTTP.';}},25000);
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { TransformControls } from 'three/addons/controls/TransformControls.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+const $=id=>document.getElementById(id), host=$('viewer');
+const pretty=s=>s.replace(/^m_opaque__/,'').replaceAll('__',' / ').replace(/_a01.*$|_b01.*$/,'').replaceAll('_',' ');
+const state={amount:0,target:0,selected:null,isolate:false,context:false,tour:-1,mode:"translate",snap:false};
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let visible=true,dirty=true,scene,camera,renderer,controls,inventory,parts,span,center,root,transform;
+const offsets=new Map();let grabbed=false;
+const meshes=[],objects=new Map(),partMap=new Map(),raycaster=new THREE.Raycaster(),pointer=new THREE.Vector2();
+function error(message){clearTimeout(window.__loadTimer);$('status').hidden=false;$('status-text').textContent=message;}
+function setExplosion(v){state.target=THREE.MathUtils.clamp(v,0,1);if(reduced.matches)state.amount=state.target;$('explode').value=Math.round(state.target*100);$('amount').textContent=Math.round(state.target*100)+'%';if(controls&&parts)frame();dirty=true;}
+function materialsOf(obj){const list=[];obj.traverse(m=>{if(m.isMesh)list.push(...(Array.isArray(m.material)?m.material:[m.material]));});return list;}
+function refreshAppearance(){
+ for(const p of parts){const obj=objects.get(p.id);if(!obj)continue;obj.visible=!state.isolate||state.selected===p.id;
+ for(const mat of materialsOf(obj)){
+ const selected=state.selected===p.id;
+ mat.emissive.set(selected?0x355c36:0x000000);mat.emissiveIntensity=selected?.3:0;
+ const faded=state.context&&state.selected&&!selected;
+ mat.transparent=!!faded;mat.opacity=faded?.12:1;mat.depthWrite=!faded;mat.needsUpdate=true;
+ }}dirty=true;
+}
+function select(id){state.selected=id;state.isolate=false;if(transform){transform.detach();if(id)transform.attach(objects.get(id));}refreshAppearance();renderDetail();renderList();updateTransformReadout();}
+function applyPosition(p){objects.get(p.id).position.copy(new THREE.Vector3(...p.center)).addScaledVector(new THREE.Vector3(...p.explode),state.amount).add(offsets.get(p.id));}
+function setMode(mode){state.mode=mode;transform.setMode(mode);document.querySelectorAll('[data-transform-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.transformMode===mode)));dirty=true;}
+function updateTransformReadout(){
+ const p=partMap.get(state.selected),box=$('transform-readout');
+ document.querySelectorAll('[data-transform-mode],#reset-part,#focus-part').forEach(b=>b.disabled=!p);
+ if(!p){box.textContent='Click a region to attach the grab handles.';return;}
+ const o=objects.get(p.id),v=offsets.get(p.id);box.textContent=p.label+' · offset '+v.toArray().map(n=>Math.round(n*1000)).join(' / ')+' mm · rotation '+[o.rotation.x,o.rotation.y,o.rotation.z].map(n=>Math.round(THREE.MathUtils.radToDeg(n))).join(' / ')+'°';
+}
+function resetPart(){if(!state.selected)return;const obj=objects.get(state.selected);offsets.get(state.selected).set(0,0,0);obj.quaternion.identity();obj.scale.setScalar(1);applyPosition(partMap.get(state.selected));updateTransformReadout();dirty=true;}
+function freezeExplosion(){state.target=state.amount;$('explode').value=Math.round(state.amount*100);$('amount').textContent=Math.round(state.amount*100)+'%';}
+
+function renderDetail(){const box=$('detail');box.replaceChildren();const eye=document.createElement('div');eye.className='eyebrow';eye.textContent='Inspection';box.append(eye);
+ if(!state.selected){const h=document.createElement('h3');h.textContent='Select a region.';const p=document.createElement('p');p.textContent='Click the model or choose an island above to inspect its geometry and original USD source.';box.append(h,p);return;}
+ const p=partMap.get(state.selected),h=document.createElement('h3');h.textContent=p.label;box.append(h);
+ const badge=document.createElement('span');badge.className='badge';badge.textContent=p.confidence==='geometric'?'Geometric island · identity unverified':p.confidence;box.append(badge);
+ const desc=document.createElement('p');desc.textContent=p.description;box.append(desc);
+ const stats=document.createElement('p');stats.textContent=p.displayFaces.toLocaleString()+' display triangles · '+p.materials.map(pretty).join(', ');box.append(stats);
+ const size=document.createElement('p');size.textContent='Bounds: '+p.bounds[1].map((v,i)=>Math.round((v-p.bounds[0][i])*1000)+' mm').join(' × ');box.append(size);
+ const code=document.createElement('code');code.textContent=p.sourcePrim+'\n'+p.id;box.append(code);
+ const row=document.createElement('div');row.className='buttons';
+ const isolate=document.createElement('button');isolate.className='small';isolate.id='isolate';isolate.textContent=state.isolate?'Show assembly':'Isolate';isolate.setAttribute('aria-pressed',String(state.isolate));isolate.onclick=()=>{state.isolate=!state.isolate;refreshAppearance();renderDetail();};
+ const focus=document.createElement('button');focus.className='small';focus.textContent='Focus';focus.onclick=()=>focusPart(p);
+ const clear=document.createElement('button');clear.className='small';clear.textContent='Clear';clear.onclick=()=>select(null);const restore=document.createElement('button');restore.className='small';restore.textContent='Reset part';restore.onclick=resetPart;row.append(isolate,focus,restore,clear);box.append(row);
+}
+function renderList(){const query=$('search').value.toLowerCase(),filter=$('filter').value;
+ const found=parts.filter(p=>(!filter||p.materials.includes(filter))&&[p.label,p.id,p.sourcePrim,...p.materials].join(' ').toLowerCase().includes(query));
+ $('match-count').textContent=found.length+' of '+parts.length+' islands';const fragment=document.createDocumentFragment();
+ for(const p of found){const b=document.createElement('button');b.className='part';b.setAttribute('aria-pressed',String(state.selected===p.id));const label=document.createElement('span');label.textContent=p.label;const mat=document.createElement('em');mat.textContent=p.materials.map(pretty).join(' · ');label.append(mat);const seq=document.createElement('span');seq.className='seq';seq.textContent='↗';b.append(label,seq);b.onclick=()=>select(p.id);fragment.append(b);}
+ if(!found.length){const p=document.createElement('p');p.className='empty';p.textContent='No matching islands. Try a source ID or material name.';fragment.append(p);}
+ $('list').replaceChildren(fragment);
+}
+function frame(){
+ const box=new THREE.Box3();for(const p of parts){if(state.isolate&&state.selected!==p.id)continue;const obj=objects.get(p.id),pivot=new THREE.Vector3(...p.center),pos=pivot.clone().addScaledVector(new THREE.Vector3(...p.explode),state.target).add(offsets.get(p.id));
+ for(const x of [p.bounds[0][0],p.bounds[1][0]])for(const y of [p.bounds[0][1],p.bounds[1][1]])for(const z of [p.bounds[0][2],p.bounds[1][2]]){const v=new THREE.Vector3(x,y,z).sub(pivot).multiply(obj.scale).applyQuaternion(obj.quaternion).add(pos);box.expandByPoint(v);}}
+
+ const focus=box.getCenter(new THREE.Vector3()),direction=new THREE.Vector3(1.45,1.05,1.65).normalize();
+ const right=new THREE.Vector3().crossVectors(camera.up,direction).normalize(),up=new THREE.Vector3().crossVectors(direction,right).normalize();
+ const tanY=Math.tan(THREE.MathUtils.degToRad(camera.fov*.5)),tanX=tanY*camera.aspect;let fit=span;
+ for(const x of [box.min.x,box.max.x])for(const y of [box.min.y,box.max.y])for(const z of [box.min.z,box.max.z]){const v=new THREE.Vector3(x,y,z).sub(focus),depth=v.dot(direction);fit=Math.max(fit,Math.abs(v.dot(right))/tanX+depth,Math.abs(v.dot(up))/tanY+depth);}
+ controls.target.copy(focus);camera.position.copy(focus).addScaledVector(direction,fit*1.08);controls.update();dirty=true;
+}
+function focusPart(p){root.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(objects.get(p.id)),c=box.getCenter(new THREE.Vector3()),diag=box.getSize(new THREE.Vector3()).length();controls.target.copy(c);camera.position.copy(c).add(new THREE.Vector3(1,.65,1.2).multiplyScalar(Math.max(diag*.95,span*.18)));controls.update();dirty=true;}
+
+function reset(){transform.detach();for(const p of parts){offsets.get(p.id).set(0,0,0);const o=objects.get(p.id);o.quaternion.identity();o.scale.setScalar(1);}setExplosion(0);state.selected=null;state.isolate=false;state.context=false;state.tour=-1;$('context').setAttribute('aria-pressed','false');$('tour-title').textContent='HOW TO EXPLORE';$('tour-text').textContent='Start with the assembled silhouette, separate the geometry, then select an island to inspect its source.';$('tour').textContent='Guided breakdown →';$('search').value='';$('filter').value='';refreshAppearance();renderDetail();renderList();frame();updateTransformReadout();}
+const tourSteps=[
+ {title:'01 / THE ASSEMBLED OBJECT',text:'The silhouette comes from the original asset. Its authored meshes form the source assembly.',amount:0},
+ {title:'02 / SURFACES ARE NOT PARTS',text:'The source material groups distinguish metal, plastic and rubber finishes. Their constant browser finishes are approximate.',amount:.28},
+ {title:'03 / SEPARATE THE GEOMETRY',text:'Disconnected islands move away from the centre. An island can be a fragment or contain several features; this is an inspection layout.',amount:1},
+ {title:'04 / TRACE ONE REGION',text:'Inspect the selected island, isolate it, or follow its stable source ID. Its mechanical identity remains unverified.',amount:.65,select:true}
+];
+function tour(){state.tour=(state.tour+1)%tourSteps.length;const step=tourSteps[state.tour];$('tour-title').textContent=step.title;$('tour-text').textContent=step.text;$('tour').textContent=state.tour===tourSteps.length-1?'Start again ↺':'Next →';setExplosion(step.amount);if(step.select){const largest=[...parts].sort((a,b)=>b.originalFaces-a.originalFaces)[0];select(largest.id);}else select(null);frame();}
+try{
+ if(!document.createElement('canvas').getContext('webgl2'))throw new Error('WebGL 2 is unavailable. Enable hardware acceleration or use a WebGL-capable browser. The source breakdown is available in inventory.json.');
+ renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.7));renderer.setClearColor(0xf4f2ed,1);renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.92;renderer.outputColorSpace=THREE.SRGBColorSpace;host.append(renderer.domElement);
+ scene=new THREE.Scene();camera=new THREE.PerspectiveCamera(33,1,.005,100);controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=false;controls.enablePan=true;controls.minPolarAngle=.12;controls.maxPolarAngle=Math.PI*.88;controls.addEventListener('change',()=>dirty=true);
+ transform=new TransformControls(camera,renderer.domElement);transform.setSize(.9);transform.setSpace('world');scene.add(transform.getHelper());
+ transform.addEventListener('change',()=>dirty=true);
+ transform.addEventListener('dragging-changed',e=>{controls.enabled=!e.value;if(e.value){grabbed=true;freezeExplosion();}});
+ transform.addEventListener('objectChange',()=>{const id=state.selected;if(!id)return;const p=partMap.get(id),o=objects.get(id);offsets.get(id).copy(o.position).sub(new THREE.Vector3(...p.center)).addScaledVector(new THREE.Vector3(...p.explode),-state.amount);updateTransformReadout();dirty=true;});
+
+ const pmrem=new THREE.PMREMGenerator(renderer),room=new RoomEnvironment();const environment=pmrem.fromScene(room,.04);scene.environment=environment.texture;room.dispose();pmrem.dispose();
+ scene.add(new THREE.HemisphereLight(0xffffff,0x6a7568,.8));const key=new THREE.DirectionalLight(0xffffff,1.8);key.position.set(3,5,4);scene.add(key);const fill=new THREE.DirectionalLight(0xc7d3e4,.8);fill.position.set(-4,2,-2);scene.add(fill);
+ const response=await fetch('inventory.json');if(!response.ok)throw new Error('inventory.json could not be loaded. Serve this folder over HTTP.');inventory=await response.json();parts=inventory.parts;parts.forEach(p=>partMap.set(p.id,p));
+ const lo=new THREE.Vector3(...inventory.bounds[0]),hi=new THREE.Vector3(...inventory.bounds[1]);center=lo.clone().add(hi).multiplyScalar(.5);span=Math.max(...hi.clone().sub(lo).toArray());controls.minDistance=span*.08;controls.maxDistance=span*8;
+ const gltf=await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('model.glb');root=gltf.scene;scene.add(root);
+ for(const p of parts){const obj=root.getObjectByName(p.id);if(!obj)throw new Error('Model/inventory mismatch: '+p.id);const pivot=new THREE.Group();pivot.name=p.id+'-pivot';pivot.position.set(...p.center);obj.parent.add(pivot);pivot.add(obj);obj.position.set(...p.center).negate();offsets.set(p.id,new THREE.Vector3());objects.set(p.id,pivot);obj.traverse(m=>{if(!m.isMesh)return;m.userData.partId=p.id;meshes.push(m);if(Array.isArray(m.material))m.material=m.material.map(x=>x.clone());else m.material=m.material.clone();});}
+ const floor=new THREE.Mesh(new THREE.CircleGeometry(span*2.2,96),new THREE.MeshBasicMaterial({color:0xe6e7df,transparent:true,opacity:.35,depthWrite:false}));floor.rotation.x=-Math.PI/2;floor.position.set(center.x,lo.y-.035,center.z);scene.add(floor);
+ const ring=new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(Array.from({length:128},(_,i)=>new THREE.Vector3(center.x+Math.cos(i/128*Math.PI*2)*span*.8,lo.y-.033,center.z+Math.sin(i/128*Math.PI*2)*span*.8))),new THREE.LineBasicMaterial({color:0xc9cfc2,transparent:true,opacity:.6}));scene.add(ring);
+ $('title').textContent='Grab the assembly.';document.title='SimReady parts playground · Three.js';$('subtitle').textContent='Select a region. Grab a handle. Explore the original geometry in Three.js.';$('islands').textContent=parts.length;$('materials').textContent=inventory.materials.length;$('meshes').textContent=inventory.sourceMeshes;$('faces').textContent=Math.round(inventory.displayFaces/1000)+'k';$('reduction').textContent='From '+(inventory.originalFaces/1e6).toFixed(2)+'M source faces';
+ const sourceLink=$('source-link');if(inventory.sourceUrl){sourceLink.href=inventory.sourceUrl;}else sourceLink.hidden=true;
+ const author=document.createTextNode((inventory.author||'Original asset')+' · '+(inventory.license||'See source license')+'. ');$('attribution').append(author);if(inventory.license==='CC BY 4.0'){const a=document.createElement('a');a.href='https://creativecommons.org/licenses/by/4.0/';a.textContent='License';a.target='_blank';a.rel='noopener';$('attribution').append(a);}
+ $('changes').textContent=inventory.changes;$('revision').textContent=inventory.revision?'Revision: '+inventory.revision:'';
+ for(const material of inventory.materials){const option=document.createElement('option');option.value=material;option.textContent=pretty(material);$('filter').append(option);}
+ $('search').oninput=renderList;$('filter').onchange=renderList;$('explode').oninput=e=>setExplosion(Number(e.target.value)/100);$('assemble').onclick=()=>setExplosion(0);$('explode-all').onclick=()=>{setExplosion(1);frame();};$('reset').onclick=reset;$('context').onclick=()=>{state.context=!state.context;$('context').setAttribute('aria-pressed',String(state.context));refreshAppearance();};$('tour').onclick=tour;
+ document.querySelectorAll('[data-transform-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.transformMode));
+ $('snap').onclick=()=>{state.snap=!state.snap;transform.setTranslationSnap(state.snap?.01:null);transform.setRotationSnap(state.snap?THREE.MathUtils.degToRad(15):null);transform.setScaleSnap(state.snap?.1:null);$('snap').setAttribute('aria-pressed',String(state.snap));};
+ $('reset-part').onclick=resetPart;$('focus-part').onclick=()=>{if(state.selected)focusPart(partMap.get(state.selected));};
+ let start;renderer.domElement.addEventListener('pointerdown',e=>{start=[e.clientX,e.clientY];grabbed=transform.dragging||!!transform.axis;});
+ renderer.domElement.addEventListener('pointerup',e=>{if(grabbed){grabbed=false;return;}if(!start||Math.hypot(e.clientX-start[0],e.clientY-start[1])>5)return;const b=renderer.domElement.getBoundingClientRect();pointer.set((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1);raycaster.setFromCamera(pointer,camera);const hit=raycaster.intersectObjects(meshes,false).find(x=>{let o=x.object;while(o){if(!o.visible)return false;o=o.parent;}return true;});if(hit)select(hit.object.userData.partId);});
+ window.addEventListener('keydown',e=>{if(['INPUT','SELECT','TEXTAREA','BUTTON'].includes(document.activeElement?.tagName))return;if(e.key==='Escape')select(null);if(e.key.toLowerCase()==='g')setMode('translate');if(e.key.toLowerCase()==='t')setMode('rotate');if(e.key.toLowerCase()==='s')setMode('scale');if(e.key.toLowerCase()==='f'&&state.selected)focusPart(partMap.get(state.selected));if(e.key==='Home')reset();});
+
+ const resize=()=>{const b=host.getBoundingClientRect();renderer.setSize(b.width,b.height);camera.aspect=b.width/b.height;camera.updateProjectionMatrix();if(parts)frame();dirty=true;};new ResizeObserver(resize).observe(host);resize();
+ new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;dirty=true;}).observe(host);document.addEventListener('visibilitychange',()=>dirty=true);
+ renderList();frame();$('status').hidden=true;clearTimeout(window.__loadTimer);window.__assemblyLoaded=true;document.querySelectorAll('button:disabled,input:disabled').forEach(b=>b.disabled=false);
+ let last=performance.now();function tick(now){requestAnimationFrame(tick);const dt=Math.min((now-last)/1000,.05);last=now;if(!visible||document.hidden)return;
+ const diff=state.target-state.amount;if(Math.abs(diff)>.0001){state.amount=reduced.matches?state.target:state.amount+diff*(1-Math.exp(-dt*9));dirty=true;}else if(state.amount!==state.target){state.amount=state.target;dirty=true;}
+ if(!dirty)return;for(const p of parts)applyPosition(p);$('view-name').textContent=state.amount<.01?'ASSEMBLED':state.amount>.99?'EXPLODED / GEOMETRIC LAYOUT':'SEPARATING / '+Math.round(state.amount*100)+'%';renderer.render(scene,camera);dirty=false;}
+ select(inventory.featuredPart || [...parts].sort((a,b)=>b.displayFaces-a.displayFaces)[0].id);setMode('translate');
+ requestAnimationFrame(tick);
+ window.__assembly={state,inventory,objects,renderer,scene,camera,controls,setExplosion,select,reset,frame,focusPart,tour,refreshAppearance,transform,offsets,setMode,resetPart,get visible(){return visible},get dirty(){return dirty}};
+}catch(e){console.error(e);error(e.message||String(e));}
+</script>
+</body></html>

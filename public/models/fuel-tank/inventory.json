@@ -1,0 +1,274 @@
+{
+  "topologyCleanup": [],
+  "title": "Fuel tank",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_fuelSystem_fuel_tank_c01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/fuelSystem_fuel_tank_c01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 477444,
+  "displayFaces": 477444,
+  "islandCount": 5,
+  "bounds": [
+    [
+      -0.46248775720596313,
+      0.0002426058053970337,
+      -0.39242109656333923
+    ],
+    [
+      0.46248775720596313,
+      0.45880138874053955,
+      0.39242109656333923
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__paintedMetallic_black_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Fuel tank \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/tank_01_obj_00/tank_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel tank asset. A fuel tank stores the vehicle\u2019s fuel supply. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__paintedMetallic_black_a01"
+      ],
+      "center": [
+        0.0,
+        0.2295219972729683,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.46248775720596313,
+          0.0002426058053970337,
+          -0.39242109656333923
+        ],
+        [
+          0.46248775720596313,
+          0.45880138874053955,
+          0.39242109656333923
+        ]
+      ],
+      "originalFaces": 473122,
+      "displayFaces": 473122,
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Fuel tank \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/tank_01_obj_00/tank_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel tank asset. A fuel tank stores the vehicle\u2019s fuel supply. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__paintedMetallic_black_a01"
+      ],
+      "center": [
+        -0.040953218936920166,
+        0.3741867244243622,
+        -0.02653446141630411
+      ],
+      "bounds": [
+        [
+          -0.041176848113536835,
+          0.37277114391326904,
+          -0.02709299884736538
+        ],
+        [
+          -0.0407295897603035,
+          0.3756023049354553,
+          -0.025975923985242844
+        ]
+      ],
+      "originalFaces": 2,
+      "displayFaces": 2,
+      "explode": [
+        -0.15383209845052712,
+        0.5434024266505059,
+        -0.09967108781392356
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Fuel tank \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/tank_01_obj_00/tank_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel tank asset. A fuel tank stores the vehicle\u2019s fuel supply. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__paintedMetallic_black_a01"
+      ],
+      "center": [
+        -0.0009589903056621552,
+        0.024733304977416992,
+        -0.029919528402388096
+      ],
+      "bounds": [
+        [
+          -0.004741333425045013,
+          0.011771395802497864,
+          -0.04288143664598465
+        ],
+        [
+          0.002823352813720703,
+          0.03769521415233612,
+          -0.016957620158791542
+        ]
+      ],
+      "originalFaces": 1440,
+      "displayFaces": 1440,
+      "explode": [
+        -0.00265729187640324,
+        -0.5674544624728697,
+        -0.08290482114371953
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Fuel tank \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/tank_01_obj_00/tank_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel tank asset. A fuel tank stores the vehicle\u2019s fuel supply. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__paintedMetallic_black_a01"
+      ],
+      "center": [
+        -0.0009819641709327698,
+        0.019970983266830444,
+        -7.69682228565216e-05
+      ],
+      "bounds": [
+        [
+          -0.004382476210594177,
+          0.011249080300331116,
+          -0.008798874914646149
+        ],
+        [
+          0.0024185478687286377,
+          0.028692886233329773,
+          0.008644938468933105
+        ]
+      ],
+      "originalFaces": 1440,
+      "displayFaces": 1440,
+      "explode": [
+        -0.0026873423951424163,
+        -0.5734784837911684,
+        -0.00021063901767884503
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Fuel tank \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/tank_01_obj_00/tank_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel tank asset. A fuel tank stores the vehicle\u2019s fuel supply. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__paintedMetallic_black_a01"
+      ],
+      "center": [
+        -0.000959496945142746,
+        0.024733304977416992,
+        0.029539376497268677
+      ],
+      "bounds": [
+        [
+          -0.004849262535572052,
+          0.011404767632484436,
+          0.016210846602916718
+        ],
+        [
+          0.00293026864528656,
+          0.03806184232234955,
+          0.042867906391620636
+        ]
+      ],
+      "originalFaces": 1440,
+      "displayFaces": 1440,
+      "explode": [
+        -0.0026593974707589856,
+        -0.5676042358319402,
+        0.08187305185525809
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__paintedMetallic_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/tank_01_obj_00/VisualMaterials/m_opaque__metal__paintedMetallic_black_a01",
+      "baseColor": [
+        0.041585229337215424,
+        0.041585229337215424,
+        0.041585229337215424
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "fuelSystem_fuel_tank_c01/simready_usd/Textures/t_metal_paintedMetallic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/270ae3cafadb1af11047fa230ea5742b1fb891e2b09de05c862c4a575b4c4647.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_fuel_tank_c01/simready_usd/Textures/t_metal_paintedMetallic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/270ae3cafadb1af11047fa230ea5742b1fb891e2b09de05c862c4a575b4c4647.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

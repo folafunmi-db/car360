@@ -1,0 +1,2857 @@
+{
+  "topologyCleanup": [],
+  "title": "Carburetor",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_fuelSystem_carburetor_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/fuelSystem_carburetor_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 346796,
+  "displayFaces": 346796,
+  "islandCount": 70,
+  "bounds": [
+    [
+      -0.09605320543050766,
+      0.00042188167572021484,
+      -0.06746604293584824
+    ],
+    [
+      0.09605320543050766,
+      0.16961011290550232,
+      0.06746604293584824
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__painted_fuelSystemCarburetor_a01",
+    "m_opaque__metal__fuelSystemCarburetor_a01",
+    "m_opaque__metal__bronze_fuelSystemCarburetor_a01",
+    "m_opaque__rubber__fuelSystemCarburetor_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Carburetor \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.0061436183750629425,
+        0.09893551841378212,
+        0.006362432613968849
+      ],
+      "bounds": [
+        [
+          -0.01419183798134327,
+          0.09850504249334335,
+          0.002324545755982399
+        ],
+        [
+          0.026479074731469154,
+          0.09936599433422089,
+          0.0104003194719553
+        ]
+      ],
+      "originalFaces": 44,
+      "displayFaces": 44,
+      "explode": [
+        0.03174202827115853,
+        0.07191752580304941,
+        0.032872568505505725
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Carburetor \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.002174070104956627,
+        0.09217434749007225,
+        0.05784713849425316
+      ],
+      "bounds": [
+        [
+          -0.008156361058354378,
+          0.08184082061052322,
+          0.04822823405265808
+        ],
+        [
+          0.012504501268267632,
+          0.10250787436962128,
+          0.06746604293584824
+        ]
+      ],
+      "originalFaces": 2606,
+      "displayFaces": 2606,
+      "explode": [
+        0.0044393904436122004,
+        0.014617151211023423,
+        0.11812224142920279
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Carburetor \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.003874273505061865,
+        0.04134766012430191,
+        0.05960584059357643
+      ],
+      "bounds": [
+        [
+          -0.0011611180379986763,
+          0.03631226718425751,
+          0.05907284468412399
+        ],
+        [
+          0.008909665048122406,
+          0.046383053064346313,
+          0.06013883650302887
+        ]
+      ],
+      "originalFaces": 608,
+      "displayFaces": 608,
+      "explode": [
+        0.0062364880646751325,
+        -0.07029371137223031,
+        0.09594859861109162
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Carburetor \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.07187441922724247,
+        0.020087765529751778,
+        -0.03236155118793249
+      ],
+      "bounds": [
+        [
+          -0.08538451045751572,
+          0.009269990026950836,
+          -0.04341692477464676
+        ],
+        [
+          -0.05836432799696922,
+          0.03090554103255272,
+          -0.021306177601218224
+        ]
+      ],
+      "originalFaces": 3828,
+      "displayFaces": 3828,
+      "explode": [
+        -0.08382800193992473,
+        -0.07572657972785725,
+        -0.037743667426153586
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Carburetor \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.061622271314263344,
+        0.13230960816144943,
+        -0.05152748338878155
+      ],
+      "bounds": [
+        [
+          0.04160478338599205,
+          0.11025835573673248,
+          -0.056419629603624344
+        ],
+        [
+          0.08163975924253464,
+          0.15436086058616638,
+          -0.04663533717393875
+        ]
+      ],
+      "originalFaces": 15470,
+      "displayFaces": 15470,
+      "explode": [
+        0.07873803351220558,
+        0.060429546627232794,
+        -0.06583938935282979
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Carburetor \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.0051749697886407375,
+        0.021648764610290527,
+        0.05476445145905018
+      ],
+      "bounds": [
+        [
+          -0.008806072175502777,
+          0.018017664551734924,
+          0.05051414296030998
+        ],
+        [
+          -0.001543867401778698,
+          0.02527986466884613,
+          0.059014759957790375
+        ]
+      ],
+      "originalFaces": 3256,
+      "displayFaces": 3256,
+      "explode": [
+        -0.007345374901926824,
+        -0.08994372905447286,
+        0.07773290351338581
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Carburetor \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.04814192093908787,
+        0.09476763010025024,
+        0.03650966286659241
+      ],
+      "bounds": [
+        [
+          -0.050554681569337845,
+          0.09038245677947998,
+          0.03220260515809059
+        ],
+        [
+          -0.04572916030883789,
+          0.09915280342102051,
+          0.04081672057509422
+        ]
+      ],
+      "originalFaces": 1098,
+      "displayFaces": 1098,
+      "explode": [
+        -0.09368947243367053,
+        0.018977749858754563,
+        0.07105181899638222
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Carburetor \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.005174345802515745,
+        0.021648764610290527,
+        0.06105995550751686
+      ],
+      "bounds": [
+        [
+          -0.009657550603151321,
+          0.017165057361125946,
+          0.05901404470205307
+        ],
+        [
+          -0.0006911410018801689,
+          0.02613247185945511,
+          0.06310586631298065
+        ]
+      ],
+      "originalFaces": 8998,
+      "displayFaces": 8998,
+      "explode": [
+        -0.006991406676097653,
+        -0.08561973059311775,
+        0.08250221320150741
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Carburetor \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.07173177599906921,
+        0.1325015127658844,
+        -0.051527492702007294
+      ],
+      "bounds": [
+        [
+          0.06717114895582199,
+          0.12951315939426422,
+          -0.056363124400377274
+        ],
+        [
+          0.07629240304231644,
+          0.13548986613750458,
+          -0.046691861003637314
+        ]
+      ],
+      "originalFaces": 1320,
+      "displayFaces": 1320,
+      "explode": [
+        0.08520113125760508,
+        0.05640205586010141,
+        -0.061203010910199376
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Carburetor \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.04740794375538826,
+        0.09773549437522888,
+        -0.02444612607359886
+      ],
+      "bounds": [
+        [
+          -0.04982157424092293,
+          0.09334088861942291,
+          -0.02876299060881138
+        ],
+        [
+          -0.04499431326985359,
+          0.10213010013103485,
+          -0.020129261538386345
+        ]
+      ],
+      "originalFaces": 1098,
+      "displayFaces": 1098,
+      "explode": [
+        -0.10297322643022973,
+        0.027627598871003807,
+        -0.053098621794423
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Carburetor \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.05309851095080376,
+        0.051777781918644905,
+        -0.053505418822169304
+      ],
+      "bounds": [
+        [
+          0.04484902322292328,
+          0.04352407902479172,
+          -0.0671762153506279
+        ],
+        [
+          0.061347998678684235,
+          0.06003148481249809,
+          -0.03983462229371071
+        ]
+      ],
+      "originalFaces": 2932,
+      "displayFaces": 2932,
+      "explode": [
+        0.07676708045953731,
+        -0.048054092442540476,
+        -0.07735536681147813
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Carburetor \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.0793483704328537,
+        0.006500363349914551,
+        -0.03680436406284571
+      ],
+      "bounds": [
+        [
+          -0.08710462599992752,
+          0.00042188167572021484,
+          -0.0446053072810173
+        ],
+        [
+          -0.07159211486577988,
+          0.012578845024108887,
+          -0.02900342084467411
+        ]
+      ],
+      "originalFaces": 3146,
+      "displayFaces": 3146,
+      "explode": [
+        -0.08040616676571047,
+        -0.0795623290297241,
+        -0.037295004527500855
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Carburetor \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.045948246493935585,
+        0.09440132975578308,
+        0.0365495253354311
+      ],
+      "bounds": [
+        [
+          -0.047468021512031555,
+          0.08891858160495758,
+          0.03100956231355667
+        ],
+        [
+          -0.044428471475839615,
+          0.09988407790660858,
+          0.04208948835730553
+        ]
+      ],
+      "originalFaces": 604,
+      "displayFaces": 604,
+      "explode": [
+        -0.09204408551264384,
+        0.01880081199840527,
+        0.07321645312112135
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Carburetor \u00b7 region 014 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.04521724209189415,
+        0.0973583236336708,
+        -0.024423730559647083
+      ],
+      "bounds": [
+        [
+          -0.04673725739121437,
+          0.09187427163124084,
+          -0.029954982921481133
+        ],
+        [
+          -0.04369722679257393,
+          0.10284237563610077,
+          -0.018892478197813034
+        ]
+      ],
+      "originalFaces": 604,
+      "displayFaces": 604,
+      "explode": [
+        -0.1018983422556016,
+        0.027813783763713067,
+        -0.055039572087738124
+      ]
+    },
+    {
+      "id": "mesh01-island0015",
+      "label": "Carburetor \u00b7 region 015 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.06263373605906963,
+        0.025335155427455902,
+        0.029719499871134758
+      ],
+      "bounds": [
+        [
+          -0.06505265831947327,
+          0.02094702422618866,
+          0.02539961040019989
+        ],
+        [
+          -0.060214813798666,
+          0.029723286628723145,
+          0.034039389342069626
+        ]
+      ],
+      "originalFaces": 1098,
+      "displayFaces": 1098,
+      "explode": [
+        -0.08155114890220708,
+        -0.07770638521069809,
+        0.038695749476037815
+      ]
+    },
+    {
+      "id": "mesh01-island0016",
+      "label": "Carburetor \u00b7 region 016 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.06357776932418346,
+        0.025878023356199265,
+        -0.027446658350527287
+      ],
+      "bounds": [
+        [
+          -0.06599140167236328,
+          0.021483413875102997,
+          -0.03176352381706238
+        ],
+        [
+          -0.06116413697600365,
+          0.030272632837295532,
+          -0.023129792883992195
+        ]
+      ],
+      "originalFaces": 1098,
+      "displayFaces": 1098,
+      "explode": [
+        -0.08315521698060846,
+        -0.07734827922688768,
+        -0.03589828417686527
+      ]
+    },
+    {
+      "id": "mesh01-island0017",
+      "label": "Carburetor \u00b7 region 017 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.06043822690844536,
+        0.02499430812895298,
+        0.02977018617093563
+      ],
+      "bounds": [
+        [
+          -0.06195768341422081,
+          0.0195133239030838,
+          0.02422667294740677
+        ],
+        [
+          -0.05891877040266991,
+          0.03047529235482216,
+          0.03531369939446449
+        ]
+      ],
+      "originalFaces": 604,
+      "displayFaces": 604,
+      "explode": [
+        -0.07977910198460055,
+        -0.07922926773099642,
+        0.0392969622062116
+      ]
+    },
+    {
+      "id": "mesh01-island0018",
+      "label": "Carburetor \u00b7 region 018 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.06138706021010876,
+        0.02550085447728634,
+        -0.02742426749318838
+      ],
+      "bounds": [
+        [
+          -0.06290706992149353,
+          0.020016804337501526,
+          -0.03295551985502243
+        ],
+        [
+          -0.059867050498723984,
+          0.03098490461707115,
+          -0.021893015131354332
+        ]
+      ],
+      "originalFaces": 604,
+      "displayFaces": 604,
+      "explode": [
+        -0.08142825856405586,
+        -0.07894521126916736,
+        -0.03637754172820681
+      ]
+    },
+    {
+      "id": "mesh01-island0019",
+      "label": "Carburetor \u00b7 region 019 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.03712804242968559,
+        0.10111546516418457,
+        -0.06587616726756096
+      ],
+      "bounds": [
+        [
+          -0.040140461176633835,
+          0.09812487661838531,
+          -0.06689897179603577
+        ],
+        [
+          -0.03411562368273735,
+          0.10410605370998383,
+          -0.06485336273908615
+        ]
+      ],
+      "originalFaces": 946,
+      "displayFaces": 946,
+      "explode": [
+        -0.05719803610708904,
+        0.02480222183761827,
+        -0.10148629303854459
+      ]
+    },
+    {
+      "id": "mesh01-island0020",
+      "label": "Carburetor \u00b7 region 020 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 20,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.02860854659229517,
+        0.06988178566098213,
+        -0.06587615981698036
+      ],
+      "bounds": [
+        [
+          0.025598818436264992,
+          0.06687865406274796,
+          -0.06689896434545517
+        ],
+        [
+          0.03161827474832535,
+          0.07288491725921631,
+          -0.06485335528850555
+        ]
+      ],
+      "originalFaces": 946,
+      "displayFaces": 946,
+      "explode": [
+        0.046424724524119984,
+        -0.024559150655506897,
+        -0.10690101163803511
+      ]
+    },
+    {
+      "id": "mesh01-island0021",
+      "label": "Carburetor \u00b7 region 021 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 21,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.02875717356801033,
+        0.13257578760385513,
+        -0.06587615981698036
+      ],
+      "bounds": [
+        [
+          0.02574722096323967,
+          0.12957309186458588,
+          -0.06689896434545517
+        ],
+        [
+          0.03176712617278099,
+          0.1355784833431244,
+          -0.06485335528850555
+        ]
+      ],
+      "originalFaces": 946,
+      "displayFaces": 946,
+      "explode": [
+        0.03973991447841035,
+        0.06572349661518588,
+        -0.09103512732576317
+      ]
+    },
+    {
+      "id": "mesh01-island0022",
+      "label": "Carburetor \u00b7 region 022 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 22,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.01812099851667881,
+        0.10022036731243134,
+        0.006444614380598068
+      ],
+      "bounds": [
+        [
+          0.015126539394259453,
+          0.09919756650924683,
+          0.003432396799325943
+        ],
+        [
+          0.021115457639098167,
+          0.10124316811561584,
+          0.009456831961870193
+        ]
+      ],
+      "originalFaces": 940,
+      "displayFaces": 940,
+      "explode": [
+        0.0880340728140112,
+        0.07386472750715703,
+        0.03130874113353088
+      ]
+    },
+    {
+      "id": "mesh01-island0023",
+      "label": "Carburetor \u00b7 region 023 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 23,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.007277285680174828,
+        0.10022036358714104,
+        0.0064550358802080154
+      ],
+      "bounds": [
+        [
+          -0.010272832587361336,
+          0.09919755905866623,
+          0.003442952409386635
+        ],
+        [
+          -0.004281738772988319,
+          0.10124316811561584,
+          0.009467119351029396
+        ]
+      ],
+      "originalFaces": 940,
+      "displayFaces": 940,
+      "explode": [
+        -0.03759930934756994,
+        0.07855589253207049,
+        0.033351018714408084
+      ]
+    },
+    {
+      "id": "mesh01-island0024",
+      "label": "Carburetor \u00b7 region 024 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 24,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.0350761990994215,
+        0.09216561540961266,
+        0.036364972591400146
+      ],
+      "bounds": [
+        [
+          -0.039404209703207016,
+          0.08912425488233566,
+          0.03389615938067436
+        ],
+        [
+          -0.030748188495635986,
+          0.09520697593688965,
+          0.03883378580212593
+        ]
+      ],
+      "originalFaces": 5198,
+      "displayFaces": 5198,
+      "explode": [
+        -0.08187222455538655,
+        0.016688100625298255,
+        0.08488038266388712
+      ]
+    },
+    {
+      "id": "mesh01-island0025",
+      "label": "Carburetor \u00b7 region 025 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 25,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.0343457143753767,
+        0.09511993452906609,
+        -0.024591630324721336
+      ],
+      "bounds": [
+        [
+          -0.038673724979162216,
+          0.09207857400178909,
+          -0.02706044353544712
+        ],
+        [
+          -0.030017703771591187,
+          0.09816129505634308,
+          -0.022122817113995552
+        ]
+      ],
+      "originalFaces": 5198,
+      "displayFaces": 5198,
+      "explode": [
+        -0.0941849732947701,
+        0.027707650758842687,
+        -0.06743671190223526
+      ]
+    },
+    {
+      "id": "mesh01-island0026",
+      "label": "Carburetor \u00b7 region 026 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 26,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.08045576512813568,
+        0.07825686410069466,
+        -0.013265026267617941
+      ],
+      "bounds": [
+        [
+          -0.08347589522600174,
+          0.07523680478334427,
+          -0.019621802493929863
+        ],
+        [
+          -0.07743563503026962,
+          0.08127692341804504,
+          -0.006908250041306019
+        ]
+      ],
+      "originalFaces": 9364,
+      "displayFaces": 9364,
+      "explode": [
+        -0.11711773397822953,
+        -0.009839125407599226,
+        -0.01930961460811235
+      ]
+    },
+    {
+      "id": "mesh01-island0027",
+      "label": "Carburetor \u00b7 region 027 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 27,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.08045518398284912,
+        0.07825688272714615,
+        -0.021029110066592693
+      ],
+      "bounds": [
+        [
+          -0.08487977832555771,
+          0.07342123985290527,
+          -0.0228853952139616
+        ],
+        [
+          -0.07603058964014053,
+          0.08309252560138702,
+          -0.019172824919223785
+        ]
+      ],
+      "originalFaces": 1022,
+      "displayFaces": 1022,
+      "explode": [
+        -0.11485593881210454,
+        -0.009649153855528388,
+        -0.030020665661475123
+      ]
+    },
+    {
+      "id": "mesh01-island0028",
+      "label": "Carburetor \u00b7 region 028 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 28,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.014494484290480614,
+        0.1383035033941269,
+        -0.05223088897764683
+      ],
+      "bounds": [
+        [
+          -0.023034237325191498,
+          0.12785401940345764,
+          -0.05732561647891998
+        ],
+        [
+          -0.00595473125576973,
+          0.14875298738479614,
+          -0.04713616147637367
+        ]
+      ],
+      "originalFaces": 6324,
+      "displayFaces": 6324,
+      "explode": [
+        -0.022712152205515288,
+        0.08349893138800601,
+        -0.08184326372127522
+      ]
+    },
+    {
+      "id": "mesh01-island0029",
+      "label": "Carburetor \u00b7 region 029 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 29,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.016631172969937325,
+        0.14153537899255753,
+        -0.05220448225736618
+      ],
+      "bounds": [
+        [
+          -0.026546116918325424,
+          0.1295010894536972,
+          -0.058146435767412186
+        ],
+        [
+          -0.006716229021549225,
+          0.15356966853141785,
+          -0.046262528747320175
+        ]
+      ],
+      "originalFaces": 1480,
+      "displayFaces": 1480,
+      "explode": [
+        -0.025164520191901713,
+        0.08551911068710306,
+        -0.07899026426145195
+      ]
+    },
+    {
+      "id": "mesh01-island0030",
+      "label": "Carburetor \u00b7 region 030 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 30,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.005174970719963312,
+        0.021648762747645378,
+        0.05476445332169533
+      ],
+      "bounds": [
+        [
+          -0.00810045376420021,
+          0.018723279237747192,
+          0.05089106410741806
+        ],
+        [
+          -0.0022494876757264137,
+          0.024574246257543564,
+          0.058637842535972595
+        ]
+      ],
+      "originalFaces": 108,
+      "displayFaces": 108,
+      "explode": [
+        -0.007345375989283898,
+        -0.08994372882606817,
+        0.07773290367492001
+      ]
+    },
+    {
+      "id": "mesh01-island0031",
+      "label": "Carburetor \u00b7 region 031 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 31,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.012548466213047504,
+        0.062079619616270065,
+        0.052210744470357895
+      ],
+      "bounds": [
+        [
+          0.009041594341397285,
+          0.058564700186252594,
+          0.05077950656414032
+        ],
+        [
+          0.016055338084697723,
+          0.06559453904628754,
+          0.05364198237657547
+        ]
+      ],
+      "originalFaces": 1120,
+      "displayFaces": 1120,
+      "explode": [
+        0.02559638524805972,
+        -0.046785666804202514,
+        0.10649957587340282
+      ]
+    },
+    {
+      "id": "mesh01-island0032",
+      "label": "Carburetor \u00b7 region 032 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 32,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.014612691476941109,
+        0.03140369616448879,
+        0.048073746263980865
+      ],
+      "bounds": [
+        [
+          -0.01812855526804924,
+          0.027896277606487274,
+          0.04664250835776329
+        ],
+        [
+          -0.011096827685832977,
+          0.03491111472249031,
+          0.04950498417019844
+        ]
+      ],
+      "originalFaces": 1120,
+      "displayFaces": 1120,
+      "explode": [
+        -0.023687069564643018,
+        -0.08690516105804254,
+        0.07792720278703119
+      ]
+    },
+    {
+      "id": "mesh01-island0033",
+      "label": "Carburetor \u00b7 region 033 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 33,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.08555860072374344,
+        0.05360264889895916,
+        -0.02731818426400423
+      ],
+      "bounds": [
+        [
+          -0.09320094436407089,
+          0.04672924056649208,
+          -0.02985745295882225
+        ],
+        [
+          -0.07791625708341599,
+          0.06047605723142624,
+          -0.02477891556918621
+        ]
+      ],
+      "originalFaces": 2908,
+      "displayFaces": 2908,
+      "explode": [
+        -0.1071007288651757,
+        -0.03932266867833405,
+        -0.0341964153363729
+      ]
+    },
+    {
+      "id": "mesh01-island0034",
+      "label": "Carburetor \u00b7 region 034 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 34,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.026050034910440445,
+        0.011831503361463547,
+        0.0019898777827620506
+      ],
+      "bounds": [
+        [
+          -0.027858112007379532,
+          0.010862581431865692,
+          0.00019082240760326385
+        ],
+        [
+          -0.024241957813501358,
+          0.012800425291061401,
+          0.0037889331579208374
+        ]
+      ],
+      "originalFaces": 536,
+      "displayFaces": 536,
+      "explode": [
+        -0.03992786571741708,
+        -0.11217261920171183,
+        0.0030499603235599445
+      ]
+    },
+    {
+      "id": "mesh01-island0035",
+      "label": "Carburetor \u00b7 region 035 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 35,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.07902002334594727,
+        0.006718400865793228,
+        -0.036798447370529175
+      ],
+      "bounds": [
+        [
+          -0.08282438665628433,
+          0.0020815283060073853,
+          -0.039877817034721375
+        ],
+        [
+          -0.0752156600356102,
+          0.011355273425579071,
+          -0.033719077706336975
+        ]
+      ],
+      "originalFaces": 624,
+      "displayFaces": 624,
+      "explode": [
+        -0.08032567023137199,
+        -0.0795913066590045,
+        -0.03740646766922554
+      ]
+    },
+    {
+      "id": "mesh01-island0036",
+      "label": "Carburetor \u00b7 region 036 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 36,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.022456815466284752,
+        0.11441916599869728,
+        0.005915550515055656
+      ],
+      "bounds": [
+        [
+          -0.02499939501285553,
+          0.1118951290845871,
+          0.0033915136009454727
+        ],
+        [
+          -0.019914235919713974,
+          0.11694320291280746,
+          0.00843958742916584
+        ]
+      ],
+      "originalFaces": 576,
+      "displayFaces": 576,
+      "explode": [
+        -0.07138740197633794,
+        0.09346898838321702,
+        0.018804793723474256
+      ]
+    },
+    {
+      "id": "mesh01-island0037",
+      "label": "Carburetor \u00b7 region 037 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 37,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.0039029978215694427,
+        0.013099301606416702,
+        0.020972254686057568
+      ],
+      "bounds": [
+        [
+          0.0013236813247203827,
+          0.011739104986190796,
+          0.01839982531964779
+        ],
+        [
+          0.006482314318418503,
+          0.014459498226642609,
+          0.023544684052467346
+        ]
+      ],
+      "originalFaces": 712,
+      "displayFaces": 712,
+      "explode": [
+        0.0061971258046320185,
+        -0.11418833188822487,
+        0.033299455095268424
+      ]
+    },
+    {
+      "id": "mesh01-island0038",
+      "label": "Carburetor \u00b7 region 038 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 38,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.00566776841878891,
+        0.012985408306121826,
+        -0.03149156924337149
+      ],
+      "bounds": [
+        [
+          0.003097783774137497,
+          0.011625215411186218,
+          -0.03407102823257446
+        ],
+        [
+          0.008237753063440323,
+          0.014345601201057434,
+          -0.02891211025416851
+        ]
+      ],
+      "originalFaces": 712,
+      "displayFaces": 712,
+      "explode": [
+        0.008564879205043363,
+        -0.10884941799582305,
+        -0.047588656878180945
+      ]
+    },
+    {
+      "id": "mesh01-island0039",
+      "label": "Carburetor \u00b7 region 039 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 39,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.014221124351024628,
+        0.035720041021704674,
+        -0.034120259806513786
+      ],
+      "bounds": [
+        [
+          -0.016763698309659958,
+          0.03319600224494934,
+          -0.03664429485797882
+        ],
+        [
+          -0.011678550392389297,
+          0.03824407979846001,
+          -0.03159622475504875
+        ]
+      ],
+      "originalFaces": 576,
+      "displayFaces": 576,
+      "explode": [
+        -0.027489979598306378,
+        -0.09529097690602839,
+        -0.06595577275170912
+      ]
+    },
+    {
+      "id": "mesh01-island0040",
+      "label": "Carburetor \u00b7 region 040 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 40,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.020423725247383118,
+        0.035720039159059525,
+        -0.02792595885694027
+      ],
+      "bounds": [
+        [
+          -0.022966299206018448,
+          0.03319600224494934,
+          -0.030449995771050453
+        ],
+        [
+          -0.017881151288747787,
+          0.03824407607316971,
+          -0.025401921942830086
+        ]
+      ],
+      "originalFaces": 576,
+      "displayFaces": 576,
+      "explode": [
+        -0.040391500449717496,
+        -0.09749140721989248,
+        -0.05522848383761045
+      ]
+    },
+    {
+      "id": "mesh01-island0041",
+      "label": "Carburetor \u00b7 region 041 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 41,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.016695119440555573,
+        0.022128548473119736,
+        0.023939485661685467
+      ],
+      "bounds": [
+        [
+          -0.019237693399190903,
+          0.019604511559009552,
+          0.02141544781625271
+        ],
+        [
+          -0.014152545481920242,
+          0.02465258538722992,
+          0.026463523507118225
+        ]
+      ],
+      "originalFaces": 576,
+      "displayFaces": 576,
+      "explode": [
+        -0.028681476363221176,
+        -0.10803785401023415,
+        0.04112697693467085
+      ]
+    },
+    {
+      "id": "mesh01-island0042",
+      "label": "Carburetor \u00b7 region 042 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 42,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.01080821081995964,
+        0.0775575339794159,
+        0.04684814251959324
+      ],
+      "bounds": [
+        [
+          -0.0147969089448452,
+          0.07354686409235,
+          0.03667264059185982
+        ],
+        [
+          -0.006819512695074081,
+          0.08156820386648178,
+          0.05702364444732666
+        ]
+      ],
+      "originalFaces": 2306,
+      "displayFaces": 2306,
+      "explode": [
+        -0.026458814309876417,
+        -0.0182585350226062,
+        0.11468561488451537
+      ]
+    },
+    {
+      "id": "mesh01-island0043",
+      "label": "Carburetor \u00b7 region 043 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 43,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.0021696649491786957,
+        0.09218356013298035,
+        0.06653124839067459
+      ],
+      "bounds": [
+        [
+          0.00034282729029655457,
+          0.09036463499069214,
+          0.06595682352781296
+        ],
+        [
+          0.003996502608060837,
+          0.09400248527526855,
+          0.06710567325353622
+        ]
+      ],
+      "originalFaces": 372,
+      "displayFaces": 372,
+      "explode": [
+        0.0038598162726229484,
+        0.01275103591662678,
+        0.1183585489886139
+      ]
+    },
+    {
+      "id": "mesh01-island0044",
+      "label": "Carburetor \u00b7 region 044 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 44,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.006143622100353241,
+        0.09867203235626221,
+        0.006362432613968849
+      ],
+      "bounds": [
+        [
+          -0.013803478330373764,
+          0.09802155196666718,
+          -0.013970240950584412
+        ],
+        [
+          0.026090722531080246,
+          0.09932251274585724,
+          0.02669510617852211
+        ]
+      ],
+      "originalFaces": 564,
+      "displayFaces": 564,
+      "explode": [
+        0.031742047518491745,
+        0.07055618117252986,
+        0.032872568505505725
+      ]
+    },
+    {
+      "id": "mesh01-island0045",
+      "label": "Carburetor \u00b7 region 045 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 45,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.04120022431015968,
+        0.10705066472291946,
+        0.021128748543560505
+      ],
+      "bounds": [
+        [
+          -0.04370403662323952,
+          0.10054849088191986,
+          0.014628315344452858
+        ],
+        [
+          -0.03869641199707985,
+          0.11355283856391907,
+          0.027629181742668152
+        ]
+      ],
+      "originalFaces": 866,
+      "displayFaces": 866,
+      "explode": [
+        -0.09569826189294334,
+        0.05118125956758331,
+        0.049077026774662275
+      ]
+    },
+    {
+      "id": "mesh01-island0046",
+      "label": "Carburetor \u00b7 region 046 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 46,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.04905691184103489,
+        0.10842518135905266,
+        0.021128754131495953
+      ],
+      "bounds": [
+        [
+          -0.05472071096301079,
+          0.10522822290658951,
+          0.018588976934552193
+        ],
+        [
+          -0.04339311271905899,
+          0.11162213981151581,
+          0.023668531328439713
+        ]
+      ],
+      "originalFaces": 1562,
+      "displayFaces": 1562,
+      "explode": [
+        -0.10019147553225895,
+        0.04780979080834685,
+        0.04315235046699658
+      ]
+    },
+    {
+      "id": "mesh01-island0047",
+      "label": "Carburetor \u00b7 region 047 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 47,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.07714956998825073,
+        0.01300463080406189,
+        -0.03677782043814659
+      ],
+      "bounds": [
+        [
+          -0.08378582447767258,
+          0.009470529854297638,
+          -0.04315456002950668
+        ],
+        [
+          -0.07051331549882889,
+          0.01653873175382614,
+          -0.0304010808467865
+        ]
+      ],
+      "originalFaces": 1530,
+      "displayFaces": 1530,
+      "explode": [
+        -0.08222059266009589,
+        -0.07674465627856579,
+        -0.03919521772618455
+      ]
+    },
+    {
+      "id": "mesh01-island0048",
+      "label": "Carburetor \u00b7 region 048 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 48,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.07536905258893967,
+        0.02008461207151413,
+        -0.036750707775354385
+      ],
+      "bounds": [
+        [
+          -0.08067064732313156,
+          0.013848230242729187,
+          -0.04125191271305084
+        ],
+        [
+          -0.07006745785474777,
+          0.026320993900299072,
+          -0.03224950283765793
+        ]
+      ],
+      "originalFaces": 618,
+      "displayFaces": 618,
+      "explode": [
+        -0.08464562620777942,
+        -0.07292326987822036,
+        -0.041274058335191086
+      ]
+    },
+    {
+      "id": "mesh01-island0049",
+      "label": "Carburetor \u00b7 region 049 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 49,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronze_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.03951503708958626,
+        0.09370818734169006,
+        -0.028465728275477886
+      ],
+      "bounds": [
+        [
+          0.03535810485482216,
+          0.08952513337135315,
+          -0.03499099612236023
+        ],
+        [
+          0.04367196932435036,
+          0.09789124131202698,
+          -0.021940460428595543
+        ]
+      ],
+      "originalFaces": 1852,
+      "displayFaces": 1852,
+      "explode": [
+        0.09513782593449753,
+        0.0209276297069968,
+        -0.06853511223161238
+      ]
+    },
+    {
+      "id": "mesh01-island0050",
+      "label": "Carburetor \u00b7 region 050 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 50,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.001591607928276062,
+        0.10116743668913841,
+        -0.0653781108558178
+      ],
+      "bounds": [
+        [
+          -0.046868324279785156,
+          0.059824489057064056,
+          -0.06746604293584824
+        ],
+        [
+          0.04368510842323303,
+          0.14251038432121277,
+          -0.06329017877578735
+        ]
+      ],
+      "originalFaces": 8462,
+      "displayFaces": 8462,
+      "explode": [
+        -0.002814179344317414,
+        0.028557942146946763,
+        -0.11559739422774758
+      ]
+    },
+    {
+      "id": "mesh01-island0051",
+      "label": "Carburetor \u00b7 region 051 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 51,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.005396973341703415,
+        0.04080396518111229,
+        0.05517387576401234
+      ],
+      "bounds": [
+        [
+          -0.019429106265306473,
+          0.014092914760112762,
+          0.04536726698279381
+        ],
+        [
+          0.030223052948713303,
+          0.06751501560211182,
+          0.06498048454523087
+        ]
+      ],
+      "originalFaces": 6694,
+      "displayFaces": 6694,
+      "explode": [
+        0.009065394715865384,
+        -0.07426375801526948,
+        0.09267656705656876
+      ]
+    },
+    {
+      "id": "mesh01-island0052",
+      "label": "Carburetor \u00b7 region 052 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 52,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.08395442366600037,
+        0.060776326805353165,
+        0.003743451088666916
+      ],
+      "bounds": [
+        [
+          0.07185564190149307,
+          0.019635803997516632,
+          -0.037397079169750214
+        ],
+        [
+          0.09605320543050766,
+          0.1019168496131897,
+          0.044883981347084045
+        ]
+      ],
+      "originalFaces": 18890,
+      "displayFaces": 18890,
+      "explode": [
+        0.1143269655977577,
+        -0.03300895715387274,
+        0.005097734998855482
+      ]
+    },
+    {
+      "id": "mesh01-island0053",
+      "label": "Carburetor \u00b7 region 053 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 53,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.03951502405107021,
+        0.09388445317745209,
+        0.04875285364687443
+      ],
+      "bounds": [
+        [
+          0.027538519352674484,
+          0.08186956495046616,
+          0.0359683521091938
+        ],
+        [
+          0.05149152874946594,
+          0.10589934140443802,
+          0.061537355184555054
+        ]
+      ],
+      "originalFaces": 3466,
+      "displayFaces": 3466,
+      "explode": [
+        0.0742589507177618,
+        0.016666122429595753,
+        0.09161922188468083
+      ]
+    },
+    {
+      "id": "mesh01-island0054",
+      "label": "Carburetor \u00b7 region 054 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 54,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.03951502591371536,
+        0.0936853289604187,
+        -0.025949658825993538
+      ],
+      "bounds": [
+        [
+          0.03379238396883011,
+          0.08796262741088867,
+          -0.026882009580731392
+        ],
+        [
+          0.045237667858600616,
+          0.09940803050994873,
+          -0.025017308071255684
+        ]
+      ],
+      "originalFaces": 970,
+      "displayFaces": 970,
+      "explode": [
+        0.09792459122727251,
+        0.02148399856381924,
+        -0.06430742924403858
+      ]
+    },
+    {
+      "id": "mesh01-island0055",
+      "label": "Carburetor \u00b7 region 055 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 55,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.05691888462752104,
+        0.09191107004880905,
+        -0.04424860700964928
+      ],
+      "bounds": [
+        [
+          -0.09605320543050766,
+          0.014212027192115784,
+          -0.05632965266704559
+        ],
+        [
+          -0.017784563824534416,
+          0.16961011290550232,
+          -0.03216756135225296
+        ]
+      ],
+      "originalFaces": 31200,
+      "displayFaces": 31200,
+      "explode": [
+        -0.09360676110859768,
+        0.011339389953381972,
+        -0.07276967587902737
+      ]
+    },
+    {
+      "id": "mesh01-island0056",
+      "label": "Carburetor \u00b7 region 056 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 56,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.002078675664961338,
+        0.04189048707485199,
+        0.045097559690475464
+      ],
+      "bounds": [
+        [
+          -0.019618608057498932,
+          0.016081593930721283,
+          0.04482785612344742
+        ],
+        [
+          0.023775959387421608,
+          0.0676993802189827,
+          0.04536726325750351
+        ]
+      ],
+      "originalFaces": 1460,
+      "displayFaces": 1460,
+      "explode": [
+        0.003965553337514234,
+        -0.0822718588815005,
+        0.0860339981647106
+      ]
+    },
+    {
+      "id": "mesh01-island0057",
+      "label": "Carburetor \u00b7 region 057 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 57,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.0016007423400878906,
+        0.10116744041442871,
+        -0.061895882710814476
+      ],
+      "bounds": [
+        [
+          -0.04652027040719986,
+          0.060190796852111816,
+          -0.06329017877578735
+        ],
+        [
+          0.04331878572702408,
+          0.1421440839767456,
+          -0.0605015866458416
+        ]
+      ],
+      "originalFaces": 3204,
+      "displayFaces": 3204,
+      "explode": [
+        -0.0029795649469914315,
+        0.030063722667827926,
+        -0.11521079805892424
+      ]
+    },
+    {
+      "id": "mesh01-island0058",
+      "label": "Carburetor \u00b7 region 058 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 58,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.043341729789972305,
+        0.10761432349681854,
+        0.021128748543560505
+      ],
+      "bounds": [
+        [
+          -0.044451531022787094,
+          0.10418738424777985,
+          0.017639638856053352
+        ],
+        [
+          -0.042231928557157516,
+          0.11104126274585724,
+          0.024617858231067657
+        ]
+      ],
+      "originalFaces": 642,
+      "displayFaces": 642,
+      "explode": [
+        -0.09694295178961322,
+        0.05054593941105609,
+        0.04725891793795329
+      ]
+    },
+    {
+      "id": "mesh01-island0059",
+      "label": "Carburetor \u00b7 region 059 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 59,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.08525948971509933,
+        0.0943828783929348,
+        -0.028599740006029606
+      ],
+      "bounds": [
+        [
+          0.08393832296133041,
+          0.09007059037685394,
+          -0.032912030816078186
+        ],
+        [
+          0.08658065646886826,
+          0.09869516640901566,
+          -0.024287449195981026
+        ]
+      ],
+      "originalFaces": 1208,
+      "displayFaces": 1208,
+      "explode": [
+        0.11231454544943684,
+        0.012339236333713047,
+        -0.0376751820763058
+      ]
+    },
+    {
+      "id": "mesh01-island0060",
+      "label": "Carburetor \u00b7 region 060 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 60,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.0835900753736496,
+        0.0931624174118042,
+        0.037375666201114655
+      ],
+      "bounds": [
+        [
+          0.08324181288480759,
+          0.08749033510684967,
+          0.031703587621450424
+        ],
+        [
+          0.08393833786249161,
+          0.09883449971675873,
+          0.043047744780778885
+        ]
+      ],
+      "originalFaces": 452,
+      "displayFaces": 452,
+      "explode": [
+        0.10830396489088248,
+        0.010554956373088583,
+        0.048425998205223635
+      ]
+    },
+    {
+      "id": "mesh01-island0061",
+      "label": "Carburetor \u00b7 region 061 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 61,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.08525948971509933,
+        0.09316688403487206,
+        0.0373712033033371
+      ],
+      "bounds": [
+        [
+          0.08393832296133041,
+          0.08885002136230469,
+          0.03305434063076973
+        ],
+        [
+          0.08658065646886826,
+          0.09748374670743942,
+          0.041688065975904465
+        ]
+      ],
+      "originalFaces": 1208,
+      "displayFaces": 1208,
+      "explode": [
+        0.10867104251114476,
+        0.010389053029157677,
+        0.04763302755435506
+      ]
+    },
+    {
+      "id": "mesh01-island0062",
+      "label": "Carburetor \u00b7 region 062 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 62,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.0835900753736496,
+        0.09438564628362656,
+        -0.028606615029275417
+      ],
+      "bounds": [
+        [
+          0.08324181288480759,
+          0.08871877193450928,
+          -0.03427904099225998
+        ],
+        [
+          0.08393833786249161,
+          0.10005252063274384,
+          -0.022934189066290855
+        ]
+      ],
+      "originalFaces": 452,
+      "displayFaces": 452,
+      "explode": [
+        0.11206123352818217,
+        0.012560993864283205,
+        -0.03835015763434735
+      ]
+    },
+    {
+      "id": "mesh01-island0063",
+      "label": "Carburetor \u00b7 region 063 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 63,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.08359009027481079,
+        0.028233177959918976,
+        -0.03000795003026724
+      ],
+      "bounds": [
+        [
+          0.08324182778596878,
+          0.022562295198440552,
+          -0.03568068891763687
+        ],
+        [
+          0.0839383527636528,
+          0.0339040607213974,
+          -0.024335211142897606
+        ]
+      ],
+      "originalFaces": 452,
+      "displayFaces": 452,
+      "explode": [
+        0.09444758997794783,
+        -0.06415832810211969,
+        -0.03390567651284718
+      ]
+    },
+    {
+      "id": "mesh01-island0064",
+      "label": "Carburetor \u00b7 region 064 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 64,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.08525948971509933,
+        0.028231486678123474,
+        -0.0300071919336915
+      ],
+      "bounds": [
+        [
+          0.08393832296133041,
+          0.023919284343719482,
+          -0.034319400787353516
+        ],
+        [
+          0.08658065646886826,
+          0.032543689012527466,
+          -0.025694983080029488
+        ]
+      ],
+      "originalFaces": 1208,
+      "displayFaces": 1208,
+      "explode": [
+        0.09513414086502145,
+        -0.0633612240656304,
+        -0.033482588670454796
+      ]
+    },
+    {
+      "id": "mesh01-island0065",
+      "label": "Carburetor \u00b7 region 065 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 65,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.08359009027481079,
+        0.02725435234606266,
+        0.03597167134284973
+      ],
+      "bounds": [
+        [
+          0.08324182778596878,
+          0.02158227562904358,
+          0.030306026339530945
+        ],
+        [
+          0.0839383527636528,
+          0.03292642906308174,
+          0.04163731634616852
+        ]
+      ],
+      "originalFaces": 452,
+      "displayFaces": 452,
+      "explode": [
+        0.09236954134963482,
+        -0.06382833938314568,
+        0.03974976905270908
+      ]
+    },
+    {
+      "id": "mesh01-island0066",
+      "label": "Carburetor \u00b7 region 066 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 66,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.08525948971509933,
+        0.027249865233898163,
+        0.03597363457083702
+      ],
+      "bounds": [
+        [
+          0.08393832296133041,
+          0.022934697568416595,
+          0.03165847063064575
+        ],
+        [
+          0.08658065646886826,
+          0.03156503289937973,
+          0.04028879851102829
+        ]
+      ],
+      "originalFaces": 1208,
+      "displayFaces": 1208,
+      "explode": [
+        0.09308913237247851,
+        -0.06307097464038787,
+        0.03927720470382732
+      ]
+    },
+    {
+      "id": "mesh01-island0067",
+      "label": "Carburetor \u00b7 region 067 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 67,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.005693407729268074,
+        0.06798190250992775,
+        0.0014120619744062424
+      ],
+      "bounds": [
+        [
+          -0.06047092005610466,
+          0.0015811994671821594,
+          -0.04608571529388428
+        ],
+        [
+          0.07185773551464081,
+          0.13438260555267334,
+          0.04890983924269676
+        ]
+      ],
+      "originalFaces": 130320,
+      "displayFaces": 130320,
+      "explode": [
+        0.029415939934551716,
+        -0.08800948970019817,
+        0.007295653534432253
+      ]
+    },
+    {
+      "id": "mesh01-island0068",
+      "label": "Carburetor \u00b7 region 068 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 68,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.013147532008588314,
+        0.1074826791882515,
+        -0.007105484372004867
+      ],
+      "bounds": [
+        [
+          -0.014141729101538658,
+          0.10221976041793823,
+          -0.008529551327228546
+        ],
+        [
+          -0.01215333491563797,
+          0.11274559795856476,
+          -0.005681417416781187
+        ]
+      ],
+      "originalFaces": 10,
+      "displayFaces": 10,
+      "explode": [
+        -0.05803407593901875,
+        0.09916941997127164,
+        -0.03136407801548434
+      ]
+    },
+    {
+      "id": "mesh01-island0069",
+      "label": "Carburetor \u00b7 region 069 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 69,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        -0.06424453109502792,
+        0.06036573275923729,
+        0.003309229388833046
+      ],
+      "bounds": [
+        [
+          -0.09129085391759872,
+          0.017459802329540253,
+          -0.03586443513631821
+        ],
+        [
+          -0.03719820827245712,
+          0.10327166318893433,
+          0.0424828939139843
+        ]
+      ],
+      "originalFaces": 15202,
+      "displayFaces": 15202,
+      "explode": [
+        -0.11107294848599158,
+        -0.04261806438293496,
+        0.00572135649788608
+      ]
+    },
+    {
+      "id": "mesh01-island0070",
+      "label": "Carburetor \u00b7 region 070 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/carburetor_01_mesh_00",
+      "sourceIsland": 70,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA carburetor asset. A carburetor meters fuel into intake air in a carbureted engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__fuelSystemCarburetor_a01"
+      ],
+      "center": [
+        0.0015249066054821014,
+        0.10116532444953918,
+        -0.04002424608916044
+      ],
+      "bounds": [
+        [
+          -0.04699842631816864,
+          0.05971220135688782,
+          -0.0605015866458416
+        ],
+        [
+          0.05004823952913284,
+          0.14261844754219055,
+          -0.019546905532479286
+        ]
+      ],
+      "originalFaces": 17502,
+      "displayFaces": 17502,
+      "explode": [
+        0.0042056162900704,
+        0.04453903808213306,
+        -0.11038487258512657
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__painted_fuelSystemCarburetor_a01": {
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/VisualMaterials/m_opaque__metal__painted_fuelSystemCarburetor_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1001.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1002.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1011.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1012.png"
+          ],
+          "image": "color/4c743625dd96cfdad9909fb8645ccdd89adf0fe6227cd3237e5c37379ee36d9c.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 2
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1001.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1002.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1011.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1012.png"
+          ],
+          "image": "color/669ffba93dc426d261491e784d253d039322bc5e02e73b40d184b1aba28d9d93.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 2
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1001.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1002.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1011.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1012.png"
+          ],
+          "image": "color/669ffba93dc426d261491e784d253d039322bc5e02e73b40d184b1aba28d9d93.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 2
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__fuelSystemCarburetor_a01": {
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/VisualMaterials/m_opaque__metal__fuelSystemCarburetor_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1001.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1002.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1011.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1012.png"
+          ],
+          "image": "color/4c743625dd96cfdad9909fb8645ccdd89adf0fe6227cd3237e5c37379ee36d9c.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 2
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1001.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1002.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1011.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1012.png"
+          ],
+          "image": "color/669ffba93dc426d261491e784d253d039322bc5e02e73b40d184b1aba28d9d93.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 2
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1001.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1002.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1011.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1012.png"
+          ],
+          "image": "color/669ffba93dc426d261491e784d253d039322bc5e02e73b40d184b1aba28d9d93.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 2
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__bronze_fuelSystemCarburetor_a01": {
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/VisualMaterials/m_opaque__metal__bronze_fuelSystemCarburetor_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1001.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1002.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1011.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1012.png"
+          ],
+          "image": "color/4c743625dd96cfdad9909fb8645ccdd89adf0fe6227cd3237e5c37379ee36d9c.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 2
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1001.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1002.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1011.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1012.png"
+          ],
+          "image": "color/669ffba93dc426d261491e784d253d039322bc5e02e73b40d184b1aba28d9d93.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 2
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1001.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1002.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1011.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1012.png"
+          ],
+          "image": "color/669ffba93dc426d261491e784d253d039322bc5e02e73b40d184b1aba28d9d93.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 2
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__rubber__fuelSystemCarburetor_a01": {
+      "sourcePrim": "/RootNode/Geometry/carburetor_01_obj_00/VisualMaterials/m_opaque__rubber__fuelSystemCarburetor_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1001.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1002.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1011.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_alb.1012.png"
+          ],
+          "image": "color/4c743625dd96cfdad9909fb8645ccdd89adf0fe6227cd3237e5c37379ee36d9c.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 2
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1001.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1002.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1011.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1012.png"
+          ],
+          "image": "color/669ffba93dc426d261491e784d253d039322bc5e02e73b40d184b1aba28d9d93.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 2
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1001.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1002.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1011.png",
+            "fuelSystem_carburetor_a01/simready_usd/Textures/t_fuelSystem_carburetor_a01_orm.1012.png"
+          ],
+          "image": "color/669ffba93dc426d261491e784d253d039322bc5e02e73b40d184b1aba28d9d93.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 2
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

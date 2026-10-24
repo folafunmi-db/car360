@@ -1,0 +1,117 @@
+'use client';
+import { modelAssetUrl } from '@/lib/model-assets';
+import { versionAssetRequest } from '@/lib/asset-cache.mjs';
+import { rememberSourceSurface, setSurfaceFaded } from '@/lib/material-surface.mjs';
+import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
+import * as THREE from 'three';
+import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
+import { TransformControls } from 'three/examples/jsm/controls/TransformControls.js';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
+import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
+import { OutlinePass } from 'three/examples/jsm/postprocessing/OutlinePass.js';
+import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
+import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
+import { createCarSchematic } from '@/lib/car-schematic.mjs';
+import type { Inventory, Part, ViewerHandle, ViewerMode } from '@/lib/types';
+
+type Props = { assetId: string; inventory: Inventory; selected: string | null; onSelect: (id: string | null) => void; explosion: number; onExplosion: (amount: number) => void; mode: ViewerMode; isolate: boolean; context: boolean; snap: boolean; dark: boolean; showCar: boolean; onReady: (ready: boolean) => void; };
+type SceneAPI = { update: (p: Props) => void; focus: () => void; resetPart: () => void; resetAll: () => void; frame: () => void; };
+const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(props, ref) {
+ const host = useRef<HTMLDivElement>(null), api = useRef<SceneAPI | null>(null), current = useRef(props);
+ current.current = props;
+ const [status, setStatus] = useState('Loading original geometry…'), [error, setError] = useState(false), [retry, setRetry] = useState(0);
+ useImperativeHandle(ref, () => ({focus: () => api.current?.focus(), resetPart: () => api.current?.resetPart(), resetAll: () => api.current?.resetAll(), frame: () => api.current?.frame()}), []);
+ useEffect(() => { api.current?.update(props); }, [props]);
+ useEffect(() => {
+  const el = host.current!; let disposed = false, renderer: THREE.WebGLRenderer | undefined, root: THREE.Group | undefined;
+  let observer: ResizeObserver | undefined, intersection: IntersectionObserver | undefined, environment: THREE.WebGLRenderTarget | undefined;
+  let controls: OrbitControls | undefined, transform: TransformControls | undefined, raf = 0, visible = true;
+  const parts = props.inventory.parts, records = new Map(parts.map(p => [p.id,p])), objects = new Map<string,THREE.Group>(), offsets = new Map<string,THREE.Vector3>(), hitMeshes: THREE.Mesh[] = [];
+  let scene: THREE.Scene, camera: THREE.PerspectiveCamera, grid: THREE.GridHelper, last = props;
+  let selectionComposer: EffectComposer | undefined, selectionOutline: OutlinePass | undefined;
+  const sourceTextures=new Set<THREE.Texture>(),sourceMaterials=new Set<THREE.Material>();
+  let car: ReturnType<typeof createCarSchematic> | undefined;
+  let down: [number, number] | null = null, handleGesture = false, ready = false, frameCount = 0;
+  setError(false); setStatus('Loading original geometry…'); props.onReady(false);
+  const lo = new THREE.Vector3(...props.inventory.bounds[0]), hi = new THREE.Vector3(...props.inventory.bounds[1]);
+  const center = lo.clone().add(hi).multiplyScalar(.5), span = Math.max(...hi.clone().sub(lo).toArray());
+  function render() { raf = 0; if (disposed || !visible || document.hidden || !renderer || !scene || !camera) return; if(selectionComposer && selectionOutline?.selectedObjects.length)selectionComposer.render();else renderer.render(scene,camera); frameCount++; if(process.env.NODE_ENV==='development')renderer.domElement.dataset.renders=String(frameCount); }
+  function invalidate() { if (!disposed && !raf) raf = requestAnimationFrame(render); }
+  function position(p: Part) { objects.get(p.id)?.position.set(...p.center).addScaledVector(new THREE.Vector3(...p.explode),last.explosion).add(offsets.get(p.id)!); }
+  function materialEach(obj: THREE.Object3D, fn: (m: THREE.MeshStandardMaterial) => void) { obj.traverse(o => {if(o instanceof THREE.Mesh) (Array.isArray(o.material)?o.material:[o.material]).forEach(fn);}); }
+  function appearance() {
+   for (const p of parts) {
+    const o=objects.get(p.id); if(!o)continue; const selected=p.id===last.selected;
+    o.visible=!last.isolate || !last.selected || selected;
+    materialEach(o,m=>{ const faded=last.context && !!last.selected && !selected; setSurfaceFaded(m,faded); });
+   }
+   const selectedObject=last.selected?objects.get(last.selected):undefined;
+   if(selectedObject && !selectionComposer && renderer){
+    // Allocate inspection buffers only after selection; idle views still render on demand.
+    const size=renderer.getSize(new THREE.Vector2());
+    selectionComposer=new EffectComposer(renderer,new THREE.WebGLRenderTarget(size.x,size.y,{type:THREE.HalfFloatType,samples:4}));
+    selectionComposer.addPass(new RenderPass(scene,camera));
+    selectionOutline=new OutlinePass(size,scene,camera);
+    selectionOutline.visibleEdgeColor.set('#ff651f');selectionOutline.hiddenEdgeColor.set('#ff942e');
+    selectionOutline.edgeStrength=5;selectionOutline.edgeThickness=2.5;selectionOutline.edgeGlow=.25;
+    // Alpha-composite the edge: additive outlines disappear against the light theme.
+    selectionOutline.overlayMaterial.blending=THREE.NormalBlending;
+    selectionOutline.overlayMaterial.fragmentShader=selectionOutline.overlayMaterial.fragmentShader.replace('gl_FragColor = finalColor;','gl_FragColor = vec4(edgeValue.rgb / max(edgeValue.a, 0.00001), clamp(finalColor.a, 0.0, 1.0));');
+    selectionComposer.addPass(selectionOutline);selectionComposer.addPass(new OutputPass());
+    selectionComposer.setSize(size.x,size.y);
+   }
+   if(selectionOutline)selectionOutline.selectedObjects=selectedObject?[selectedObject]:[];
+   if(transform){transform.detach(); if(last.selected && last.mode!=='inspect' && objects.has(last.selected))transform.attach(objects.get(last.selected)!);}
+   invalidate();
+  }
+  function fit(box: THREE.Box3) {
+   if(box.isEmpty() || !controls)return; const c=box.getCenter(new THREE.Vector3()), size=box.getSize(new THREE.Vector3());
+   const radius=Math.max(size.length()*.5,span*.08), fit=radius/Math.sin(THREE.MathUtils.degToRad(camera.fov*.5))/Math.min(camera.aspect,1);
+   const direction=new THREE.Vector3(1.4,.95,1.65).normalize(); camera.position.copy(c).addScaledVector(direction,fit*1.13);controls.target.copy(c); controls.update();invalidate();
+  }
+  function frame(){ if(!root)return;root.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(root);if(car?.group.visible)box.union(car.bounds);fit(box); }
+  function focus(){const o=last.selected?objects.get(last.selected):root;if(o){o.updateWorldMatrix(true,true);fit(new THREE.Box3().setFromObject(o));}}
+  function resetPart(){if(!last.selected)return;const o=objects.get(last.selected);if(!o)return;offsets.get(last.selected)!.set(0,0,0);o.quaternion.identity();o.scale.setScalar(1);position(records.get(last.selected)!);invalidate();}
+  function resetAll(){for(const p of parts){const o=objects.get(p.id)!; offsets.get(p.id)!.set(0,0,0);o.quaternion.identity();o.scale.setScalar(1);}last={...last,explosion:0,isolate:false,context:false,selected:null};parts.forEach(position);appearance();current.current.onExplosion(0);current.current.onSelect(null);frame();}
+  function update(next: Props){const changedCar=last.showCar!==next.showCar;const changedSelect=last.selected!==next.selected || last.isolate!==next.isolate || last.context!==next.context || last.mode!==next.mode;const changedTheme=last.dark!==next.dark;last=next;if(!ready)return;parts.forEach(position);if(transform){transform.setMode(next.mode==='inspect'?'translate':next.mode);transform.setTranslationSnap(next.snap?.01:null);transform.setRotationSnap(next.snap?Math.PI/12:null);transform.setScaleSnap(next.snap?.1:null);}if(changedSelect)appearance();if(car){car.group.visible=next.showCar&&!next.isolate;car.setTheme(next.dark);const ground=car.group.visible?car.ground:new THREE.Vector3(center.x,lo.y-.025*span,center.z);grid.position.copy(ground);grid.position.y-=car.group.visible?.025:0;grid.scale.setScalar(car.group.visible?Math.max(1,6/(span*4)):1);}if(changedCar)frame();if(changedTheme){scene.background=new THREE.Color(next.dark?'#151618':'#f6f6f9');(grid.material as THREE.Material).dispose();grid.material=new THREE.LineBasicMaterial({color:next.dark?0x36373b:0xdcdde5,transparent:true,opacity:.4});}invalidate();}
+  function pointerDown(e: PointerEvent){down=[e.clientX,e.clientY];handleGesture=!!transform?.axis || !!transform?.dragging;}
+  function pointerUp(e: PointerEvent){if(handleGesture){handleGesture=false;down=null;return;}if(!down || Math.hypot(e.clientX-down[0],e.clientY-down[1])>5)return;down=null;if(!renderer)return;const rect=renderer.domElement.getBoundingClientRect();const ray=new THREE.Raycaster();ray.setFromCamera(new THREE.Vector2((e.clientX-rect.left)/rect.width*2-1,-(e.clientY-rect.top)/rect.height*2+1),camera);const hit=ray.intersectObjects(hitMeshes,false).find(h=>{let o:THREE.Object3D|null=h.object;while(o){if(!o.visible)return false;o=o.parent;}return true;});current.current.onSelect(hit?hit.object.userData.partId:null);}
+  function visibility(){invalidate();}
+  function key(e: KeyboardEvent){if(!el.contains(document.activeElement) || (document.activeElement as HTMLElement)?.tagName==='INPUT')return;if(e.key==='Escape')current.current.onSelect(null);if(e.key.toLowerCase()==='f')focus();if(e.key==='Home'){e.preventDefault();resetAll();}}
+  async function init(){
+   try {
+    if(!document.createElement('canvas').getContext('webgl2'))throw new Error('3D needs WebGL 2. Enable hardware acceleration or use a compatible browser. You can still explore the lessons and component list.');
+    renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});renderer.setPixelRatio(Math.min(window.devicePixelRatio,1.75));renderer.toneMapping=THREE.NeutralToneMapping;renderer.toneMappingExposure=1;renderer.outputColorSpace=THREE.SRGBColorSpace;
+    renderer.domElement.setAttribute('aria-label','Interactive 3D assembly. Drag to orbit, scroll to zoom, click geometry to select.');renderer.domElement.setAttribute('tabindex','0');renderer.domElement.dataset.testid='assembly-canvas';el.appendChild(renderer.domElement);
+    scene=new THREE.Scene();scene.background=new THREE.Color(last.dark?'#151618':'#f6f6f9');camera=new THREE.PerspectiveCamera(34,1,.001,span*100);
+    controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=false;controls.minDistance=span*.05;controls.maxDistance=span*12;controls.addEventListener('change',invalidate);
+    transform=new TransformControls(camera,renderer.domElement);transform.setSize(.85);transform.setSpace('world');scene.add(transform.getHelper());transform.addEventListener('change',invalidate);
+    transform.addEventListener('dragging-changed',e=>{if(controls)controls.enabled=!e.value;if(e.value)handleGesture=true;});
+    transform.addEventListener('objectChange',()=>{const id=last.selected;if(!id)return;const p=records.get(id)!,o=objects.get(id)!;offsets.get(id)!.copy(o.position).sub(new THREE.Vector3(...p.center)).addScaledVector(new THREE.Vector3(...p.explode),-last.explosion);invalidate();});
+    const pmrem=new THREE.PMREMGenerator(renderer), room=new RoomEnvironment(); environment=pmrem.fromScene(room,.04);scene.environment=environment.texture;room.dispose();pmrem.dispose();
+    scene.add(new THREE.HemisphereLight(0xffffff,0x888888,1));const keyLight=new THREE.DirectionalLight(0xffffff,2);keyLight.position.set(span*3,span*5,span*4);scene.add(keyLight);const rim=new THREE.DirectionalLight(0xffffff,1);rim.position.set(-span*4,span*2,-span*2);scene.add(rim);
+    grid=new THREE.GridHelper(span*4,28,last.dark?0x3a3c42:0xc9cbd3,last.dark?0x2a2c32:0xe0e1e7);grid.position.set(center.x,lo.y-.025*span,center.z);(grid.material as THREE.Material).transparent=true;(grid.material as THREE.Material).opacity=.35;scene.add(grid);
+    const loadingManager=new THREE.LoadingManager();loadingManager.setURLModifier(url=>versionAssetRequest(url,window.location.href));
+    const gltf=await new GLTFLoader(loadingManager).setMeshoptDecoder(MeshoptDecoder).loadAsync(modelAssetUrl(props.assetId,'model.glb'),e=>{if(e.total)setStatus(`Loading geometry · ${Math.round(e.loaded/e.total*100)}%`);});
+    gltf.scene.traverse(o=>{if(o instanceof THREE.Mesh){for(const material of Array.isArray(o.material)?o.material:[o.material]){sourceMaterials.add(material);for(const value of Object.values(material))if(value instanceof THREE.Texture)sourceTextures.add(value);}}});
+    if(disposed){for(const texture of sourceTextures)texture.dispose();gltf.scene.traverse(o=>{if(o instanceof THREE.Mesh){o.geometry.dispose();(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose());}});return;}
+    root=gltf.scene;scene.add(root);
+    for(const p of parts){const obj=root.getObjectByName(p.id);if(!obj)throw new Error(`Model and inventory do not agree for ${p.id}.`);const pivot=new THREE.Group();pivot.name=p.id+'-pivot';pivot.position.set(...p.center);obj.parent!.add(pivot);pivot.add(obj);obj.position.set(...p.center).negate();objects.set(p.id,pivot);offsets.set(p.id,new THREE.Vector3());obj.traverse(o=>{if(o instanceof THREE.Mesh){o.userData.partId=p.id;hitMeshes.push(o);o.material=Array.isArray(o.material)?o.material.map(m=>rememberSourceSurface(m.clone())):rememberSourceSurface(o.material.clone());}});}
+    car=createCarSchematic(props.assetId,center);scene.add(car.group);controls.maxDistance=Math.max(span*12,car.bounds.getSize(new THREE.Vector3()).length()*4);camera.far=Math.max(span*100,60);camera.updateProjectionMatrix();
+    ready=true;update(current.current);appearance();
+    const resize=()=>{if(!renderer || disposed)return;const b=el.getBoundingClientRect();renderer.setSize(b.width,b.height);selectionComposer?.setSize(b.width,b.height);camera.aspect=b.width/Math.max(b.height,1);camera.updateProjectionMatrix();if(!frameCount)frame();invalidate();};
+    observer=new ResizeObserver(resize);observer.observe(el);resize();frame();
+    intersection=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible)invalidate();});intersection.observe(el);
+    renderer.domElement.addEventListener('pointerdown',pointerDown);renderer.domElement.addEventListener('pointerup',pointerUp);document.addEventListener('visibilitychange',visibility);document.addEventListener('keydown',key);
+    api.current={update,focus,resetPart,resetAll,frame};setStatus('');current.current.onReady(true);
+    if(process.env.NODE_ENV==='development')(window as unknown as {car360: unknown}).car360={objects,offsets,scene,camera,controls,transform,frame,focus,resetAll,get renders(){return frameCount;},get selected(){return last.selected;}};
+   }catch(err){if(!disposed){setError(true);setStatus(err instanceof Error?err.message:'The model could not load. Please retry.');current.current.onReady(false);}}
+  }
+  void init();
+  return ()=>{disposed=true;api.current=null;cancelAnimationFrame(raf);observer?.disconnect();intersection?.disconnect();document.removeEventListener('visibilitychange',visibility);document.removeEventListener('keydown',key);if(renderer){renderer.domElement.removeEventListener('pointerdown',pointerDown);renderer.domElement.removeEventListener('pointerup',pointerUp);}controls?.dispose();transform?.dispose();selectionComposer?.passes.forEach(pass=>pass.dispose());selectionComposer?.dispose();scene?.traverse(o=>{if(o instanceof THREE.Mesh || o instanceof THREE.LineSegments){o.geometry.dispose();(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose());}});sourceMaterials.forEach(m=>m.dispose());const images=new Set<unknown>();sourceTextures.forEach(texture=>{images.add(texture.image);texture.dispose();});images.forEach(image=>{if(image && typeof (image as {close?:()=>void}).close==='function')(image as {close:()=>void}).close();});environment?.dispose();renderer?.dispose();renderer?.domElement.remove();};
+ }, [props.assetId,props.inventory,retry]);
+ return <div className="scene-wrap"><div ref={host} className="three-host" />{status?<div className={'scene-status '+(error?'error':'')} role="status"><span className="loading-orbit"/><p>{status}</p>{error?<button onClick={()=>setRetry(v=>v+1)}>Retry model</button>:<span>REAL SOURCE GEOMETRY · NVIDIA SIMREADY</span>}</div>:null}</div>;
+});
+export default AssemblyViewer;

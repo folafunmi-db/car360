@@ -1,0 +1,568 @@
+{
+  "topologyCleanup": [],
+  "title": "Suspension control link",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_suspension_control_arm_link_left_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/suspension_control_arm_link_left_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 49818,
+  "displayFaces": 49818,
+  "islandCount": 8,
+  "bounds": [
+    [
+      -0.19411879777908325,
+      5.1288602662680205e-06,
+      -0.07153334468603134
+    ],
+    [
+      0.19307290017604828,
+      0.08050728589296341,
+      0.07208328694105148
+    ]
+  ],
+  "materials": [
+    "m_opaque__plastic__blue_a01",
+    "m_opaque__metal__steelStainless_clean_a01",
+    "m_opaque__rubber__glossy_black_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Suspension control link \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA suspension control link asset. A suspension control link helps locate the wheel carrier relative to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__blue_a01"
+      ],
+      "center": [
+        -0.17603310197591782,
+        0.021131787449121475,
+        -0.04010814521461725
+      ],
+      "bounds": [
+        [
+          -0.1933194100856781,
+          0.017605070024728775,
+          -0.05761043354868889
+        ],
+        [
+          -0.15874679386615753,
+          0.024658504873514175,
+          -0.022605856880545616
+        ]
+      ],
+      "originalFaces": 1772,
+      "displayFaces": 1772,
+      "explode": [
+        -0.23263802920453158,
+        -0.02534934464555445,
+        -0.053527664519981186
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Suspension control link \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA suspension control link asset. A suspension control link helps locate the wheel carrier relative to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__blue_a01"
+      ],
+      "center": [
+        -0.17951246351003647,
+        0.04005391709506512,
+        -0.0401536775752902
+      ],
+      "bounds": [
+        [
+          -0.1916903853416443,
+          0.03755786269903183,
+          -0.052519917488098145
+        ],
+        [
+          -0.16733454167842865,
+          0.042549971491098404,
+          -0.02778743766248226
+        ]
+      ],
+      "originalFaces": 928,
+      "displayFaces": 928,
+      "explode": [
+        -0.23415982735864954,
+        -0.0002646426383196456,
+        -0.05289005568850025
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Suspension control link \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA suspension control link asset. A suspension control link helps locate the wheel carrier relative to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.00025519728660583496,
+        0.03959067681421402,
+        0.0035169124603271484
+      ],
+      "bounds": [
+        [
+          -0.19358329474925995,
+          5.1288602662680205e-06,
+          -0.06504946202039719
+        ],
+        [
+          0.19307290017604828,
+          0.07917622476816177,
+          0.07208328694105148
+        ]
+      ],
+      "originalFaces": 23680,
+      "displayFaces": 23680,
+      "explode": [
+        0.0013833828270435333,
+        -0.003438574572404226,
+        0.0167500302195549
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Suspension control link \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA suspension control link asset. A suspension control link helps locate the wheel carrier relative to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        0.15354830771684647,
+        0.03964880807325244,
+        -0.037191031500697136
+      ],
+      "bounds": [
+        [
+          0.12509304285049438,
+          0.011193550191819668,
+          -0.07030684500932693
+        ],
+        [
+          0.18200357258319855,
+          0.06810406595468521,
+          -0.004075217992067337
+        ]
+      ],
+      "originalFaces": 9946,
+      "displayFaces": 9946,
+      "explode": [
+        0.23325944954170258,
+        -0.0009195850696358776,
+        -0.056722450034292715
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Suspension control link \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA suspension control link asset. A suspension control link helps locate the wheel carrier relative to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        -0.17651764303445816,
+        0.0427779583260417,
+        -0.040149527601897717
+      ],
+      "bounds": [
+        [
+          -0.19411879777908325,
+          0.017011186107993126,
+          -0.05744209885597229
+        ],
+        [
+          -0.15891648828983307,
+          0.06854473054409027,
+          -0.022856956347823143
+        ]
+      ],
+      "originalFaces": 8008,
+      "displayFaces": 8008,
+      "explode": [
+        -0.2339435425069409,
+        0.003352074634979204,
+        -0.05373486103113969
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Suspension control link \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA suspension control link asset. A suspension control link helps locate the wheel carrier relative to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        -0.18416102975606918,
+        0.06585312075912952,
+        -0.04014952853322029
+      ],
+      "bounds": [
+        [
+          -0.19151274859905243,
+          0.05119895562529564,
+          -0.04511488974094391
+        ],
+        [
+          -0.17680931091308594,
+          0.08050728589296341,
+          -0.035184167325496674
+        ]
+      ],
+      "originalFaces": 1726,
+      "displayFaces": 1726,
+      "explode": [
+        -0.2323031618983292,
+        0.032380233351858245,
+        -0.05113720988877954
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Suspension control link \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA suspension control link asset. A suspension control link helps locate the wheel carrier relative to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.1848207712173462,
+        0.0713241845369339,
+        -0.040147850289940834
+      ],
+      "bounds": [
+        [
+          -0.1932772696018219,
+          0.06647513061761856,
+          -0.048604514449834824
+        ],
+        [
+          -0.17636427283287048,
+          0.07617323845624924,
+          -0.031691186130046844
+        ]
+      ],
+      "originalFaces": 1824,
+      "displayFaces": 1824,
+      "explode": [
+        -0.23136926633114874,
+        0.039003038602145414,
+        -0.050747200437824595
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Suspension control link \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA suspension control link asset. A suspension control link helps locate the wheel carrier relative to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.15354878455400467,
+        0.03965011611580849,
+        -0.0372628690674901
+      ],
+      "bounds": [
+        [
+          0.13874050974845886,
+          0.02484605833888054,
+          -0.07153334468603134
+        ],
+        [
+          0.16835705935955048,
+          0.054454173892736435,
+          -0.00299239344894886
+        ]
+      ],
+      "originalFaces": 1934,
+      "displayFaces": 1934,
+      "explode": [
+        0.23323450689281092,
+        -0.0009175037709222015,
+        -0.05682495716134685
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__plastic__blue_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__blue_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "suspension_control_arm_link_left_a01/simready_usd/Textures/t_plastic_blue_a01_tile_alb.png"
+          ],
+          "image": "color/1af0ab5561ed5295e17f26d5c245de1288ba8c53a1fe4df216f960673dfa846a.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "suspension_control_arm_link_left_a01/simready_usd/Textures/t_plastic_blue_a01_tile_orm.png"
+          ],
+          "image": "color/4c52d4a130502a78fe1125b93b1aa9aa2aedc4481d73e93de076194e220f60b8.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "suspension_control_arm_link_left_a01/simready_usd/Textures/t_plastic_blue_a01_tile_orm.png"
+          ],
+          "image": "color/4c52d4a130502a78fe1125b93b1aa9aa2aedc4481d73e93de076194e220f60b8.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steelStainless_clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__steelStainless_clean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "suspension_control_arm_link_left_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_alb.png"
+          ],
+          "image": "color/52a7df4cd76a31c6f00b4bde562ec880ed4d4446793d9e2d91aecd6df94b2e92.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "suspension_control_arm_link_left_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "suspension_control_arm_link_left_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__rubber__glossy_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__rubber__glossy_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "suspension_control_arm_link_left_a01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_alb.png"
+          ],
+          "image": "color/747fdfb0184e6b15f41f97e13f8d2befa3fc6e043d300221601abb8c5d3a235f.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "suspension_control_arm_link_left_a01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/380c45c7a96f18c5778cbe9dd5dd07c2ef095a6ef43489058d91936a9af8d9cd.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "suspension_control_arm_link_left_a01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/380c45c7a96f18c5778cbe9dd5dd07c2ef095a6ef43489058d91936a9af8d9cd.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

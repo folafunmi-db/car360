@@ -1,0 +1,2074 @@
+{
+  "topologyCleanup": [],
+  "title": "Transfer case",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_drivetrain_transfer_case_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/drivetrain_transfer_case_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 4,
+  "originalFaces": 240956,
+  "displayFaces": 240956,
+  "islandCount": 42,
+  "bounds": [
+    [
+      -0.159375861287117,
+      3.739449311979115e-05,
+      -0.20527662333913269
+    ],
+    [
+      0.08894557505846024,
+      0.2529991865158081,
+      0.16263410450165405
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__brushedAniso_clean_a01",
+    "m_opaque__metal__painted_gray_a01",
+    "m_opaque__metal__steelStainless_clean_a01",
+    "m_opaque__metal__aluminiumRaw_a01",
+    "m_opaque__metal__steelMate_gray_a01",
+    "m_opaque__plastic__glossy_black_a01",
+    "m_opaque__metal__brushedAniso_clean_b01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Transfer case \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/pivot_01_obj_00/pivot_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        3.469446951953614e-18,
+        0.1404317393505806,
+        0.12547970191781654
+      ],
+      "bounds": [
+        [
+          -0.015977650880813595,
+          0.12445412572266998,
+          0.12424807996695175
+        ],
+        [
+          0.015977650880813602,
+          0.1564093529784912,
+          0.12671132386868134
+        ]
+      ],
+      "originalFaces": 1560,
+      "displayFaces": 1560,
+      "explode": [
+        0.05298449306554196,
+        0.020934091663676595,
+        0.22087584573202665
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Transfer case \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/pivot_01_obj_00/pivot_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_a01",
+        "m_opaque__metal__painted_gray_a01"
+      ],
+      "center": [
+        2.235174179424093e-08,
+        0.1404317244494194,
+        0.1415911838526024
+      ],
+      "bounds": [
+        [
+          -0.01798581704497337,
+          0.12244589622857513,
+          0.12054826320355072
+        ],
+        [
+          0.01798586174845696,
+          0.15841755267026367,
+          0.16263410450165405
+        ]
+      ],
+      "originalFaces": 10764,
+      "displayFaces": 10764,
+      "explode": [
+        0.04802699128521692,
+        0.018975357973701618,
+        0.22218252817198136
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Transfer case \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/pivot_01_obj_00/pivot_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        -2.328306436365224e-08,
+        0.1404317393505806,
+        0.12815824897234573
+      ],
+      "bounds": [
+        [
+          -0.015314476564526556,
+          0.12511731680276336,
+          0.12723952532951965
+        ],
+        [
+          0.015314429998397829,
+          0.15574616189839782,
+          0.12907697261517181
+        ]
+      ],
+      "originalFaces": 1248,
+      "displayFaces": 1248,
+      "explode": [
+        0.052092759724517226,
+        0.020581782801052592,
+        0.22112093190841905
+      ]
+    },
+    {
+      "id": "mesh02-island0001",
+      "label": "Transfer case \u00b7 region 001 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/pivot_02_obj_00/pivot_02_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        5.969358607871289e-05,
+        0.1404316797505806,
+        -0.199539996654467
+      ],
+      "bounds": [
+        [
+          -0.015254755504431894,
+          0.12511725720276337,
+          -0.2004587053961319
+        ],
+        [
+          0.01537414267658932,
+          0.15574610229839783,
+          -0.19862128791280212
+        ]
+      ],
+      "originalFaces": 1248,
+      "displayFaces": 1248,
+      "explode": [
+        0.04416022956426376,
+        0.017418038482893368,
+        -0.22311032693999994
+      ]
+    },
+    {
+      "id": "mesh02-island0002",
+      "label": "Transfer case \u00b7 region 002 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/pivot_02_obj_00/pivot_02_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_gray_a01"
+      ],
+      "center": [
+        5.961116403085942e-05,
+        0.1404316573988388,
+        -0.16321662437982978
+      ],
+      "bounds": [
+        [
+          -0.014973458833995035,
+          0.12539856132378083,
+          -0.20527662333913269
+        ],
+        [
+          0.015092681162056754,
+          0.1554647534738968,
+          -0.12115662542052688
+        ]
+      ],
+      "originalFaces": 10244,
+      "displayFaces": 10244,
+      "explode": [
+        0.054783663808121656,
+        0.021608235974250302,
+        -0.22037142792311692
+      ]
+    },
+    {
+      "id": "mesh03-island0001",
+      "label": "Transfer case \u00b7 region 001 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01",
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        6.359443068504333e-05,
+        0.1404316909611225,
+        -0.12052284181118011
+      ],
+      "bounds": [
+        [
+          -0.04188436269760132,
+          0.09852144867181778,
+          -0.12184511125087738
+        ],
+        [
+          0.042011551558971405,
+          0.18234193325042725,
+          -0.11920057237148285
+        ]
+      ],
+      "originalFaces": 5712,
+      "displayFaces": 5712,
+      "explode": [
+        0.07577212249148549,
+        0.029883378970969973,
+        -0.21306642401243425
+      ]
+    },
+    {
+      "id": "mesh03-island0002",
+      "label": "Transfer case \u00b7 region 002 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01",
+        "m_opaque__metal__aluminiumRaw_a01"
+      ],
+      "center": [
+        -0.10196538269519806,
+        0.14043170027434826,
+        -0.02995206229388714
+      ],
+      "bounds": [
+        [
+          -0.11743564158678055,
+          0.05840330943465233,
+          -0.11833399534225464
+        ],
+        [
+          -0.08649512380361557,
+          0.2224600911140442,
+          0.05842987075448036
+        ]
+      ],
+      "originalFaces": 31248,
+      "displayFaces": 31248,
+      "explode": [
+        -0.22153751355470644,
+        0.046177245577577165,
+        -0.02864479020520316
+      ]
+    },
+    {
+      "id": "mesh03-island0003",
+      "label": "Transfer case \u00b7 region 003 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        1.2874603271484375e-05,
+        0.1404317170381546,
+        0.11817465722560883
+      ],
+      "bounds": [
+        [
+          -0.04722200706601143,
+          0.09319685399532318,
+          0.11516646295785904
+        ],
+        [
+          0.0472477562725544,
+          0.18766658008098602,
+          0.12118285149335861
+        ]
+      ],
+      "originalFaces": 5600,
+      "displayFaces": 5600,
+      "explode": [
+        0.05559229363250238,
+        0.02195636721588088,
+        0.22013438339885194
+      ]
+    },
+    {
+      "id": "mesh03-island0004",
+      "label": "Transfer case \u00b7 region 004 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        -0.1377946250140667,
+        0.1404305249452591,
+        -0.0299631766974926
+      ],
+      "bounds": [
+        [
+          -0.159375861287117,
+          0.1305888146162033,
+          -0.03980489820241928
+        ],
+        [
+          -0.11621338874101639,
+          0.15027223527431488,
+          -0.020121455192565918
+        ]
+      ],
+      "originalFaces": 1548,
+      "displayFaces": 1548,
+      "explode": [
+        -0.2252517431609624,
+        0.030549530968737304,
+        -0.018976572071153965
+      ]
+    },
+    {
+      "id": "mesh03-island0005",
+      "label": "Transfer case \u00b7 region 005 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01",
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        -0.12921176478266716,
+        0.14759808406233788,
+        -0.02279549092054367
+      ],
+      "bounds": [
+        [
+          -0.13977938890457153,
+          0.08015211671590805,
+          -0.09024146944284439
+        ],
+        [
+          -0.11864414066076279,
+          0.2150440514087677,
+          0.04465048760175705
+        ]
+      ],
+      "originalFaces": 35472,
+      "displayFaces": 35472,
+      "explode": [
+        -0.22255022532619492,
+        0.04990937677193889,
+        -0.0034904504766903313
+      ]
+    },
+    {
+      "id": "mesh03-island0006",
+      "label": "Transfer case \u00b7 region 006 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.13357335329055786,
+        0.13957330584526062,
+        -0.029791168868541718
+      ],
+      "bounds": [
+        [
+          -0.13413994014263153,
+          0.1199270635843277,
+          -0.04795846343040466
+        ],
+        [
+          -0.1330067664384842,
+          0.15921954810619354,
+          -0.011623874306678772
+        ]
+      ],
+      "originalFaces": 4108,
+      "displayFaces": 4108,
+      "explode": [
+        -0.22530214405426527,
+        0.029904193474777695,
+        -0.019401418097857427
+      ]
+    },
+    {
+      "id": "mesh03-island0007",
+      "label": "Transfer case \u00b7 region 007 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelMate_gray_a01"
+      ],
+      "center": [
+        -0.1354311928153038,
+        0.14043140038847923,
+        -0.029957621823996305
+      ],
+      "bounds": [
+        [
+          -0.13785336911678314,
+          0.12362188845872879,
+          -0.04676711931824684
+        ],
+        [
+          -0.13300901651382446,
+          0.15724091231822968,
+          -0.01314812432974577
+        ]
+      ],
+      "originalFaces": 3168,
+      "displayFaces": 3168,
+      "explode": [
+        -0.22511903819109608,
+        0.03125353598233146,
+        -0.019400181946328216
+      ]
+    },
+    {
+      "id": "mesh03-island0008",
+      "label": "Transfer case \u00b7 region 008 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelMate_gray_a01"
+      ],
+      "center": [
+        -0.13178875297307968,
+        0.14043139293789864,
+        -0.02995763113722205
+      ],
+      "bounds": [
+        [
+          -0.1330079436302185,
+          0.11715128272771835,
+          -0.053237732499837875
+        ],
+        [
+          -0.13056956231594086,
+          0.16371150314807892,
+          -0.006677529774606228
+        ]
+      ],
+      "originalFaces": 864,
+      "displayFaces": 864,
+      "explode": [
+        -0.2248943985915247,
+        0.032399936265052345,
+        -0.020111825854721568
+      ]
+    },
+    {
+      "id": "mesh03-island0009",
+      "label": "Transfer case \u00b7 region 009 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01",
+        "m_opaque__metal__aluminiumRaw_a01"
+      ],
+      "center": [
+        -0.003721676766872406,
+        0.11847890540957451,
+        0.0875350832939148
+      ],
+      "bounds": [
+        [
+          -0.09638892859220505,
+          0.005244992673397064,
+          0.05022066831588745
+        ],
+        [
+          0.08894557505846024,
+          0.23171281814575195,
+          0.12484949827194214
+        ]
+      ],
+      "originalFaces": 26939,
+      "displayFaces": 26939,
+      "explode": [
+        0.06323475727844224,
+        -0.016142032748463264,
+        0.21856928461638372
+      ]
+    },
+    {
+      "id": "mesh03-island0010",
+      "label": "Transfer case \u00b7 region 010 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01",
+        "m_opaque__metal__aluminiumRaw_a01",
+        "m_opaque__plastic__glossy_black_a01"
+      ],
+      "center": [
+        -0.0042557790875434875,
+        0.12651829050446395,
+        -0.031935667619109154
+      ],
+      "bounds": [
+        [
+          -0.09731101989746094,
+          3.739449311979115e-05,
+          -0.12484949827194214
+        ],
+        [
+          0.08879946172237396,
+          0.2529991865158081,
+          0.06097816303372383
+        ]
+      ],
+      "originalFaces": 56465,
+      "displayFaces": 56465,
+      "explode": [
+        0.15995671413838863,
+        0.0,
+        -0.05484110903524416
+      ]
+    },
+    {
+      "id": "mesh03-island0011",
+      "label": "Transfer case \u00b7 region 011 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        -0.11178436130285263,
+        0.20760510861873627,
+        -0.06873467192053795
+      ],
+      "bounds": [
+        [
+          -0.115241639316082,
+          0.19810864329338074,
+          -0.07822571694850922
+        ],
+        [
+          -0.10832708328962326,
+          0.2171015739440918,
+          -0.05924362689256668
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        -0.14412434512221167,
+        0.15262771169988135,
+        -0.08924509337428714
+      ]
+    },
+    {
+      "id": "mesh03-island0012",
+      "label": "Transfer case \u00b7 region 012 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        -0.11178436875343323,
+        0.14043167233467102,
+        -0.10751726850867271
+      ],
+      "bounds": [
+        [
+          -0.115241639316082,
+          0.13094063103199005,
+          -0.11701373010873795
+        ],
+        [
+          -0.10832709819078445,
+          0.149922713637352,
+          -0.09802080690860748
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        -0.1503986410557444,
+        0.027328913180024856,
+        -0.16930774111072924
+      ]
+    },
+    {
+      "id": "mesh03-island0013",
+      "label": "Transfer case \u00b7 region 013 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        -0.11178436130285263,
+        0.07325825840234756,
+        -0.06873463280498981
+      ],
+      "bounds": [
+        [
+          -0.115241639316082,
+          0.06379690766334534,
+          -0.0781959667801857
+        ],
+        [
+          -0.10832708328962326,
+          0.08271960914134979,
+          -0.05927329882979393
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        -0.16692861656238064,
+        -0.11611224049570804,
+        -0.10336593494314396
+      ]
+    },
+    {
+      "id": "mesh03-island0014",
+      "label": "Transfer case \u00b7 region 014 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        -0.11178435012698174,
+        0.20760513842105865,
+        0.008830556645989418
+      ],
+      "bounds": [
+        [
+          -0.1152416318655014,
+          0.19814378023147583,
+          -0.0006307773292064667
+        ],
+        [
+          -0.10832706838846207,
+          0.21706649661064148,
+          0.018291890621185303
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        -0.15118044103608944,
+        0.1601002009623959,
+        0.05953261145765097
+      ]
+    },
+    {
+      "id": "mesh03-island0015",
+      "label": "Transfer case \u00b7 region 015 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        -0.11178435012698174,
+        0.07325828820466995,
+        0.008830564096570015
+      ],
+      "bounds": [
+        [
+          -0.1152416318655014,
+          0.06376183032989502,
+          -0.0006604790687561035
+        ],
+        [
+          -0.10832706838846207,
+          0.08275474607944489,
+          0.018321607261896133
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        -0.1781796690867956,
+        -0.12393819859948445,
+        0.07016452365026403
+      ]
+    },
+    {
+      "id": "mesh03-island0016",
+      "label": "Transfer case \u00b7 region 016 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        -0.11178433895111084,
+        0.1404317244887352,
+        0.04761315509676933
+      ],
+      "bounds": [
+        [
+          -0.11524161696434021,
+          0.13097037374973297,
+          0.0381518229842186
+        ],
+        [
+          -0.10832706093788147,
+          0.14989307522773743,
+          0.05707448720932007
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        -0.16799948348629062,
+        0.03052728577508847,
+        0.1512481084132273
+      ]
+    },
+    {
+      "id": "mesh03-island0017",
+      "label": "Transfer case \u00b7 region 017 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        -0.084512609988451,
+        0.16437404602766037,
+        0.08240190148353577
+      ],
+      "bounds": [
+        [
+          -0.09517685323953629,
+          0.1537097841501236,
+          0.07850505411624908
+        ],
+        [
+          -0.07384836673736572,
+          0.17503830790519714,
+          0.08629874885082245
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        -0.09299475091987047,
+        0.07141110444380853,
+        0.1956633905218358
+      ]
+    },
+    {
+      "id": "mesh03-island0018",
+      "label": "Transfer case \u00b7 region 018 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        -0.058014996349811554,
+        0.20573341101408005,
+        0.08240386098623276
+      ],
+      "bounds": [
+        [
+          -0.06867924332618713,
+          0.19506913423538208,
+          0.07850699871778488
+        ],
+        [
+          -0.047350749373435974,
+          0.21639768779277802,
+          0.08630072325468063
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        -0.03925373625776945,
+        0.13638199404163834,
+        0.1785800319690466
+      ]
+    },
+    {
+      "id": "mesh03-island0019",
+      "label": "Transfer case \u00b7 region 019 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        0.03757812175899744,
+        0.2198263555765152,
+        0.08240188658237457
+      ],
+      "bounds": [
+        [
+          0.026913875713944435,
+          0.20916210114955902,
+          0.0785050243139267
+        ],
+        [
+          0.048242367804050446,
+          0.23049061000347137,
+          0.08629874885082245
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        0.10551572177584234,
+        0.13525245571438163,
+        0.15034938512806087
+      ]
+    },
+    {
+      "id": "mesh03-island0020",
+      "label": "Transfer case \u00b7 region 020 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 20,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        0.07668927311897278,
+        0.1832614168524742,
+        0.08240188658237457
+      ],
+      "bounds": [
+        [
+          0.06598545610904694,
+          0.17256370186805725,
+          0.0785050243139267
+        ],
+        [
+          0.08739309012889862,
+          0.19395913183689117,
+          0.08629874885082245
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        0.15680188766229006,
+        0.07950918849063339,
+        0.14533818802412946
+      ]
+    },
+    {
+      "id": "mesh03-island0021",
+      "label": "Transfer case \u00b7 region 021 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 21,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        -0.06966221518814564,
+        0.09232953935861588,
+        0.08240192756056786
+      ],
+      "bounds": [
+        [
+          -0.08036604523658752,
+          0.08163183182477951,
+          0.07850507646799088
+        ],
+        [
+          -0.05895838513970375,
+          0.10302724689245224,
+          0.08629877865314484
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        -0.06861504386862591,
+        -0.06810049500459454,
+        0.20660597828250143
+      ]
+    },
+    {
+      "id": "mesh03-island0022",
+      "label": "Transfer case \u00b7 region 022 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 22,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        0.0523180328309536,
+        0.073134645819664,
+        0.08240191265940666
+      ],
+      "bounds": [
+        [
+          0.04165378957986832,
+          0.06247037649154663,
+          0.07850507646799088
+        ],
+        [
+          0.06298227608203888,
+          0.08379891514778137,
+          0.08629874885082245
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        0.13690500870332684,
+        -0.08349392400381388,
+        0.16222674000737694
+      ]
+    },
+    {
+      "id": "mesh03-island0023",
+      "label": "Transfer case \u00b7 region 023 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 23,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        0.012870468199253082,
+        0.036345623433589935,
+        0.08240192383527756
+      ],
+      "bounds": [
+        [
+          0.0021727457642555237,
+          0.025641784071922302,
+          0.07850507646799088
+        ],
+        [
+          0.02356819063425064,
+          0.04704946279525757,
+          0.08629877120256424
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        0.07532906225428604,
+        -0.141261018958874,
+        0.16248873446988332
+      ]
+    },
+    {
+      "id": "mesh03-island0024",
+      "label": "Transfer case \u00b7 region 024 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 24,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        -0.06402884423732758,
+        0.026076982729136944,
+        0.08239949494600296
+      ],
+      "bounds": [
+        [
+          -0.07469309866428375,
+          0.015412727370858192,
+          0.07850262522697449
+        ],
+        [
+          -0.0533645898103714,
+          0.036741238087415695,
+          0.08629636466503143
+        ]
+      ],
+      "originalFaces": 948,
+      "displayFaces": 948,
+      "explode": [
+        -0.044641296502144726,
+        -0.15561451763246545,
+        0.1606953903372975
+      ]
+    },
+    {
+      "id": "mesh03-island0025",
+      "label": "Transfer case \u00b7 region 025 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 25,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        -0.06532864831387997,
+        0.1269567832350731,
+        0.07331108301877975
+      ],
+      "bounds": [
+        [
+          -0.07236866652965546,
+          0.11991676688194275,
+          0.07186231762170792
+        ],
+        [
+          -0.05828863009810448,
+          0.13399679958820343,
+          0.07475984841585159
+        ]
+      ],
+      "originalFaces": 864,
+      "displayFaces": 864,
+      "explode": [
+        -0.06916819477411672,
+        0.0010071810105407128,
+        0.21736255046611772
+      ]
+    },
+    {
+      "id": "mesh03-island0026",
+      "label": "Transfer case \u00b7 region 026 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 26,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_b01"
+      ],
+      "center": [
+        -0.0035093696787953377,
+        0.02022734610363841,
+        0.12303245812654495
+      ],
+      "bounds": [
+        [
+          -0.011926749721169472,
+          0.011809988878667355,
+          0.12130025774240494
+        ],
+        [
+          0.004908010363578796,
+          0.028644703328609467,
+          0.12476465851068497
+        ]
+      ],
+      "originalFaces": 864,
+      "displayFaces": 864,
+      "explode": [
+        0.03972734840747742,
+        -0.13318260124949435,
+        0.18087527315794935
+      ]
+    },
+    {
+      "id": "mesh03-island0027",
+      "label": "Transfer case \u00b7 region 027 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 27,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_black_a01"
+      ],
+      "center": [
+        -0.026826576329767704,
+        0.24281920492649078,
+        -0.04407407529652119
+      ],
+      "bounds": [
+        [
+          -0.03525926172733307,
+          0.23363074660301208,
+          -0.05227150768041611
+        ],
+        [
+          -0.01839389093220234,
+          0.2520076632499695,
+          -0.035876642912626266
+        ]
+      ],
+      "originalFaces": 1720,
+      "displayFaces": 1720,
+      "explode": [
+        0.016106361601385392,
+        0.22330210038985138,
+        -0.04368625647134191
+      ]
+    },
+    {
+      "id": "mesh03-island0028",
+      "label": "Transfer case \u00b7 region 028 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 28,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.003985298797488213,
+        0.23875948786735535,
+        -0.10820747539401054
+      ],
+      "bounds": [
+        [
+          -0.017889220267534256,
+          0.2248554825782776,
+          -0.12484942376613617
+        ],
+        [
+          0.00991862267255783,
+          0.2526634931564331,
+          -0.09156552702188492
+        ]
+      ],
+      "originalFaces": 616,
+      "displayFaces": 616,
+      "explode": [
+        0.049015138124681674,
+        0.17616219076235282,
+        -0.13636763071733882
+      ]
+    },
+    {
+      "id": "mesh03-island0029",
+      "label": "Transfer case \u00b7 region 029 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 29,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.026784053072333336,
+        0.047499289736151695,
+        -0.10820755362510681
+      ],
+      "bounds": [
+        [
+          0.012876417487859726,
+          0.03359157592058182,
+          -0.12484949827194214
+        ],
+        [
+          0.040691688656806946,
+          0.06140700355172157,
+          -0.09156560897827148
+        ]
+      ],
+      "originalFaces": 616,
+      "displayFaces": 616,
+      "explode": [
+        0.10648936332563312,
+        -0.13572245448329845,
+        -0.1492352598234211
+      ]
+    },
+    {
+      "id": "mesh03-island0030",
+      "label": "Transfer case \u00b7 region 030 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 30,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.015492193400859833,
+        0.026264004409313202,
+        0.026692161336541176
+      ],
+      "bounds": [
+        [
+          0.00858333334326744,
+          0.02184315212070942,
+          0.02227095142006874
+        ],
+        [
+          0.022401053458452225,
+          0.030684856697916985,
+          0.03111337125301361
+        ]
+      ],
+      "originalFaces": 2772,
+      "displayFaces": 2772,
+      "explode": [
+        0.09466996326569019,
+        -0.18717349863195995,
+        0.08964045622473293
+      ]
+    },
+    {
+      "id": "mesh03-island0031",
+      "label": "Transfer case \u00b7 region 031 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 31,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.0035084541887044907,
+        0.020227957982569933,
+        0.12302087992429733
+      ],
+      "bounds": [
+        [
+          -0.012855492532253265,
+          0.010880866087973118,
+          0.12129781395196915
+        ],
+        [
+          0.005838584154844284,
+          0.029575049877166748,
+          0.12474394589662552
+        ]
+      ],
+      "originalFaces": 308,
+      "displayFaces": 308,
+      "explode": [
+        0.03973054233689428,
+        -0.1331886961192869,
+        0.1808700836476121
+      ]
+    },
+    {
+      "id": "mesh03-island0032",
+      "label": "Transfer case \u00b7 region 032 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 32,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_black_a01"
+      ],
+      "center": [
+        -0.096506267786026,
+        0.14043172262609005,
+        -0.029952123761177063
+      ],
+      "bounds": [
+        [
+          -0.09680207818746567,
+          0.06209574267268181,
+          -0.1183738186955452
+        ],
+        [
+          -0.09621045738458633,
+          0.2187677025794983,
+          0.05846957117319107
+        ]
+      ],
+      "originalFaces": 3150,
+      "displayFaces": 3150,
+      "explode": [
+        -0.22037696381225386,
+        0.05002681780756626,
+        -0.031032938113798095
+      ]
+    },
+    {
+      "id": "mesh03-island0033",
+      "label": "Transfer case \u00b7 region 033 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 33,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        -0.026826532557606697,
+        0.24164992570877075,
+        -0.04562896862626076
+      ],
+      "bounds": [
+        [
+          -0.03366432338953018,
+          0.23382645845413208,
+          -0.05317748337984085
+        ],
+        [
+          -0.019988741725683212,
+          0.24947339296340942,
+          -0.038080453872680664
+        ]
+      ],
+      "originalFaces": 1838,
+      "displayFaces": 1838,
+      "explode": [
+        0.016220294733089148,
+        0.22261959158659234,
+        -0.047001610691807895
+      ]
+    },
+    {
+      "id": "mesh03-island0034",
+      "label": "Transfer case \u00b7 region 034 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 34,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        -0.11675911024212837,
+        0.1404317058622837,
+        -0.02995204972103238
+      ],
+      "bounds": [
+        [
+          -0.11781129240989685,
+          0.12491268664598465,
+          -0.045482929795980453
+        ],
+        [
+          -0.1157069280743599,
+          0.15595072507858276,
+          -0.014421169646084309
+        ]
+      ],
+      "originalFaces": 1488,
+      "displayFaces": 1488,
+      "explode": [
+        -0.22364110877295276,
+        0.03815869827089426,
+        -0.023670659900156186
+      ]
+    },
+    {
+      "id": "mesh03-island0035",
+      "label": "Transfer case \u00b7 region 035 (mesh03)",
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/transfercase_01_mesh_00",
+      "sourceIsland": 35,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA transfer case asset. A transfer case routes drivetrain power to additional driven axles. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        -0.11506974324584007,
+        0.1404317058622837,
+        -0.02995204459875822
+      ],
+      "bounds": [
+        [
+          -0.11570694297552109,
+          0.1187024638056755,
+          -0.051690682768821716
+        ],
+        [
+          -0.11443254351615906,
+          0.1621609479188919,
+          -0.008213406428694725
+        ]
+      ],
+      "originalFaces": 1248,
+      "displayFaces": 1248,
+      "explode": [
+        -0.22345605066741264,
+        0.03893372256618266,
+        -0.024151409778643506
+      ]
+    },
+    {
+      "id": "mesh04-island0001",
+      "label": "Gear \u00b7 region 001",
+      "sourcePrim": "/RootNode/Geometry/gear_01_obj_00/gear_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cgear\u201d. Meshing gear teeth transmit rotation and torque. The source mesh name establishes a gear group; individual islands may be fragments of that group. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        5.9707090256044815e-05,
+        0.1404316946517418,
+        -0.12393072617121162
+      ],
+      "bounds": [
+        [
+          -0.017953855916860273,
+          0.12241815027107697,
+          -0.1261765062517685
+        ],
+        [
+          0.018073270097372363,
+          0.15844523903240662,
+          -0.12168494609065475
+        ]
+      ],
+      "originalFaces": 1664,
+      "displayFaces": 1664,
+      "explode": [
+        0.07355529172143598,
+        0.02901229898797003,
+        -0.21396176643092288
+      ]
+    },
+    {
+      "id": "mesh04-island0002",
+      "label": "Gear \u00b7 region 002",
+      "sourcePrim": "/RootNode/Geometry/gear_01_obj_00/gear_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cgear\u201d. Meshing gear teeth transmit rotation and torque. The source mesh name establishes a gear group; individual islands may be fragments of that group. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        5.9647485611269424e-05,
+        0.1404317058276127,
+        -0.13032922145791473
+      ],
+      "bounds": [
+        [
+          -0.03103372082114475,
+          0.10933835055937272,
+          -0.13903981444306793
+        ],
+        [
+          0.03115301579236729,
+          0.17152506109585267,
+          -0.12161862847276153
+        ]
+      ],
+      "originalFaces": 14348,
+      "displayFaces": 14348,
+      "explode": [
+        0.06971660122697575,
+        0.027498278835733587,
+        -0.2154418067633689
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__brushedAniso_clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/gear_01_obj_00/VisualMaterials/m_opaque__metal__brushedAniso_clean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_brushedAniso_clean_a01_tile_alb.png"
+          ],
+          "image": "color/7a0bae3c1194db63558fb80cb4a25828e29e78c024f1fdd8d2b3ab920456ebae.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_brushedAniso_clean_a01_tile_orm.png"
+          ],
+          "image": "color/bd4c8fd7d8243b4936ffbc6e6a691a47fdb09363b39732a190650eb88cade32d.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_brushedAniso_clean_a01_tile_orm.png"
+          ],
+          "image": "color/bd4c8fd7d8243b4936ffbc6e6a691a47fdb09363b39732a190650eb88cade32d.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__painted_gray_a01": {
+      "sourcePrim": "/RootNode/Geometry/pivot_02_obj_00/VisualMaterials/m_opaque__metal__painted_gray_a01",
+      "baseColor": [
+        0.03782697767019272,
+        0.03782697767019272,
+        0.03782697767019272
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_painted_gray_a01_tile_orm.png"
+          ],
+          "image": "color/6f7f9860122cb0d88b43a6ef255da3b6cda275fecae70463758b0a30d2cd9848.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_painted_gray_a01_tile_orm.png"
+          ],
+          "image": "color/6f7f9860122cb0d88b43a6ef255da3b6cda275fecae70463758b0a30d2cd9848.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steelStainless_clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/VisualMaterials/m_opaque__metal__steelStainless_clean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_alb.png"
+          ],
+          "image": "color/52a7df4cd76a31c6f00b4bde562ec880ed4d4446793d9e2d91aecd6df94b2e92.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steelMate_gray_a01": {
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/VisualMaterials/m_opaque__metal__steelMate_gray_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_steelMate_gray_a01_tile_alb.png"
+          ],
+          "image": "color/a289c0493b8e889bb79e12bc5d3f3c82cb22407d1279689fe04b516f716c4210.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_steelMate_gray_a01_tile_orm.png"
+          ],
+          "image": "color/954a59d01794d886d0887e27f0d179933cedf788d922a1c0978aba1c5572f1f3.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_steelMate_gray_a01_tile_orm.png"
+          ],
+          "image": "color/954a59d01794d886d0887e27f0d179933cedf788d922a1c0978aba1c5572f1f3.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__aluminiumRaw_a01": {
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumRaw_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_alb.png"
+          ],
+          "image": "color/84446ff413f53f5a772c1b798f9426ae9af548ed3581a84b0348ad43e0ae85c0.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png"
+          ],
+          "image": "color/b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png"
+          ],
+          "image": "color/b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__brushedAniso_clean_b01": {
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/VisualMaterials/m_opaque__metal__brushedAniso_clean_b01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_brushedAniso_clean_b01_tile_alb.png"
+          ],
+          "image": "color/34029585629cccd87de856fdacd44f9eb49411c2544ea81d100659d42faf2730.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_brushedAniso_clean_b01_tile_orm.png"
+          ],
+          "image": "color/a1b26673627fe76ff7548e9bcd6063fd36559e2caea4edc1271fceeb7bf42bd6.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_brushedAniso_clean_b01_tile_orm.png"
+          ],
+          "image": "color/a1b26673627fe76ff7548e9bcd6063fd36559e2caea4edc1271fceeb7bf42bd6.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__glossy_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/transfercase_01_obj_00/VisualMaterials/m_opaque__plastic__glossy_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_alb.png"
+          ],
+          "image": "color/a256461383279637552d0ce7c21d0b54d4db8b5238ae6637e4b4b8ad88042c44.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/b481b6965cd5b4166332c8e3bd6bc1c51da44ac884bd6df5b785dec33c25469c.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_transfer_case_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/b481b6965cd5b4166332c8e3bd6bc1c51da44ac884bd6df5b785dec33c25469c.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

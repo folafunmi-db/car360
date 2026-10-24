@@ -1,0 +1,576 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 50702,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 50783,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 52365,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 52501,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 52808,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 53505,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 55264,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 59633,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 61266,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 61481,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 61493,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 61526,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 61547,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 61757,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 61778,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 63233,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 63494,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 66518,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 66949,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 66968,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceFace": 67605,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    }
+  ],
+  "title": "Camshaft",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_engineComponent_camshaft_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/engineComponent_camshaft_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 190978,
+  "displayFaces": 190978,
+  "islandCount": 4,
+  "bounds": [
+    [
+      -0.31516113551333547,
+      0.0002978406851554122,
+      -0.038203030824661255
+    ],
+    [
+      0.26389801828190684,
+      0.06929696723869087,
+      0.03815774619579315
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__brushedAniso_clean_a01",
+    "m_opaque__metal__steelBrushed_glossy_b01",
+    "m_opaque__metal__anodizedSteel_semiGloss_orande_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. 21 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Camshaft \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA camshaft asset. A camshaft controls when the engine valves open. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        -0.02563155861571431,
+        0.0346759222452903,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.31516113551333547,
+          0.007270324975755235,
+          -0.027405686676502228
+        ],
+        [
+          0.26389801828190684,
+          0.062081519514825365,
+          0.027405686676502228
+        ]
+      ],
+      "originalFaces": 90252,
+      "displayFaces": 90252,
+      "explode": [
+        0.0,
+        -0.0006276555359363556,
+        0.00011698529124259949
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Camshaft \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA camshaft asset. A camshaft controls when the engine valves open. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        -0.258290630299598,
+        0.034772861749436876,
+        -1.3871118426322937e-05
+      ],
+      "bounds": [
+        [
+          -0.2601936128921807,
+          0.013252381235864183,
+          -0.021535564213991165
+        ],
+        [
+          -0.2563876477070153,
+          0.05629334226300957,
+          0.02150782197713852
+        ]
+      ],
+      "originalFaces": 6720,
+      "displayFaces": 6720,
+      "explode": [
+        -0.3590166731004875,
+        -3.7871136567228037e-05,
+        1.3534849885783e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Camshaft \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA camshaft asset. A camshaft controls when the engine valves open. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelBrushed_glossy_b01"
+      ],
+      "center": [
+        -0.2785006877966225,
+        0.03478210419466736,
+        -2.378039062023163e-05
+      ],
+      "bounds": [
+        [
+          -0.28749429853633046,
+          0.005283195525910875,
+          -0.029521813616156578
+        ],
+        [
+          -0.26950707705691457,
+          0.06428101286342384,
+          0.029474252834916115
+        ]
+      ],
+      "originalFaces": 63056,
+      "displayFaces": 63056,
+      "explode": [
+        -0.35901667469226706,
+        -2.1722191164771045e-05,
+        -1.6158094474890566e-06
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Camshaft \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/camshaft_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA camshaft asset. A camshaft controls when the engine valves open. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__anodizedSteel_semiGloss_orande_a01"
+      ],
+      "center": [
+        -0.2974545923061669,
+        0.03479740396192314,
+        -2.2642314434051514e-05
+      ],
+      "bounds": [
+        [
+          -0.30381801398471,
+          0.0002978406851554122,
+          -0.038203030824661255
+        ],
+        [
+          -0.2910911706276238,
+          0.06929696723869087,
+          0.03815774619579315
+        ]
+      ],
+      "originalFaces": 30950,
+      "displayFaces": 30950,
+      "explode": [
+        -0.3590166753530502,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__brushedAniso_clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/VisualMaterials/m_opaque__metal__brushedAniso_clean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_camshaft_a01/simready_usd/Textures/t_metal_brushedAniso_clean_a01_tile_alb.png"
+          ],
+          "image": "color/7a0bae3c1194db63558fb80cb4a25828e29e78c024f1fdd8d2b3ab920456ebae.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_camshaft_a01/simready_usd/Textures/t_metal_brushedAniso_clean_a01_tile_orm.png"
+          ],
+          "image": "color/bd4c8fd7d8243b4936ffbc6e6a691a47fdb09363b39732a190650eb88cade32d.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_camshaft_a01/simready_usd/Textures/t_metal_brushedAniso_clean_a01_tile_orm.png"
+          ],
+          "image": "color/bd4c8fd7d8243b4936ffbc6e6a691a47fdb09363b39732a190650eb88cade32d.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steelBrushed_glossy_b01": {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/VisualMaterials/m_opaque__metal__steelBrushed_glossy_b01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_camshaft_a01/simready_usd/Textures/t_metal_steelBrushed_glossy_b01_tile_alb.png"
+          ],
+          "image": "color/cf56d6666ebf02e5cc7231427459a5a2bea6d446c2429929612fa5a32d86c6c4.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_camshaft_a01/simready_usd/Textures/t_metal_steelBrushed_glossy_b01_tile_orm.png"
+          ],
+          "image": "color/9c01a119e5d06064b89f3a9679a58984933e02d70d39ba3aa58aa12b00b325ec.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_camshaft_a01/simready_usd/Textures/t_metal_steelBrushed_glossy_b01_tile_orm.png"
+          ],
+          "image": "color/9c01a119e5d06064b89f3a9679a58984933e02d70d39ba3aa58aa12b00b325ec.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__anodizedSteel_semiGloss_orande_a01": {
+      "sourcePrim": "/RootNode/Geometry/camshaft_01_obj_00/VisualMaterials/m_opaque__metal__anodizedSteel_semiGloss_orande_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_camshaft_a01/simready_usd/Textures/t_metal_anodizedSteel_semiGloss_orange_a01_tile_alb.png"
+          ],
+          "image": "color/ad106b7f3ab8363e8b049286cc5080e7b7a4cde8675541a2ae2896f1bca25387.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_camshaft_a01/simready_usd/Textures/t_metal_anodizedSteel_semiGloss_orange_a01_tile_orm.png"
+          ],
+          "image": "color/7f78353fe9ebee1190e397a92fb6d64d38a244ea12ca8d4a7a09784a1668a8bc.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_camshaft_a01/simready_usd/Textures/t_metal_anodizedSteel_semiGloss_orange_a01_tile_orm.png"
+          ],
+          "image": "color/7f78353fe9ebee1190e397a92fb6d64d38a244ea12ca8d4a7a09784a1668a8bc.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

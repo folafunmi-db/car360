@@ -1,0 +1,485 @@
+{
+  "topologyCleanup": [],
+  "title": "Oil filter",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_engineComponent_oil_filter_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/engineComponent_oil_filter_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 57858,
+  "displayFaces": 57858,
+  "islandCount": 8,
+  "bounds": [
+    [
+      -0.0449446439743042,
+      9.82433557510376e-05,
+      -0.04235849156975746
+    ],
+    [
+      0.04496750235557556,
+      0.11012141406536102,
+      0.04521862789988518
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__oilFilter_a01",
+    "m_opaque__rubber__oilFilter_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Oil filter \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/oilFilter_01_obj_00/oilFilter_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA oil filter asset. An oil filter removes suspended particles from circulating engine oil. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__oilFilter_a01"
+      ],
+      "center": [
+        1.1429190635681152e-05,
+        0.0839541107416153,
+        0.001430068165063858
+      ],
+      "bounds": [
+        [
+          -0.0449446439743042,
+          0.05778680741786957,
+          -0.04235849156975746
+        ],
+        [
+          0.04496750235557556,
+          0.11012141406536102,
+          0.04521862789988518
+        ]
+      ],
+      "originalFaces": 26086,
+      "displayFaces": 26086,
+      "explode": [
+        0.0,
+        0.06821436583995819,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Oil filter \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/oilFilter_01_obj_00/oilFilter_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA oil filter asset. An oil filter removes suspended particles from circulating engine oil. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__oilFilter_a01"
+      ],
+      "center": [
+        -0.013014239491894841,
+        0.08501867577433586,
+        -0.027570399455726147
+      ],
+      "bounds": [
+        [
+          -0.021134478971362114,
+          0.08166497200727463,
+          -0.036520712077617645
+        ],
+        [
+          -0.0048940000124275684,
+          0.0883723795413971,
+          -0.018620086833834648
+        ]
+      ],
+      "originalFaces": 600,
+      "displayFaces": 600,
+      "explode": [
+        -0.020356432885668442,
+        0.04674135760554871,
+        -0.04532174793969385
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Oil filter \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/oilFilter_01_obj_00/oilFilter_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA oil filter asset. An oil filter removes suspended particles from circulating engine oil. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__oilFilter_a01"
+      ],
+      "center": [
+        0.012985759181901813,
+        0.08501867577433586,
+        -0.02757040597498417
+      ],
+      "bounds": [
+        [
+          0.004050049465149641,
+          0.08166497200727463,
+          -0.03577692061662674
+        ],
+        [
+          0.021921468898653984,
+          0.0883723795413971,
+          -0.0193638913333416
+        ]
+      ],
+      "originalFaces": 600,
+      "displayFaces": 600,
+      "explode": [
+        0.02028330556942445,
+        0.04675773505315538,
+        -0.04533763816989077
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Oil filter \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/oilFilter_01_obj_00/oilFilter_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA oil filter asset. An oil filter removes suspended particles from circulating engine oil. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__oilFilter_a01"
+      ],
+      "center": [
+        -1.4292076230049133e-05,
+        0.08501867577433586,
+        0.03042959701269865
+      ],
+      "bounds": [
+        [
+          -0.008350669406354427,
+          0.08166497200727463,
+          0.021527675911784172
+        ],
+        [
+          0.008322085253894329,
+          0.0883723795413971,
+          0.03933151811361313
+        ]
+      ],
+      "originalFaces": 600,
+      "displayFaces": 600,
+      "explode": [
+        -4.2116699725763586e-05,
+        0.04897355707651052,
+        0.04748461477578842
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Oil filter \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/oilFilter_01_obj_00/oilFilter_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA oil filter asset. An oil filter removes suspended particles from circulating engine oil. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__oilFilter_a01"
+      ],
+      "center": [
+        -5.051027983427048e-06,
+        0.08062891289591789,
+        0.03043649811297655
+      ],
+      "bounds": [
+        [
+          -0.007707733195275068,
+          0.07960332930088043,
+          0.022731104865670204
+        ],
+        [
+          0.007697631139308214,
+          0.08165449649095535,
+          0.0381418913602829
+        ]
+      ],
+      "originalFaces": 1728,
+      "displayFaces": 1728,
+      "explode": [
+        -2.9098295226145012e-05,
+        0.04505776668918305,
+        0.05121519814683935
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Oil filter \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/oilFilter_01_obj_00/oilFilter_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA oil filter asset. An oil filter removes suspended particles from circulating engine oil. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__oilFilter_a01"
+      ],
+      "center": [
+        0.01299459720030427,
+        0.08058764785528183,
+        -0.027570142410695553
+      ],
+      "bounds": [
+        [
+          0.005271884612739086,
+          0.07954107224941254,
+          -0.03528812527656555
+        ],
+        [
+          0.020717309787869453,
+          0.08163422346115112,
+          -0.019852159544825554
+        ]
+      ],
+      "originalFaces": 1728,
+      "displayFaces": 1728,
+      "explode": [
+        0.021745698828273687,
+        0.04267317356671679,
+        -0.04857287872015138
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Oil filter \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/oilFilter_01_obj_00/oilFilter_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA oil filter asset. An oil filter removes suspended particles from circulating engine oil. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__oilFilter_a01"
+      ],
+      "center": [
+        -0.012996711768209934,
+        0.08072477206587791,
+        -0.02757259923964739
+      ],
+      "bounds": [
+        [
+          -0.020744776353240013,
+          0.07969915866851807,
+          -0.035290881991386414
+        ],
+        [
+          -0.005248647183179855,
+          0.08175038546323776,
+          -0.019854316487908363
+        ]
+      ],
+      "originalFaces": 1728,
+      "displayFaces": 1728,
+      "explode": [
+        -0.021736493902663148,
+        0.04280235445030313,
+        -0.04846321278328294
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Oil filter \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/oilFilter_01_obj_00/oilFilter_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA oil filter asset. An oil filter removes suspended particles from circulating engine oil. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__oilFilter_a01"
+      ],
+      "center": [
+        2.030283212661743e-05,
+        0.034250833094120026,
+        0.0014126189053058624
+      ],
+      "bounds": [
+        [
+          -0.04181986302137375,
+          9.82433557510376e-05,
+          -0.04042056202888489
+        ],
+        [
+          0.041860468685626984,
+          0.06840342283248901,
+          0.04324579983949661
+        ]
+      ],
+      "originalFaces": 24788,
+      "displayFaces": 24788,
+      "explode": [
+        2.9019113458711828e-05,
+        -0.06821433579961561,
+        -5.7063613535099155e-05
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__oilFilter_a01": {
+      "sourcePrim": "/RootNode/Geometry/oilFilter_01_obj_00/VisualMaterials/m_opaque__metal__oilFilter_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_oil_filter_a01/simready_usd/Textures/engineComponent_oil_filter_a01_alb.png"
+          ],
+          "image": "color/47fd05be20c1013ec1bc5bcca7a9f5e594a49e0cc233e810a261dfb2644ff0c0.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_oil_filter_a01/simready_usd/Textures/engineComponent_oil_filter_a01_orm.png"
+          ],
+          "image": "color/af914bc56c6346c9ac79edfd1484797a591e2db40adf0064787ffd189724a74a.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_oil_filter_a01/simready_usd/Textures/engineComponent_oil_filter_a01_orm.png"
+          ],
+          "image": "color/af914bc56c6346c9ac79edfd1484797a591e2db40adf0064787ffd189724a74a.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__rubber__oilFilter_a01": {
+      "sourcePrim": "/RootNode/Geometry/oilFilter_01_obj_00/VisualMaterials/m_opaque__rubber__oilFilter_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_oil_filter_a01/simready_usd/Textures/engineComponent_oil_filter_a01_alb.png"
+          ],
+          "image": "color/47fd05be20c1013ec1bc5bcca7a9f5e594a49e0cc233e810a261dfb2644ff0c0.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_oil_filter_a01/simready_usd/Textures/engineComponent_oil_filter_a01_orm.png"
+          ],
+          "image": "color/af914bc56c6346c9ac79edfd1484797a591e2db40adf0064787ffd189724a74a.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_oil_filter_a01/simready_usd/Textures/engineComponent_oil_filter_a01_orm.png"
+          ],
+          "image": "color/af914bc56c6346c9ac79edfd1484797a591e2db40adf0064787ffd189724a74a.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

@@ -1,0 +1,472 @@
+{
+  "topologyCleanup": [],
+  "title": "Catalytic converter",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_exhaustSystem_catalytic_converter_c01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/exhaustSystem_catalytic_converter_c01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 261473,
+  "displayFaces": 261473,
+  "islandCount": 10,
+  "bounds": [
+    [
+      -0.31611937284469604,
+      0.0008403807878494263,
+      -0.10066429525613785
+    ],
+    [
+      0.12858732044696808,
+      0.26934003829956055,
+      0.09938745200634003
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__catalytic\u0421onverter_c01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Catalytic converter \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/catalyticConverter_01_obj_00/catalyticConverter_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA catalytic converter asset. A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__catalytic\u0421onverter_c01"
+      ],
+      "center": [
+        -0.0964961089193821,
+        0.135090209543705,
+        -0.0006384216248989105
+      ],
+      "bounds": [
+        [
+          -0.31611937284469604,
+          0.0008403807878494263,
+          -0.10066429525613785
+        ],
+        [
+          0.12312715500593185,
+          0.26934003829956055,
+          0.09938745200634003
+        ]
+      ],
+      "originalFaces": 126560,
+      "displayFaces": 126560,
+      "explode": [
+        -0.01410542738934358,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Catalytic converter \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/catalyticConverter_01_obj_00/catalyticConverter_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA catalytic converter asset. A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__catalytic\u0421onverter_c01"
+      ],
+      "center": [
+        0.06064601079560816,
+        0.10027078166604042,
+        0.00034232810139656067
+      ],
+      "bounds": [
+        [
+          -0.007295298855751753,
+          0.029033981263637543,
+          -0.07089446485042572
+        ],
+        [
+          0.12858732044696808,
+          0.1715075820684433,
+          0.07157912105321884
+        ]
+      ],
+      "originalFaces": 884,
+      "displayFaces": 884,
+      "explode": [
+        0.26895950523591633,
+        -0.060649521092125715,
+        0.0017082992121536065
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Catalytic converter \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/catalyticConverter_01_obj_00/catalyticConverter_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA catalytic converter asset. A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__catalytic\u0421onverter_c01"
+      ],
+      "center": [
+        -0.14943527895957232,
+        0.16857079789042473,
+        -0.0003588832914829254
+      ],
+      "bounds": [
+        [
+          -0.2784542441368103,
+          0.08986657112836838,
+          -0.03115300089120865
+        ],
+        [
+          -0.020416313782334328,
+          0.24727502465248108,
+          0.030435234308242798
+        ]
+      ],
+      "originalFaces": 624,
+      "displayFaces": 624,
+      "explode": [
+        -0.23627605095901089,
+        0.14210108463914226,
+        0.0011864397353256637
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Catalytic converter \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/catalyticConverter_01_obj_00/catalyticConverter_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA catalytic converter asset. A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__catalytic\u0421onverter_c01"
+      ],
+      "center": [
+        0.06740848254412413,
+        0.10035774484276772,
+        0.000340975821018219
+      ],
+      "bounds": [
+        [
+          0.015851756557822227,
+          0.02549199014902115,
+          -0.07452477514743805
+        ],
+        [
+          0.11896520853042603,
+          0.17522349953651428,
+          0.07520672678947449
+        ]
+      ],
+      "originalFaces": 680,
+      "displayFaces": 680,
+      "explode": [
+        0.2695261027200378,
+        -0.05808180165532639,
+        0.0016378097173724879
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Catalytic converter \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/catalyticConverter_01_obj_00/catalyticConverter_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA catalytic converter asset. A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__catalytic\u0421onverter_c01"
+      ],
+      "center": [
+        -0.17212405055761337,
+        0.22645338624715805,
+        0.000334225594997406
+      ],
+      "bounds": [
+        [
+          -0.1919821947813034,
+          0.2071136087179184,
+          -0.01966608688235283
+        ],
+        [
+          -0.15226590633392334,
+          0.2457931637763977,
+          0.02033453807234764
+        ]
+      ],
+      "originalFaces": 4373,
+      "displayFaces": 4373,
+      "explode": [
+        -0.17949083385949802,
+        0.20928109028726896,
+        0.0022279946690720613
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Catalytic converter \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/catalyticConverter_01_obj_00/catalyticConverter_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA catalytic converter asset. A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__catalytic\u0421onverter_c01"
+      ],
+      "center": [
+        0.06966124102473259,
+        0.10054686665534973,
+        7.209368050098419e-05
+      ],
+      "bounds": [
+        [
+          0.0657295361161232,
+          0.040308937430381775,
+          -0.060165565460920334
+        ],
+        [
+          0.07359294593334198,
+          0.1607847958803177,
+          0.0603097528219223
+        ]
+      ],
+      "originalFaces": 52806,
+      "displayFaces": 52806,
+      "explode": [
+        0.26975562058273367,
+        -0.05701778568628606,
+        0.0011727877507701808
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Catalytic converter \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/catalyticConverter_01_obj_00/catalyticConverter_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA catalytic converter asset. A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__catalytic\u0421onverter_c01"
+      ],
+      "center": [
+        -0.003690507262945175,
+        0.099532350897789,
+        6.758794188499451e-05
+      ],
+      "bounds": [
+        [
+          -0.10066243261098862,
+          0.012945607304573059,
+          -0.08662266284227371
+        ],
+        [
+          0.09328141808509827,
+          0.18611909449100494,
+          0.0867578387260437
+        ]
+      ],
+      "originalFaces": 67848,
+      "displayFaces": 67848,
+      "explode": [
+        0.2564521765125111,
+        -0.10123605558527721,
+        0.0020100654670576466
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Catalytic converter \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/catalyticConverter_01_obj_00/catalyticConverter_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA catalytic converter asset. A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__catalytic\u0421onverter_c01"
+      ],
+      "center": [
+        0.06762493774294853,
+        0.10067294910550117,
+        0.0006528161466121674
+      ],
+      "bounds": [
+        [
+          0.06546732783317566,
+          0.03577909618616104,
+          -0.06424102932214737
+        ],
+        [
+          0.0697825476527214,
+          0.1655668020248413,
+          0.0655466616153717
+        ]
+      ],
+      "originalFaces": 680,
+      "displayFaces": 680,
+      "explode": [
+        0.2696464878975461,
+        -0.05750317845280843,
+        0.002157355787614896
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Catalytic converter \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/catalyticConverter_01_obj_00/catalyticConverter_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA catalytic converter asset. A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__catalytic\u0421onverter_c01"
+      ],
+      "center": [
+        0.07848040759563446,
+        0.18230704963207245,
+        -0.005013929679989815
+      ],
+      "bounds": [
+        [
+          0.07183270901441574,
+          0.17902137339115143,
+          -0.010062702000141144
+        ],
+        [
+          0.08512810617685318,
+          0.18559272587299347,
+          3.484264016151428e-05
+        ]
+      ],
+      "originalFaces": 3314,
+      "displayFaces": 3314,
+      "explode": [
+        0.2658286465289311,
+        0.07286994811769854,
+        -0.006752740004759399
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Catalytic converter \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/catalyticConverter_01_obj_00/catalyticConverter_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA catalytic converter asset. A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__catalytic\u0421onverter_c01"
+      ],
+      "center": [
+        -0.08032676577568054,
+        0.18225128203630447,
+        -0.004982031881809235
+      ],
+      "bounds": [
+        [
+          -0.08700291067361832,
+          0.17902763187885284,
+          -0.01077141985297203
+        ],
+        [
+          -0.07365062087774277,
+          0.1854749321937561,
+          0.0008073560893535614
+        ]
+      ],
+      "originalFaces": 3704,
+      "displayFaces": 3704,
+      "explode": [
+        0.06943617885311446,
+        0.243665541211764,
+        -0.02244198632737001
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__catalytic\u0421onverter_c01": {
+      "sourcePrim": "/RootNode/Geometry/catalyticConverter_01_obj_00/VisualMaterials/m_opaque__metal__catalytic\u0421onverter_c01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "exhaustSystem_catalytic_converter_c01/simready_usd/Textures/t_automotive_factory_catalytic_converter_alb.png"
+          ],
+          "image": "color/2d0ed009aca867e07c9678f43e8582de40b7ef20f161bd435782f6617f930894.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "exhaustSystem_catalytic_converter_c01/simready_usd/Textures/t_automotive_factory_catalytic_converter_orm.png"
+          ],
+          "image": "color/de0b9d6629c63b5de19ba48a0073ac234ba54da2ccb5bf9657c67988c68655e3.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "exhaustSystem_catalytic_converter_c01/simready_usd/Textures/t_automotive_factory_catalytic_converter_orm.png"
+          ],
+          "image": "color/de0b9d6629c63b5de19ba48a0073ac234ba54da2ccb5bf9657c67988c68655e3.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

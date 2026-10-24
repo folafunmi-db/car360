@@ -1,0 +1,650 @@
+{
+  "topologyCleanup": [],
+  "title": "Differential",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_drivetrain_differential_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/drivetrain_differential_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 408156,
+  "displayFaces": 408156,
+  "islandCount": 11,
+  "bounds": [
+    [
+      -0.16110637784004211,
+      7.450580596923828e-09,
+      -0.13312894105911255
+    ],
+    [
+      0.26348602771759033,
+      0.2293088734149933,
+      0.11141611635684967
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__painted_black_a05",
+    "m_opaque__metal__aluminiumRaw_a01",
+    "m_opaque__metal__glossy_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Differential \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/differential_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA differential asset. A differential lets driven wheels rotate at different speeds while receiving torque. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_black_a05"
+      ],
+      "center": [
+        0.05537464842200279,
+        0.11465444043278694,
+        -0.010819066315889359
+      ],
+      "bounds": [
+        [
+          -0.10620983690023422,
+          7.450580596923828e-09,
+          -0.12011609226465225
+        ],
+        [
+          0.2169591337442398,
+          0.2293088734149933,
+          0.09847795963287354
+        ]
+      ],
+      "originalFaces": 317916,
+      "displayFaces": 317916,
+      "explode": [
+        0.021621587996681534,
+        0.0,
+        0.00019295451541741693
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Differential \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/differential_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA differential asset. A differential lets driven wheels rotate at different speeds while receiving torque. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_black_a05"
+      ],
+      "center": [
+        0.2284717708826065,
+        0.08095646183937788,
+        -0.0011279061436653137
+      ],
+      "bounds": [
+        [
+          0.21652314066886902,
+          0.015104880556464195,
+          -0.06024632230401039
+        ],
+        [
+          0.240420401096344,
+          0.14680804312229156,
+          0.057990510016679764
+        ]
+      ],
+      "originalFaces": 8920,
+      "displayFaces": 8920,
+      "explode": [
+        0.25824172181132077,
+        -0.04908691613910916,
+        0.014171246712646865
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Differential \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/differential_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA differential asset. A differential lets driven wheels rotate at different speeds while receiving torque. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_black_a05"
+      ],
+      "center": [
+        0.25334058701992035,
+        0.08108363300561905,
+        -0.0011336372699588537
+      ],
+      "bounds": [
+        [
+          0.24883905053138733,
+          0.07347038388252258,
+          -0.008746892213821411
+        ],
+        [
+          0.25784212350845337,
+          0.08869688212871552,
+          0.006479617673903704
+        ]
+      ],
+      "originalFaces": 820,
+      "displayFaces": 820,
+      "explode": [
+        0.25939887293353586,
+        -0.04307789651854252,
+        0.012476217610448773
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Differential \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/differential_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA differential asset. A differential lets driven wheels rotate at different speeds while receiving torque. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumRaw_a01"
+      ],
+      "center": [
+        -0.13368986546993256,
+        0.11450767982751131,
+        -0.010890856385231018
+      ],
+      "bounds": [
+        [
+          -0.16110637784004211,
+          0.00045261718332767487,
+          -0.12031149119138718
+        ],
+        [
+          -0.106273353099823,
+          0.22856274247169495,
+          0.09852977842092514
+        ]
+      ],
+      "originalFaces": 32398,
+      "displayFaces": 32398,
+      "explode": [
+        -0.2632472039351735,
+        -0.00020897005453241545,
+        -4.9044303616677264e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Differential \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/differential_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA differential asset. A differential lets driven wheels rotate at different speeds while receiving torque. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumRaw_a01"
+      ],
+      "center": [
+        -0.13611635565757751,
+        0.20487602055072784,
+        0.005384816788136959
+      ],
+      "bounds": [
+        [
+          -0.14614801108837128,
+          0.20163531601428986,
+          -0.0046468256041407585
+        ],
+        [
+          -0.12608470022678375,
+          0.20811672508716583,
+          0.015416459180414677
+        ]
+      ],
+      "originalFaces": 2606,
+      "displayFaces": 2606,
+      "explode": [
+        -0.2364474941758027,
+        0.11389195205170967,
+        0.02050224888515954
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Differential \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/differential_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA differential asset. A differential lets driven wheels rotate at different speeds while receiving torque. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumRaw_a01"
+      ],
+      "center": [
+        -0.13611632585525513,
+        0.21121707558631897,
+        0.0053848104435019195
+      ],
+      "bounds": [
+        [
+          -0.14137503504753113,
+          0.20713433623313904,
+          0.00012608745601028204
+        ],
+        [
+          -0.13085761666297913,
+          0.2152998149394989,
+          0.010643533430993557
+        ]
+      ],
+      "originalFaces": 1680,
+      "displayFaces": 1680,
+      "explode": [
+        -0.2332918905889897,
+        0.12026983427786307,
+        0.020228623326969737
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Differential \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/differential_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA differential asset. A differential lets driven wheels rotate at different speeds while receiving torque. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.24353598058223724,
+        0.08108901605010033,
+        -0.0011279713362455368
+      ],
+      "bounds": [
+        [
+          0.22358593344688416,
+          0.027573399245738983,
+          -0.05464359372854233
+        ],
+        [
+          0.26348602771759033,
+          0.13460463285446167,
+          0.052387651056051254
+        ]
+      ],
+      "originalFaces": 19584,
+      "displayFaces": 19584,
+      "explode": [
+        0.25900706097595033,
+        -0.04519810593919513,
+        0.013100001436026215
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Differential \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/differential_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA differential asset. A differential lets driven wheels rotate at different speeds while receiving torque. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_black_a05"
+      ],
+      "center": [
+        -0.04785918677225709,
+        0.1159658432006836,
+        0.09695093706250191
+      ],
+      "bounds": [
+        [
+          -0.08758626878261566,
+          0.07623876631259918,
+          0.08248575776815414
+        ],
+        [
+          -0.008132104761898518,
+          0.155692920088768,
+          0.11141611635684967
+        ]
+      ],
+      "originalFaces": 11296,
+      "displayFaces": 11296,
+      "explode": [
+        -0.17809585945421375,
+        0.0023579781262287724,
+        0.19384385788034494
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Differential \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/differential_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA differential asset. A differential lets driven wheels rotate at different speeds while receiving torque. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_black_a05"
+      ],
+      "center": [
+        -0.04785920213907957,
+        0.11596584692597389,
+        -0.11866375058889389
+      ],
+      "bounds": [
+        [
+          -0.08758628368377686,
+          0.07623877376317978,
+          -0.13312894105911255
+        ],
+        [
+          -0.008132120594382286,
+          0.155692920088768,
+          -0.10419856011867523
+        ]
+      ],
+      "originalFaces": 11296,
+      "displayFaces": 11296,
+      "explode": [
+        -0.17809588440830737,
+        0.0023579847890817652,
+        -0.19384383487248572
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Differential \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/differential_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA differential asset. A differential lets driven wheels rotate at different speeds while receiving torque. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_black_a05"
+      ],
+      "center": [
+        -0.04785500094294548,
+        0.11596169322729111,
+        0.10822449624538422
+      ],
+      "bounds": [
+        [
+          -0.0535074844956398,
+          0.11030921339988708,
+          0.10595456510782242
+        ],
+        [
+          -0.04220251739025116,
+          0.12161417305469513,
+          0.11049442738294601
+        ]
+      ],
+      "originalFaces": 820,
+      "displayFaces": 820,
+      "explode": [
+        -0.1683308988385736,
+        0.002221731786079474,
+        0.20238307453337806
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Differential \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/differential_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA differential asset. A differential lets driven wheels rotate at different speeds while receiving torque. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_black_a05"
+      ],
+      "center": [
+        -0.047855010256171227,
+        0.1159616969525814,
+        -0.1299373358488083
+      ],
+      "bounds": [
+        [
+          -0.053507495671510696,
+          0.11030922085046768,
+          -0.1322072595357895
+        ],
+        [
+          -0.04220252484083176,
+          0.12161417305469513,
+          -0.1276674121618271
+        ]
+      ],
+      "originalFaces": 820,
+      "displayFaces": 820,
+      "explode": [
+        -0.16833089571092605,
+        0.002221737867177351,
+        -0.20238307706802244
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__painted_black_a05": {
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/VisualMaterials/m_opaque__metal__painted_black_a05",
+      "baseColor": [
+        0.0018057962879538536,
+        0.0018057962879538536,
+        0.0018057962879538536
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "drivetrain_differential_a01/simready_usd/Textures/t_metal_painted_a05_tile_orm.png"
+          ],
+          "image": "color/b82367a09324f704b5aa41b71be3d3738befb50a140107dd670033f7194128f4.webp",
+          "mapping": {
+            "scale": [
+              7.0,
+              7.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_differential_a01/simready_usd/Textures/t_metal_painted_a05_tile_orm.png"
+          ],
+          "image": "color/b82367a09324f704b5aa41b71be3d3738befb50a140107dd670033f7194128f4.webp",
+          "mapping": {
+            "scale": [
+              7.0,
+              7.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__aluminiumRaw_a01": {
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumRaw_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_differential_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_alb.png"
+          ],
+          "image": "color/84446ff413f53f5a772c1b798f9426ae9af548ed3581a84b0348ad43e0ae85c0.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_differential_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png"
+          ],
+          "image": "color/b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_differential_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png"
+          ],
+          "image": "color/b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__glossy_a01": {
+      "sourcePrim": "/RootNode/Geometry/differential_01_obj_00/VisualMaterials/m_opaque__metal__glossy_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_differential_a01/simready_usd/Textures/t_metal_glossy_a01_tile_alb.png"
+          ],
+          "image": "color/bbb6a7fd1d0627aa44115b96a93c293d11b8eb164b5e0cbd767813644e47e65b.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_differential_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/6d9b0891ee9d4a8dca391cfe5f0f0800d40754465d0b0ca25b95352565457e8d.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_differential_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/6d9b0891ee9d4a8dca391cfe5f0f0800d40754465d0b0ca25b95352565457e8d.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

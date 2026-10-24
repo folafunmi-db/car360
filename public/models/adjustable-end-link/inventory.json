@@ -1,0 +1,588 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 89194,
+      "reason": "redundant coincident polygon corners removed; projected surface area preserved",
+      "corners": 4,
+      "triangles": 1
+    }
+  ],
+  "title": "Adjustable end link",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_suspension_endLink_adjustable_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/suspension_endLink_adjustable_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 192171,
+  "displayFaces": 192171,
+  "islandCount": 13,
+  "bounds": [
+    [
+      -0.01365065760910511,
+      0.0005468409508466721,
+      -0.2498558610677719
+    ],
+    [
+      0.07414788752794266,
+      0.05050790682435036,
+      0.24013829231262207
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. 1 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Adjustable end link \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA adjustable end link asset. An adjustable end link connects an anti-roll bar to a suspension member. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+      ],
+      "center": [
+        0.054385606199502945,
+        0.02519191289320588,
+        -0.2252030372619629
+      ],
+      "bounds": [
+        [
+          0.03462332487106323,
+          0.01561372447758913,
+          -0.23478925228118896
+        ],
+        [
+          0.07414788752794266,
+          0.03477010130882263,
+          -0.21561682224273682
+        ]
+      ],
+      "originalFaces": 79472,
+      "displayFaces": 79472,
+      "explode": [
+        0.03308059775759369,
+        -0.00045976112384860774,
+        -0.301989569675981
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Adjustable end link \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA adjustable end link asset. An adjustable end link connects an anti-roll bar to a suspension member. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+      ],
+      "center": [
+        0.0,
+        0.02585508394986391,
+        -0.1934005692601204
+      ],
+      "bounds": [
+        [
+          -0.007701357360929251,
+          0.017045633867383003,
+          -0.19543077051639557
+        ],
+        [
+          0.007701357360929251,
+          0.03466453403234482,
+          -0.19137036800384521
+        ]
+      ],
+      "originalFaces": 2672,
+      "displayFaces": 2672,
+      "explode": [
+        -0.04812395833562621,
+        0.000521369504150296,
+        -0.2999600812263624
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Adjustable end link \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA adjustable end link asset. An adjustable end link connects an anti-roll bar to a suspension member. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+      ],
+      "center": [
+        1.1942349374294281e-05,
+        0.02585508394986391,
+        -0.18814750760793686
+      ],
+      "bounds": [
+        [
+          -0.010671527124941349,
+          0.015165643766522408,
+          -0.1913595050573349
+        ],
+        [
+          0.010695411823689938,
+          0.036544524133205414,
+          -0.18493551015853882
+        ]
+      ],
+      "originalFaces": 1844,
+      "displayFaces": 1844,
+      "explode": [
+        -0.049448103985105206,
+        0.00053592673522157,
+        -0.29974461682603676
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Adjustable end link \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA adjustable end link asset. An adjustable end link connects an anti-roll bar to a suspension member. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+      ],
+      "center": [
+        0.011576124001294374,
+        0.02585507743060589,
+        -0.2252003625035286
+      ],
+      "bounds": [
+        [
+          0.010657509788870811,
+          0.002274397760629654,
+          -0.24879421293735504
+        ],
+        [
+          0.012494738213717937,
+          0.04943575710058212,
+          -0.20160651206970215
+        ]
+      ],
+      "originalFaces": 752,
+      "displayFaces": 752,
+      "explode": [
+        -0.025652757490758217,
+        0.00045020771660744856,
+        -0.3027110352588871
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Adjustable end link \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA adjustable end link asset. An adjustable end link connects an anti-roll bar to a suspension member. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+      ],
+      "center": [
+        0.02549094008281827,
+        0.02520232554525137,
+        -0.22519348561763763
+      ],
+      "bounds": [
+        [
+          0.012534917332231998,
+          0.0005468409508466721,
+          -0.2498420923948288
+        ],
+        [
+          0.03844696283340454,
+          0.04985781013965607,
+          -0.20054487884044647
+        ]
+      ],
+      "originalFaces": 5890,
+      "displayFaces": 5890,
+      "explode": [
+        -0.006558322247843135,
+        -0.0004480700826625265,
+        -0.303725246174679
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Adjustable end link \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA adjustable end link asset. An adjustable end link connects an anti-roll bar to a suspension member. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+      ],
+      "center": [
+        -0.0015208707191050053,
+        0.02585507743060589,
+        -0.22238440066576004
+      ],
+      "bounds": [
+        [
+          -0.01365065760910511,
+          0.001202315092086792,
+          -0.2498558610677719
+        ],
+        [
+          0.0106089161708951,
+          0.050507839769124985,
+          -0.19491294026374817
+        ]
+      ],
+      "originalFaces": 2928,
+      "displayFaces": 2928,
+      "explode": [
+        -0.04390345979895274,
+        0.00045286598190427956,
+        -0.30060691717167637
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Adjustable end link \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA adjustable end link asset. An adjustable end link connects an anti-roll bar to a suspension member. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+      ],
+      "center": [
+        0.054385606199502945,
+        0.025191979948431253,
+        0.21548545360565186
+      ],
+      "bounds": [
+        [
+          0.03462332487106323,
+          0.015613791532814503,
+          0.20589923858642578
+        ],
+        [
+          0.07414788752794266,
+          0.034770168364048004,
+          0.22507166862487793
+        ]
+      ],
+      "originalFaces": 79471,
+      "displayFaces": 79471,
+      "explode": [
+        0.03308059998333854,
+        -0.00045966925322502017,
+        0.3019895695720216
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Adjustable end link \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA adjustable end link asset. An adjustable end link connects an anti-roll bar to a suspension member. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+      ],
+      "center": [
+        0.0,
+        0.02585513796657324,
+        0.18368299305438995
+      ],
+      "bounds": [
+        [
+          -0.007701357360929251,
+          0.01704568974673748,
+          0.18165278434753418
+        ],
+        [
+          0.007701357360929251,
+          0.034664586186409,
+          0.18571320176124573
+        ]
+      ],
+      "originalFaces": 2672,
+      "displayFaces": 2672,
+      "explode": [
+        -0.04812396016624385,
+        0.0005214554617349096,
+        0.29996008078325037
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Adjustable end link \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA adjustable end link asset. An adjustable end link connects an anti-roll bar to a suspension member. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+      ],
+      "center": [
+        1.1942349374294281e-05,
+        0.025855137035250664,
+        0.17842991650104523
+      ],
+      "bounds": [
+        [
+          -0.010671527124941349,
+          0.015165697783231735,
+          0.17521792650222778
+        ],
+        [
+          0.010695411823689938,
+          0.03654457628726959,
+          0.18164190649986267
+        ]
+      ],
+      "originalFaces": 1844,
+      "displayFaces": 1844,
+      "explode": [
+        -0.04944810983051117,
+        0.0005360136127582221,
+        0.2997446157063902
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Adjustable end link \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA adjustable end link asset. An adjustable end link connects an anti-roll bar to a suspension member. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+      ],
+      "center": [
+        0.011576124001294374,
+        0.02585514448583126,
+        0.21548280119895935
+      ],
+      "bounds": [
+        [
+          0.010657509788870811,
+          0.0022744648158550262,
+          0.1918889582157135
+        ],
+        [
+          0.012494738213717937,
+          0.049435824155807495,
+          0.2390766441822052
+        ]
+      ],
+      "originalFaces": 752,
+      "displayFaces": 752,
+      "explode": [
+        -0.025652756617999473,
+        0.0004502998235134937,
+        0.30271103519584736
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Adjustable end link \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA adjustable end link asset. An adjustable end link connects an anti-roll bar to a suspension member. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+      ],
+      "center": [
+        0.02549094008281827,
+        0.025202392600476742,
+        0.2154758870601654
+      ],
+      "bounds": [
+        [
+          0.012534917332231998,
+          0.0005469080060720444,
+          0.19082728028297424
+        ],
+        [
+          0.03844696283340454,
+          0.04985787719488144,
+          0.24012449383735657
+        ]
+      ],
+      "originalFaces": 5890,
+      "displayFaces": 5890,
+      "explode": [
+        -0.006558323137444932,
+        -0.000447977709668605,
+        0.3037252462917289
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Adjustable end link \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA adjustable end link asset. An adjustable end link connects an anti-roll bar to a suspension member. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+      ],
+      "center": [
+        -0.0015208707191050053,
+        0.02585514448583126,
+        0.2126668393611908
+      ],
+      "bounds": [
+        [
+          -0.01365065760910511,
+          0.0012023821473121643,
+          0.18519538640975952
+        ],
+        [
+          0.0106089161708951,
+          0.05050790682435036,
+          0.24013829231262207
+        ]
+      ],
+      "originalFaces": 2928,
+      "displayFaces": 2928,
+      "explode": [
+        -0.04390345830663727,
+        0.00045295863267250704,
+        0.30060691725003497
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Adjustable end link \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA adjustable end link asset. An adjustable end link connects an anti-roll bar to a suspension member. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionEndLinkAdjustable_a01"
+      ],
+      "center": [
+        0.0,
+        0.025855110026896,
+        -0.004858464002609253
+      ],
+      "bounds": [
+        [
+          -0.011410759761929512,
+          0.014444330707192421,
+          -0.18492627143859863
+        ],
+        [
+          0.011410759761929512,
+          0.03726588934659958,
+          0.17520934343338013
+        ]
+      ],
+      "originalFaces": 5056,
+      "displayFaces": 5056,
+      "explode": [
+        -0.15628451062366366,
+        0.0016933033863703413,
+        1.6552706559499106e-06
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__suspensionEndLinkAdjustable_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__suspensionEndLinkAdjustable_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "suspension_endLink_adjustable_a01/simready_usd/Textures/t_suspension_endLink_adjustable_a01_alb.1001.png",
+            "suspension_endLink_adjustable_a01/simready_usd/Textures/t_suspension_endLink_adjustable_a01_alb.1002.png"
+          ],
+          "image": "color/90bab2ae857dc0fac0195ed13364b3c4fdf3cfdfad8d9a34849b2bd85e62fcf9.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "suspension_endLink_adjustable_a01/simready_usd/Textures/t_suspension_endLink_adjustable_a01_orm.1001.png",
+            "suspension_endLink_adjustable_a01/simready_usd/Textures/t_suspension_endLink_adjustable_a01_orm.1002.png"
+          ],
+          "image": "color/50657780cb5403ded81cc842a4547c620d2d709b7ffbe50dc07ccf694bfe454c.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "suspension_endLink_adjustable_a01/simready_usd/Textures/t_suspension_endLink_adjustable_a01_orm.1001.png",
+            "suspension_endLink_adjustable_a01/simready_usd/Textures/t_suspension_endLink_adjustable_a01_orm.1002.png"
+          ],
+          "image": "color/50657780cb5403ded81cc842a4547c620d2d709b7ffbe50dc07ccf694bfe454c.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

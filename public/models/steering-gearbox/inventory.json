@@ -1,0 +1,1469 @@
+{
+  "topologyCleanup": [],
+  "title": "Steering gearbox",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_steeringSystem_steering_gearbox_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/steeringSystem_steering_gearbox_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 3,
+  "originalFaces": 312600,
+  "displayFaces": 312600,
+  "islandCount": 34,
+  "bounds": [
+    [
+      -0.07906480133533478,
+      1.4522192941512913e-06,
+      -0.09051577374087189
+    ],
+    [
+      0.11784250289381576,
+      0.08642695844173431,
+      0.0687439814209938
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__steelStainless_clean_a01",
+    "m_opaque__metal__aluminiumRaw_a01",
+    "m_opaque__plastic__red_a01",
+    "m_opaque__rubber__glossy_black_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Side gear \u00b7 region 001",
+      "sourcePrim": "/RootNode/Geometry/sideGear_01_obj_00/sideGear_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201csideGear\u201d. This source-named side gear is part of the assembly\u2019s geared mechanism. Meshing teeth transfer forces and rotation. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.01870995574,
+        0.061150376223702285,
+        -0.06354826906969196
+      ],
+      "bounds": [
+        [
+          -0.028995881791437854,
+          0.050864447843957994,
+          -0.09051577374087189
+        ],
+        [
+          -0.008424029688562144,
+          0.07143630460344658,
+          -0.036580764398512045
+        ]
+      ],
+      "originalFaces": 45432,
+      "displayFaces": 45432,
+      "explode": [
+        -0.06898010688554053,
+        0.032474481443522586,
+        -0.09534829156200478
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Side gear \u00b7 region 002",
+      "sourcePrim": "/RootNode/Geometry/sideGear_01_obj_00/sideGear_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201csideGear\u201d. This source-named side gear is part of the assembly\u2019s geared mechanism. Meshing teeth transfer forces and rotation. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.01870995387735485,
+        0.06114674546264515,
+        -0.04134826420088772
+      ],
+      "bounds": [
+        [
+          -0.03313130885663151,
+          0.04672720656238899,
+          -0.04331053839744542
+        ],
+        [
+          -0.004288598898078193,
+          0.0755662843629013,
+          -0.03938599000433002
+        ]
+      ],
+      "originalFaces": 2364,
+      "displayFaces": 2364,
+      "explode": [
+        -0.08949494213203694,
+        0.0421239368497527,
+        -0.0715567821511054
+      ]
+    },
+    {
+      "id": "mesh02-island0001",
+      "label": "Steering gearbox \u00b7 region 001 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumRaw_a01"
+      ],
+      "center": [
+        0.0,
+        0.04321420533051423,
+        -0.0019451659172773361
+      ],
+      "bounds": [
+        [
+          -0.07906480133533478,
+          1.4522192941512913e-06,
+          -0.04848875850439072
+        ],
+        [
+          0.07906480133533478,
+          0.08642695844173431,
+          0.044598426669836044
+        ]
+      ],
+      "originalFaces": 175294,
+      "displayFaces": 175294,
+      "explode": [
+        -0.10017572902607587,
+        0.0,
+        0.046193772920418805
+      ]
+    },
+    {
+      "id": "mesh02-island0002",
+      "label": "Steering gearbox \u00b7 region 002 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumRaw_a01"
+      ],
+      "center": [
+        -0.01724888663738966,
+        0.055193749256432056,
+        0.04515598155558109
+      ],
+      "bounds": [
+        [
+          -0.04194651544094086,
+          0.03049612231552601,
+          0.0392988845705986
+        ],
+        [
+          0.007448742166161537,
+          0.0798913761973381,
+          0.05101307854056358
+        ]
+      ],
+      "originalFaces": 8338,
+      "displayFaces": 8338,
+      "explode": [
+        -0.06575892265346425,
+        0.02150137967009493,
+        0.10058627420526862
+      ]
+    },
+    {
+      "id": "mesh02-island0003",
+      "label": "Steering gearbox \u00b7 region 003 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__red_a01"
+      ],
+      "center": [
+        0.05326772481203079,
+        0.039790933951735497,
+        0.025304913986474276
+      ],
+      "bounds": [
+        [
+          0.04499119147658348,
+          0.03221319988369942,
+          0.013036859221756458
+        ],
+        [
+          0.061544258147478104,
+          0.047368668019771576,
+          0.03757296875119209
+        ]
+      ],
+      "originalFaces": 8154,
+      "displayFaces": 8154,
+      "explode": [
+        0.08323347954862297,
+        -0.008410279161556273,
+        0.0889134347633304
+      ]
+    },
+    {
+      "id": "mesh02-island0004",
+      "label": "Steering gearbox \u00b7 region 004 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.01870995294302702,
+        0.07609546184539795,
+        -0.04576004855334759
+      ],
+      "bounds": [
+        [
+          -0.020285747945308685,
+          0.07451966404914856,
+          -0.046352021396160126
+        ],
+        [
+          -0.017134157940745354,
+          0.07767125964164734,
+          -0.04516807571053505
+        ]
+      ],
+      "originalFaces": 946,
+      "displayFaces": 946,
+      "explode": [
+        -0.07596486833542769,
+        0.06556164702874046,
+        -0.06953526452397618
+      ]
+    },
+    {
+      "id": "mesh02-island0005",
+      "label": "Steering gearbox \u00b7 region 005 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.029278903268277645,
+        0.07171517238020897,
+        -0.04576004482805729
+      ],
+      "bounds": [
+        [
+          -0.030848702415823936,
+          0.0701453760266304,
+          -0.04635201767086983
+        ],
+        [
+          -0.027709104120731354,
+          0.07328496873378754,
+          -0.04516807198524475
+        ]
+      ],
+      "originalFaces": 946,
+      "displayFaces": 946,
+      "explode": [
+        -0.08960114161497318,
+        0.052472509462630774,
+        -0.06420603528288443
+      ]
+    },
+    {
+      "id": "mesh02-island0006",
+      "label": "Steering gearbox \u00b7 region 006 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.0336549486964941,
+        0.06114446558058262,
+        -0.04576004482805729
+      ],
+      "bounds": [
+        [
+          -0.03523074463009834,
+          0.05956866964697838,
+          -0.04635201767086983
+        ],
+        [
+          -0.03207915276288986,
+          0.06272026151418686,
+          -0.04516807198524475
+        ]
+      ],
+      "originalFaces": 946,
+      "displayFaces": 946,
+      "explode": [
+        -0.09816945377297846,
+        0.03318397008045746,
+        -0.06454243774737445
+      ]
+    },
+    {
+      "id": "mesh02-island0007",
+      "label": "Steering gearbox \u00b7 region 007 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.029274658299982548,
+        0.05057551711797714,
+        -0.04576004482805729
+      ],
+      "bounds": [
+        [
+          -0.03084445744752884,
+          0.049005717039108276,
+          -0.04635201767086983
+        ],
+        [
+          -0.027704859152436256,
+          0.05214531719684601,
+          -0.04516807198524475
+        ]
+      ],
+      "originalFaces": 946,
+      "displayFaces": 946,
+      "explode": [
+        -0.09849038216537036,
+        0.014898605236325121,
+        -0.07058200888109376
+      ]
+    },
+    {
+      "id": "mesh02-island0008",
+      "label": "Steering gearbox \u00b7 region 008 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.018703952431678772,
+        0.04619947448372841,
+        -0.04576004855334759
+      ],
+      "bounds": [
+        [
+          -0.020279746502637863,
+          0.04462368041276932,
+          -0.046352021396160126
+        ],
+        [
+          -0.01712815836071968,
+          0.0477752685546875,
+          -0.04516807571053505
+        ]
+      ],
+      "originalFaces": 946,
+      "displayFaces": 946,
+      "explode": [
+        -0.08989567324296281,
+        0.007044973268407613,
+        -0.08229993972416527
+      ]
+    },
+    {
+      "id": "mesh02-island0009",
+      "label": "Steering gearbox \u00b7 region 009 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.008135004434734583,
+        0.05057976208627224,
+        -0.04576004855334759
+      ],
+      "bounds": [
+        [
+          -0.009704803116619587,
+          0.04900996387004852,
+          -0.046352021396160126
+        ],
+        [
+          -0.006565205752849579,
+          0.052149560302495956,
+          -0.04516807571053505
+        ]
+      ],
+      "originalFaces": 946,
+      "displayFaces": 946,
+      "explode": [
+        -0.07461507953705333,
+        0.019967464546409814,
+        -0.09454117653185
+      ]
+    },
+    {
+      "id": "mesh02-island0010",
+      "label": "Steering gearbox \u00b7 region 010 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.0037589605199173093,
+        0.06115046516060829,
+        -0.045760052278637886
+      ],
+      "bounds": [
+        [
+          -0.005334755405783653,
+          0.0595746710896492,
+          -0.046352025121450424
+        ],
+        [
+          -0.0021831656340509653,
+          0.06272625923156738,
+          -0.04516807943582535
+        ]
+      ],
+      "originalFaces": 946,
+      "displayFaces": 946,
+      "explode": [
+        -0.06205639952330957,
+        0.04808487902312832,
+        -0.09349326971656223
+      ]
+    },
+    {
+      "id": "mesh02-island0011",
+      "label": "Steering gearbox \u00b7 region 011 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.008139247540384531,
+        0.07171941548585892,
+        -0.04576004855334759
+      ],
+      "bounds": [
+        [
+          -0.009709046222269535,
+          0.07014961540699005,
+          -0.046352021396160126
+        ],
+        [
+          -0.006569448858499527,
+          0.07328921556472778,
+          -0.04516807571053505
+        ]
+      ],
+      "originalFaces": 946,
+      "displayFaces": 946,
+      "explode": [
+        -0.06366435293336709,
+        0.06592412373345459,
+        -0.08065360419913792
+      ]
+    },
+    {
+      "id": "mesh02-island0012",
+      "label": "Steering gearbox \u00b7 region 012 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.06772254407405853,
+        0.06454665213823318,
+        -0.0045647985534742475
+      ],
+      "bounds": [
+        [
+          0.06572303175926208,
+          0.06254713982343674,
+          -0.006568591110408306
+        ],
+        [
+          0.06972205638885498,
+          0.06654616445302963,
+          -0.002561005996540189
+        ]
+      ],
+      "originalFaces": 768,
+      "displayFaces": 768,
+      "explode": [
+        0.11089707834630366,
+        0.048945277376674146,
+        0.01450315936386168
+      ]
+    },
+    {
+      "id": "mesh02-island0013",
+      "label": "Steering gearbox \u00b7 region 013 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.052592890337109566,
+        0.03976739291101694,
+        0.03240612894296646
+      ],
+      "bounds": [
+        [
+          0.04362253099679947,
+          0.030796969309449196,
+          0.032259467989206314
+        ],
+        [
+          0.06156324967741966,
+          0.048737816512584686,
+          0.03255278989672661
+        ]
+      ],
+      "originalFaces": 1834,
+      "displayFaces": 1834,
+      "explode": [
+        0.0741500417946555,
+        -0.007697294918548284,
+        0.09667816065455055
+      ]
+    },
+    {
+      "id": "mesh02-island0014",
+      "label": "Steering gearbox \u00b7 region 014 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.06934035755693913,
+        0.020204361528158188,
+        0.03240612521767616
+      ],
+      "bounds": [
+        [
+          0.060376618057489395,
+          0.011233963072299957,
+          0.032259467989206314
+        ],
+        [
+          0.07830409705638885,
+          0.02917475998401642,
+          0.03255278244614601
+        ]
+      ],
+      "originalFaces": 1742,
+      "displayFaces": 1742,
+      "explode": [
+        0.08712785664008592,
+        -0.0401348928480674,
+        0.0755120571043998
+      ]
+    },
+    {
+      "id": "mesh02-island0015",
+      "label": "Steering gearbox \u00b7 region 015 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.01724806008860469,
+        0.0607629120349884,
+        0.054051946848630905
+      ],
+      "bounds": [
+        [
+          -0.024288490414619446,
+          0.05372319370508194,
+          0.05094707012176514
+        ],
+        [
+          -0.010207629762589931,
+          0.06780263036489487,
+          0.057156823575496674
+        ]
+      ],
+      "originalFaces": 4416,
+      "displayFaces": 4416,
+      "explode": [
+        -0.0583927592537707,
+        0.02796953622825082,
+        0.10349944205002796
+      ]
+    },
+    {
+      "id": "mesh02-island0016",
+      "label": "Steering gearbox \u00b7 region 016 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.017249566037207842,
+        0.0607629120349884,
+        0.06295040249824524
+      ],
+      "bounds": [
+        [
+          -0.020683877170085907,
+          0.05732779949903488,
+          0.057156823575496674
+        ],
+        [
+          -0.013815254904329777,
+          0.06419802457094193,
+          0.0687439814209938
+        ]
+      ],
+      "originalFaces": 10960,
+      "displayFaces": 10960,
+      "explode": [
+        -0.05307572261275688,
+        0.025421684946854844,
+        0.10696190629544661
+      ]
+    },
+    {
+      "id": "mesh02-island0017",
+      "label": "Steering gearbox \u00b7 region 017 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA steering gearbox asset. A steering gearbox converts steering input into movement of the steering linkage. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.018709953816141933,
+        0.06115037575364113,
+        -0.042227888479828835
+      ],
+      "bounds": [
+        [
+          -0.03548271954059601,
+          0.044377610087394714,
+          -0.04516807943582535
+        ],
+        [
+          -0.001937188091687858,
+          0.07792314141988754,
+          -0.03928769752383232
+        ]
+      ],
+      "originalFaces": 1930,
+      "displayFaces": 1930,
+      "explode": [
+        -0.08860557817631398,
+        0.04171376943419052,
+        -0.07289140381685387
+      ]
+    },
+    {
+      "id": "mesh03-island0001",
+      "label": "Front gear \u00b7 region 001",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.0839596577006681,
+        0.041361925196277564,
+        2.501665584755952e-11
+      ],
+      "bounds": [
+        [
+          0.08336769044579101,
+          0.0397861301939959,
+          -0.0015757950354726709
+        ],
+        [
+          0.08455162495554519,
+          0.04293772019855923,
+          0.0015757950855059826
+        ]
+      ],
+      "originalFaces": 944,
+      "displayFaces": 944,
+      "explode": [
+        0.12033560297066255,
+        -0.0034519507723540957,
+        0.02028720011020913
+      ]
+    },
+    {
+      "id": "mesh03-island0002",
+      "label": "Front gear \u00b7 region 002",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.08395965700217617,
+        0.03644935484454281,
+        -0.00860347986280785
+      ],
+      "bounds": [
+        [
+          0.08336768951446843,
+          0.034873560075091785,
+          -0.010179275330750803
+        ],
+        [
+          0.0845516244898839,
+          0.03802514961399383,
+          -0.007027684394864896
+        ]
+      ],
+      "originalFaces": 944,
+      "displayFaces": 944,
+      "explode": [
+        0.12134304566076952,
+        -0.012712673256291723,
+        0.004289172788139966
+      ]
+    },
+    {
+      "id": "mesh03-island0003",
+      "label": "Front gear \u00b7 region 003",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.08395965700217617,
+        0.026542237847487098,
+        -0.00865080851189659
+      ],
+      "bounds": [
+        [
+          0.08336768951446843,
+          0.024966442961620754,
+          -0.010226604212670187
+        ],
+        [
+          0.0845516244898839,
+          0.02811803273335344,
+          -0.007075012811122993
+        ]
+      ],
+      "originalFaces": 944,
+      "displayFaces": 944,
+      "explode": [
+        0.11813963003566448,
+        -0.030503259686911595,
+        0.004089346924449993
+      ]
+    },
+    {
+      "id": "mesh03-island0004",
+      "label": "Front gear \u00b7 region 004",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.0839596577006681,
+        0.02154769283198065,
+        -9.465645825357206e-05
+      ],
+      "bounds": [
+        [
+          0.08336769044579101,
+          0.019971897829698985,
+          -0.0016704515187428988
+        ],
+        [
+          0.08455162495554519,
+          0.023123487834262317,
+          0.0014811386022357547
+        ]
+      ],
+      "originalFaces": 944,
+      "displayFaces": 944,
+      "explode": [
+        0.11431462249853204,
+        -0.038357878973751446,
+        0.019104554389268145
+      ]
+    },
+    {
+      "id": "mesh03-island0005",
+      "label": "Front gear \u00b7 region 005",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.08395965839916003,
+        0.026460264115037983,
+        0.008508822265417715
+      ],
+      "bounds": [
+        [
+          0.0833676909114523,
+          0.02488446934558696,
+          0.00693302726313605
+        ],
+        [
+          0.08455162588686777,
+          0.028036058884489005,
+          0.01008461726769938
+        ]
+      ],
+      "originalFaces": 944,
+      "displayFaces": 944,
+      "explode": [
+        0.11347111670537376,
+        -0.02944191793490604,
+        0.034082589935465035
+      ]
+    },
+    {
+      "id": "mesh03-island0006",
+      "label": "Front gear \u00b7 region 006",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.08395965839916003,
+        0.03636738146133966,
+        0.00855614928469195
+      ],
+      "bounds": [
+        [
+          0.0833676909114523,
+          0.03479158692471928,
+          0.006980354282410285
+        ],
+        [
+          0.08455162588686777,
+          0.03794317599796004,
+          0.010131944286973615
+        ]
+      ],
+      "originalFaces": 944,
+      "displayFaces": 944,
+      "explode": [
+        0.11630058174113515,
+        -0.012332037160681947,
+        0.03501770039423565
+      ]
+    },
+    {
+      "id": "mesh03-island0007",
+      "label": "Front gear \u00b7 region 007",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.10328897088945937,
+        0.027098323222624725,
+        1.4137144772612305e-06
+      ],
+      "bounds": [
+        [
+          0.10217926651419235,
+          0.026824444536494678,
+          -0.0011082918249429858
+        ],
+        [
+          0.1043986752647264,
+          0.02737220190875477,
+          0.0011111192538975083
+        ]
+      ],
+      "originalFaces": 236,
+      "displayFaces": 236,
+      "explode": [
+        0.11892899545891174,
+        -0.022844373375242692,
+        0.01543283638823438
+      ]
+    },
+    {
+      "id": "mesh03-island0008",
+      "label": "Front gear \u00b7 region 008",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.10328897088945937,
+        0.03581132460795588,
+        -1.4172733189261703e-06
+      ],
+      "bounds": [
+        [
+          0.10217926651419235,
+          0.03553744592182583,
+          -0.0011111228127391732
+        ],
+        [
+          0.1043986752647264,
+          0.036085203294085925,
+          0.001108288266101321
+        ]
+      ],
+      "originalFaces": 236,
+      "displayFaces": 236,
+      "explode": [
+        0.12060714711264298,
+        -0.010641704960493827,
+        0.015646532383964473
+      ]
+    },
+    {
+      "id": "mesh03-island0009",
+      "label": "Front gear \u00b7 region 009",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.09734258009300661,
+        0.0314548239152903,
+        -2.477912762997858e-09
+      ],
+      "bounds": [
+        [
+          0.08749066200287176,
+          0.02687121183090157,
+          -0.005522576310335258
+        ],
+        [
+          0.10719449818314147,
+          0.036038435999679035,
+          0.005522571354509732
+        ]
+      ],
+      "originalFaces": 8950,
+      "displayFaces": 8950,
+      "explode": [
+        0.11958208940956297,
+        -0.01803905229647728,
+        0.016699110139393687
+      ]
+    },
+    {
+      "id": "mesh03-island0010",
+      "label": "Front gear \u00b7 region 010",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.11242878809751106,
+        0.031456305649506515,
+        1.4777429042660446e-06
+      ],
+      "bounds": [
+        [
+          0.10701507330120635,
+          0.0286795478355164,
+          -0.0027752811188237465
+        ],
+        [
+          0.11784250289381576,
+          0.03423306346349663,
+          0.0027782366046322786
+        ]
+      ],
+      "originalFaces": 1008,
+      "displayFaces": 1008,
+      "explode": [
+        0.12031112321357595,
+        -0.015204289233509553,
+        0.014078601306624357
+      ]
+    },
+    {
+      "id": "mesh03-island0011",
+      "label": "Front gear \u00b7 region 011",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.08188544608834664,
+        0.031453460459041065,
+        1.609641463895528e-06
+      ],
+      "bounds": [
+        [
+          0.07799421109443433,
+          0.016398210082578128,
+          -0.015053503830580572
+        ],
+        [
+          0.08577668108225894,
+          0.046508710835504,
+          0.015056723113508363
+        ]
+      ],
+      "originalFaces": 3858,
+      "displayFaces": 3858,
+      "explode": [
+        0.11825608597117404,
+        -0.022253686776491165,
+        0.02060134341229886
+      ]
+    },
+    {
+      "id": "mesh03-island0012",
+      "label": "Front gear \u00b7 region 012",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.08578986698010099,
+        0.0314548239152903,
+        3.656921313544871e-06
+      ],
+      "bounds": [
+        [
+          0.08407803578482104,
+          0.02519058622829861,
+          -0.006258751880972246
+        ],
+        [
+          0.08750169817538095,
+          0.03771906160228199,
+          0.006266065723599335
+        ]
+      ],
+      "originalFaces": 914,
+      "displayFaces": 914,
+      "explode": [
+        0.11867458424706909,
+        -0.021016842516881927,
+        0.019462250105402652
+      ]
+    },
+    {
+      "id": "mesh03-island0013",
+      "label": "Front gear \u00b7 region 013",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.08177516632893217,
+        0.03145482019,
+        4.04134525844313e-09
+      ],
+      "bounds": [
+        [
+          0.07999069104150963,
+          0.004021517936515277,
+          -0.02742772517785297
+        ],
+        [
+          0.08355964161635471,
+          0.05888812244348473,
+          0.027427733260543485
+        ]
+      ],
+      "originalFaces": 19568,
+      "displayFaces": 19568,
+      "explode": [
+        0.11824413201808114,
+        -0.02228819376100017,
+        0.020632630877376407
+      ]
+    },
+    {
+      "id": "mesh03-island0014",
+      "label": "Front gear \u00b7 region 014",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        0.08494713925936354,
+        0.03145482438095159,
+        -1.4960632645916183e-10
+      ],
+      "bounds": [
+        [
+          0.08407803578482104,
+          0.024269353602456516,
+          -0.007185471393762687
+        ],
+        [
+          0.08581624273390603,
+          0.03864029515944666,
+          0.007185471094550034
+        ]
+      ],
+      "originalFaces": 2520,
+      "displayFaces": 2520,
+      "explode": [
+        0.11859119033757522,
+        -0.021272046857423114,
+        0.019691962613512
+      ]
+    },
+    {
+      "id": "mesh03-island0015",
+      "label": "Front gear \u00b7 region 015",
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/frontGear_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontGear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        0.10579882934869361,
+        0.031454875138031906,
+        7.068143626810797e-09
+      ],
+      "bounds": [
+        [
+          0.10458258539618087,
+          0.02743154950849957,
+          -0.004023435675202468
+        ],
+        [
+          0.10701507330120635,
+          0.03547820076756424,
+          0.004023449811489722
+        ]
+      ],
+      "originalFaces": 846,
+      "displayFaces": 846,
+      "explode": [
+        0.12003591458759214,
+        -0.016335404521105826,
+        0.0151220885796731
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__steelStainless_clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/VisualMaterials/m_opaque__metal__steelStainless_clean_a01",
+      "baseColor": [
+        0.2603458762168884,
+        0.26868078112602234,
+        0.2718454599380493
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "steeringSystem_steering_gearbox_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/54d4da64ef8c369ac7e58b2dac781e04832e3c8de6985cecc12bad5f4cce7aa4.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "steeringSystem_steering_gearbox_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/54d4da64ef8c369ac7e58b2dac781e04832e3c8de6985cecc12bad5f4cce7aa4.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__aluminiumRaw_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumRaw_a01",
+      "baseColor": [
+        0.5917371511459351,
+        0.5852876901626587,
+        0.5739049911499023
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "steeringSystem_steering_gearbox_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png"
+          ],
+          "image": "color/b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "steeringSystem_steering_gearbox_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png"
+          ],
+          "image": "color/b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__red_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__red_a01",
+      "baseColor": [
+        0.25572240352630615,
+        0.017976291477680206,
+        0.013278553262352943
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "steeringSystem_steering_gearbox_a01/simready_usd/Textures/t_plastic_red_a01_tile_orm.png"
+          ],
+          "image": "color/fa399c8d5f221d3bcff5e82d5ee049145778b3aace5adad43e74cf6345cfb2a5.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "steeringSystem_steering_gearbox_a01/simready_usd/Textures/t_plastic_red_a01_tile_orm.png"
+          ],
+          "image": "color/fa399c8d5f221d3bcff5e82d5ee049145778b3aace5adad43e74cf6345cfb2a5.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__rubber__glossy_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/frontGear_01_obj_00/VisualMaterials/m_opaque__rubber__glossy_black_a01",
+      "baseColor": [
+        0.002127687446773052,
+        0.002127687446773052,
+        0.002127687446773052
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "steeringSystem_steering_gearbox_a01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/380c45c7a96f18c5778cbe9dd5dd07c2ef095a6ef43489058d91936a9af8d9cd.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "steeringSystem_steering_gearbox_a01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/380c45c7a96f18c5778cbe9dd5dd07c2ef095a6ef43489058d91936a9af8d9cd.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

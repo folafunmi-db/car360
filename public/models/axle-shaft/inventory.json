@@ -1,0 +1,852 @@
+{
+  "topologyCleanup": [],
+  "title": "Axle shaft",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_drivetrain_axle_shaft_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/drivetrain_axle_shaft_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 230858,
+  "displayFaces": 230858,
+  "islandCount": 12,
+  "bounds": [
+    [
+      -0.25042736530303955,
+      0.00014263391494750977,
+      -0.06997933983802795
+    ],
+    [
+      0.287843257188797,
+      0.1283257007598877,
+      0.06997935473918915
+    ]
+  ],
+  "materials": [
+    "m_opaque__rubber__glossy_black_a01",
+    "m_opaque__metal__steel_a01",
+    "m_opaque__metal__glossy_a01",
+    "m_opaque__metal__anodizedSteel_semiGloss_orande_a01",
+    "m_opaque__metal__painted_gray_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Axle shaft \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/axleshaft_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA axle shaft asset. An axle shaft carries drive torque toward a wheel. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        -0.12763505801558495,
+        0.061844564974308014,
+        5.960464477539063e-08
+      ],
+      "bounds": [
+        [
+          -0.17961469292640686,
+          0.011920899152755737,
+          -0.050349004566669464
+        ],
+        [
+          -0.07565542310476303,
+          0.11176823079586029,
+          0.050349123775959015
+        ]
+      ],
+      "originalFaces": 40196,
+      "displayFaces": 40196,
+      "explode": [
+        -0.33368330409066865,
+        -0.005448640457124918,
+        1.1891884125712654e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Axle shaft \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/axleshaft_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA axle shaft asset. An axle shaft carries drive torque toward a wheel. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        0.08284798078238964,
+        0.05036674067378044,
+        -5.4016709327697754e-08
+      ],
+      "bounds": [
+        [
+          0.03086833283305168,
+          0.0004430711269378662,
+          -0.05034911632537842
+        ],
+        [
+          0.1348276287317276,
+          0.10029041022062302,
+          0.05034900829195976
+        ]
+      ],
+      "originalFaces": 40198,
+      "displayFaces": 40198,
+      "explode": [
+        0.3261909891238966,
+        -0.07052427756444599,
+        -3.125984597521077e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Axle shaft \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/axleshaft_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA axle shaft asset. An axle shaft carries drive torque toward a wheel. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_a01"
+      ],
+      "center": [
+        -0.17042384296655655,
+        0.0620186161249876,
+        3.7146732211112976e-05
+      ],
+      "bounds": [
+        [
+          -0.17567938566207886,
+          0.014553423970937729,
+          -0.04695288836956024
+        ],
+        [
+          -0.16516830027103424,
+          0.10948380827903748,
+          0.04702718183398247
+        ]
+      ],
+      "originalFaces": 3464,
+      "displayFaces": 3464,
+      "explode": [
+        -0.333704883902818,
+        -0.0039091274099814595,
+        6.552869687432614e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Axle shaft \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/axleshaft_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA axle shaft asset. An axle shaft carries drive torque toward a wheel. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_a01"
+      ],
+      "center": [
+        -0.08266066759824753,
+        0.05834868922829628,
+        -0.0005336077883839607
+      ],
+      "bounds": [
+        [
+          -0.08486993610858917,
+          0.04098007082939148,
+          -0.018408596515655518
+        ],
+        [
+          -0.08045139908790588,
+          0.07571730762720108,
+          0.017341380938887596
+        ]
+      ],
+      "originalFaces": 3464,
+      "displayFaces": 3464,
+      "explode": [
+        -0.33316210827947657,
+        -0.019343445930352438,
+        -0.0017538010219638792
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Axle shaft \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/axleshaft_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA axle shaft asset. An axle shaft carries drive torque toward a wheel. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_a01"
+      ],
+      "center": [
+        0.038071777671575546,
+        0.0538611114025116,
+        -1.862645149230957e-09
+      ],
+      "bounds": [
+        [
+          0.03571193665266037,
+          0.03647217899560928,
+          -0.017338987439870834
+        ],
+        [
+          0.04043161869049072,
+          0.07125004380941391,
+          0.017338983714580536
+        ]
+      ],
+      "originalFaces": 3464,
+      "displayFaces": 3464,
+      "explode": [
+        0.10004646393160026,
+        -0.0535941223303477,
+        -4.811833302179973e-08
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Axle shaft \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/axleshaft_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA axle shaft asset. An axle shaft carries drive torque toward a wheel. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_a01"
+      ],
+      "center": [
+        0.12701570615172386,
+        0.052090900018811226,
+        -3.501772880554199e-07
+      ],
+      "bounds": [
+        [
+          0.121723972260952,
+          0.003524262458086014,
+          -0.04699623957276344
+        ],
+        [
+          0.13230744004249573,
+          0.10065753757953644,
+          0.04699553921818733
+        ]
+      ],
+      "originalFaces": 3464,
+      "displayFaces": 3464,
+      "explode": [
+        0.331649796830558,
+        -0.03718396660875702,
+        -1.0950942919583064e-06
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Axle shaft \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/axleshaft_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA axle shaft asset. An axle shaft carries drive torque toward a wheel. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.15209714323282242,
+        0.05021086148917675,
+        -1.1175870895385742e-08
+      ],
+      "bounds": [
+        [
+          0.12242002785205841,
+          0.002199579030275345,
+          -0.04797893017530441
+        ],
+        [
+          0.18177425861358643,
+          0.09822214394807816,
+          0.04797890782356262
+        ]
+      ],
+      "originalFaces": 8690,
+      "displayFaces": 8690,
+      "explode": [
+        0.3318986753987037,
+        -0.034892755412757305,
+        -4.634629117857229e-08
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Axle shaft \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/axleshaft_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA axle shaft asset. An axle shaft carries drive torque toward a wheel. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.21322332322597504,
+        0.0642341673374176,
+        7.450580596923828e-09
+      ],
+      "bounds": [
+        [
+          -0.25042736530303955,
+          0.00014263391494750977,
+          -0.06997933983802795
+        ],
+        [
+          -0.17601928114891052,
+          0.1283257007598877,
+          0.06997935473918915
+        ]
+      ],
+      "originalFaces": 19048,
+      "displayFaces": 19048,
+      "explode": [
+        -0.3337277859449387,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Axle shaft \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/axleshaft_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA axle shaft asset. An axle shaft carries drive torque toward a wheel. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.18745995312929153,
+        0.04846956022083759,
+        -9.313225746154785e-09
+      ],
+      "bounds": [
+        [
+          0.17938873171806335,
+          0.017205271869897842,
+          -0.03128097206354141
+        ],
+        [
+          0.19553117454051971,
+          0.07973384857177734,
+          0.03128095343708992
+        ]
+      ],
+      "originalFaces": 2802,
+      "displayFaces": 2802,
+      "explode": [
+        0.3322810159282622,
+        -0.031041288075587894,
+        -3.3008760579360415e-08
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Axle shaft \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/axleshaft_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA axle shaft asset. An axle shaft carries drive torque toward a wheel. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__anodizedSteel_semiGloss_orande_a01"
+      ],
+      "center": [
+        0.2751375287771225,
+        0.04531215410679579,
+        -1.1175870895385742e-08
+      ],
+      "bounds": [
+        [
+          0.2653455138206482,
+          0.02727811597287655,
+          -0.01799755170941353
+        ],
+        [
+          0.2849295437335968,
+          0.06334619224071503,
+          0.017997529357671738
+        ]
+      ],
+      "originalFaces": 73498,
+      "displayFaces": 73498,
+      "explode": [
+        0.3328229045434378,
+        -0.024559098578324858,
+        -2.4175485599160222e-08
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Axle shaft \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/axleshaft_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA axle shaft asset. An axle shaft carries drive torque toward a wheel. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01",
+        "m_opaque__metal__painted_gray_a01"
+      ],
+      "center": [
+        -0.03598190099000931,
+        0.06436677277088165,
+        -5.025416612625122e-06
+      ],
+      "bounds": [
+        [
+          -0.24946941435337067,
+          0.024384617805480957,
+          -0.03999998793005943
+        ],
+        [
+          0.17750561237335205,
+          0.10434892773628235,
+          0.03998993709683418
+        ]
+      ],
+      "originalFaces": 8286,
+      "displayFaces": 8286,
+      "explode": [
+        -0.28256420915325486,
+        0.0006851280728975931,
+        -2.6003147164980575e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Axle shaft \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/axleshaft_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA axle shaft asset. An axle shaft carries drive torque toward a wheel. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__painted_gray_a01"
+      ],
+      "center": [
+        0.2408592477440834,
+        0.04801533930003643,
+        -9.313225746154785e-09
+      ],
+      "bounds": [
+        [
+          0.1938752382993698,
+          0.03002035990357399,
+          -0.018000010401010513
+        ],
+        [
+          0.287843257188797,
+          0.06601031869649887,
+          0.01799999177455902
+        ]
+      ],
+      "originalFaces": 24284,
+      "displayFaces": 24284,
+      "explode": [
+        0.33284191254024026,
+        -0.02430013103391117,
+        -2.5116653917596977e-08
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__rubber__glossy_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/VisualMaterials/m_opaque__rubber__glossy_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_alb.png"
+          ],
+          "image": "color/747fdfb0184e6b15f41f97e13f8d2befa3fc6e043d300221601abb8c5d3a235f.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/380c45c7a96f18c5778cbe9dd5dd07c2ef095a6ef43489058d91936a9af8d9cd.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/380c45c7a96f18c5778cbe9dd5dd07c2ef095a6ef43489058d91936a9af8d9cd.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steel_a01": {
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/VisualMaterials/m_opaque__metal__steel_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_metal_steel_a01_tile_alb.png"
+          ],
+          "image": "color/e61898b1e1a7b64dba44ee6e3b8b0d66f873508c09e141394d5535d208d96b12.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_metal_steel_a01_tile_orm.png"
+          ],
+          "image": "color/20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_metal_steel_a01_tile_orm.png"
+          ],
+          "image": "color/20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__glossy_a01": {
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/VisualMaterials/m_opaque__metal__glossy_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_metal_glossy_a01_tile_alb.png"
+          ],
+          "image": "color/bbb6a7fd1d0627aa44115b96a93c293d11b8eb164b5e0cbd767813644e47e65b.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/6d9b0891ee9d4a8dca391cfe5f0f0800d40754465d0b0ca25b95352565457e8d.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/6d9b0891ee9d4a8dca391cfe5f0f0800d40754465d0b0ca25b95352565457e8d.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__anodizedSteel_semiGloss_orande_a01": {
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/VisualMaterials/m_opaque__metal__anodizedSteel_semiGloss_orande_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_metal_anodizedSteel_semiGloss_orange_a01_tile_alb.png"
+          ],
+          "image": "color/0185299cb6e1a016fe8928cf6a005e8af58af42b0b438c252bb8471440be3b5d.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_metal_anodizedSteel_semiGloss_orange_a01_tile_orm.png"
+          ],
+          "image": "color/a4027971fbb2dd9ef6fc80db38c14580ed91c128225bdaa98de225129289c47a.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_metal_anodizedSteel_semiGloss_orange_a01_tile_orm.png"
+          ],
+          "image": "color/a4027971fbb2dd9ef6fc80db38c14580ed91c128225bdaa98de225129289c47a.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__painted_gray_a01": {
+      "sourcePrim": "/RootNode/Geometry/axleshaft_01_obj_00/VisualMaterials/m_opaque__metal__painted_gray_a01",
+      "baseColor": [
+        0.04408835619688034,
+        0.04408835619688034,
+        0.04408835619688034
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_metal_painted_gray_a01_tile_orm.png"
+          ],
+          "image": "color/ae854dea3ea7c49eeaf0b07764e74cb54d464543a376d925ac16ba3b9bc595d3.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_axle_shaft_a01/simready_usd/Textures/t_metal_painted_gray_a01_tile_orm.png"
+          ],
+          "image": "color/ae854dea3ea7c49eeaf0b07764e74cb54d464543a376d925ac16ba3b9bc595d3.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

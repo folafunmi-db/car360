@@ -1,0 +1,462 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 203907,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 212511,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 212515,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    }
+  ],
+  "title": "Engine air filter",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_consumable_air_filter_engine_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/consumable_air_filter_engine_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 436864,
+  "displayFaces": 436864,
+  "islandCount": 5,
+  "bounds": [
+    [
+      -0.09568330727051944,
+      -7.122616680389239e-08,
+      -0.10187739512912228
+    ],
+    [
+      0.09542007662821561,
+      0.04974374175071843,
+      0.10168824710854099
+    ]
+  ],
+  "materials": [
+    "m_opaque__fabric__cotton_gray_c01",
+    "m_opaque__rubber__blacksmooth_a01",
+    "m_opaque__plastic__glossy_black_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. 3 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Engine air filter \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine air filter asset. An engine air filter removes airborne particles before air enters the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__fabric__cotton_gray_c01"
+      ],
+      "center": [
+        -0.00012285716366022825,
+        0.024806901812554676,
+        -0.05891701213113262
+      ],
+      "bounds": [
+        [
+          -0.0782026358647272,
+          0.002946216613055546,
+          -0.08864964178792431
+        ],
+        [
+          0.07795692153740674,
+          0.046667587012053806,
+          -0.02918438247434094
+        ]
+      ],
+      "originalFaces": 134496,
+      "displayFaces": 134496,
+      "explode": [
+        1.8791680886292918e-05,
+        -0.00013932253069945266,
+        -0.12621061989010207
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Engine air filter \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine air filter asset. An engine air filter removes airborne particles before air enters the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__fabric__cotton_gray_c01"
+      ],
+      "center": [
+        5.020876415073872e-06,
+        0.024806702509523708,
+        -8.771261491322818e-06
+      ],
+      "bounds": [
+        [
+          -0.07794719270896167,
+          0.002945762127639134,
+          -0.028399106180586362
+        ],
+        [
+          0.07795723446179181,
+          0.04666764289140828,
+          0.028381563657603717
+        ]
+      ],
+      "originalFaces": 134496,
+      "displayFaces": 134496,
+      "explode": [
+        0.0007059536874294281,
+        -0.00033651922255254857,
+        0.00044331420212982296
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Engine air filter \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine air filter asset. An engine air filter removes airborne particles before air enters the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__fabric__cotton_gray_c01"
+      ],
+      "center": [
+        -6.553600542247295e-06,
+        0.024806708097459156,
+        0.059114024908922175
+      ],
+      "bounds": [
+        [
+          -0.0779572956962511,
+          0.0029457695782197308,
+          0.02940619544096992
+        ],
+        [
+          0.0779441884951666,
+          0.04666764661669858,
+          0.08882185437687443
+        ]
+      ],
+      "originalFaces": 134496,
+      "displayFaces": 134496,
+      "explode": [
+        0.00026658429018652725,
+        -0.00013882648439404347,
+        0.12621034029334569
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Engine air filter \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine air filter asset. An engine air filter removes airborne particles before air enters the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__blacksmooth_a01"
+      ],
+      "center": [
+        -0.0001316153211519122,
+        0.03927098214626439,
+        -9.457401029064338e-05
+      ],
+      "bounds": [
+        [
+          -0.09568330727051944,
+          0.03142943978309758,
+          -0.10187739512912228
+        ],
+        [
+          0.09542007662821561,
+          0.0471125245094312,
+          0.10168824710854099
+        ]
+      ],
+      "originalFaces": 24928,
+      "displayFaces": 24928,
+      "explode": [
+        0.0,
+        0.07439559223394099,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Engine air filter \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine air filter asset. An engine air filter removes airborne particles before air enters the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_black_a01"
+      ],
+      "center": [
+        -8.265487849712372e-09,
+        0.024871835262275814,
+        2.4580367610771425e-07
+      ],
+      "bounds": [
+        [
+          -0.09122784517239779,
+          -7.122616680389239e-08,
+          -0.09776439151755764
+        ],
+        [
+          0.09122782864142209,
+          0.04974374175071843,
+          0.09776488312490986
+        ]
+      ],
+      "originalFaces": 8448,
+      "displayFaces": 8448,
+      "explode": [
+        0.0006799697875976564,
+        0.0,
+        0.0004899023721615474
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__fabric__cotton_gray_c01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__fabric__cotton_gray_c01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "consumable_air_filter_engine_a01/simready_usd/Textures/t_fabric_gray_c01_tile_alb.jpg"
+          ],
+          "image": "color/e03228ddfb49cd5455918688dcd6730140c831379ab24787fb153f8557cdd2ad.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "consumable_air_filter_engine_a01/simready_usd/Textures/t_fabric_c01_tile_orm.png"
+          ],
+          "image": "color/156ca05fe4e087ccc0defc20c25297182d47c6347d083509d4c7df13bf0cf53a.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "consumable_air_filter_engine_a01/simready_usd/Textures/t_fabric_c01_tile_orm.png"
+          ],
+          "image": "color/156ca05fe4e087ccc0defc20c25297182d47c6347d083509d4c7df13bf0cf53a.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__glossy_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__glossy_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "consumable_air_filter_engine_a01/simready_usd/Textures/t_plastic_black_a01_tile_alb.png"
+          ],
+          "image": "color/b6bccbf9f0086817688c53c8203e3563034d5704e750f81e6ed866382613c6d3.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "consumable_air_filter_engine_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "consumable_air_filter_engine_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__rubber__blacksmooth_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__rubber__blacksmooth_a01",
+      "baseColor": [
+        0.05035264045000076,
+        0.05035264045000076,
+        0.05035264045000076
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "consumable_air_filter_engine_a01/simready_usd/Textures/t_rubber_smooth_black_a01_tile_orm.png"
+          ],
+          "image": "color/b080205d540a690a8c42c478fa6ea58109e9b7c50abd2ece24cd8068ff29010f.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "consumable_air_filter_engine_a01/simready_usd/Textures/t_rubber_smooth_black_a01_tile_orm.png"
+          ],
+          "image": "color/b080205d540a690a8c42c478fa6ea58109e9b7c50abd2ece24cd8068ff29010f.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

@@ -1,0 +1,475 @@
+{
+  "topologyCleanup": [],
+  "title": "Rear-view mirror",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_bodyPart_car_view_mirror_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/bodyPart_car_view_mirror_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 2,
+  "originalFaces": 13335,
+  "displayFaces": 13335,
+  "islandCount": 6,
+  "bounds": [
+    [
+      -0.004662541672587395,
+      0.00018858536687927502,
+      -0.09096605470404001
+    ],
+    [
+      0.029285072470312423,
+      0.07701681554317474,
+      0.09078662702813772
+    ]
+  ],
+  "materials": [
+    "m_opaque__plastic__glossy_black_a01",
+    "m_opaque__metal__steelBrushed_e01",
+    "m_opaque__glass__mirror_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Rear-view mirror \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/base_01_obj_00/base_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear-view mirror asset. An interior rear-view mirror helps the driver observe the scene behind the car. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_black_a01"
+      ],
+      "center": [
+        0.0036117564886808395,
+        0.06015497446060181,
+        1.3969838619232178e-09
+      ],
+      "bounds": [
+        [
+          -0.004662541672587395,
+          0.04329313337802887,
+          -0.010550515726208687
+        ],
+        [
+          0.011886054649949074,
+          0.07701681554317474,
+          0.01055051852017641
+        ]
+      ],
+      "originalFaces": 2574,
+      "displayFaces": 2574,
+      "explode": [
+        -0.0421787763786772,
+        0.10449423698723853,
+        0.00043497614303898523
+      ]
+    },
+    {
+      "id": "mesh02-island0001",
+      "label": "Rear-view mirror \u00b7 region 001 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/mirror_01_obj_00/mirror_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear-view mirror asset. An interior rear-view mirror helps the driver observe the scene behind the car. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelBrushed_e01"
+      ],
+      "center": [
+        0.009734203345370895,
+        0.03381888742634343,
+        -9.777885861667057e-05
+      ],
+      "bounds": [
+        [
+          -0.0033518342485228114,
+          0.020572615783487132,
+          -0.005945291835814437
+        ],
+        [
+          0.022820240939264602,
+          0.04706515906919973,
+          0.005749734118581096
+        ]
+      ],
+      "originalFaces": 1600,
+      "displayFaces": 1600,
+      "explode": [
+        -0.013314820609706698,
+        -0.024716367314865133,
+        -4.166927343855302e-05
+      ]
+    },
+    {
+      "id": "mesh02-island0002",
+      "label": "Rear-view mirror \u00b7 region 002 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/mirror_01_obj_00/mirror_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear-view mirror asset. An interior rear-view mirror helps the driver observe the scene behind the car. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__glass__mirror_a01"
+      ],
+      "center": [
+        0.02860279300272972,
+        0.024602763118047884,
+        -8.971383795114418e-05
+      ],
+      "bounds": [
+        [
+          0.028348404104118652,
+          0.004653684791003039,
+          -0.08923116466030451
+        ],
+        [
+          0.02885718190134079,
+          0.04455184144509273,
+          0.08905173698440222
+        ]
+      ],
+      "originalFaces": 900,
+      "displayFaces": 900,
+      "explode": [
+        0.08417289261998057,
+        -0.07233300957439215,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh02-island0003",
+      "label": "Rear-view mirror \u00b7 region 003 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/mirror_01_obj_00/mirror_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear-view mirror asset. An interior rear-view mirror helps the driver observe the scene behind the car. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_black_a01"
+      ],
+      "center": [
+        0.0235438282883218,
+        0.02459928940125989,
+        -8.971383795114418e-05
+      ],
+      "bounds": [
+        [
+          0.017802584106331176,
+          0.0029212683400257136,
+          -0.09096605470404001
+        ],
+        [
+          0.029285072470312423,
+          0.046277310462494066,
+          0.09078662702813772
+        ]
+      ],
+      "originalFaces": 4981,
+      "displayFaces": 4981,
+      "explode": [
+        0.058034908262206315,
+        -0.07235095711113011,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh02-island0004",
+      "label": "Rear-view mirror \u00b7 region 004 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/mirror_01_obj_00/mirror_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear-view mirror asset. An interior rear-view mirror helps the driver observe the scene behind the car. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_black_a01"
+      ],
+      "center": [
+        0.01883866091281683,
+        0.00479403882828789,
+        -9.781168773742577e-05
+      ],
+      "bounds": [
+        [
+          0.01566312381089241,
+          0.00018858536687927502,
+          -0.0061217402108010854
+        ],
+        [
+          0.02201419801474125,
+          0.009399492289696505,
+          0.005926116835326234
+        ]
+      ],
+      "originalFaces": 1104,
+      "displayFaces": 1104,
+      "explode": [
+        0.021361777497963426,
+        -0.11064338075276467,
+        -2.6501299787437492e-05
+      ]
+    },
+    {
+      "id": "mesh02-island0005",
+      "label": "Rear-view mirror \u00b7 region 005 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/mirror_01_obj_00/mirror_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear-view mirror asset. An interior rear-view mirror helps the driver observe the scene behind the car. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_black_a01"
+      ],
+      "center": [
+        0.0168914805448106,
+        0.026388595342461636,
+        -9.780749678584e-05
+      ],
+      "bounds": [
+        [
+          0.015752866054182357,
+          0.01768676936236458,
+          -0.008797359187155684
+        ],
+        [
+          0.018030095035438842,
+          0.03509042132255869,
+          0.008601744193584004
+        ]
+      ],
+      "originalFaces": 2176,
+      "displayFaces": 2176,
+      "explode": [
+        0.023664444920731775,
+        -0.0631062097482544,
+        -4.181723731259505e-05
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__plastic__glossy_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/mirror_01_obj_00/VisualMaterials/m_opaque__plastic__glossy_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_car_view_mirror_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_alb.png"
+          ],
+          "image": "color/370ed264675efc44aeda320b3df6a47005e05c5a590730f0b82748dd3309a159.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_car_view_mirror_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/62350608b334eff848e4d4ab70a2182fa4c69ead725631da39e11b04f88de327.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_car_view_mirror_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/62350608b334eff848e4d4ab70a2182fa4c69ead725631da39e11b04f88de327.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steelBrushed_e01": {
+      "sourcePrim": "/RootNode/Geometry/mirror_01_obj_00/VisualMaterials/m_opaque__metal__steelBrushed_e01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_car_view_mirror_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_alb.png"
+          ],
+          "image": "color/27c57f024eb8eb2617bf13f85ea84c43935da379871996273261b618dbe556a3.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_car_view_mirror_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_orm.png"
+          ],
+          "image": "color/564b1b83c7f07e236f79d9e7767fe3ee45ac555bf58b3d904edfb3c07b68a212.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_car_view_mirror_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_orm.png"
+          ],
+          "image": "color/564b1b83c7f07e236f79d9e7767fe3ee45ac555bf58b3d904edfb3c07b68a212.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__glass__mirror_a01": {
+      "sourcePrim": "/RootNode/Geometry/mirror_01_obj_00/VisualMaterials/m_opaque__glass__mirror_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.0,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_car_view_mirror_a01/simready_usd/Textures/t_metal_chromeClean_a01_tile_alb.png"
+          ],
+          "image": "color/dc63dbdd09f8c4b084b7443be11487b9c5ca86dca9b8c122e410c802864194a7.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_car_view_mirror_a01/simready_usd/Textures/t_metal_chromeClean_a01_tile_orm.png"
+          ],
+          "image": "color/0564b810e1a9f8969a750a4621c728d7ef47529e40af28f662f183ef44b9ad0b.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

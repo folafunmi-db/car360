@@ -1,0 +1,35 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile,readdir,stat} from 'node:fs/promises';
+for(const id of await readdir(new URL('../public/models/',import.meta.url))){
+ test(`${id}: source colors, texture images, and UV coordinates are retained`,async()=>{
+  const root=new URL(`../public/models/${id}/`,import.meta.url);
+  const inventory=JSON.parse(await readFile(new URL('inventory.json',root),'utf8'));
+  assert.equal(inventory.materialSourceMode,'authored USD Preview Surface');
+  const bytes=await readFile(new URL('model.glb',root));const length=bytes.readUInt32LE(12);const doc=JSON.parse(bytes.subarray(20,20+length).toString());
+  for(const material of doc.materials){
+   const source=inventory.sourceMaterials[material.name];assert.ok(source,material.name);
+   const pbr=material.pbrMetallicRoughness??{},factor=pbr.baseColorFactor??[1,1,1,1];
+   if(source.textures.baseColor){
+    assert.ok(pbr.baseColorTexture,`missing source color texture for ${material.name}`);
+    const texture=doc.textures[pbr.baseColorTexture.index];const image=doc.images[texture.extensions.EXT_texture_webp.source];
+    assert.ok(image.uri.endsWith(source.textures.baseColor.image));
+   }else source.baseColor.forEach((value,i)=>assert.ok(Math.abs(factor[i]-value)<1e-6,'authored constant color'));
+   assert.equal(factor[3],source.opacity);
+   assert.ok(Math.abs((pbr.metallicFactor??1)-(source.textures.metallic?1:source.metallic))<1e-6,'authored metallic input');
+   assert.ok(Math.abs((pbr.roughnessFactor??1)-(source.textures.roughness?1:source.roughness))<1e-6,'authored roughness input');
+   assert.equal(material.occlusionTexture,undefined,'do not add unauthored occlusion modulation');
+  }
+  for(const image of doc.images??[]){
+   const file=new URL(image.uri,root);assert.equal(file.protocol,'file:');assert.ok((await stat(file)).size>0);
+   const data=await readFile(file);assert.equal(data.toString('ascii',0,4),'RIFF');assert.equal(data.toString('ascii',8,12),'WEBP');
+  }
+  for(const mesh of doc.meshes)for(const primitive of mesh.primitives){
+   const material=doc.materials[primitive.material],pbr=material.pbrMetallicRoughness??{};
+   if(pbr.baseColorTexture||pbr.metallicRoughnessTexture){
+    assert.ok(primitive.attributes.TEXCOORD_0!==undefined,'textured source needs UV coordinates');
+    const uv=doc.accessors[primitive.attributes.TEXCOORD_0];assert.equal(uv.type,'VEC2');assert.equal(uv.count,doc.accessors[primitive.attributes.POSITION].count);
+   }
+  }
+ });
+}

@@ -1,0 +1,945 @@
+{
+  "topologyCleanup": [],
+  "title": "Thermostat",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_coolingSystem_thermostat_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/coolingSystem_thermostat_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 55036,
+  "displayFaces": 55036,
+  "islandCount": 14,
+  "bounds": [
+    [
+      -0.039874084293842316,
+      5.3333351388573647e-05,
+      -0.03987407684326172
+    ],
+    [
+      0.03987409919500351,
+      0.08460858464241028,
+      0.03987407684326172
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__aluminiumBrushed_gray_a01",
+    "m_opaque__metal__aluminiumClean_a01",
+    "m_opaque__plastic__blackDirty_c01",
+    "m_opaque__metal__goldPolished_a01",
+    "m_opaque__metal__aluminiumRaw_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Thermostat \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumBrushed_gray_a01"
+      ],
+      "center": [
+        -0.0007762536406517029,
+        0.015008426737040281,
+        2.8556212782859802e-05
+      ],
+      "bounds": [
+        [
+          -0.015944428741931915,
+          0.009756314568221569,
+          -0.015851248055696487
+        ],
+        [
+          0.01439192146062851,
+          0.020260538905858994,
+          0.015908360481262207
+        ]
+      ],
+      "originalFaces": 4484,
+      "displayFaces": 4484,
+      "explode": [
+        -0.0014888251637598425,
+        -0.05240308193412357,
+        5.4769211870854e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Thermostat \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        9.313225746154785e-09,
+        0.03986135683953762,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.0271796565502882,
+          0.02010612189769745,
+          -0.01735886186361313
+        ],
+        [
+          0.027179675176739693,
+          0.05961659178137779,
+          0.01735886186361313
+        ]
+      ],
+      "originalFaces": 10368,
+      "displayFaces": 10368,
+      "explode": [
+        9.623666604359945e-09,
+        -0.012759611146369329,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Thermostat \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__blackDirty_c01"
+      ],
+      "center": [
+        7.450580596923828e-09,
+        0.05590950883924961,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.039874084293842316,
+          0.05083991214632988,
+          -0.03987407684326172
+        ],
+        [
+          0.03987409919500351,
+          0.06097910553216934,
+          0.03987407684326172
+        ]
+      ],
+      "originalFaces": 3072,
+      "displayFaces": 3072,
+      "explode": [
+        0.0,
+        0.05242425580043346,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Thermostat \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__blackDirty_c01"
+      ],
+      "center": [
+        9.313225746154785e-09,
+        0.051422566175460815,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.029619267210364342,
+          0.04898484796285629,
+          -0.030598830431699753
+        ],
+        [
+          0.029619285836815834,
+          0.05386028438806534,
+          0.030598830431699753
+        ]
+      ],
+      "originalFaces": 1692,
+      "displayFaces": 1692,
+      "explode": [
+        9.623666604359945e-09,
+        0.04697330375590052,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Thermostat \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        1.30385160446167e-08,
+        0.007858694531023502,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.018487082794308662,
+          0.004140183329582214,
+          -0.018487095832824707
+        ],
+        [
+          0.01848710887134075,
+          0.01157720573246479,
+          0.018487095832824707
+        ]
+      ],
+      "originalFaces": 3870,
+      "displayFaces": 3870,
+      "explode": [
+        8.497943545198238e-09,
+        -0.05242425580043277,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Thermostat \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumBrushed_gray_a01"
+      ],
+      "center": [
+        0.0015147891826927662,
+        0.03655811585485935,
+        0.0009353519417345524
+      ],
+      "bounds": [
+        [
+          -0.014288569800555706,
+          0.02096819505095482,
+          -0.014137831516563892
+        ],
+        [
+          0.01731814816594124,
+          0.052148036658763885,
+          0.016008535400032997
+        ]
+      ],
+      "originalFaces": 8828,
+      "displayFaces": 8828,
+      "explode": [
+        0.007826372282579541,
+        -0.029826356233873714,
+        0.004832651698961854
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Thermostat \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__blackDirty_c01"
+      ],
+      "center": [
+        1.1874362826347351e-08,
+        0.009960892726667225,
+        1.862645149230957e-09
+      ],
+      "bounds": [
+        [
+          -0.004891240503638983,
+          5.3333351388573647e-05,
+          -0.004891250282526016
+        ],
+        [
+          0.0048912642523646355,
+          0.019868452101945877,
+          0.004891254007816315
+        ]
+      ],
+      "originalFaces": 414,
+      "displayFaces": 414,
+      "explode": [
+        7.164442891918875e-09,
+        -0.05242425580043289,
+        3.016607533439527e-09
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Thermostat \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__blackDirty_c01"
+      ],
+      "center": [
+        0.0,
+        0.024301236495375633,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.0130125368013978,
+          0.02126823365688324,
+          -0.0130125368013978
+        ],
+        [
+          0.0130125368013978,
+          0.027334239333868027,
+          0.0130125368013978
+        ]
+      ],
+      "originalFaces": 1792,
+      "displayFaces": 1792,
+      "explode": [
+        -2.1663735703188806e-08,
+        -0.052424255800428976,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Thermostat \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__blackDirty_c01"
+      ],
+      "center": [
+        9.313225746154785e-10,
+        0.019367840141057968,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.011566825211048126,
+          0.018384281545877457,
+          -0.0115668261423707
+        ],
+        [
+          0.011566827073693275,
+          0.02035139873623848,
+          0.0115668261423707
+        ]
+      ],
+      "originalFaces": 2176,
+      "displayFaces": 2176,
+      "explode": [
+        -1.4883311467229847e-08,
+        -0.05242425580043134,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Thermostat \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__blackDirty_c01"
+      ],
+      "center": [
+        1.210719347000122e-08,
+        0.0035073403269052505,
+        1.862645149230957e-09
+      ],
+      "bounds": [
+        [
+          -0.0069152964279055595,
+          0.0029201768338680267,
+          -0.00691530667245388
+        ],
+        [
+          0.0069153206422924995,
+          0.004094503819942474,
+          0.006915310397744179
+        ]
+      ],
+      "originalFaces": 704,
+      "displayFaces": 704,
+      "explode": [
+        6.287911142360166e-09,
+        -0.052424255800433014,
+        2.5151644569440667e-09
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Thermostat \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__goldPolished_a01"
+      ],
+      "center": [
+        9.778887033462524e-09,
+        0.039584806188941,
+        4.656612873077393e-10
+      ],
+      "bounds": [
+        [
+          -0.010943540371954441,
+          0.02604762837290764,
+          -0.010943550616502762
+        ],
+        [
+          0.010943559929728508,
+          0.053121984004974365,
+          0.010943551547825336
+        ]
+      ],
+      "originalFaces": 56,
+      "displayFaces": 56,
+      "explode": [
+        1.202958325544993e-08,
+        -0.014188456174451858,
+        2.4059166510899863e-09
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Thermostat \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__goldPolished_a01"
+      ],
+      "center": [
+        9.313225746154785e-09,
+        0.05955418199300766,
+        -1.862645149230957e-09
+      ],
+      "bounds": [
+        [
+          -0.01960960403084755,
+          0.05626557767391205,
+          -0.019609615206718445
+        ],
+        [
+          0.019609622657299042,
+          0.06284278631210327,
+          0.019609611481428146
+        ]
+      ],
+      "originalFaces": 1630,
+      "displayFaces": 1630,
+      "explode": [
+        5.669541977757799e-09,
+        0.05242425580043285,
+        -5.669541977757799e-09
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Thermostat \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__goldPolished_a01"
+      ],
+      "center": [
+        9.313225746154785e-09,
+        0.0709887444972992,
+        -9.313225746154785e-10
+      ],
+      "bounds": [
+        [
+          -0.006108511704951525,
+          0.06193803995847702,
+          -0.0061085219494998455
+        ],
+        [
+          0.006108530331403017,
+          0.08003944903612137,
+          0.006108520086854696
+        ]
+      ],
+      "originalFaces": 1344,
+      "displayFaces": 1344,
+      "explode": [
+        3.4073737402828223e-09,
+        0.05242425580043332,
+        -1.7036868701414111e-09
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Thermostat \u00b7 region 014 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/thermostat_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA thermostat asset. A thermostat regulates coolant routing as the engine warms up. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumBrushed_gray_a01",
+        "m_opaque__metal__aluminiumRaw_a01"
+      ],
+      "center": [
+        9.313225746154785e-09,
+        0.07133389823138714,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.030460067093372345,
+          0.058059211820364,
+          -0.030460070818662643
+        ],
+        [
+          0.030460085719823837,
+          0.08460858464241028,
+          0.030460070818662643
+        ]
+      ],
+      "originalFaces": 14606,
+      "displayFaces": 14606,
+      "explode": [
+        3.3668237891077603e-09,
+        0.052424255800433354,
+        0.0
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__aluminiumBrushed_gray_a01": {
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumBrushed_gray_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_metal_aluminiumBrushed_gray_a01_tile_alb.png"
+          ],
+          "image": "color/33a8b26d74991d331ae162243ff3c3ff731759f05e7f7763c87795698c59db64.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 90.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_metal_aluminiumBrushed_gray_a01_tile_orm.png"
+          ],
+          "image": "color/0f907587f3460413fdafc9783bd3625175288d41ab00f3920c99422876ffe62d.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 90.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_metal_aluminiumBrushed_gray_a01_tile_orm.png"
+          ],
+          "image": "color/0f907587f3460413fdafc9783bd3625175288d41ab00f3920c99422876ffe62d.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 90.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__aluminiumClean_a01": {
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumClean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_alb.png"
+          ],
+          "image": "color/a7765e297e26ad38cda8d081db4e51ea44e0ccc1eb8d427487c1a717bd590a3d.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png"
+          ],
+          "image": "color/23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png"
+          ],
+          "image": "color/23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__blackDirty_c01": {
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/VisualMaterials/m_opaque__plastic__blackDirty_c01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_plastic_dirty_c01_tile_alb.png"
+          ],
+          "image": "color/5518ecda1f4728ec636473b54ab5d433847cfe1cf967d41d78da1177c234e475.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_plastic_dirty_c01_tile_orm.png"
+          ],
+          "image": "color/0905513319bead755cf5080957a680883145500215185a2ba693050d7bcbee61.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_plastic_dirty_c01_tile_orm.png"
+          ],
+          "image": "color/0905513319bead755cf5080957a680883145500215185a2ba693050d7bcbee61.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__goldPolished_a01": {
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/VisualMaterials/m_opaque__metal__goldPolished_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_metal_goldPolished_a01_tile_alb.png"
+          ],
+          "image": "color/acfdf098531a1f15aa3afbf53bf0c885ee13e4cb67f5e9a90d8364da3ef60b95.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_metal_goldPolished_a01_tile_orm.png"
+          ],
+          "image": "color/570babc418a8294d19ff4f4748b70edc22d570234ee31d85899e64b093b7a0f5.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_metal_goldPolished_a01_tile_orm.png"
+          ],
+          "image": "color/570babc418a8294d19ff4f4748b70edc22d570234ee31d85899e64b093b7a0f5.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__aluminiumRaw_a01": {
+      "sourcePrim": "/RootNode/Geometry/thermostat_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumRaw_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_alb.png"
+          ],
+          "image": "color/84446ff413f53f5a772c1b798f9426ae9af548ed3581a84b0348ad43e0ae85c0.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png"
+          ],
+          "image": "color/b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "coolingSystem_thermostat_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png"
+          ],
+          "image": "color/b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

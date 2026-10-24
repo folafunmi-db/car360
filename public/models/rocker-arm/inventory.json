@@ -1,0 +1,192 @@
+{
+  "topologyCleanup": [],
+  "title": "Valve rocker arm",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_engineComponent_valve_rocker_arm_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/engineComponent_valve_rocker_arm_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 13866,
+  "displayFaces": 13866,
+  "islandCount": 2,
+  "bounds": [
+    [
+      -0.02185304799058944,
+      -0.00010762596500148581,
+      -0.006106809669243181
+    ],
+    [
+      0.0198422245593974,
+      0.014011624269214967,
+      0.0058118505840431805
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__aluminiumBrushed_e01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Rocker arm geometry \u00b7 region 001",
+      "sourcePrim": "/RootNode/Geometry/rockerArm_01_obj_00/rockerArm_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201crockerArm\u201d. A rocker arm pivots to transmit valve-train motion to a valve. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__aluminiumBrushed_e01"
+      ],
+      "center": [
+        -0.0010054117155960211,
+        0.006951999152106741,
+        -0.00014747954260000036
+      ],
+      "bounds": [
+        [
+          -0.02185304799058944,
+          -0.00010762596500148581,
+          -0.005757143211619938
+        ],
+        [
+          0.0198422245593974,
+          0.014011624269214967,
+          0.005462184126419937
+        ]
+      ],
+      "originalFaces": 7342,
+      "displayFaces": 7342,
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Rocker arm geometry \u00b7 region 002",
+      "sourcePrim": "/RootNode/Geometry/rockerArm_01_obj_00/rockerArm_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201crockerArm\u201d. A rocker arm pivots to transmit valve-train motion to a valve. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__aluminiumBrushed_e01"
+      ],
+      "center": [
+        0.0019377105782040932,
+        0.006977734854472378,
+        -0.00014747954260000036
+      ],
+      "bounds": [
+        [
+          -0.0049572164280107635,
+          8.280808108816339e-05,
+          -0.006106809669243181
+        ],
+        [
+          0.00883263758441895,
+          0.013872661627856591,
+          0.0058118505840431805
+        ]
+      ],
+      "originalFaces": 6524,
+      "displayFaces": 6524,
+      "explode": [
+        0.01520613185130059,
+        0.00013296779555579027,
+        0.0
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__aluminiumBrushed_e01": {
+      "sourcePrim": "/RootNode/Geometry/rockerArm_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumBrushed_e01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_valve_rocker_arm_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_alb.png"
+          ],
+          "image": "color/ed04854247be3caaa7d32802563147cd31651516e9ac7069798677eb3a221aa8.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_valve_rocker_arm_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_orm.png"
+          ],
+          "image": "color/8007e641dfcc7383f2c5a0bc470eeaf3c3277472c38a3de1b8b2366efad92674.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_valve_rocker_arm_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_orm.png"
+          ],
+          "image": "color/8007e641dfcc7383f2c5a0bc470eeaf3c3277472c38a3de1b8b2366efad92674.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

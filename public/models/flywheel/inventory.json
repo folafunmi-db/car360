@@ -1,0 +1,458 @@
+{
+  "topologyCleanup": [],
+  "title": "Flywheel",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_engineComponent_flywheel_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/engineComponent_flywheel_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 106160,
+  "displayFaces": 106160,
+  "islandCount": 2,
+  "bounds": [
+    [
+      -0.14000000059604645,
+      5.440693348646164e-05,
+      -0.14000000059604645
+    ],
+    [
+      0.14000000059604645,
+      0.020054403692483902,
+      0.14000000059604645
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__rough_a01",
+    "m_opaque__metal__glossy_a01",
+    "m_opaque__metal__steel_a02",
+    "m_opaque__metal__steel_a01",
+    "m_opaque__metal__brushedAniso_clean_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Flywheel \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA flywheel asset. A flywheel stores rotational energy to smooth changes in engine speed. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__rough_a01"
+      ],
+      "center": [
+        0.0,
+        0.0039854408241808414,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.14000000059604645,
+          5.440693348646164e-05,
+          -0.14000000059604645
+        ],
+        [
+          0.14000000059604645,
+          0.007916474714875221,
+          0.14000000059604645
+        ]
+      ],
+      "originalFaces": 25920,
+      "displayFaces": 25920,
+      "explode": [
+        0.0,
+        -0.03135631652548909,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Flywheel \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA flywheel asset. A flywheel stores rotational energy to smooth changes in engine speed. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01",
+        "m_opaque__metal__steel_a02",
+        "m_opaque__metal__steel_a01",
+        "m_opaque__metal__brushedAniso_clean_a01"
+      ],
+      "center": [
+        0.0,
+        0.010054405312985182,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.125,
+          5.440693348646164e-05,
+          -0.125
+        ],
+        [
+          0.125,
+          0.020054403692483902,
+          0.125
+        ]
+      ],
+      "originalFaces": 80240,
+      "displayFaces": 80240,
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__rough_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__rough_a01",
+      "baseColor": [
+        0.06662550568580627,
+        0.063010074198246,
+        0.05951126292347908
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "engineComponent_flywheel_a01/simready_usd/Textures/t_metal_rough_a02_tile_orm.png"
+          ],
+          "image": "color/ba5488a07c90894df499f8495218369231ce0be5ad3a9c51257d7ad87c7f379f.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_flywheel_a01/simready_usd/Textures/t_metal_rough_a02_tile_orm.png"
+          ],
+          "image": "color/ba5488a07c90894df499f8495218369231ce0be5ad3a9c51257d7ad87c7f379f.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__glossy_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__glossy_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_flywheel_a01/simready_usd/Textures/t_metal_glossy_a01_tile_alb.png"
+          ],
+          "image": "color/bbb6a7fd1d0627aa44115b96a93c293d11b8eb164b5e0cbd767813644e47e65b.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_flywheel_a01/simready_usd/Textures/t_metal_glossy_a02_tile_orm.png"
+          ],
+          "image": "color/169fd909429594f88fa77f6f5e271e24924c8d63a1042284c4f47cc543f78ced.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_flywheel_a01/simready_usd/Textures/t_metal_glossy_a02_tile_orm.png"
+          ],
+          "image": "color/169fd909429594f88fa77f6f5e271e24924c8d63a1042284c4f47cc543f78ced.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steel_a02": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__steel_a02",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_flywheel_a01/simready_usd/Textures/t_metal_steel_a01_tile_alb.png"
+          ],
+          "image": "color/e61898b1e1a7b64dba44ee6e3b8b0d66f873508c09e141394d5535d208d96b12.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_flywheel_a01/simready_usd/Textures/t_metal_aluminiumBrushed_d01_tile_rou.png"
+          ],
+          "image": "color/c6cd5e4c207d3628d367e688d2908c2e62f3112159e9b1ad8e5a8b1058964571.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steel_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__steel_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_flywheel_a01/simready_usd/Textures/t_metal_steel_a01_tile_alb.png"
+          ],
+          "image": "color/e61898b1e1a7b64dba44ee6e3b8b0d66f873508c09e141394d5535d208d96b12.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_flywheel_a01/simready_usd/Textures/t_metal_aluminiumBrushed_d02_rou.png"
+          ],
+          "image": "color/561027cd7cb438d00e2c27ef4fbbcb0405b521416243403993c89bfa682c9627.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__brushedAniso_clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__brushedAniso_clean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_flywheel_a01/simready_usd/Textures/t_metal_brushedAniso_clean_a01_tile_alb.png"
+          ],
+          "image": "color/7a0bae3c1194db63558fb80cb4a25828e29e78c024f1fdd8d2b3ab920456ebae.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_flywheel_a01/simready_usd/Textures/t_metal_brushedAniso_clean_a02_tile_orm.png"
+          ],
+          "image": "color/07148691508a35c782d8553192e8b1939b2b181b699a2d4d98f8a51057124c88.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_flywheel_a01/simready_usd/Textures/t_metal_brushedAniso_clean_a02_tile_orm.png"
+          ],
+          "image": "color/07148691508a35c782d8553192e8b1939b2b181b699a2d4d98f8a51057124c88.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

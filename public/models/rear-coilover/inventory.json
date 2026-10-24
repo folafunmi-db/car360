@@ -1,0 +1,1365 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 337280,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 591308,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    }
+  ],
+  "title": "Rear coilover",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_suspension_coilover_rear_b01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/suspension_coilover_rear_b01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 1848334,
+  "displayFaces": 1848334,
+  "islandCount": 35,
+  "bounds": [
+    [
+      -0.08836279809474945,
+      0.0006712563335895538,
+      -0.07069598138332367
+    ],
+    [
+      0.08484210819005966,
+      0.8065966963768005,
+      0.13765214383602142
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__suspensionCoiloverRear_b01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. 2 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Rear coilover \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.00035891495645046234,
+        0.509034737944603,
+        -0.0013252906501293182
+      ],
+      "bounds": [
+        [
+          -0.05380592122673988,
+          0.3012331426143646,
+          -0.05477990582585335
+        ],
+        [
+          0.05308809131383896,
+          0.7168363332748413,
+          0.05212932452559471
+        ]
+      ],
+      "originalFaces": 197240,
+      "displayFaces": 197240,
+      "explode": [
+        0.006308229803550185,
+        0.4744384147071418,
+        -0.15665974638648902
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Rear coilover \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -8.315406739711761e-05,
+        0.44335418939590454,
+        -0.0013691168278455734
+      ],
+      "bounds": [
+        [
+          -0.04974322393536568,
+          0.43492573499679565,
+          -0.051023218780756
+        ],
+        [
+          0.04957691580057144,
+          0.4517826437950134,
+          0.04828498512506485
+        ]
+      ],
+      "originalFaces": 66492,
+      "displayFaces": 66492,
+      "explode": [
+        0.008665486238896847,
+        0.2052211007103324,
+        -0.180043856613338
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Rear coilover \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.001834876835346222,
+        0.030774686485528946,
+        -0.0016858112066984177
+      ],
+      "bounds": [
+        [
+          -0.03532543405890465,
+          0.0006712563335895538,
+          -0.03884182870388031
+        ],
+        [
+          0.03899518772959709,
+          0.06087811663746834,
+          0.035470206290483475
+        ]
+      ],
+      "originalFaces": 32620,
+      "displayFaces": 32620,
+      "explode": [
+        0.004796500163094635,
+        -0.4974434820110896,
+        -0.046913271489287124
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Rear coilover \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.0017603449523448944,
+        0.7964729964733124,
+        0.016126368194818497
+      ],
+      "bounds": [
+        [
+          -0.08836279809474945,
+          0.7901685833930969,
+          -0.06811890751123428
+        ],
+        [
+          0.08484210819005966,
+          0.8027774095535278,
+          0.10037164390087128
+        ]
+      ],
+      "originalFaces": 18972,
+      "displayFaces": 18972,
+      "explode": [
+        0.0,
+        0.4991870551464279,
+        -0.022049109396900454
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Rear coilover \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.0019768131896853447,
+        0.024692390114068985,
+        -0.002323657274246216
+      ],
+      "bounds": [
+        [
+          -0.006587705574929714,
+          0.016147304326295853,
+          -0.051052164286375046
+        ],
+        [
+          0.010541331954300404,
+          0.03323747590184212,
+          0.046404849737882614
+        ]
+      ],
+      "originalFaces": 162344,
+      "displayFaces": 162344,
+      "explode": [
+        0.004905746949986172,
+        -0.49743453722710673,
+        -0.04699674532854589
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Rear coilover \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.0006530247628688812,
+        0.3539987802505493,
+        -0.0032504573464393616
+      ],
+      "bounds": [
+        [
+          -0.04218649864196777,
+          0.33951544761657715,
+          -0.0692935436964035
+        ],
+        [
+          0.043492548167705536,
+          0.3684821128845215,
+          0.06279262900352478
+        ]
+      ],
+      "originalFaces": 15444,
+      "displayFaces": 15444,
+      "explode": [
+        0.012469076861937841,
+        -0.2564485132073363,
+        -0.1897641159594059
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Rear coilover \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.0014894772320985794,
+        0.7306985557079315,
+        -0.001145690679550171
+      ],
+      "bounds": [
+        [
+          -0.05242414027452469,
+          0.7122066617012024,
+          -0.05207755044102669
+        ],
+        [
+          0.04944518581032753,
+          0.7491904497146606,
+          0.049786169081926346
+        ]
+      ],
+      "originalFaces": 32718,
+      "displayFaces": 32718,
+      "explode": [
+        0.00041151924989626335,
+        0.49689704716561217,
+        -0.052602608499595596
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Rear coilover \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.001715581864118576,
+        0.7689249515533447,
+        0.018313772976398468
+      ],
+      "bounds": [
+        [
+          -0.04529721662402153,
+          0.7470632791519165,
+          -0.04470471292734146
+        ],
+        [
+          0.04186605289578438,
+          0.790786623954773,
+          0.0813322588801384
+        ]
+      ],
+      "originalFaces": 18592,
+      "displayFaces": 18592,
+      "explode": [
+        6.117778604197032e-05,
+        0.4992437744855104,
+        -0.020725084938275132
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Rear coilover \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.0017320439219474792,
+        0.7892327308654785,
+        0.015900898724794388
+      ],
+      "bounds": [
+        [
+          -0.06887741386890411,
+          0.7878438830375671,
+          -0.07069598138332367
+        ],
+        [
+          0.06541332602500916,
+          0.7906215786933899,
+          0.10249777883291245
+        ]
+      ],
+      "originalFaces": 6492,
+      "displayFaces": 6492,
+      "explode": [
+        3.663552621165102e-05,
+        0.49915543991400796,
+        -0.022753564842695174
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Rear coilover \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.0009385067969560623,
+        0.6229830682277679,
+        -0.001235123723745346
+      ],
+      "bounds": [
+        [
+          -0.050120387226343155,
+          0.5087360739707947,
+          -0.04996209219098091
+        ],
+        [
+          0.04824337363243103,
+          0.7372300624847412,
+          0.04749184474349022
+        ]
+      ],
+      "originalFaces": 479518,
+      "displayFaces": 479518,
+      "explode": [
+        0.001849109436008063,
+        0.4935284069032721,
+        -0.07810359546635047
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Rear coilover \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.0002893507480621338,
+        0.47641006112098694,
+        -0.0013442374765872955
+      ],
+      "bounds": [
+        [
+          -0.04817436635494232,
+          0.451373815536499,
+          -0.049167245626449585
+        ],
+        [
+          0.047595664858818054,
+          0.5014463067054749,
+          0.046478770673274994
+        ]
+      ],
+      "originalFaces": 52346,
+      "displayFaces": 52346,
+      "explode": [
+        0.007600136722127597,
+        0.3760097712899248,
+        -0.17991531329850355
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Rear coilover \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.00015460769645869732,
+        0.4019751399755478,
+        0.10764314606785774
+      ],
+      "bounds": [
+        [
+          -0.007030821871012449,
+          0.40166711807250977,
+          0.10045810043811798
+        ],
+        [
+          0.007340037263929844,
+          0.4022831618785858,
+          0.1148281916975975
+        ]
+      ],
+      "originalFaces": 1938,
+      "displayFaces": 1938,
+      "explode": [
+        0.009893922018818559,
+        -0.008570654628177484,
+        0.38318616834779584
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Rear coilover \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        7.409602403640747e-06,
+        0.4295494854450226,
+        -0.0013835188001394272
+      ],
+      "bounds": [
+        [
+          -0.04342370480298996,
+          0.4237843155860901,
+          -0.04479586333036423
+        ],
+        [
+          0.04343852400779724,
+          0.4353146553039551,
+          0.04202882573008537
+        ]
+      ],
+      "originalFaces": 60894,
+      "displayFaces": 60894,
+      "explode": [
+        0.009133398532867432,
+        0.13389679696410897,
+        -0.18011826680352291
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Rear coilover \u00b7 region 014 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.0008787121623754501,
+        0.2525841146707535,
+        0.10752809792757034
+      ],
+      "bounds": [
+        [
+          -0.029128672555088997,
+          0.25176936388015747,
+          0.07752156257629395
+        ],
+        [
+          0.030886096879839897,
+          0.2533988654613495,
+          0.13753463327884674
+        ]
+      ],
+      "originalFaces": 9970,
+      "displayFaces": 9970,
+      "explode": [
+        0.007837774994348349,
+        -0.44860523184832535,
+        0.21992224646999112
+      ]
+    },
+    {
+      "id": "mesh01-island0015",
+      "label": "Rear coilover \u00b7 region 015 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.0005065873265266418,
+        0.3297865241765976,
+        0.10758723318576813
+      ],
+      "bounds": [
+        [
+          -0.029868116602301598,
+          0.25311043858528137,
+          0.07752232253551483
+        ],
+        [
+          0.03088129125535488,
+          0.4064626097679138,
+          0.13765214383602142
+        ]
+      ],
+      "originalFaces": 63934,
+      "displayFaces": 63934,
+      "explode": [
+        0.01082438267448517,
+        -0.35261445141837017,
+        0.3538640425948892
+      ]
+    },
+    {
+      "id": "mesh01-island0016",
+      "label": "Rear coilover \u00b7 region 016 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.028936178423464298,
+        0.22939245402812958,
+        0.056298285722732544
+      ],
+      "bounds": [
+        [
+          -0.033281147480010986,
+          0.22505731880664825,
+          0.05401758477091789
+        ],
+        [
+          -0.02459120936691761,
+          0.2337275892496109,
+          0.058578986674547195
+        ]
+      ],
+      "originalFaces": 5424,
+      "displayFaces": 5424,
+      "explode": [
+        -0.07636469893664428,
+        -0.48962256884998684,
+        0.06412528424899906
+      ]
+    },
+    {
+      "id": "mesh01-island0017",
+      "label": "Rear coilover \u00b7 region 017 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.0309058278799057,
+        0.22968275845050812,
+        0.056290922686457634
+      ],
+      "bounds": [
+        [
+          0.026571784168481827,
+          0.22533677518367767,
+          0.05401021987199783
+        ],
+        [
+          0.035239871591329575,
+          0.23402874171733856,
+          0.058571625500917435
+        ]
+      ],
+      "originalFaces": 5464,
+      "displayFaces": 5464,
+      "explode": [
+        0.09146474868251943,
+        -0.48706055987563895,
+        0.06387558229113946
+      ]
+    },
+    {
+      "id": "mesh01-island0018",
+      "label": "Rear coilover \u00b7 region 018 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.000955238938331604,
+        0.18594659119844437,
+        0.04411039128899574
+      ],
+      "bounds": [
+        [
+          -0.04699437692761421,
+          0.07029946148395538,
+          -0.04941482096910477
+        ],
+        [
+          0.04890485480427742,
+          0.30159372091293335,
+          0.13763560354709625
+        ]
+      ],
+      "originalFaces": 54598,
+      "displayFaces": 54598,
+      "explode": [
+        0.006225373427451545,
+        -0.49904010246159086,
+        0.02437416894527916
+      ]
+    },
+    {
+      "id": "mesh01-island0019",
+      "label": "Rear coilover \u00b7 region 019 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.001278049312531948,
+        0.16850684583187103,
+        0.10746966674923897
+      ],
+      "bounds": [
+        [
+          -0.01997089944779873,
+          0.15784768760204315,
+          0.08626049011945724
+        ],
+        [
+          0.022526998072862625,
+          0.1791660040616989,
+          0.1286788433790207
+        ]
+      ],
+      "originalFaces": 13502,
+      "displayFaces": 13502,
+      "explode": [
+        0.006158720798168494,
+        -0.4765946163429749,
+        0.1499784020517025
+      ]
+    },
+    {
+      "id": "mesh01-island0020",
+      "label": "Rear coilover \u00b7 region 020 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 20,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.0013643722049891949,
+        0.15182346105575562,
+        0.10745081678032875
+      ],
+      "bounds": [
+        [
+          -0.010547962039709091,
+          0.14547960460186005,
+          0.0943392887711525
+        ],
+        [
+          0.013276706449687481,
+          0.15816731750965118,
+          0.120562344789505
+        ]
+      ],
+      "originalFaces": 6272,
+      "displayFaces": 6272,
+      "explode": [
+        0.005948648925102426,
+        -0.47938174104804016,
+        0.14082485283739887
+      ]
+    },
+    {
+      "id": "mesh01-island0021",
+      "label": "Rear coilover \u00b7 region 021 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 21,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.0017731208354234695,
+        0.06557902880012989,
+        -0.0016640685498714447
+      ],
+      "bounds": [
+        [
+          -0.03602288290858269,
+          0.06056194379925728,
+          -0.039443690329790115
+        ],
+        [
+          0.039569124579429626,
+          0.0705961138010025,
+          0.036115553230047226
+        ]
+      ],
+      "originalFaces": 41986,
+      "displayFaces": 41986,
+      "explode": [
+        0.005194487232163787,
+        -0.4969687593759434,
+        -0.05166186947536697
+      ]
+    },
+    {
+      "id": "mesh01-island0022",
+      "label": "Rear coilover \u00b7 region 022 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 22,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.0019760774448513985,
+        0.02469693496823311,
+        0.03582798317074776
+      ],
+      "bounds": [
+        [
+          -0.0064997123554348946,
+          0.01622103527188301,
+          0.035498831421136856
+        ],
+        [
+          0.010451867245137691,
+          0.033172834664583206,
+          0.03615713492035866
+        ]
+      ],
+      "originalFaces": 2064,
+      "displayFaces": 2064,
+      "explode": [
+        0.004926585230020932,
+        -0.4996398781373544,
+        0.0030984163407113833
+      ]
+    },
+    {
+      "id": "mesh01-island0023",
+      "label": "Rear coilover \u00b7 region 023 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 23,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.0019664904102683067,
+        0.02475515380501747,
+        -0.03971928171813488
+      ],
+      "bounds": [
+        [
+          -0.006509303115308285,
+          0.016285348683595657,
+          -0.04051070287823677
+        ],
+        [
+          0.010442283935844898,
+          0.033224958926439285,
+          -0.03892786055803299
+        ]
+      ],
+      "originalFaces": 2064,
+      "displayFaces": 2064,
+      "explode": [
+        0.004825573425904161,
+        -0.4905791106516746,
+        -0.094777261430591
+      ]
+    },
+    {
+      "id": "mesh01-island0024",
+      "label": "Rear coilover \u00b7 region 024 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 24,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.001738133723847568,
+        0.7910469770431519,
+        0.06533157639205456
+      ],
+      "bounds": [
+        [
+          -0.0066532716155052185,
+          0.7908362150192261,
+          0.06041519716382027
+        ],
+        [
+          0.0031770041678100824,
+          0.7912577390670776,
+          0.07024795562028885
+        ]
+      ],
+      "originalFaces": 1548,
+      "displayFaces": 1548,
+      "explode": [
+        2.8551038062557153e-05,
+        0.4979933158538612,
+        0.04094552235194988
+      ]
+    },
+    {
+      "id": "mesh01-island0025",
+      "label": "Rear coilover \u00b7 region 025 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 25,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.0017473221523687243,
+        0.7857769727706909,
+        0.06533304043114185
+      ],
+      "bounds": [
+        [
+          -0.006024734117090702,
+          0.7768270373344421,
+          0.061060044914484024
+        ],
+        [
+          0.0025300898123532534,
+          0.7947269082069397,
+          0.06960603594779968
+        ]
+      ],
+      "originalFaces": 96478,
+      "displayFaces": 96478,
+      "explode": [
+        1.6969199335363546e-05,
+        0.4979467313215058,
+        0.04150821279257487
+      ]
+    },
+    {
+      "id": "mesh01-island0026",
+      "label": "Rear coilover \u00b7 region 026 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 26,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.0016809621592983603,
+        0.7792629599571228,
+        0.0653225015848875
+      ],
+      "bounds": [
+        [
+          -0.005958100780844688,
+          0.7776749730110168,
+          0.06104923412203789
+        ],
+        [
+          0.0025961764622479677,
+          0.7808509469032288,
+          0.06959576904773712
+        ]
+      ],
+      "originalFaces": 5768,
+      "displayFaces": 5768,
+      "explode": [
+        0.00010522011356392612,
+        0.4978878015709051,
+        0.04220906569183924
+      ]
+    },
+    {
+      "id": "mesh01-island0027",
+      "label": "Rear coilover \u00b7 region 027 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 27,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.0016895298613235354,
+        0.7810287177562714,
+        0.06532386131584644
+      ],
+      "bounds": [
+        [
+          -0.006604667752981186,
+          0.7808179259300232,
+          0.060407478362321854
+        ],
+        [
+          0.003225608030334115,
+          0.7812395095825195,
+          0.07024024426937103
+        ]
+      ],
+      "originalFaces": 1548,
+      "displayFaces": 1548,
+      "explode": [
+        9.34277298884712e-05,
+        0.49790423838210524,
+        0.04201475839933385
+      ]
+    },
+    {
+      "id": "mesh01-island0028",
+      "label": "Rear coilover \u00b7 region 028 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 28,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.0017087910091504455,
+        0.8025407195091248,
+        0.08915557712316513
+      ],
+      "bounds": [
+        [
+          -0.006623927503824234,
+          0.802329957485199,
+          0.08423919230699539
+        ],
+        [
+          0.003206345485523343,
+          0.8027514815330505,
+          0.09407196193933487
+        ]
+      ],
+      "originalFaces": 1548,
+      "displayFaces": 1548,
+      "explode": [
+        6.395690545562841e-05,
+        0.4948766142151395,
+        0.06907251163403232
+      ]
+    },
+    {
+      "id": "mesh01-island0029",
+      "label": "Rear coilover \u00b7 region 029 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 29,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.0017179836286231875,
+        0.7972706854343414,
+        0.08915703371167183
+      ],
+      "bounds": [
+        [
+          -0.005995391868054867,
+          0.7883207201957703,
+          0.08488404005765915
+        ],
+        [
+          0.0025594246108084917,
+          0.8062206506729126,
+          0.09343002736568451
+        ]
+      ],
+      "originalFaces": 96478,
+      "displayFaces": 96478,
+      "explode": [
+        5.3242546450186305e-05,
+        0.49474895792516216,
+        0.06998103348877302
+      ]
+    },
+    {
+      "id": "mesh01-island0030",
+      "label": "Rear coilover \u00b7 region 030 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 30,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.0017272945260629058,
+        0.8026522696018219,
+        -0.05565092712640762
+      ],
+      "bounds": [
+        [
+          -0.006643937900662422,
+          0.8024414777755737,
+          -0.06056579574942589
+        ],
+        [
+          0.0031893488485366106,
+          0.8028630614280701,
+          -0.05073605850338936
+        ]
+      ],
+      "originalFaces": 1548,
+      "displayFaces": 1548,
+      "explode": [
+        4.039224433926666e-05,
+        0.4876561729988419,
+        -0.10892811646012039
+      ]
+    },
+    {
+      "id": "mesh01-island0031",
+      "label": "Rear coilover \u00b7 region 031 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 31,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.0017364838859066367,
+        0.7973822057247162,
+        -0.05564947426319122
+      ],
+      "bounds": [
+        [
+          -0.00601362157613039,
+          0.788432240486145,
+          -0.05992273613810539
+        ],
+        [
+          0.0025406538043171167,
+          0.8063321709632874,
+          -0.051376212388277054
+        ]
+      ],
+      "originalFaces": 96478,
+      "displayFaces": 96478,
+      "explode": [
+        2.9532988481516567e-05,
+        0.4873446018298214,
+        -0.11031372283671141
+      ]
+    },
+    {
+      "id": "mesh01-island0032",
+      "label": "Rear coilover \u00b7 region 032 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 32,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.06159709952771664,
+        0.8023373484611511,
+        -0.0239005945622921
+      ],
+      "bounds": [
+        [
+          -0.06651223450899124,
+          0.8021265864372253,
+          -0.028816979378461838
+        ],
+        [
+          -0.05668196454644203,
+          0.8025481104850769,
+          -0.01898420974612236
+        ]
+      ],
+      "originalFaces": 1548,
+      "displayFaces": 1548,
+      "explode": [
+        -0.07341988502424776,
+        0.4892102846575099,
+        -0.07040381466443256
+      ]
+    },
+    {
+      "id": "mesh01-island0033",
+      "label": "Rear coilover \u00b7 region 033 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 33,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        -0.061606286093592644,
+        0.7970672845840454,
+        -0.023899132385849953
+      ],
+      "bounds": [
+        [
+          -0.06588369607925415,
+          0.7881173491477966,
+          -0.02817213535308838
+        ],
+        [
+          -0.05732887610793114,
+          0.8060172200202942,
+          -0.019626129418611526
+        ]
+      ],
+      "originalFaces": 96478,
+      "displayFaces": 96478,
+      "explode": [
+        -0.07437300601529484,
+        0.48893571128676167,
+        -0.07130501704450179
+      ]
+    },
+    {
+      "id": "mesh01-island0034",
+      "label": "Rear coilover \u00b7 region 034 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 34,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.057843076065182686,
+        0.8029167354106903,
+        -0.023867888376116753
+      ],
+      "bounds": [
+        [
+          0.05292793735861778,
+          0.8027059435844421,
+          -0.02878427505493164
+        ],
+        [
+          0.06275821477174759,
+          0.8031275272369385,
+          -0.018951501697301865
+        ]
+      ],
+      "originalFaces": 1548,
+      "displayFaces": 1548,
+      "explode": [
+        0.0730387953752781,
+        0.4892862060208722,
+        -0.0702724855031341
+      ]
+    },
+    {
+      "id": "mesh01-island0035",
+      "label": "Rear coilover \u00b7 region 035 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 35,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA rear coilover asset. A rear coilover combines spring support and damping at the rear suspension. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverRear_b01"
+      ],
+      "center": [
+        0.05783388391137123,
+        0.7976467311382294,
+        -0.023866424337029457
+      ],
+      "bounds": [
+        [
+          0.053556475788354874,
+          0.7886967658996582,
+          -0.028139427304267883
+        ],
+        [
+          0.06211129203438759,
+          0.8065966963768005,
+          -0.01959342136979103
+        ]
+      ],
+      "originalFaces": 96478,
+      "displayFaces": 96478,
+      "explode": [
+        0.07396361341592518,
+        0.4890172694802587,
+        -0.07117143592404905
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__suspensionCoiloverRear_b01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__suspensionCoiloverRear_b01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "suspension_coilover_rear_b01/simready_usd/Textures/t_suspension_coilover_rear_b01_alb.1001.png",
+            "suspension_coilover_rear_b01/simready_usd/Textures/t_suspension_coilover_rear_b01_alb.1002.png"
+          ],
+          "image": "color/90bab2ae857dc0fac0195ed13364b3c4fdf3cfdfad8d9a34849b2bd85e62fcf9.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "suspension_coilover_rear_b01/simready_usd/Textures/t_suspension_coilover_rear_b01_orm.1001.png",
+            "suspension_coilover_rear_b01/simready_usd/Textures/t_suspension_coilover_rear_b01_orm.1002.png"
+          ],
+          "image": "color/50657780cb5403ded81cc842a4547c620d2d709b7ffbe50dc07ccf694bfe454c.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "suspension_coilover_rear_b01/simready_usd/Textures/t_suspension_coilover_rear_b01_orm.1001.png",
+            "suspension_coilover_rear_b01/simready_usd/Textures/t_suspension_coilover_rear_b01_orm.1002.png"
+          ],
+          "image": "color/50657780cb5403ded81cc842a4547c620d2d709b7ffbe50dc07ccf694bfe454c.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

@@ -1,0 +1,984 @@
+{
+  "topologyCleanup": [],
+  "title": "Brake master cylinder",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_brakeSystem_brake_master_cylinder_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/brakeSystem_brake_master_cylinder_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 209209,
+  "displayFaces": 209209,
+  "islandCount": 11,
+  "bounds": [
+    [
+      -0.05722859501838684,
+      0.00026595592498779297,
+      -0.015732645988464355
+    ],
+    [
+      0.05722859501838684,
+      0.032623156905174255,
+      0.015732645988464355
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__anodizedSteel_semiGloss_orande_a01",
+    "m_opaque__metal__rough_a01",
+    "m_opaque__metal__aluminiumBrushed_e01",
+    "m_opaque__plastic__black_b01",
+    "m_opaque__metal__chromeClean_a01",
+    "m_opaque__plastic__red_a01",
+    "m_opaque__metal__aluminiumClean_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Brake master cylinder \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/brakeCylinder_a01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA brake master cylinder asset. A brake master cylinder converts pedal input into hydraulic pressure. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__anodizedSteel_semiGloss_orande_a01"
+      ],
+      "center": [
+        0.05315523222088814,
+        0.01248107384890318,
+        -6.906921043992043e-07
+      ],
+      "bounds": [
+        [
+          0.049081869423389435,
+          0.009784439578652382,
+          -0.0026973204221576452
+        ],
+        [
+          0.05722859501838684,
+          0.015177708119153976,
+          0.002695939037948847
+        ]
+      ],
+      "originalFaces": 14446,
+      "displayFaces": 14446,
+      "explode": [
+        0.07076700408517095,
+        -0.005276691968659881,
+        -9.195371543199915e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Brake master cylinder \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/brakeCylinder_a01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA brake master cylinder asset. A brake master cylinder converts pedal input into hydraulic pressure. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__rough_a01",
+        "m_opaque__metal__aluminiumBrushed_e01"
+      ],
+      "center": [
+        -0.05320902541279793,
+        0.012481050565838814,
+        -6.94766640663147e-07
+      ],
+      "bounds": [
+        [
+          -0.05722859501838684,
+          0.0008183121681213379,
+          -0.011663433164358139
+        ],
+        [
+          -0.049189455807209015,
+          0.02414378896355629,
+          0.011662043631076813
+        ]
+      ],
+      "originalFaces": 7362,
+      "displayFaces": 7362,
+      "explode": [
+        -0.07076739716766528,
+        -0.005271417591915239,
+        -9.240317111094431e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Brake master cylinder \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/brakeCylinder_a01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA brake master cylinder asset. A brake master cylinder converts pedal input into hydraulic pressure. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.030048171058297157,
+        0.01248105801641941,
+        -2.7111731469631195e-05
+      ],
+      "bounds": [
+        [
+          0.009071961045265198,
+          0.0014667175710201263,
+          -0.011107271537184715
+        ],
+        [
+          0.05102438107132912,
+          0.023495398461818695,
+          0.011053048074245453
+        ]
+      ],
+      "originalFaces": 40624,
+      "displayFaces": 40624,
+      "explode": [
+        0.07035402808591606,
+        -0.009280034951775363,
+        -6.347872266740024e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Brake master cylinder \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/brakeCylinder_a01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA brake master cylinder asset. A brake master cylinder converts pedal input into hydraulic pressure. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__chromeClean_a01"
+      ],
+      "center": [
+        -0.0202060304582119,
+        0.027743984013795853,
+        -0.010281531838700175
+      ],
+      "bounds": [
+        [
+          -0.02268822491168976,
+          0.02450578287243843,
+          -0.013017784804105759
+        ],
+        [
+          -0.01772383600473404,
+          0.030982185155153275,
+          -0.007545278873294592
+        ]
+      ],
+      "originalFaces": 26288,
+      "displayFaces": 26288,
+      "explode": [
+        -0.056605638347979756,
+        0.031654476296807205,
+        -0.028802919708961185
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Brake master cylinder \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/brakeCylinder_a01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA brake master cylinder asset. A brake master cylinder converts pedal input into hydraulic pressure. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__chromeClean_a01"
+      ],
+      "center": [
+        -0.01938726007938385,
+        0.029180596582591534,
+        -0.011288261972367764
+      ],
+      "bounds": [
+        [
+          -0.021344490349292755,
+          0.027517234906554222,
+          -0.013118429109454155
+        ],
+        [
+          -0.017430029809474945,
+          0.030843958258628845,
+          -0.009458094835281372
+        ]
+      ],
+      "originalFaces": 2504,
+      "displayFaces": 2504,
+      "explode": [
+        -0.05333078961465004,
+        0.035034505954738386,
+        -0.031051934203099235
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Brake master cylinder \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/brakeCylinder_a01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA brake master cylinder asset. A brake master cylinder converts pedal input into hydraulic pressure. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__rough_a01"
+      ],
+      "center": [
+        -0.017444036900997162,
+        0.01600690186023712,
+        -1.6754493117332458e-06
+      ],
+      "bounds": [
+        [
+          -0.04419313371181488,
+          0.00026595592498779297,
+          -0.015337444841861725
+        ],
+        [
+          0.009305059909820557,
+          0.03174784779548645,
+          0.015334093943238258
+        ]
+      ],
+      "originalFaces": 37441,
+      "displayFaces": 37441,
+      "explode": [
+        -0.07094113366530817,
+        -0.0017798466290011943,
+        -6.81369079002134e-06
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Brake master cylinder \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/brakeCylinder_a01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA brake master cylinder asset. A brake master cylinder converts pedal input into hydraulic pressure. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__red_a01"
+      ],
+      "center": [
+        -0.019175264984369278,
+        0.031621851958334446,
+        0.0009057166753336787
+      ],
+      "bounds": [
+        [
+          -0.02543213963508606,
+          0.030620547011494637,
+          -0.0037855280097573996
+        ],
+        [
+          -0.012918390333652496,
+          0.032623156905174255,
+          0.005596961360424757
+        ]
+      ],
+      "originalFaces": 5182,
+      "displayFaces": 5182,
+      "explode": [
+        -0.055604889124386984,
+        0.04401148232259582,
+        0.002626418740554064
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Brake master cylinder \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/brakeCylinder_a01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA brake master cylinder asset. A brake master cylinder converts pedal input into hydraulic pressure. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__red_a01",
+        "m_opaque__metal__aluminiumBrushed_e01"
+      ],
+      "center": [
+        -0.046385426074266434,
+        0.012481050565838814,
+        -6.94766640663147e-07
+      ],
+      "bounds": [
+        [
+          -0.049189455807209015,
+          0.0008183121681213379,
+          -0.011663433164358139
+        ],
+        [
+          -0.04358139634132385,
+          0.02414378896355629,
+          0.011662043631076813
+        ]
+      ],
+      "originalFaces": 3584,
+      "displayFaces": 3584,
+      "explode": [
+        -0.07070580764142102,
+        -0.006041614918303814,
+        -1.059040319512288e-06
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Brake master cylinder \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/brakeCylinder_a01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA brake master cylinder asset. A brake master cylinder converts pedal input into hydraulic pressure. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.03687342256307602,
+        0.026906815357506275,
+        -6.074551492929459e-07
+      ],
+      "bounds": [
+        [
+          -0.04202675074338913,
+          0.021936075761914253,
+          -0.005147723946720362
+        ],
+        [
+          -0.03172009438276291,
+          0.0318775549530983,
+          0.005146509036421776
+        ]
+      ],
+      "originalFaces": 23478,
+      "displayFaces": 23478,
+      "explode": [
+        -0.06826865314796281,
+        0.01937016629424103,
+        -1.1246622094568214e-06
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Brake master cylinder \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/brakeCylinder_a01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA brake master cylinder asset. A brake master cylinder converts pedal input into hydraulic pressure. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.02164987102150917,
+        0.03158669359982014,
+        -6.938353180885315e-07
+      ],
+      "bounds": [
+        [
+          -0.02680235356092453,
+          0.0315704308450222,
+          -0.005150612909346819
+        ],
+        [
+          -0.01649738848209381,
+          0.03160295635461807,
+          0.005149225238710642
+        ]
+      ],
+      "originalFaces": 320,
+      "displayFaces": 320,
+      "explode": [
+        -0.05815164267420291,
+        0.04067184280293827,
+        -1.8636445201978686e-06
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Brake master cylinder \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/brakeCylinder_a01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA brake master cylinder asset. A brake master cylinder converts pedal input into hydraulic pressure. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.02926342561841011,
+        0.02658915240317583,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.03440868854522705,
+          0.021443957462906837,
+          -0.015732645988464355
+        ],
+        [
+          -0.02411816269159317,
+          0.031734347343444824,
+          0.015732645988464355
+        ]
+      ],
+      "originalFaces": 47980,
+      "displayFaces": 47980,
+      "explode": [
+        -0.06704888500824917,
+        0.023243480060413692,
+        0.0
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__anodizedSteel_semiGloss_orande_a01": {
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/VisualMaterials/m_opaque__metal__anodizedSteel_semiGloss_orande_a01",
+      "baseColor": [
+        0.9037003517150879,
+        0.8451892137527466,
+        0.7853001356124878
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_anodizedSteel_semiGloss_orange_a01_tile_orm.png"
+          ],
+          "image": "color/7f78353fe9ebee1190e397a92fb6d64d38a244ea12ca8d4a7a09784a1668a8bc.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_anodizedSteel_semiGloss_orange_a01_tile_orm.png"
+          ],
+          "image": "color/7f78353fe9ebee1190e397a92fb6d64d38a244ea12ca8d4a7a09784a1668a8bc.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__rough_a01": {
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/VisualMaterials/m_opaque__metal__rough_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_rough_a01_tile_alb.png"
+          ],
+          "image": "color/2dbe51946f73ea5559c8d8d3867a23a9ff4d3028290c9d0c2d77121c99917bd2.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_rough_a01_tile_orm.png"
+          ],
+          "image": "color/3beb4bc13080a75d17206a296a63896e87e8a97854721a2270bcac4e602602f3.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_rough_a01_tile_orm.png"
+          ],
+          "image": "color/3beb4bc13080a75d17206a296a63896e87e8a97854721a2270bcac4e602602f3.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__black_b01": {
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/VisualMaterials/m_opaque__plastic__black_b01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_plastic_black_b01_tile_alb.png"
+          ],
+          "image": "color/74fab2d505c4856048435abc2b466292a96f866172aaa4cd1202dbeea53e8762.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_plastic_black_b01_tile_orm.png"
+          ],
+          "image": "color/0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_plastic_black_b01_tile_orm.png"
+          ],
+          "image": "color/0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__chromeClean_a01": {
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/VisualMaterials/m_opaque__metal__chromeClean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_chromeClean_a01_tile_alb.png"
+          ],
+          "image": "color/194ad479225d70650fd2e2f92563e48999c0deb0a2753260acbaefe38bc0940a.webp",
+          "mapping": {
+            "scale": [
+              7.400000095367432,
+              7.400000095367432
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_chromeClean_a01_tile_orm.png"
+          ],
+          "image": "color/ef42bfa0e588806865a94a3206b0dc256e216e700e2c426ad850c7343f7b9cae.webp",
+          "mapping": {
+            "scale": [
+              7.400000095367432,
+              7.400000095367432
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_chromeClean_a01_tile_orm.png"
+          ],
+          "image": "color/ef42bfa0e588806865a94a3206b0dc256e216e700e2c426ad850c7343f7b9cae.webp",
+          "mapping": {
+            "scale": [
+              7.400000095367432,
+              7.400000095367432
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__red_a01": {
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/VisualMaterials/m_opaque__plastic__red_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_plastic_red_a01_tile_alb.png"
+          ],
+          "image": "color/8b7dc725b13765edf8872962b784b1f965e12d0826809afbd7757d198b908df3.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_plastic_red_a01_tile_orm.png"
+          ],
+          "image": "color/fa399c8d5f221d3bcff5e82d5ee049145778b3aace5adad43e74cf6345cfb2a5.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_plastic_red_a01_tile_orm.png"
+          ],
+          "image": "color/fa399c8d5f221d3bcff5e82d5ee049145778b3aace5adad43e74cf6345cfb2a5.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__aluminiumBrushed_e01": {
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/VisualMaterials/m_opaque__metal__aluminiumBrushed_e01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_alb.png"
+          ],
+          "image": "color/ed04854247be3caaa7d32802563147cd31651516e9ac7069798677eb3a221aa8.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_orm.png"
+          ],
+          "image": "color/8007e641dfcc7383f2c5a0bc470eeaf3c3277472c38a3de1b8b2366efad92674.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_orm.png"
+          ],
+          "image": "color/8007e641dfcc7383f2c5a0bc470eeaf3c3277472c38a3de1b8b2366efad92674.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__aluminiumClean_a01": {
+      "sourcePrim": "/RootNode/Geometry/brakeCylinder_a01_obj_00/VisualMaterials/m_opaque__metal__aluminiumClean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_alb.png"
+          ],
+          "image": "color/a7765e297e26ad38cda8d081db4e51ea44e0ccc1eb8d427487c1a717bd590a3d.webp",
+          "mapping": {
+            "scale": [
+              16.19999885559082,
+              16.19999885559082
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png"
+          ],
+          "image": "color/23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9.webp",
+          "mapping": {
+            "scale": [
+              16.19999885559082,
+              16.19999885559082
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png"
+          ],
+          "image": "color/23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9.webp",
+          "mapping": {
+            "scale": [
+              16.19999885559082,
+              16.19999885559082
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

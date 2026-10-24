@@ -1,0 +1,136 @@
+{
+  "topologyCleanup": [],
+  "title": "Tire",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_wheelAssembly_tire_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/wheelAssembly_tire_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 499844,
+  "displayFaces": 499844,
+  "islandCount": 1,
+  "bounds": [
+    [
+      -0.3463597893714905,
+      6.622076559448242e-05,
+      -0.12699081003665924
+    ],
+    [
+      0.3475077748298645,
+      0.6939338445715942,
+      0.1269906610250473
+    ]
+  ],
+  "materials": [
+    "m_opaque__rubber__tire_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Tire",
+      "sourcePrim": "/RootNode/Geometry/tire_01_obj_00/tire_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source package",
+      "description": "A tire provides the vehicle\u2019s contact surface with the road. Its compliant structure supports load, while tread and rubber generate forces at the contact patch. This selection covers the complete visible source mesh; hidden internals are not inferred.",
+      "materials": [
+        "m_opaque__rubber__tire_a01"
+      ],
+      "center": [
+        0.0005739927291870117,
+        0.34700003266859436,
+        -7.450580596923828e-08
+      ],
+      "bounds": [
+        [
+          -0.3463597893714905,
+          6.622076559448242e-05,
+          -0.12699081003665924
+        ],
+        [
+          0.3475077748298645,
+          0.6939338445715942,
+          0.1269906610250473
+        ]
+      ],
+      "originalFaces": 499844,
+      "displayFaces": 499844,
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__rubber__tire_a01": {
+      "sourcePrim": "/RootNode/Geometry/tire_01_obj_00/VisualMaterials/m_opaque__rubber__tire_a01",
+      "baseColor": [
+        0.018059782683849335,
+        0.018059782683849335,
+        0.018059782683849335
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "wheelAssembly_tire_a01/simready_usd/Textures/T_dt_automotive_factory_tire_a_ORM.1001.png",
+            "wheelAssembly_tire_a01/simready_usd/Textures/T_dt_automotive_factory_tire_a_ORM.1002.png"
+          ],
+          "image": "color/25687218eb577f5261d457c4e4ef3b56df14a4cebcfec1f72f105675855f83bc.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "wheelAssembly_tire_a01/simready_usd/Textures/T_dt_automotive_factory_tire_a_ORM.1001.png",
+            "wheelAssembly_tire_a01/simready_usd/Textures/T_dt_automotive_factory_tire_a_ORM.1002.png"
+          ],
+          "image": "color/25687218eb577f5261d457c4e4ef3b56df14a4cebcfec1f72f105675855f83bc.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

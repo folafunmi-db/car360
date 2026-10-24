@@ -1,0 +1,192 @@
+{
+  "topologyCleanup": [],
+  "title": "Wheel rim",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_wheelAssembly_wheel_rim_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/wheelAssembly_wheel_rim_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 128916,
+  "displayFaces": 128916,
+  "islandCount": 2,
+  "bounds": [
+    [
+      -0.15800581872463226,
+      2.7179688107281663e-05,
+      -0.2525313198566437
+    ],
+    [
+      0.09698078036308289,
+      0.5053060650526398,
+      0.2527424395084381
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__steelStainless_clean_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Wheel rim \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wheelRim_01_obj_00/wheelRim_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA wheel rim asset. A wheel rim supports the tire and connects the wheel assembly to the hub. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.07303273677825928,
+        0.2526666074692123,
+        0.00011311843991279602
+      ],
+      "bounds": [
+        [
+          0.06812412291765213,
+          0.2216666042505615,
+          -0.03088192269206047
+        ],
+        [
+          0.07794135063886642,
+          0.28366661068786314,
+          0.031108159571886063
+        ]
+      ],
+      "originalFaces": 2012,
+      "displayFaces": 2012,
+      "explode": [
+        0.31327290809133307,
+        -4.5082993497850327e-08,
+        2.286834845178458e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Wheel rim \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wheelRim_01_obj_00/wheelRim_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA wheel rim asset. A wheel rim supports the tire and connects the wheel assembly to the hub. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.03051251918077469,
+        0.2526666223703735,
+        0.0001055598258972168
+      ],
+      "bounds": [
+        [
+          -0.15800581872463226,
+          2.7179688107281663e-05,
+          -0.2525313198566437
+        ],
+        [
+          0.09698078036308289,
+          0.5053060650526398,
+          0.2527424395084381
+        ]
+      ],
+      "originalFaces": 126904,
+      "displayFaces": 126904,
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__steelStainless_clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/wheelRim_01_obj_00/VisualMaterials/m_opaque__metal__steelStainless_clean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "wheelAssembly_wheel_rim_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_alb.png"
+          ],
+          "image": "color/7fd85ca255cdebee1b4876c59cbd4e9da3635a8e4e7a7c4d7ec3433191ebc4c3.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "wheelAssembly_wheel_rim_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/54d4da64ef8c369ac7e58b2dac781e04832e3c8de6985cecc12bad5f4cce7aa4.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "wheelAssembly_wheel_rim_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/54d4da64ef8c369ac7e58b2dac781e04832e3c8de6985cecc12bad5f4cce7aa4.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

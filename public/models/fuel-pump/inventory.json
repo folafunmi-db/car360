@@ -1,0 +1,1931 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 27183,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31357,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31375,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31378,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31396,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31399,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31417,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31420,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31438,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31542,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31544,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31545,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31546,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31549,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31550,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31567,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31584,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31653,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31688,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceFace": 31731,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    }
+  ],
+  "title": "Fuel pump assembly",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_fuelSystem_fuel_pump_assembly_b01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/fuelSystem_fuel_pump_assembly_b01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 145349,
+  "displayFaces": 145349,
+  "islandCount": 30,
+  "bounds": [
+    [
+      -0.10411479324102402,
+      1.5411525087813405e-05,
+      -0.08264018595218658
+    ],
+    [
+      0.12261778116226196,
+      0.05989991873415039,
+      0.030150655657052994
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__chrome_a01",
+    "m_opaque__rubber__glossy_black_a01",
+    "m_opaque__metal__glossy_a01",
+    "m_opaque__plastic__glossy_white_a01",
+    "m_opaque__plastic__green_a01",
+    "m_opaque__plastic__black_a01",
+    "m_opaque__plastic__gray_a01",
+    "m_opaque__metal__steel_a01",
+    "m_opaque__metal__bronzePolished_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. 20 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Fuel pump assembly \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__chrome_a01"
+      ],
+      "center": [
+        -0.008824888616800308,
+        0.030293667688088874,
+        -0.0001269262284040451
+      ],
+      "bounds": [
+        [
+          -0.10062631964683533,
+          0.005158692597465972,
+          -0.02526189759373665
+        ],
+        [
+          0.08297654241323471,
+          0.055428642778711776,
+          0.02500804513692856
+        ]
+      ],
+      "originalFaces": 11034,
+      "displayFaces": 11034,
+      "explode": [
+        -0.07999620685112117,
+        0.001486964001493892,
+        0.11558330521791238
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Fuel pump assembly \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        0.0909593403339386,
+        0.027471239677684764,
+        -0.02339117042720318
+      ],
+      "bounds": [
+        [
+          0.08645039051771164,
+          0.02256895042868183,
+          -0.026622163131833076
+        ],
+        [
+          0.09546829015016556,
+          0.0323735289266877,
+          -0.02016017772257328
+        ]
+      ],
+      "originalFaces": 812,
+      "displayFaces": 812,
+      "explode": [
+        0.1404236207314328,
+        -0.00427318648253369,
+        0.004904205905791756
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Fuel pump assembly \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        0.0912686139345169,
+        0.027838712557273368,
+        -0.01996053382754326
+      ],
+      "bounds": [
+        [
+          0.08635604381561279,
+          0.022528514265137176,
+          -0.021323176100850105
+        ],
+        [
+          0.09618118405342102,
+          0.03314891084940956,
+          -0.018597891554236412
+        ]
+      ],
+      "originalFaces": 600,
+      "displayFaces": 600,
+      "explode": [
+        0.1401168831140167,
+        -0.003619988485306499,
+        0.01073589155056176
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Fuel pump assembly \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        0.06040416471660137,
+        0.019656768067794303,
+        -0.03893924131989479
+      ],
+      "bounds": [
+        [
+          0.04828351363539696,
+          0.007890246807651977,
+          -0.050344567745923996
+        ],
+        [
+          0.07252481579780579,
+          0.03142328932793663,
+          -0.027533914893865585
+        ]
+      ],
+      "originalFaces": 14158,
+      "displayFaces": 14158,
+      "explode": [
+        0.13390207060706036,
+        -0.026964602733420554,
+        -0.033230261873431345
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Fuel pump assembly \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.10868055000901222,
+        0.031807637772577266,
+        0.012374464189633727
+      ],
+      "bounds": [
+        [
+          0.0966673493385315,
+          0.021672131492810706,
+          0.002951874863356352
+        ],
+        [
+          0.12069375067949295,
+          0.041943144052343825,
+          0.021797053515911102
+        ]
+      ],
+      "originalFaces": 9408,
+      "displayFaces": 9408,
+      "explode": [
+        0.13101729487759173,
+        0.002437702025049491,
+        0.05088841390141215
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Fuel pump assembly \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.09535124152898788,
+        0.0294095044946842,
+        -0.007091844570823014
+      ],
+      "bounds": [
+        [
+          0.09406058490276337,
+          0.026091268285232047,
+          -0.010405720211565495
+        ],
+        [
+          0.0966418981552124,
+          0.03272774070413635,
+          -0.003777968930080533
+        ]
+      ],
+      "originalFaces": 1636,
+      "displayFaces": 1636,
+      "explode": [
+        0.1372174286673961,
+        -0.0008736052653665105,
+        0.030524067575514614
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Fuel pump assembly \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_white_a01"
+      ],
+      "center": [
+        0.09213205799460411,
+        0.03020929545076416,
+        -0.008417925564572215
+      ],
+      "bounds": [
+        [
+          0.08626791089773178,
+          0.008199594914036254,
+          -0.02097240649163723
+        ],
+        [
+          0.09799620509147644,
+          0.052218995987492065,
+          0.0041365553624928
+        ]
+      ],
+      "originalFaces": 3150,
+      "displayFaces": 3150,
+      "explode": [
+        0.1374304762234147,
+        0.0004172470985240382,
+        0.029560019070873644
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Fuel pump assembly \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        0.08584321290254593,
+        0.030236055142300586,
+        -0.009070967556908727
+      ],
+      "bounds": [
+        [
+          0.08533511310815811,
+          0.007922755553441505,
+          -0.022496910765767097
+        ],
+        [
+          0.08635131269693375,
+          0.05254935473115967,
+          0.004354975651949644
+        ]
+      ],
+      "originalFaces": 1866,
+      "displayFaces": 1866,
+      "explode": [
+        0.13716741593575785,
+        0.0004985661529648565,
+        0.03075639860100841
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Fuel pump assembly \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        -0.044233813881874084,
+        0.029066978021579246,
+        -0.06426643952727318
+      ],
+      "bounds": [
+        [
+          -0.053964219987392426,
+          0.02030919492157028,
+          -0.07564566284418106
+        ],
+        [
+          -0.03450340777635574,
+          0.03782476112158821,
+          -0.052887216210365295
+        ]
+      ],
+      "originalFaces": 4272,
+      "displayFaces": 4272,
+      "explode": [
+        -0.11456360279898765,
+        -0.0019078197018918153,
+        -0.08144105693878886
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Fuel pump assembly \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        -0.04894697666168213,
+        0.021229440345483283,
+        -0.06083435006439686
+      ],
+      "bounds": [
+        [
+          -0.05103500559926033,
+          0.020059792324023704,
+          -0.06380880624055862
+        ],
+        [
+          -0.04685894772410393,
+          0.022399088366942863,
+          -0.05785989388823509
+        ]
+      ],
+      "originalFaces": 1434,
+      "displayFaces": 1434,
+      "explode": [
+        -0.11985026033705108,
+        -0.017974355708552443,
+        -0.07123160991869905
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Fuel pump assembly \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        -0.04824107512831688,
+        0.035156181081252555,
+        -0.055748775601387024
+      ],
+      "bounds": [
+        [
+          -0.0503510981798172,
+          0.03329673409374283,
+          -0.058447644114494324
+        ],
+        [
+          -0.04613105207681656,
+          0.03701562806876228,
+          -0.053049907088279724
+        ]
+      ],
+      "originalFaces": 1420,
+      "displayFaces": 1420,
+      "explode": [
+        -0.12466439960625708,
+        0.01127223709470051,
+        -0.0639752198847218
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Fuel pump assembly \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        -0.04979447275400162,
+        0.03286431822838114,
+        -0.07026597857475281
+      ],
+      "bounds": [
+        [
+          -0.05188317224383354,
+          0.030237635596709708,
+          -0.07541394978761673
+        ],
+        [
+          -0.04770577326416969,
+          0.035491000860052566,
+          -0.06511800736188889
+        ]
+      ],
+      "originalFaces": 512,
+      "displayFaces": 512,
+      "explode": [
+        -0.11261242316729353,
+        0.005543566596857244,
+        -0.0839572250338398
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Fuel pump assembly \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        -0.044260989874601364,
+        0.02762653678567932,
+        -0.057619594037532806
+      ],
+      "bounds": [
+        [
+          -0.054031163454055786,
+          0.019436195491867522,
+          -0.06351682543754578
+        ],
+        [
+          -0.03449081629514694,
+          0.03581687807949112,
+          -0.051722362637519836
+        ]
+      ],
+      "originalFaces": 9074,
+      "displayFaces": 9074,
+      "explode": [
+        -0.12118215554740472,
+        -0.005278976742065319,
+        -0.07105013862792627
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Fuel pump assembly \u00b7 region 014 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        -0.03878354839980602,
+        0.021522085181491832,
+        -0.06067647971212864
+      ],
+      "bounds": [
+        [
+          -0.03982985019683838,
+          0.02101705782027767,
+          -0.06156635284423828
+        ],
+        [
+          -0.037737246602773666,
+          0.022027112542705993,
+          -0.059786606580019
+        ]
+      ],
+      "originalFaces": 188,
+      "displayFaces": 188,
+      "explode": [
+        -0.11310735337680586,
+        -0.01986312648528467,
+        -0.08107581289096114
+      ]
+    },
+    {
+      "id": "mesh01-island0015",
+      "label": "Fuel pump assembly \u00b7 region 015 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        -0.03704758733510971,
+        0.026826568878310184,
+        -0.05706438235938549
+      ],
+      "bounds": [
+        [
+          -0.03834523260593414,
+          0.021552441640811423,
+          -0.06131656840443611
+        ],
+        [
+          -0.03574994206428528,
+          0.032100696115808944,
+          -0.05281219631433487
+        ]
+      ],
+      "originalFaces": 696,
+      "displayFaces": 696,
+      "explode": [
+        -0.1168339542055524,
+        -0.00790120118587216,
+        -0.07777212085395027
+      ]
+    },
+    {
+      "id": "mesh01-island0016",
+      "label": "Fuel pump assembly \u00b7 region 016 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__green_a01"
+      ],
+      "center": [
+        -0.09544389322400093,
+        0.025127673520760993,
+        0.013509669224731624
+      ],
+      "bounds": [
+        [
+          -0.10411479324102402,
+          0.014000590889769057,
+          0.0023730506654828787
+        ],
+        [
+          -0.08677299320697784,
+          0.03625475615175293,
+          0.02464628778398037
+        ]
+      ],
+      "originalFaces": 5076,
+      "displayFaces": 5076,
+      "explode": [
+        -0.13129681507148655,
+        -0.0060572154334440015,
+        0.04985540202307972
+      ]
+    },
+    {
+      "id": "mesh01-island0017",
+      "label": "Fuel pump assembly \u00b7 region 017 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.04565240070223808,
+        0.03438623435707615,
+        -0.06685512699186802
+      ],
+      "bounds": [
+        [
+          -0.04848611354827881,
+          0.030920382588224868,
+          -0.07343722134828568
+        ],
+        [
+          -0.04281868785619736,
+          0.03785208612592743,
+          -0.06027303263545036
+        ]
+      ],
+      "originalFaces": 2736,
+      "displayFaces": 2736,
+      "explode": [
+        -0.11278076269023798,
+        0.009096939628164682,
+        -0.08341972113365004
+      ]
+    },
+    {
+      "id": "mesh01-island0018",
+      "label": "Fuel pump assembly \u00b7 region 018 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.045955825597047806,
+        0.028629248960929374,
+        -0.06899167783558369
+      ],
+      "bounds": [
+        [
+          -0.04878953471779823,
+          0.025169126688557128,
+          -0.075579933822155
+        ],
+        [
+          -0.04312211647629738,
+          0.03208937123330162,
+          -0.062403421849012375
+        ]
+      ],
+      "originalFaces": 2736,
+      "displayFaces": 2736,
+      "explode": [
+        -0.11112962246983525,
+        -0.0026740364953801348,
+        -0.08604743550007439
+      ]
+    },
+    {
+      "id": "mesh01-island0019",
+      "label": "Fuel pump assembly \u00b7 region 019 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.009619350079447031,
+        0.0299576651296191,
+        -0.00012692995369434357
+      ],
+      "bounds": [
+        [
+          -0.034595176577568054,
+          1.5411525087813405e-05,
+          -0.03040451556444168
+        ],
+        [
+          0.015356476418673992,
+          0.05989991873415039,
+          0.030150655657052994
+        ]
+      ],
+      "originalFaces": 6560,
+      "displayFaces": 6560,
+      "explode": [
+        -0.08232769372429719,
+        0.0,
+        0.11394408920011828
+      ]
+    },
+    {
+      "id": "mesh01-island0020",
+      "label": "Fuel pump assembly \u00b7 region 020 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 20,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        0.007632508873939514,
+        0.016780970617251853,
+        -0.052184225991368294
+      ],
+      "bounds": [
+        [
+          -0.08073722571134567,
+          0.00020477175624893096,
+          -0.07988272607326508
+        ],
+        [
+          0.0960022434592247,
+          0.033357169478254775,
+          -0.024485725909471512
+        ]
+      ],
+      "originalFaces": 10800,
+      "displayFaces": 10800,
+      "explode": [
+        -0.0078103144617213,
+        -0.06356706343645369,
+        -0.1251372528533414
+      ]
+    },
+    {
+      "id": "mesh01-island0021",
+      "label": "Fuel pump assembly \u00b7 region 021 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 21,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        0.006548002362251282,
+        0.01932517252774761,
+        -0.053639184683561325
+      ],
+      "bounds": [
+        [
+          -0.08138135820627213,
+          0.0022455491116814413,
+          -0.08264018595218658
+        ],
+        [
+          0.09447736293077469,
+          0.03640479594381378,
+          -0.024638183414936066
+        ]
+      ],
+      "originalFaces": 10800,
+      "displayFaces": 10800,
+      "explode": [
+        -0.01287858605150231,
+        -0.050649859980271404,
+        -0.1304984226835679
+      ]
+    },
+    {
+      "id": "mesh01-island0022",
+      "label": "Fuel pump assembly \u00b7 region 022 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 22,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__gray_a01"
+      ],
+      "center": [
+        0.11664609983563423,
+        0.031809358856695155,
+        0.012388153700158
+      ],
+      "bounds": [
+        [
+          0.1106744185090065,
+          0.027199128641801337,
+          0.007714421954005957
+        ],
+        [
+          0.12261778116226196,
+          0.03641958907158897,
+          0.017061885446310043
+        ]
+      ],
+      "originalFaces": 16822,
+      "displayFaces": 16822,
+      "explode": [
+        0.13225852028512852,
+        0.002280396397649136,
+        0.047577181735197725
+      ]
+    },
+    {
+      "id": "mesh01-island0023",
+      "label": "Fuel pump assembly \u00b7 region 023 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 23,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__gray_a01"
+      ],
+      "center": [
+        -0.0926809087395668,
+        0.03926330991001652,
+        -0.017449020873755217
+      ],
+      "bounds": [
+        [
+          -0.10076825320720673,
+          0.03494949638755844,
+          -0.02176283486187458
+        ],
+        [
+          -0.08459356427192688,
+          0.04357712343247459,
+          -0.013135206885635853
+        ]
+      ],
+      "originalFaces": 17494,
+      "displayFaces": 17494,
+      "explode": [
+        -0.13947800514175668,
+        0.012733269658572135,
+        0.01203555329365382
+      ]
+    },
+    {
+      "id": "mesh01-island0024",
+      "label": "Fuel pump assembly \u00b7 region 024 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 24,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_white_a01"
+      ],
+      "center": [
+        0.013851616531610489,
+        0.01852699182839916,
+        -0.058330196887254715
+      ],
+      "bounds": [
+        [
+          0.012216500006616116,
+          0.011676255612688521,
+          -0.06945725530385971
+        ],
+        [
+          0.015486733056604862,
+          0.0253777280441098,
+          -0.04720313847064972
+        ]
+      ],
+      "originalFaces": 4963,
+      "displayFaces": 4963,
+      "explode": [
+        0.018814625636752774,
+        -0.0467517627236013,
+        -0.13123028294563388
+      ]
+    },
+    {
+      "id": "mesh01-island0025",
+      "label": "Fuel pump assembly \u00b7 region 025 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 25,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_white_a01"
+      ],
+      "center": [
+        0.013844236731529236,
+        0.018525365739183883,
+        -0.05603632517158985
+      ],
+      "bounds": [
+        [
+          0.012540818192064762,
+          0.01190317980857418,
+          -0.06465338170528412
+        ],
+        [
+          0.01514765527099371,
+          0.025147551669793586,
+          -0.047419268637895584
+        ]
+      ],
+      "originalFaces": 862,
+      "displayFaces": 862,
+      "explode": [
+        0.02002633413867152,
+        -0.0498497431679175,
+        -0.129904017122894
+      ]
+    },
+    {
+      "id": "mesh01-island0026",
+      "label": "Fuel pump assembly \u00b7 region 026 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 26,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_white_a01"
+      ],
+      "center": [
+        0.014202828984707594,
+        0.024597533046322326,
+        -0.057353537529706955
+      ],
+      "bounds": [
+        [
+          0.013367070816457272,
+          0.023932656272368888,
+          -0.05821480602025986
+        ],
+        [
+          0.015038587152957916,
+          0.025262409820275764,
+          -0.05649226903915405
+        ]
+      ],
+      "originalFaces": 180,
+      "displayFaces": 180,
+      "explode": [
+        0.021782841378122475,
+        -0.023581298047536246,
+        -0.13685954413739299
+      ]
+    },
+    {
+      "id": "mesh01-island0027",
+      "label": "Fuel pump assembly \u00b7 region 027 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 27,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_white_a01"
+      ],
+      "center": [
+        0.014148620422929525,
+        0.02377802878530548,
+        -0.057175375521183014
+      ],
+      "bounds": [
+        [
+          0.011933323927223682,
+          0.021900629623847465,
+          -0.05817174166440964
+        ],
+        [
+          0.01636391691863537,
+          0.025655427946763495,
+          -0.05617900937795639
+        ]
+      ],
+      "originalFaces": 572,
+      "displayFaces": 572,
+      "explode": [
+        0.02156686534008292,
+        -0.027215018013974763,
+        -0.1362179053263849
+      ]
+    },
+    {
+      "id": "mesh01-island0028",
+      "label": "Fuel pump assembly \u00b7 region 028 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 28,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_a01"
+      ],
+      "center": [
+        0.08809861540794373,
+        0.03180787246586607,
+        0.012374231358990073
+      ],
+      "bounds": [
+        [
+          0.08165130019187927,
+          0.023010140284018973,
+          0.0018102987669408321
+        ],
+        [
+          0.09454593062400818,
+          0.040605604647713164,
+          0.022938163951039314
+        ]
+      ],
+      "originalFaces": 1680,
+      "displayFaces": 1680,
+      "explode": [
+        0.12621642100544542,
+        0.0029617637754235904,
+        0.06182028503267308
+      ]
+    },
+    {
+      "id": "mesh01-island0029",
+      "label": "Fuel pump assembly \u00b7 region 029 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 29,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_a01"
+      ],
+      "center": [
+        0.08349261805415154,
+        0.030292707494514445,
+        -0.0017077848315238953
+      ],
+      "bounds": [
+        [
+          0.08165013790130615,
+          0.007885543628650168,
+          -0.022534143179655075
+        ],
+        [
+          0.08533509820699692,
+          0.05269987136037872,
+          0.019118573516607285
+        ]
+      ],
+      "originalFaces": 2296,
+      "displayFaces": 2296,
+      "explode": [
+        0.1334720300654711,
+        0.0006023451981165987,
+        0.04411302515210769
+      ]
+    },
+    {
+      "id": "mesh01-island0030",
+      "label": "Fuel pump assembly \u00b7 region 030 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/fuelPump_01_mesh_00",
+      "sourceIsland": 30,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA fuel pump assembly asset. A fuel pump assembly supplies fuel from the tank toward the engine. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronzePolished_a01"
+      ],
+      "center": [
+        0.09561436623334885,
+        0.031807852908092,
+        0.012374294456094503
+      ],
+      "bounds": [
+        [
+          0.09456191956996918,
+          0.02176556736143158,
+          0.002346518449485302
+        ],
+        [
+          0.09666681289672852,
+          0.041850138454752425,
+          0.022402070462703705
+        ]
+      ],
+      "originalFaces": 1512,
+      "displayFaces": 1512,
+      "explode": [
+        0.12830355107978,
+        0.0027487004067306814,
+        0.05737375745058465
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__chrome_a01": {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/VisualMaterials/m_opaque__metal__chrome_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_metal_chrome_a01_tile_alb.png"
+          ],
+          "image": "color/abd1a44e96a2192d073f407a033346f781ecb4806dbe9bb06786713c37ffbbf7.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_metal_chrome_a01_tile_orm.png"
+          ],
+          "image": "color/8929777eff60f6e624755f79c4a05bc69184664f911058bc150415af648ecbec.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_metal_chrome_a01_tile_orm.png"
+          ],
+          "image": "color/8929777eff60f6e624755f79c4a05bc69184664f911058bc150415af648ecbec.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__rubber__glossy_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/VisualMaterials/m_opaque__rubber__glossy_black_a01",
+      "baseColor": [
+        0.0005246028304100037,
+        0.0006819997797720134,
+        0.004246699158102274
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/380c45c7a96f18c5778cbe9dd5dd07c2ef095a6ef43489058d91936a9af8d9cd.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/380c45c7a96f18c5778cbe9dd5dd07c2ef095a6ef43489058d91936a9af8d9cd.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__glossy_a01": {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/VisualMaterials/m_opaque__metal__glossy_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_metal_glossy_a01_tile_alb.png"
+          ],
+          "image": "color/bbb6a7fd1d0627aa44115b96a93c293d11b8eb164b5e0cbd767813644e47e65b.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/6d9b0891ee9d4a8dca391cfe5f0f0800d40754465d0b0ca25b95352565457e8d.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/6d9b0891ee9d4a8dca391cfe5f0f0800d40754465d0b0ca25b95352565457e8d.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__glossy_white_a01": {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/VisualMaterials/m_opaque__plastic__glossy_white_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_plastic_glossy_white_a01_tile_alb.png"
+          ],
+          "image": "color/fb0b238d43a1ca1e7adf83782629cd6f8fb5e2f7eb98bf42839e63aa0bdad223.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_plastic_glossy_white_a01_tile_orm.png"
+          ],
+          "image": "color/9a4389739da9ee7325972569e730a32a98ddeb6903d46a8d26fc0a136078f5ad.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_plastic_glossy_white_a01_tile_orm.png"
+          ],
+          "image": "color/9a4389739da9ee7325972569e730a32a98ddeb6903d46a8d26fc0a136078f5ad.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__green_a01": {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/VisualMaterials/m_opaque__plastic__green_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_plastic_green_a01_tile_alb.png"
+          ],
+          "image": "color/7914ddda7d7e86f5920e97220515f21e9e7e1b776d4818544a31b72ee8d99920.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_plastic_green_a01_tile_orm.png"
+          ],
+          "image": "color/3fa9e3b0c4657bcdba434722d62c0708f4988489b9431c02c5ac1befbce12368.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_plastic_green_a01_tile_orm.png"
+          ],
+          "image": "color/3fa9e3b0c4657bcdba434722d62c0708f4988489b9431c02c5ac1befbce12368.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__black_a01": {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/VisualMaterials/m_opaque__plastic__black_a01",
+      "baseColor": [
+        0.0005850019515492022,
+        0.001669206190854311,
+        0.005040240008383989
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__gray_a01": {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/VisualMaterials/m_opaque__plastic__gray_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_plastic_gray_a01_tile_alb.png"
+          ],
+          "image": "color/d6fe1469c0fd8f436d8056e09f17c67e738f2b19ad317d661d196bf66249a767.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_plastic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/8f2fecd0faff1f28426d6402944290f96b0302969582ff6fc4fc312b6de20b11.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_plastic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/8f2fecd0faff1f28426d6402944290f96b0302969582ff6fc4fc312b6de20b11.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steel_a01": {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/VisualMaterials/m_opaque__metal__steel_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_metal_steel_a01_tile_alb.png"
+          ],
+          "image": "color/e61898b1e1a7b64dba44ee6e3b8b0d66f873508c09e141394d5535d208d96b12.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_metal_steel_a01_tile_orm.png"
+          ],
+          "image": "color/20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_metal_steel_a01_tile_orm.png"
+          ],
+          "image": "color/20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__bronzePolished_a01": {
+      "sourcePrim": "/RootNode/Geometry/fuelPump_01_obj_00/VisualMaterials/m_opaque__metal__bronzePolished_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_metal_bronzePolished_a01_tile_alb.png"
+          ],
+          "image": "color/24bface22f73d6caf26510ff07b9a15e2b4d716fa610f02bf000c5cee5057528.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_metal_bronzePolished_a01_tile_orm.png"
+          ],
+          "image": "color/02bb406ae220814968c7a3dfd1b9fb941478d96a496f5d837b585236a5d5690e.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "fuelSystem_fuel_pump_assembly_b01/simready_usd/Textures/t_metal_bronzePolished_a01_tile_orm.png"
+          ],
+          "image": "color/02bb406ae220814968c7a3dfd1b9fb941478d96a496f5d837b585236a5d5690e.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

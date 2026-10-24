@@ -1,0 +1,1661 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 26031,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    }
+  ],
+  "title": "Front axle differential",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_drivetrain_front_axle_differential_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/drivetrain_front_axle_differential_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 2,
+  "originalFaces": 259120,
+  "displayFaces": 259120,
+  "islandCount": 39,
+  "bounds": [
+    [
+      -0.15017829835414886,
+      0.0008352398872375488,
+      -0.10675609111785889
+    ],
+    [
+      0.20926534383636855,
+      0.3086857795715332,
+      0.1007571741938591
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__copper_drivetrain_front_axle_differential_a01",
+    "m_opaque__pastic__drivetrain_front_axle_differential_a01",
+    "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. 1 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Front axle differential \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__copper_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.1764966920018196,
+        0.142635527998209,
+        -3.6135315895080566e-07
+      ],
+      "bounds": [
+        [
+          0.16404274106025696,
+          0.0770377442240715,
+          -0.06559835374355316
+        ],
+        [
+          0.18895064294338226,
+          0.2082333117723465,
+          0.06559763103723526
+        ]
+      ],
+      "originalFaces": 3932,
+      "displayFaces": 3932,
+      "explode": [
+        0.22205441124895206,
+        -0.018321521701543365,
+        0.0045318025200302035
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Front axle differential \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__copper_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.1594223827123642,
+        0.1390201933681965,
+        -0.004259493201971054
+      ],
+      "bounds": [
+        [
+          0.15480172634124756,
+          0.049322254955768585,
+          -0.09355414658784866
+        ],
+        [
+          0.16404303908348083,
+          0.2287181317806244,
+          0.08503516018390656
+        ]
+      ],
+      "originalFaces": 3736,
+      "displayFaces": 3736,
+      "explode": [
+        0.22122600870598347,
+        -0.026810886430062617,
+        -0.002146249639213009
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Front axle differential \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__copper_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.18587788194417953,
+        0.142644964158535,
+        -1.3349577784538269e-05
+      ],
+      "bounds": [
+        [
+          0.18255390226840973,
+          0.1130116879940033,
+          -0.02964652329683304
+        ],
+        [
+          0.18920186161994934,
+          0.1722782403230667,
+          0.029619824141263962
+        ]
+      ],
+      "originalFaces": 2176,
+      "displayFaces": 2176,
+      "explode": [
+        0.22214855782324935,
+        -0.017215991350373723,
+        0.004243211700314488
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Front axle differential \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__pastic__drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.015594122698530555,
+        0.23530949652194977,
+        0.08435768261551857
+      ],
+      "bounds": [
+        [
+          0.002454120200127363,
+          0.21487388014793396,
+          0.06795819103717804
+        ],
+        [
+          0.028734125196933746,
+          0.2557451128959656,
+          0.1007571741938591
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        -0.025983496520171217,
+        0.15003830355709852,
+        0.1627198276822883
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Front axle differential \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__pastic__drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.043365178629755974,
+        0.23089265078306198,
+        -0.07546436972916126
+      ],
+      "bounds": [
+        [
+          -0.0583864189684391,
+          0.21068646013736725,
+          -0.08931606262922287
+        ],
+        [
+          -0.028343938291072845,
+          0.2510988414287567,
+          -0.061612676829099655
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        -0.12701971185045732,
+        0.13263550766055204,
+        -0.12624655185672923
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Front axle differential \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.004186943173408508,
+        0.15476050972938538,
+        -0.008314315229654312
+      ],
+      "bounds": [
+        [
+          -0.15017829835414886,
+          0.0008352398872375488,
+          -0.10675609111785889
+        ],
+        [
+          0.15855218470096588,
+          0.3086857795715332,
+          0.09012746065855026
+        ]
+      ],
+      "originalFaces": 46170,
+      "displayFaces": 46170,
+      "explode": [
+        -0.13100899443312358,
+        0.0,
+        -0.027460093299547836
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Front axle differential \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.1443144679069519,
+        0.13902096450328827,
+        -0.004256255924701691
+      ],
+      "bounds": [
+        [
+          0.13383153080940247,
+          0.048356711864471436,
+          -0.09451606124639511
+        ],
+        [
+          0.15479740500450134,
+          0.2296852171421051,
+          0.08600354939699173
+        ]
+      ],
+      "originalFaces": 5286,
+      "displayFaces": 5286,
+      "explode": [
+        0.220775547539923,
+        -0.030276885062676697,
+        -0.0024175992240356276
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Front axle differential \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.07507206127047539,
+        0.04596149921417236,
+        -0.00896196928806603
+      ],
+      "bounds": [
+        [
+          -0.08378691971302032,
+          0.03706614673137665,
+          -0.01911158300936222
+        ],
+        [
+          -0.06635720282793045,
+          0.05485685169696808,
+          0.0011876444332301617
+        ]
+      ],
+      "originalFaces": 1092,
+      "displayFaces": 1092,
+      "explode": [
+        -0.15434328412449805,
+        -0.16051524972182124,
+        -0.008796715242931772
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Front axle differential \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.17069405317306519,
+        0.0627693347632885,
+        -0.01411137729883194
+      ],
+      "bounds": [
+        [
+          0.1640428900718689,
+          0.05128104239702225,
+          -0.025599665939807892
+        ],
+        [
+          0.17734521627426147,
+          0.07425762712955475,
+          -0.0026230886578559875
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        0.1862994428739201,
+        -0.121415800514918,
+        -0.014666216855344982
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Front axle differential \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.170693039894104,
+        0.19878020882606506,
+        0.05829131789505482
+      ],
+      "bounds": [
+        [
+          0.16404187679290771,
+          0.1872919201850891,
+          0.046803031116724014
+        ],
+        [
+          0.1773442029953003,
+          0.21026849746704102,
+          0.06977960467338562
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        0.19653219064675406,
+        0.06129165773698066,
+        0.08533936769217436
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Front axle differential \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.17069291323423386,
+        0.21502331644296646,
+        -0.0352012999355793
+      ],
+      "bounds": [
+        [
+          0.16404175758361816,
+          0.2035350203514099,
+          -0.04668958857655525
+        ],
+        [
+          0.17734406888484955,
+          0.226511612534523,
+          -0.023713011294603348
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        0.20058899165579142,
+        0.08564015466729163,
+        -0.04576240030565061
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Front axle differential \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.1706935465335846,
+        0.1311352252960205,
+        -0.08027325943112373
+      ],
+      "bounds": [
+        [
+          0.1640423834323883,
+          0.11964693665504456,
+          -0.09176154434680939
+        ],
+        [
+          0.17734470963478088,
+          0.14262351393699646,
+          -0.06878497451543808
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        0.1934052480193038,
+        -0.03237161335572608,
+        -0.10588137529328917
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Front axle differential \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.17069373279809952,
+        0.1047712117433548,
+        0.07119200006127357
+      ],
+      "bounds": [
+        [
+          0.16404257714748383,
+          0.09328292310237885,
+          0.05970371514558792
+        ],
+        [
+          0.1773448884487152,
+          0.11625950038433075,
+          0.08268028497695923
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        0.18823238167016051,
+        -0.06666376631059032,
+        0.09893881795698499
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Front axle differential \u00b7 region 014 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.09240476787090302,
+        0.08162885159254074,
+        0.07343368232250214
+      ],
+      "bounds": [
+        [
+          0.08089236915111542,
+          0.07012937217950821,
+          0.06634917855262756
+        ],
+        [
+          0.10391716659069061,
+          0.09312833100557327,
+          0.08051818609237671
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        0.11384572152527876,
+        -0.13244609408767677,
+        0.13842528958960623
+      ]
+    },
+    {
+      "id": "mesh01-island0015",
+      "label": "Front axle differential \u00b7 region 015 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.06038669869303703,
+        0.04623335972428322,
+        0.07381656765937805
+      ],
+      "bounds": [
+        [
+          0.04887670278549194,
+          0.03471679240465164,
+          0.0666162297129631
+        ],
+        [
+          0.07189669460058212,
+          0.057749927043914795,
+          0.081016905605793
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        0.050358578430333895,
+        -0.17719553277752054,
+        0.12541982972730406
+      ]
+    },
+    {
+      "id": "mesh01-island0016",
+      "label": "Front axle differential \u00b7 region 016 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.014643467962741852,
+        0.019346214830875397,
+        0.07342192903161049
+      ],
+      "bounds": [
+        [
+          -0.02613338828086853,
+          0.007824420928955078,
+          0.066197969019413
+        ],
+        [
+          -0.0031535476446151733,
+          0.030868008732795715,
+          0.08064588904380798
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        -0.06091851316742623,
+        -0.18668928061022153,
+        0.10535855069887523
+      ]
+    },
+    {
+      "id": "mesh01-island0017",
+      "label": "Front axle differential \u00b7 region 017 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.12144970893859863,
+        0.13866498321294785,
+        0.07170725986361504
+      ],
+      "bounds": [
+        [
+          -0.13296619057655334,
+          0.1271783858537674,
+          0.06460662186145782
+        ],
+        [
+          -0.10993322730064392,
+          0.1501515805721283,
+          0.07880789786577225
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        -0.19883836057584553,
+        -0.021195705724891652,
+        0.09837898845278513
+      ]
+    },
+    {
+      "id": "mesh01-island0018",
+      "label": "Front axle differential \u00b7 region 018 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.10327903926372528,
+        0.20796074718236923,
+        0.07082138955593109
+      ],
+      "bounds": [
+        [
+          -0.11479267477989197,
+          0.19646577537059784,
+          0.06373603641986847
+        ],
+        [
+          -0.0917654037475586,
+          0.21945571899414062,
+          0.07790674269199371
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        -0.1838498643372115,
+        0.07363851661047217,
+        0.10218108044671255
+      ]
+    },
+    {
+      "id": "mesh01-island0019",
+      "label": "Front axle differential \u00b7 region 019 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.03670530021190643,
+        0.25039320439100266,
+        0.07051464542746544
+      ],
+      "bounds": [
+        [
+          -0.04819208383560181,
+          0.2388981431722641,
+          0.06365273892879486
+        ],
+        [
+          -0.02521851658821106,
+          0.2618882656097412,
+          0.07737655192613602
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        -0.10728128045221266,
+        0.15486460708396133,
+        0.11904645011054872
+      ]
+    },
+    {
+      "id": "mesh01-island0020",
+      "label": "Front axle differential \u00b7 region 020 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 20,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.06877121329307556,
+        0.23505951464176178,
+        0.07159192487597466
+      ],
+      "bounds": [
+        [
+          0.05728376656770706,
+          0.22355350852012634,
+          0.06463785469532013
+        ],
+        [
+          0.08025866001844406,
+          0.24656552076339722,
+          0.07854599505662918
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        0.07509926930327812,
+        0.15372805561192085,
+        0.14280112609692994
+      ]
+    },
+    {
+      "id": "mesh01-island0021",
+      "label": "Front axle differential \u00b7 region 021 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 21,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.0886283628642559,
+        0.2081635519862175,
+        0.0727650597691536
+      ],
+      "bounds": [
+        [
+          0.07712361961603165,
+          0.19665081799030304,
+          0.06563316285610199
+        ],
+        [
+          0.10013310611248016,
+          0.21967628598213196,
+          0.0798969566822052
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        0.11978658917111419,
+        0.10826750601294824,
+        0.15360239953577
+      ]
+    },
+    {
+      "id": "mesh01-island0022",
+      "label": "Front axle differential \u00b7 region 022 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 22,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.09350693225860596,
+        0.059962961822748184,
+        0.06764912605285645
+      ],
+      "bounds": [
+        [
+          -0.10499641299247742,
+          0.048474885523319244,
+          0.06085415184497833
+        ],
+        [
+          -0.0820174515247345,
+          0.07145103812217712,
+          0.07444410026073456
+        ]
+      ],
+      "originalFaces": 5952,
+      "displayFaces": 5952,
+      "explode": [
+        -0.16070001233111308,
+        -0.12380260696793899,
+        0.09226482261068696
+      ]
+    },
+    {
+      "id": "mesh01-island0023",
+      "label": "Front axle differential \u00b7 region 023 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 23,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.01704235002398491,
+        0.13362690061330795,
+        0.07533897086977959
+      ],
+      "bounds": [
+        [
+          -0.14363735914230347,
+          0.0011315792798995972,
+          0.05679430067539215
+        ],
+        [
+          0.10955265909433365,
+          0.2661222219467163,
+          0.09388364106416702
+        ]
+      ],
+      "originalFaces": 40292,
+      "displayFaces": 40292,
+      "explode": [
+        -0.11096317031983774,
+        -0.050338270566377456,
+        0.18659477563859136
+      ]
+    },
+    {
+      "id": "mesh01-island0024",
+      "label": "Front axle differential \u00b7 region 024 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 24,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.015726101584732533,
+        0.0886816494166851,
+        -0.004846915602684021
+      ],
+      "bounds": [
+        [
+          -0.048233628273010254,
+          0.05619911849498749,
+          -0.03777484595775604
+        ],
+        [
+          0.01678142510354519,
+          0.12116418033838272,
+          0.028081014752388
+        ]
+      ],
+      "originalFaces": 3200,
+      "displayFaces": 3200,
+      "explode": [
+        -0.1259186396480453,
+        -0.1838000717695066,
+        -0.005138750175804206
+      ]
+    },
+    {
+      "id": "mesh01-island0025",
+      "label": "Front axle differential \u00b7 region 025 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 25,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.015744228847324848,
+        0.08867450430989265,
+        -0.004846916068345308
+      ],
+      "bounds": [
+        [
+          -0.037000738084316254,
+          0.06741799414157867,
+          -0.004846995696425438
+        ],
+        [
+          0.005512280389666557,
+          0.10993101447820663,
+          -0.004846836440265179
+        ]
+      ],
+      "originalFaces": 256,
+      "displayFaces": 256,
+      "explode": [
+        -0.12594369613912376,
+        -0.1837829323310143,
+        -0.005137716738909581
+      ]
+    },
+    {
+      "id": "mesh01-island0026",
+      "label": "Front axle differential \u00b7 region 026 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 26,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.0001806030049920082,
+        0.14235693216323853,
+        -0.08605953305959702
+      ],
+      "bounds": [
+        [
+          -0.02424820140004158,
+          0.11792811751365662,
+          -0.08943681418895721
+        ],
+        [
+          0.024609407410025597,
+          0.16678574681282043,
+          -0.08268225193023682
+        ]
+      ],
+      "originalFaces": 3096,
+      "displayFaces": 3096,
+      "explode": [
+        -0.07355227589227126,
+        -0.031070185369686917,
+        -0.20806028751018274
+      ]
+    },
+    {
+      "id": "mesh01-island0027",
+      "label": "Front axle differential \u00b7 region 027 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 27,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.00018061790615320206,
+        0.14235693216323853,
+        0.06730828061699867
+      ],
+      "bounds": [
+        [
+          -0.024248182773590088,
+          0.11792811751365662,
+          0.06393100321292877
+        ],
+        [
+          0.024609418585896492,
+          0.16678574681282043,
+          0.07068555802106857
+        ]
+      ],
+      "originalFaces": 3096,
+      "displayFaces": 3096,
+      "explode": [
+        -0.08476708998649397,
+        -0.035807600835606516,
+        0.2029697837715725
+      ]
+    },
+    {
+      "id": "mesh01-island0028",
+      "label": "Front axle differential \u00b7 region 028 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 28,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.029656952247023582,
+        0.14263951033353806,
+        -0.010018807835876942
+      ],
+      "bounds": [
+        [
+          -0.03824121505022049,
+          0.1156976968050003,
+          -0.03698132932186127
+        ],
+        [
+          -0.021072689443826675,
+          0.1695813238620758,
+          0.016943713650107384
+        ]
+      ],
+      "originalFaces": 3584,
+      "displayFaces": 3584,
+      "explode": [
+        -0.21686767602617746,
+        -0.04440256553041197,
+        -0.025713813719123946
+      ]
+    },
+    {
+      "id": "mesh01-island0029",
+      "label": "Front axle differential \u00b7 region 029 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 29,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.05271653924137354,
+        0.131852887570858,
+        -0.004642076790332794
+      ],
+      "bounds": [
+        [
+          0.020209016278386116,
+          0.09937036037445068,
+          -0.03757000342011452
+        ],
+        [
+          0.08522406220436096,
+          0.16433541476726532,
+          0.02828584983944893
+        ]
+      ],
+      "originalFaces": 3200,
+      "displayFaces": 3200,
+      "explode": [
+        0.1197272519180291,
+        -0.11835604781905812,
+        -0.008486861363053324
+      ]
+    },
+    {
+      "id": "mesh01-island0030",
+      "label": "Front axle differential \u00b7 region 030 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 30,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.05269841477274895,
+        0.13184573873877525,
+        -0.004642078652977943
+      ],
+      "bounds": [
+        [
+          0.03144190460443497,
+          0.11058922857046127,
+          -0.004642158281058073
+        ],
+        [
+          0.07395492494106293,
+          0.15310224890708923,
+          -0.004641999024897814
+        ]
+      ],
+      "originalFaces": 256,
+      "displayFaces": 256,
+      "explode": [
+        0.1196336088301354,
+        -0.11839298345148565,
+        -0.008486870986719927
+      ]
+    },
+    {
+      "id": "mesh01-island0031",
+      "label": "Front axle differential \u00b7 region 031 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 31,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.00020744651556015015,
+        0.142063956707716,
+        0.03124730009585619
+      ],
+      "bounds": [
+        [
+          -0.038627587258815765,
+          0.10322248190641403,
+          0.01478409580886364
+        ],
+        [
+          0.039042480289936066,
+          0.18090543150901794,
+          0.04771050438284874
+        ]
+      ],
+      "originalFaces": 1792,
+      "displayFaces": 1792,
+      "explode": [
+        -0.13955392472243985,
+        -0.06039845925534356,
+        0.16291441053756903
+      ]
+    },
+    {
+      "id": "mesh01-island0032",
+      "label": "Front axle differential \u00b7 region 032 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 32,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.00011237524449825287,
+        0.14206388592720032,
+        -0.05172019265592098
+      ],
+      "bounds": [
+        [
+          -0.038947392255067825,
+          0.1032223105430603,
+          -0.06818362325429916
+        ],
+        [
+          0.03872264176607132,
+          0.18090546131134033,
+          -0.0352567620575428
+        ]
+      ],
+      "originalFaces": 1792,
+      "displayFaces": 1792,
+      "explode": [
+        -0.11310381024180086,
+        -0.04842330284285353,
+        -0.1858146624925907
+      ]
+    },
+    {
+      "id": "mesh01-island0033",
+      "label": "Front axle differential \u00b7 region 033 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 33,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.0018315492197871208,
+        0.19394824653863907,
+        -0.018165922723710537
+      ],
+      "bounds": [
+        [
+          -0.034339070320129395,
+          0.16146571934223175,
+          -0.051093850284814835
+        ],
+        [
+          0.030675971880555153,
+          0.2264307737350464,
+          0.01476200483739376
+        ]
+      ],
+      "originalFaces": 3200,
+      "displayFaces": 3200,
+      "explode": [
+        -0.13333167621781294,
+        0.1665324191916502,
+        -0.06445148890277237
+      ]
+    },
+    {
+      "id": "mesh01-island0034",
+      "label": "Front axle differential \u00b7 region 034 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 34,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        -0.0018496755510568619,
+        0.19394110888242722,
+        -0.018165921792387962
+      ],
+      "bounds": [
+        [
+          -0.023106185719370842,
+          0.17268459498882294,
+          -0.01816600188612938
+        ],
+        [
+          0.019406834617257118,
+          0.2151976227760315,
+          -0.018165841698646545
+        ]
+      ],
+      "originalFaces": 256,
+      "displayFaces": 256,
+      "explode": [
+        -0.1333946798023858,
+        0.16648458146393347,
+        -0.06444470871884872
+      ]
+    },
+    {
+      "id": "mesh01-island0035",
+      "label": "Front axle differential \u00b7 region 035 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 35,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.00018060952425003052,
+        0.14235693588852882,
+        -0.08609027042984962
+      ],
+      "bounds": [
+        [
+          -0.03184743970632553,
+          0.11034146696329117,
+          -0.09595397859811783
+        ],
+        [
+          0.03220865875482559,
+          0.17437240481376648,
+          -0.07622656226158142
+        ]
+      ],
+      "originalFaces": 12368,
+      "displayFaces": 12368,
+      "explode": [
+        -0.07352854398710049,
+        -0.031060158030607177,
+        -0.20807017265554942
+      ]
+    },
+    {
+      "id": "mesh01-island0036",
+      "label": "Front axle differential \u00b7 region 036 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 36,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front axle differential asset. A front axle differential distributes drive to the front wheels while allowing different wheel speeds. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.00018067285418510437,
+        0.14235693588852882,
+        0.06733902357518673
+      ],
+      "bounds": [
+        [
+          -0.03184741735458374,
+          0.11034146696329117,
+          0.057475317269563675
+        ],
+        [
+          0.03220876306295395,
+          0.17437240481376648,
+          0.07720272988080978
+        ]
+      ],
+      "originalFaces": 12368,
+      "displayFaces": 12368,
+      "explode": [
+        -0.08473621907434907,
+        -0.035794616473917615,
+        0.20298496386463818
+      ]
+    },
+    {
+      "id": "mesh02-island0001",
+      "label": "Front gear \u00b7 region 001",
+      "sourcePrim": "/RootNode/Geometry/frontgear_01_obj_00/frontgear_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontgear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.19555897078555964,
+        0.1426355392,
+        0.0
+      ],
+      "bounds": [
+        [
+          0.1841110102747097,
+          0.08259358632176322,
+          -0.06004173681139946
+        ],
+        [
+          0.2070069312964096,
+          0.20267749207823677,
+          0.06004173681139946
+        ]
+      ],
+      "originalFaces": 14788,
+      "displayFaces": 14788,
+      "explode": [
+        0.2222269801901347,
+        -0.016230390709894987,
+        0.004015051635661725
+      ]
+    },
+    {
+      "id": "mesh02-island0002",
+      "label": "Front gear \u00b7 region 002",
+      "sourcePrim": "/RootNode/Geometry/frontgear_01_obj_00/frontgear_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontgear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.20638452096921348,
+        0.14263438622265262,
+        -2.975575625896454e-07
+      ],
+      "bounds": [
+        [
+          0.20400590448719405,
+          0.13122565301864547,
+          -0.011409030295908451
+        ],
+        [
+          0.2087631374512329,
+          0.15404311942665977,
+          0.011408435180783272
+        ]
+      ],
+      "originalFaces": 1664,
+      "displayFaces": 1664,
+      "explode": [
+        0.22230115351983704,
+        -0.015243361382713058,
+        0.0037701490905860287
+      ]
+    },
+    {
+      "id": "mesh02-island0003",
+      "label": "Front gear \u00b7 region 003",
+      "sourcePrim": "/RootNode/Geometry/frontgear_01_obj_00/frontgear_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cfrontgear\u201d. This source-named gear group belongs to the assembly\u2019s geared mechanism. Tooth engagement transfers rotation; the exact gear ratio is not supplied here. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steel_drivetrain_front_axle_differential_a01"
+      ],
+      "center": [
+        0.20356803759080314,
+        0.14263831081598205,
+        9.680166840553284e-06
+      ],
+      "bounds": [
+        [
+          0.19787073134523772,
+          0.12475723403304023,
+          -0.01788513734936714
+        ],
+        [
+          0.20926534383636855,
+          0.16051938759892387,
+          0.01790449768304825
+        ]
+      ],
+      "originalFaces": 3584,
+      "displayFaces": 3584,
+      "explode": [
+        0.222283277291047,
+        -0.015483807581779961,
+        0.0038436032809484426
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__copper_drivetrain_front_axle_differential_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__copper_drivetrain_front_axle_differential_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_front_axle_differential_a01/simready_usd/Textures/t_drivetrain_front_axle_differential_a01_alb.png"
+          ],
+          "image": "color/853898a955c1d0524893b2bb0e7b4c3ea7ef69779fbfd5278abff104647b7ce0.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_front_axle_differential_a01/simready_usd/Textures/t_drivetrain_front_axle_differential_a01_orm.png"
+          ],
+          "image": "color/a019061b2277fc744906f4eb0282d88e0e090992f8786dec6e83cc133953b222.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_front_axle_differential_a01/simready_usd/Textures/t_drivetrain_front_axle_differential_a01_orm.png"
+          ],
+          "image": "color/a019061b2277fc744906f4eb0282d88e0e090992f8786dec6e83cc133953b222.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__pastic__drivetrain_front_axle_differential_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__pastic__drivetrain_front_axle_differential_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_front_axle_differential_a01/simready_usd/Textures/t_drivetrain_front_axle_differential_a01_alb.png"
+          ],
+          "image": "color/853898a955c1d0524893b2bb0e7b4c3ea7ef69779fbfd5278abff104647b7ce0.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_front_axle_differential_a01/simready_usd/Textures/t_drivetrain_front_axle_differential_a01_orm.png"
+          ],
+          "image": "color/a019061b2277fc744906f4eb0282d88e0e090992f8786dec6e83cc133953b222.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_front_axle_differential_a01/simready_usd/Textures/t_drivetrain_front_axle_differential_a01_orm.png"
+          ],
+          "image": "color/a019061b2277fc744906f4eb0282d88e0e090992f8786dec6e83cc133953b222.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steel_drivetrain_front_axle_differential_a01": {
+      "sourcePrim": "/RootNode/Geometry/frontgear_01_obj_00/VisualMaterials/m_opaque__metal__steel_drivetrain_front_axle_differential_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_front_axle_differential_a01/simready_usd/Textures/t_drivetrain_front_axle_differential_a01_alb.png"
+          ],
+          "image": "color/853898a955c1d0524893b2bb0e7b4c3ea7ef69779fbfd5278abff104647b7ce0.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_front_axle_differential_a01/simready_usd/Textures/t_drivetrain_front_axle_differential_a01_orm.png"
+          ],
+          "image": "color/a019061b2277fc744906f4eb0282d88e0e090992f8786dec6e83cc133953b222.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_front_axle_differential_a01/simready_usd/Textures/t_drivetrain_front_axle_differential_a01_orm.png"
+          ],
+          "image": "color/a019061b2277fc744906f4eb0282d88e0e090992f8786dec6e83cc133953b222.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

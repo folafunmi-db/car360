@@ -1,0 +1,1367 @@
+{
+  "topologyCleanup": [],
+  "title": "Power steering pump",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_steeringSystem_power_steering_pump_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/steeringSystem_power_steering_pump_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 2,
+  "originalFaces": 286556,
+  "displayFaces": 286556,
+  "islandCount": 22,
+  "bounds": [
+    [
+      -0.09275168180465698,
+      2.1428917534649372e-05,
+      -0.09303119778633118
+    ],
+    [
+      0.07502706348896027,
+      0.14353855699692614,
+      0.07502447440097537
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__steelMate_gray_a01",
+    "m_opaque__rubber__new_black_a01",
+    "m_opaque__metal__aluminiumBrushed_a01",
+    "m_opaque__metal__glossy_a01",
+    "m_opaque__metal__bronzePolished_a01",
+    "m_opaque__plastic__black_a01",
+    "m_opaque__metal__steelStainless_scratched_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Power steering pump \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelMate_gray_a01"
+      ],
+      "center": [
+        0.012557044625282288,
+        0.06292380392551422,
+        -0.07896331325173378
+      ],
+      "bounds": [
+        [
+          0.008625321090221405,
+          0.05864745378494263,
+          -0.09303119778633118
+        ],
+        [
+          0.01648876816034317,
+          0.06720015406608582,
+          -0.06489542871713638
+        ]
+      ],
+      "originalFaces": 844,
+      "displayFaces": 844,
+      "explode": [
+        0.030282150568727823,
+        -0.012520660167383782,
+        -0.09890764251537519
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Power steering pump \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__new_black_a01"
+      ],
+      "center": [
+        -0.08443887531757355,
+        0.0713350810110569,
+        -0.0371840288862586
+      ],
+      "bounds": [
+        [
+          -0.09275168180465698,
+          0.06303294748067856,
+          -0.051527563482522964
+        ],
+        [
+          -0.07612606883049011,
+          0.07963721454143524,
+          -0.02284049428999424
+        ]
+      ],
+      "originalFaces": 4308,
+      "displayFaces": 4308,
+      "explode": [
+        -0.09762689433006715,
+        -0.0005747200986012893,
+        -0.03640269938229351
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Power steering pump \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelMate_gray_a01"
+      ],
+      "center": [
+        -0.05266753025352955,
+        0.07188796997070312,
+        0.003779919818043709
+      ],
+      "bounds": [
+        [
+          -0.05358247458934784,
+          0.06029820442199707,
+          -0.01734243892133236
+        ],
+        [
+          -0.05175258591771126,
+          0.08347773551940918,
+          0.024902278557419777
+        ]
+      ],
+      "originalFaces": 1376,
+      "displayFaces": 1376,
+      "explode": [
+        -0.10002230681641532,
+        0.00024654846387145863,
+        0.029188605225692284
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Power steering pump \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelMate_gray_a01"
+      ],
+      "center": [
+        6.184447556734085e-06,
+        0.10507538169622421,
+        2.3283064365386963e-09
+      ],
+      "bounds": [
+        [
+          -0.014866270124912262,
+          0.10323431342840195,
+          -0.014875545166432858
+        ],
+        [
+          0.01487863902002573,
+          0.10691644996404648,
+          0.01487554982304573
+        ]
+      ],
+      "originalFaces": 2082,
+      "displayFaces": 2082,
+      "explode": [
+        0.025946860225921093,
+        0.09741347699138565,
+        0.026341455292158023
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Power steering pump \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelMate_gray_a01"
+      ],
+      "center": [
+        0.012734415009617805,
+        0.06292149424552917,
+        -0.0685044564306736
+      ],
+      "bounds": [
+        [
+          0.007784385234117508,
+          0.057971470057964325,
+          -0.07011908292770386
+        ],
+        [
+          0.017684444785118103,
+          0.06787151843309402,
+          -0.06688982993364334
+        ]
+      ],
+      "originalFaces": 776,
+      "displayFaces": 776,
+      "explode": [
+        0.03520645276820057,
+        -0.014440908448536504,
+        -0.09699723278890443
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Power steering pump \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelMate_gray_a01"
+      ],
+      "center": [
+        -6.51925802230835e-09,
+        0.10337140411138535,
+        3.725290298461914e-09
+      ],
+      "bounds": [
+        [
+          -0.020212441682815552,
+          0.100186787545681,
+          -0.020202048122882843
+        ],
+        [
+          0.020212428644299507,
+          0.10655602067708969,
+          0.02020205557346344
+        ]
+      ],
+      "originalFaces": 2184,
+      "displayFaces": 2184,
+      "explode": [
+        0.027139932173268853,
+        0.0967455965956488,
+        0.027571923092628497
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Power steering pump \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelMate_gray_a01"
+      ],
+      "center": [
+        -7.450580596923828e-09,
+        0.10513797402381897,
+        3.725290298461914e-09
+      ],
+      "bounds": [
+        [
+          -0.017774783074855804,
+          0.10371992737054825,
+          -0.01777477189898491
+        ],
+        [
+          0.01777476817369461,
+          0.10655602067708969,
+          0.017774779349565506
+        ]
+      ],
+      "originalFaces": 2290,
+      "displayFaces": 2290,
+      "explode": [
+        0.025887320169330263,
+        0.09744068353767056,
+        0.026299375813992117
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Power steering pump \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelMate_gray_a01"
+      ],
+      "center": [
+        -0.035781766287982464,
+        0.08781158179044724,
+        -0.0517627727240324
+      ],
+      "bounds": [
+        [
+          -0.04732036590576172,
+          0.07490437477827072,
+          -0.061587732285261154
+        ],
+        [
+          -0.02424316667020321,
+          0.10071878880262375,
+          -0.04193781316280365
+        ]
+      ],
+      "originalFaces": 4658,
+      "displayFaces": 4658,
+      "explode": [
+        -0.05291212474609811,
+        0.031511238288373954,
+        -0.08404669082379232
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Power steering pump \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumBrushed_a01"
+      ],
+      "center": [
+        0.0018138010054826736,
+        0.06579559482634068,
+        -0.0007953234016895294
+      ],
+      "bounds": [
+        [
+          -0.051773108541965485,
+          0.029712963849306107,
+          -0.05506617948412895
+        ],
+        [
+          0.05540071055293083,
+          0.10187822580337524,
+          0.05347553268074989
+        ]
+      ],
+      "originalFaces": 120242,
+      "displayFaces": 120242,
+      "explode": [
+        0.055159902510543674,
+        -0.03091939034293021,
+        0.04240819783677326
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Power steering pump \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.03065240941941738,
+        0.014502234756946564,
+        0.029948776587843895
+      ],
+      "bounds": [
+        [
+          -0.037405360490083694,
+          0.012011751532554626,
+          0.023195825517177582
+        ],
+        [
+          -0.023899458348751068,
+          0.0169927179813385,
+          0.03670172765851021
+        ]
+      ],
+      "originalFaces": 2464,
+      "displayFaces": 2464,
+      "explode": [
+        -0.031266743881707165,
+        -0.08218819437582851,
+        0.055892653849322835
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Power steering pump \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.030652408488094807,
+        0.014502234756946564,
+        -0.029931307770311832
+      ],
+      "bounds": [
+        [
+          -0.0374053530395031,
+          0.012011751532554626,
+          -0.03668425232172012
+        ],
+        [
+          -0.023899463936686516,
+          0.0169927179813385,
+          -0.02317836321890354
+        ]
+      ],
+      "originalFaces": 2464,
+      "displayFaces": 2464,
+      "explode": [
+        -0.035060188966744836,
+        -0.09215970040604478,
+        -0.03367298758244776
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Power steering pump \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.02625748049467802,
+        0.014502260833978653,
+        -0.029931307770311832
+      ],
+      "bounds": [
+        [
+          0.019506284967064857,
+          0.012011773884296417,
+          -0.036682501435279846
+        ],
+        [
+          0.033008676022291183,
+          0.01699274778366089,
+          -0.02318011410534382
+        ]
+      ],
+      "originalFaces": 2464,
+      "displayFaces": 2464,
+      "explode": [
+        0.05199975720563267,
+        -0.0848076880063005,
+        -0.030986749226479284
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Power steering pump \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.02625747863203287,
+        0.014502260833978653,
+        0.030046764761209488
+      ],
+      "bounds": [
+        [
+          0.019505878910422325,
+          0.012011773884296417,
+          0.023295164108276367
+        ],
+        [
+          0.03300907835364342,
+          0.01699274778366089,
+          0.03679836541414261
+        ]
+      ],
+      "originalFaces": 2464,
+      "displayFaces": 2464,
+      "explode": [
+        0.04708823566880808,
+        -0.07679737032954487,
+        0.052357991692854274
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Power steering pump \u00b7 region 014 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.05843898840248585,
+        0.07229513674974442,
+        0.014556937152519822
+      ],
+      "bounds": [
+        [
+          -0.06092947721481323,
+          0.0655471608042717,
+          0.007808965165168047
+        ],
+        [
+          -0.05594849959015846,
+          0.07904311269521713,
+          0.021304909139871597
+        ]
+      ],
+      "originalFaces": 2464,
+      "displayFaces": 2464,
+      "explode": [
+        -0.09410404807014146,
+        0.0009778209624441135,
+        0.04472101659199374
+      ]
+    },
+    {
+      "id": "mesh01-island0015",
+      "label": "Power steering pump \u00b7 region 015 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.025508465245366096,
+        0.09392782673239708,
+        0.048022449016571045
+      ],
+      "bounds": [
+        [
+          -0.028752652928233147,
+          0.09068363904953003,
+          0.04640035703778267
+        ],
+        [
+          -0.022264277562499046,
+          0.09717201441526413,
+          0.04964454099535942
+        ]
+      ],
+      "originalFaces": 416,
+      "displayFaces": 416,
+      "explode": [
+        -0.027357055143240085,
+        0.0363987641774481,
+        0.09371882853668045
+      ]
+    },
+    {
+      "id": "mesh01-island0016",
+      "label": "Power steering pump \u00b7 region 016 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.044815026223659515,
+        0.07907162979245186,
+        0.034976501017808914
+      ],
+      "bounds": [
+        [
+          -0.04747360944747925,
+          0.07621311396360397,
+          0.031732309609651566
+        ],
+        [
+          -0.04215644299983978,
+          0.08193014562129974,
+          0.03822069242596626
+        ]
+      ],
+      "originalFaces": 416,
+      "displayFaces": 416,
+      "explode": [
+        -0.06540938214850055,
+        0.013265797390779852,
+        0.08001330307256203
+      ]
+    },
+    {
+      "id": "mesh01-island0017",
+      "label": "Power steering pump \u00b7 region 017 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__bronzePolished_a01"
+      ],
+      "center": [
+        0.01274210587143898,
+        0.06289893761277199,
+        -0.06297232583165169
+      ],
+      "bounds": [
+        [
+          0.0020993221551179886,
+          0.051182717084884644,
+          -0.07087846845388412
+        ],
+        [
+          0.02338488958775997,
+          0.07461515814065933,
+          -0.05506618320941925
+        ]
+      ],
+      "originalFaces": 3804,
+      "displayFaces": 3804,
+      "explode": [
+        0.03827874939606832,
+        -0.015735473117059005,
+        -0.09562232768814392
+      ]
+    },
+    {
+      "id": "mesh01-island0018",
+      "label": "Power steering pump \u00b7 region 018 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumBrushed_a01"
+      ],
+      "center": [
+        0.005486411973834038,
+        0.014867207559291273,
+        4.16487455368042e-06
+      ],
+      "bounds": [
+        [
+          -0.044074494391679764,
+          2.1428917534649372e-05,
+          -0.053224191069602966
+        ],
+        [
+          0.05504731833934784,
+          0.029712986201047897,
+          0.05323252081871033
+        ]
+      ],
+      "originalFaces": 30136,
+      "displayFaces": 30136,
+      "explode": [
+        0.025177440626864795,
+        -0.09986383191336715,
+        0.015805343435146238
+      ]
+    },
+    {
+      "id": "mesh01-island0019",
+      "label": "Power steering pump \u00b7 region 019 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA power steering pump asset. A hydraulic power steering pump supplies flow for steering assistance. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.07267717272043228,
+        0.07188526913523674,
+        -0.010559026151895523
+      ],
+      "bounds": [
+        [
+          -0.0917687863111496,
+          0.06034915894269943,
+          -0.045978378504514694
+        ],
+        [
+          -0.053585559129714966,
+          0.08342137932777405,
+          0.024860326200723648
+        ]
+      ],
+      "originalFaces": 8414,
+      "displayFaces": 8414,
+      "explode": [
+        -0.10416342874090832,
+        0.00017183971027572468,
+        -0.0025392727492641372
+      ]
+    },
+    {
+      "id": "mesh02-island0001",
+      "label": "Pulley \u00b7 region 001",
+      "sourcePrim": "/RootNode/Geometry/pulley_01_obj_00/pulley_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cpulley\u201d. A pulley guides a belt or transmits force between a belt and shaft. Its exact driven or idler role depends on the surrounding assembly. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        5.174428224563599e-06,
+        0.1284520700613106,
+        -7.824232373110362e-08
+      ],
+      "bounds": [
+        [
+          -0.07501671463251114,
+          0.11336558312569504,
+          -0.07502463088562283
+        ],
+        [
+          0.07502706348896027,
+          0.14353855699692614,
+          0.07502447440097537
+        ]
+      ],
+      "originalFaces": 90310,
+      "displayFaces": 90310,
+      "explode": [
+        0.01591252523912452,
+        0.1016969299710493,
+        0.016156215430019143
+      ]
+    },
+    {
+      "id": "mesh02-island0002",
+      "label": "Pulley \u00b7 region 002",
+      "sourcePrim": "/RootNode/Geometry/pulley_01_obj_00/pulley_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cpulley\u201d. A pulley guides a belt or transmits force between a belt and shaft. Its exact driven or idler role depends on the surrounding assembly. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_scratched_a01"
+      ],
+      "center": [
+        -5.587935447692871e-09,
+        0.10846573943274355,
+        3.2484015477507455e-09
+      ],
+      "bounds": [
+        [
+          -0.01219305768609047,
+          0.10270583424329587,
+          -0.01218077075859103
+        ],
+        [
+          0.012193046510219574,
+          0.11422564462219124,
+          0.012180777255394126
+        ]
+      ],
+      "originalFaces": 276,
+      "displayFaces": 276,
+      "explode": [
+        0.02379901815951953,
+        0.09851668244928415,
+        0.024177827360481286
+      ]
+    },
+    {
+      "id": "mesh02-island0003",
+      "label": "Pulley \u00b7 region 003",
+      "sourcePrim": "/RootNode/Geometry/pulley_01_obj_00/pulley_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cpulley\u201d. A pulley guides a belt or transmits force between a belt and shaft. Its exact driven or idler role depends on the surrounding assembly. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -1.0011717677116394e-08,
+        0.12510165386293776,
+        2.7827402604430063e-09
+      ],
+      "bounds": [
+        [
+          -0.007251203525811434,
+          0.12078841403518563,
+          -0.007240555260382031
+        ],
+        [
+          0.0072511835023760796,
+          0.12941489369068987,
+          0.007240560825862552
+        ]
+      ],
+      "originalFaces": 1704,
+      "displayFaces": 1704,
+      "explode": [
+        0.016851091426974812,
+        0.1013877062988248,
+        0.01711931807130305
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__steelMate_gray_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__steelMate_gray_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_steelMate_gray_a01_tile_alb.png"
+          ],
+          "image": "color/a289c0493b8e889bb79e12bc5d3f3c82cb22407d1279689fe04b516f716c4210.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_steelMate_gray_a01_tile_orm.png"
+          ],
+          "image": "color/954a59d01794d886d0887e27f0d179933cedf788d922a1c0978aba1c5572f1f3.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_steelMate_gray_a01_tile_orm.png"
+          ],
+          "image": "color/954a59d01794d886d0887e27f0d179933cedf788d922a1c0978aba1c5572f1f3.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__rubber__new_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__rubber__new_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_rubber_new_a01_tile_alb.png"
+          ],
+          "image": "color/3ec67f9e1bf23eb38226c4722daaf691d0e4fef9313551cb27b1f2a1b6df5880.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_rubber_new_a01_tile_orm.png"
+          ],
+          "image": "color/60af1f5ed7df5be29668922a5be6f30e3d0ee1d52f3b3b865ca201def43f166e.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_rubber_new_a01_tile_orm.png"
+          ],
+          "image": "color/60af1f5ed7df5be29668922a5be6f30e3d0ee1d52f3b3b865ca201def43f166e.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__aluminiumBrushed_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumBrushed_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_aluminiumBrushed_a01_tile_alb.png"
+          ],
+          "image": "color/27f7cbc9e584a808e47bfc1fe8101f4f061f44da67de2d457e49ef83525d8892.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 90.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_aluminiumBrushed_a01_tile_orm.png"
+          ],
+          "image": "color/66178e5699df07bf2a140dfa9b22335204d07496af39734d9c2cdd75e8adc405.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 90.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_aluminiumBrushed_a01_tile_orm.png"
+          ],
+          "image": "color/66178e5699df07bf2a140dfa9b22335204d07496af39734d9c2cdd75e8adc405.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 90.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__glossy_a01": {
+      "sourcePrim": "/RootNode/Geometry/pulley_01_obj_00/VisualMaterials/m_opaque__metal__glossy_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_glossy_a01_tile_alb.png"
+          ],
+          "image": "color/16cc6fcd767b1a52bc032da59d969ff011623324d93fd9e5dc268490b0009dec.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/d20e52b8896853613a6c1aa84b7ddd1387986b4fe3ec2fae1b8a56ac496e3399.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/d20e52b8896853613a6c1aa84b7ddd1387986b4fe3ec2fae1b8a56ac496e3399.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__bronzePolished_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__bronzePolished_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_bronzePolished_a01_tile_alb.png"
+          ],
+          "image": "color/24bface22f73d6caf26510ff07b9a15e2b4d716fa610f02bf000c5cee5057528.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_bronzePolished_a01_tile_orm.png"
+          ],
+          "image": "color/02bb406ae220814968c7a3dfd1b9fb941478d96a496f5d837b585236a5d5690e.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_bronzePolished_a01_tile_orm.png"
+          ],
+          "image": "color/02bb406ae220814968c7a3dfd1b9fb941478d96a496f5d837b585236a5d5690e.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__black_a01": {
+      "sourcePrim": "/RootNode/Geometry/pulley_01_obj_00/VisualMaterials/m_opaque__plastic__black_a01",
+      "baseColor": [
+        0.001225322368554771,
+        0.00020733432029373944,
+        0.004203239921480417
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steelStainless_scratched_a01": {
+      "sourcePrim": "/RootNode/Geometry/pulley_01_obj_00/VisualMaterials/m_opaque__metal__steelStainless_scratched_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_steelStainless_scratched_a01_tile_alb.png"
+          ],
+          "image": "color/c48eb8aa96108f0e35398b1fe0396ec71cb707da8bc25270b1c63769a9419dbf.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_steelStainless_scratched_a01_tile_orm.png"
+          ],
+          "image": "color/130b991ae199d6eb2d8ebbb6c210627e280334e0395af88e679fd115f7b78867.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_steelStainless_scratched_a01_tile_orm.png"
+          ],
+          "image": "color/130b991ae199d6eb2d8ebbb6c210627e280334e0395af88e679fd115f7b78867.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

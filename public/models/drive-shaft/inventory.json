@@ -1,0 +1,962 @@
+{
+  "topologyCleanup": [],
+  "title": "Drive shaft",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_drivetrain_drive_shaft_b01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/drivetrain_drive_shaft_b01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 2,
+  "originalFaces": 62984,
+  "displayFaces": 62984,
+  "islandCount": 24,
+  "bounds": [
+    [
+      -1.052193522453308,
+      0.0001940801739692688,
+      -0.08180274069309235
+    ],
+    [
+      0.7850411534309387,
+      0.10765653103590012,
+      0.08180274069309235
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__painted_black_a03"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Cross joint \u00b7 region 001",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        0.0,
+        0.06193285807967186,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.006970126181840897,
+          0.04755218327045441,
+          -0.014198298566043377
+        ],
+        [
+          0.006970126181840897,
+          0.07631353288888931,
+          0.014198298566043377
+        ]
+      ],
+      "originalFaces": 5552,
+      "displayFaces": 5552,
+      "explode": [
+        0.6901436199744543,
+        0.04137235445280869,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Cross joint \u00b7 region 002",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -9.778887033462524e-09,
+        0.04006291180849075,
+        1.862645149230957e-09
+      ],
+      "bounds": [
+        [
+          -0.007762389723211527,
+          0.0331992581486702,
+          -0.0077623771503567696
+        ],
+        [
+          0.00776237016543746,
+          0.04692656546831131,
+          0.007762380875647068
+        ]
+      ],
+      "originalFaces": 318,
+      "displayFaces": 318,
+      "explode": [
+        0.6901435694502046,
+        -0.07162236794829369,
+        9.623666604359944e-09
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Cross joint \u00b7 region 003",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -9.778887033462524e-09,
+        0.06193285807967186,
+        0.02183191105723381
+      ],
+      "bounds": [
+        [
+          -0.007649405859410763,
+          0.05428346246480942,
+          0.014593541622161865
+        ],
+        [
+          0.007649386301636696,
+          0.0695822536945343,
+          0.029070280492305756
+        ]
+      ],
+      "originalFaces": 318,
+      "displayFaces": 318,
+      "explode": [
+        0.6901435694502046,
+        0.04137235445280869,
+        0.11279820712904136
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Cross joint \u00b7 region 004",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -1.257285475730896e-08,
+        0.08355126157402992,
+        -1.862645149230957e-09
+      ],
+      "bounds": [
+        [
+          -0.007762392051517963,
+          0.07693915069103241,
+          -0.007762380875647068
+        ],
+        [
+          0.007762366905808449,
+          0.09016337245702744,
+          0.0077623771503567696
+        ]
+      ],
+      "originalFaces": 318,
+      "displayFaces": 318,
+      "explode": [
+        0.6901435550147047,
+        0.1530674391736587,
+        -9.623666604359944e-09
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Cross joint \u00b7 region 005",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -6.752088665962219e-09,
+        0.06193285807967186,
+        0.013667198829352856
+      ],
+      "bounds": [
+        [
+          -0.007583843544125557,
+          0.05434902012348175,
+          0.012937729246914387
+        ],
+        [
+          0.007583830039948225,
+          0.06951669603586197,
+          0.014396668411791325
+        ]
+      ],
+      "originalFaces": 256,
+      "displayFaces": 256,
+      "explode": [
+        0.6901435850886628,
+        0.04137235445280869,
+        0.07061386061832309
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Cross joint \u00b7 region 006",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -6.51925802230835e-09,
+        0.04768008552491665,
+        1.7625046893954277e-05
+      ],
+      "bounds": [
+        [
+          -0.007583842612802982,
+          0.04695061594247818,
+          -0.007566212210804224
+        ],
+        [
+          0.007583829574286938,
+          0.04840955510735512,
+          0.007601462304592133
+        ]
+      ],
+      "originalFaces": 256,
+      "displayFaces": 256,
+      "explode": [
+        0.6901435862916211,
+        -0.03226697041342656,
+        9.106274228543043e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Cross joint \u00b7 region 007",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -1.30385160446167e-08,
+        0.06193285807967186,
+        -0.021743169985711575
+      ],
+      "bounds": [
+        [
+          -0.007649408187717199,
+          0.05428346246480942,
+          -0.028892798349261284
+        ],
+        [
+          0.00764938211068511,
+          0.0695822536945343,
+          -0.014593541622161865
+        ]
+      ],
+      "originalFaces": 318,
+      "displayFaces": 318,
+      "explode": [
+        0.690143552608788,
+        0.04137235445280869,
+        -0.11233971159284314
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Cross joint \u00b7 region 008",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -1.234002411365509e-08,
+        0.06193285807967186,
+        -0.013667198363691568
+      ],
+      "bounds": [
+        [
+          -0.007583849132061005,
+          0.05434902012348175,
+          -0.01439666748046875
+        ],
+        [
+          0.007583824452012777,
+          0.06951669603586197,
+          -0.012937729246914387
+        ]
+      ],
+      "originalFaces": 256,
+      "displayFaces": 256,
+      "explode": [
+        0.690143556217663,
+        0.04137235445280869,
+        -0.07061385821240644
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Cross joint \u00b7 region 009",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -1.257285475730896e-08,
+        0.07618562877178192,
+        -1.7625046893954277e-05
+      ],
+      "bounds": [
+        [
+          -0.007583848666399717,
+          0.0754561573266983,
+          -0.007601462304592133
+        ],
+        [
+          0.007583823520690203,
+          0.07691510021686554,
+          0.007566212210804224
+        ]
+      ],
+      "originalFaces": 256,
+      "displayFaces": 256,
+      "explode": [
+        0.6901435550147047,
+        0.11501166969537735,
+        -9.106274228543043e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Cross joint \u00b7 region 010",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        0.7048831284046173,
+        0.061932818964123726,
+        -0.00022322684526443481
+      ],
+      "bounds": [
+        [
+          0.6778298616409302,
+          0.03949512913823128,
+          -0.022660914808511734
+        ],
+        [
+          0.7319363951683044,
+          0.08437050879001617,
+          0.022214461117982864
+        ]
+      ],
+      "originalFaces": 1280,
+      "displayFaces": 1280,
+      "explode": [
+        1.1390335155705176,
+        0.010878078342020732,
+        -0.00030325008550152293
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Cross joint \u00b7 region 011",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        0.714176595211029,
+        0.06193281710147858,
+        -0.00022330600768327713
+      ],
+      "bounds": [
+        [
+          0.7038835287094116,
+          0.0478382334113121,
+          -0.014317888766527176
+        ],
+        [
+          0.7244696617126465,
+          0.07602740079164505,
+          0.013871276751160622
+        ]
+      ],
+      "originalFaces": 832,
+      "displayFaces": 832,
+      "explode": [
+        1.1390346489780125,
+        0.010758835906904273,
+        -0.00030003237519262137
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Cross joint \u00b7 region 012",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        0.7169350981712341,
+        0.06193281523883343,
+        -0.00022335723042488098
+      ],
+      "bounds": [
+        [
+          0.7138277292251587,
+          0.04775791987776756,
+          -0.014398275874555111
+        ],
+        [
+          0.7200424671173096,
+          0.07610771059989929,
+          0.013951561413705349
+        ]
+      ],
+      "originalFaces": 2048,
+      "displayFaces": 2048,
+      "explode": [
+        1.139034978275484,
+        0.010723941877787288,
+        -0.00029912795195648684
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Cross joint \u00b7 region 013",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        0.07345135509967804,
+        0.018237505108118057,
+        0.0
+      ],
+      "bounds": [
+        [
+          0.0665605366230011,
+          0.0001940801739692688,
+          -0.08180274069309235
+        ],
+        [
+          0.08034217357635498,
+          0.036280930042266846,
+          0.08180274069309235
+        ]
+      ],
+      "originalFaces": 2380,
+      "displayFaces": 2380,
+      "explode": [
+        1.0696422879894576,
+        -0.18438696923355263,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Cross joint \u00b7 region 014",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        0.07345137745141983,
+        0.06193285062909126,
+        -3.725290298461914e-09
+      ],
+      "bounds": [
+        [
+          0.0636378824710846,
+          0.025381632149219513,
+          -0.03655122220516205
+        ],
+        [
+          0.08326487243175507,
+          0.09848406910896301,
+          0.03655121475458145
+        ]
+      ],
+      "originalFaces": 7424,
+      "displayFaces": 7424,
+      "explode": [
+        1.0696424034734568,
+        0.04137231595814228,
+        -1.9247333208719887e-08
+      ]
+    },
+    {
+      "id": "mesh01-island0015",
+      "label": "Cross joint \u00b7 region 015",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        0.7510045766830444,
+        0.062447842210531235,
+        6.484612822532654e-05
+      ],
+      "bounds": [
+        [
+          0.7169679999351501,
+          0.017239153385162354,
+          -0.04514385014772415
+        ],
+        [
+          0.7850411534309387,
+          0.10765653103590012,
+          0.045273542404174805
+        ]
+      ],
+      "originalFaces": 8638,
+      "displayFaces": 8638,
+      "explode": [
+        1.1390326321286972,
+        0.010974065600500123,
+        8.349927938307343e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0016",
+      "label": "Cross joint \u00b7 region 016",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        0.3726954832673073,
+        0.061932772397994995,
+        -2.2351741790771484e-08
+      ],
+      "bounds": [
+        [
+          0.05963243544101715,
+          0.04193267971277237,
+          -0.020000075921416283
+        ],
+        [
+          0.6857585310935974,
+          0.08193286508321762,
+          0.0200000312179327
+        ]
+      ],
+      "originalFaces": 512,
+      "displayFaces": 512,
+      "explode": [
+        1.1389430472622812,
+        0.01801413985925419,
+        -5.028399281853407e-08
+      ]
+    },
+    {
+      "id": "mesh01-island0017",
+      "label": "Cross joint \u00b7 region 017",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        0.05921187251806259,
+        0.061932824552059174,
+        -8.847564458847046e-09
+      ],
+      "bounds": [
+        [
+          0.04709450900554657,
+          0.05034453421831131,
+          -0.011588296853005886
+        ],
+        [
+          0.07132923603057861,
+          0.07352111488580704,
+          0.011588279157876968
+        ]
+      ],
+      "originalFaces": 158,
+      "displayFaces": 158,
+      "explode": [
+        0.9960716279844443,
+        0.04137218122680982,
+        -4.571241637070974e-08
+      ]
+    },
+    {
+      "id": "mesh01-island0018",
+      "label": "Cross joint \u00b7 region 018",
+      "sourcePrim": "/RootNode/Geometry/crossjoint_01_obj_00/crossjoint_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrossjoint\u201d. A cross-type universal joint transfers shaft rotation while allowing an angle between connected shaft sections. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        0.022068012971431017,
+        0.06193286553025246,
+        -9.313225746154785e-09
+      ],
+      "bounds": [
+        [
+          -0.01140566822141409,
+          0.044673264026641846,
+          -0.028258785605430603
+        ],
+        [
+          0.05554169416427612,
+          0.07919246703386307,
+          0.02825876697897911
+        ]
+      ],
+      "originalFaces": 9038,
+      "displayFaces": 9038,
+      "explode": [
+        0.8041616869935145,
+        0.04137239294747511,
+        -4.811833302179973e-08
+      ]
+    },
+    {
+      "id": "mesh02-island0001",
+      "label": "Drive shaft yoke \u00b7 region 001",
+      "sourcePrim": "/RootNode/Geometry/yoke_01_obj_00/yoke_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cyoke\u201d. A yoke supports a universal-joint connection, coupling the shaft to another rotating drivetrain member. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -0.021842969581484795,
+        0.06193285994264515,
+        -7.450580596923828e-09
+      ],
+      "bounds": [
+        [
+          -0.0552578866481781,
+          0.03367408178779514,
+          -0.01725960709154606
+        ],
+        [
+          0.011571947485208511,
+          0.09019163809749516,
+          0.017259592190384865
+        ]
+      ],
+      "originalFaces": 9038,
+      "displayFaces": 9038,
+      "explode": [
+        0.5772882771367829,
+        0.041372364078170694,
+        -3.8494666417439774e-08
+      ]
+    },
+    {
+      "id": "mesh02-island0002",
+      "label": "Drive shaft yoke \u00b7 region 002",
+      "sourcePrim": "/RootNode/Geometry/yoke_01_obj_00/yoke_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cyoke\u201d. A yoke supports a universal-joint connection, coupling the shaft to another rotating drivetrain member. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -0.49456751346588135,
+        0.06193288229438694,
+        9.313225746154785e-09
+      ],
+      "bounds": [
+        [
+          -0.9492753744125366,
+          0.03796934336456688,
+          -0.023963501676917076
+        ],
+        [
+          -0.039859652519226074,
+          0.085896421224207,
+          0.02396352030336857
+        ]
+      ],
+      "originalFaces": 990,
+      "displayFaces": 990,
+      "explode": [
+        -1.1388053592795466,
+        0.02526119193830998,
+        2.9380072431690847e-08
+      ]
+    },
+    {
+      "id": "mesh02-island0003",
+      "label": "Drive shaft yoke \u00b7 region 003",
+      "sourcePrim": "/RootNode/Geometry/yoke_01_obj_00/yoke_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cyoke\u201d. A yoke supports a universal-joint connection, coupling the shaft to another rotating drivetrain member. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -0.9714156687259674,
+        0.061932820827097015,
+        -0.00022315606474876404
+      ],
+      "bounds": [
+        [
+          -0.9984689354896545,
+          0.03949512913855942,
+          -0.022660844027996063
+        ],
+        [
+          -0.9443624019622803,
+          0.08437051251563461,
+          0.022214531898498535
+        ]
+      ],
+      "originalFaces": 1280,
+      "displayFaces": 1280,
+      "explode": [
+        -1.1390334386346301,
+        0.010886127677506954,
+        -0.0003033781823032304
+      ]
+    },
+    {
+      "id": "mesh02-island0004",
+      "label": "Drive shaft yoke \u00b7 region 004",
+      "sourcePrim": "/RootNode/Geometry/yoke_01_obj_00/yoke_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cyoke\u201d. A yoke supports a universal-joint connection, coupling the shaft to another rotating drivetrain member. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -0.9807091355323792,
+        0.06193281710180672,
+        -0.00022323336452245712
+      ],
+      "bounds": [
+        [
+          -0.9910022020339966,
+          0.04783823527428539,
+          -0.014317816123366356
+        ],
+        [
+          -0.9704160690307617,
+          0.07602739892932804,
+          0.013871349394321442
+        ]
+      ],
+      "originalFaces": 832,
+      "displayFaces": 832,
+      "explode": [
+        -1.1390345745697439,
+        0.010766707209543742,
+        -0.00030015420847706803
+      ]
+    },
+    {
+      "id": "mesh02-island0005",
+      "label": "Drive shaft yoke \u00b7 region 005",
+      "sourcePrim": "/RootNode/Geometry/yoke_01_obj_00/yoke_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cyoke\u201d. A yoke supports a universal-joint connection, coupling the shaft to another rotating drivetrain member. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -0.9834676384925842,
+        0.06193281710180672,
+        -0.00022328272461891174
+      ],
+      "bounds": [
+        [
+          -0.9865750074386597,
+          0.04775792080941828,
+          -0.014398201368749142
+        ],
+        [
+          -0.9803602695465088,
+          0.07610771339419516,
+          0.013951635919511318
+        ]
+      ],
+      "originalFaces": 2048,
+      "displayFaces": 2048,
+      "explode": [
+        -1.1390349045662982,
+        0.010731764687038231,
+        -0.0002992462340175164
+      ]
+    },
+    {
+      "id": "mesh02-island0006",
+      "label": "Drive shaft yoke \u00b7 region 006",
+      "sourcePrim": "/RootNode/Geometry/yoke_01_obj_00/yoke_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cyoke\u201d. A yoke supports a universal-joint connection, coupling the shaft to another rotating drivetrain member. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        -1.0181569159030914,
+        0.06244762986931236,
+        6.492435932159424e-05
+      ],
+      "bounds": [
+        [
+          -1.052193522453308,
+          0.01723894104394348,
+          -0.045143768191337585
+        ],
+        [
+          -0.9841203093528748,
+          0.10765631869468124,
+          0.045273616909980774
+        ]
+      ],
+      "originalFaces": 8638,
+      "displayFaces": 8638,
+      "explode": [
+        -1.1390326347517645,
+        0.010973792573786336,
+        8.360001685915353e-05
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__painted_black_a03": {
+      "sourcePrim": "/RootNode/Geometry/yoke_01_obj_00/VisualMaterials/m_opaque__metal__painted_black_a03",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "drivetrain_drive_shaft_b01/simready_usd/Textures/t_metal_painted_a03_tile_alb.png"
+          ],
+          "image": "color/1e9b38ab48c6928931b71a56ec741d19a7070c6c56c3b25195d3da493bb10207.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "drivetrain_drive_shaft_b01/simready_usd/Textures/t_metal_painted_a03_tile_orm.png"
+          ],
+          "image": "color/948692ab8726cae5bb1cb592986e28f852cfc12c791e836908d99d52cbf4c38c.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "drivetrain_drive_shaft_b01/simready_usd/Textures/t_metal_painted_a03_tile_orm.png"
+          ],
+          "image": "color/948692ab8726cae5bb1cb592986e28f852cfc12c791e836908d99d52cbf4c38c.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

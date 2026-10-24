@@ -1,0 +1,318 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/head_01_obj_00/head_01_mesh_00",
+      "sourceFace": 4824,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    }
+  ],
+  "title": "Cylinder head gasket",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_engine_gasket_head_b01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/engine_gasket_head_b01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 34328,
+  "displayFaces": 34328,
+  "islandCount": 3,
+  "bounds": [
+    [
+      -0.08859274536371231,
+      1.2549571692943573e-07,
+      -0.2182813286781311
+    ],
+    [
+      0.0885927751660347,
+      0.007132804952561855,
+      0.2182813286781311
+    ]
+  ],
+  "materials": [
+    "m_opaque__plastic__black_a01",
+    "m_opaque__metal__goldPolished_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. 1 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Cylinder head gasket \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/head_01_obj_00/head_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA cylinder head gasket asset. A head gasket seals the joint between the engine block and cylinder head. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        1.4901161193847656e-08,
+        0.0035664652241393924,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.08859274536371231,
+          1.2549571692943573e-07,
+          -0.2182813286781311
+        ],
+        [
+          0.0885927751660347,
+          0.007132804952561855,
+          0.2182813286781311
+        ]
+      ],
+      "originalFaces": 32792,
+      "displayFaces": 32792,
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Cylinder head gasket \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/head_01_obj_00/head_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA cylinder head gasket asset. A head gasket seals the joint between the engine block and cylinder head. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__goldPolished_a01"
+      ],
+      "center": [
+        0.08315861970186234,
+        0.002592655597254634,
+        -0.10628823190927505
+      ],
+      "bounds": [
+        [
+          0.08015681058168411,
+          0.0017516750376671553,
+          -0.10929001122713089
+        ],
+        [
+          0.08616042882204056,
+          0.0034336361568421125,
+          -0.10328645259141922
+        ]
+      ],
+      "originalFaces": 768,
+      "displayFaces": 768,
+      "explode": [
+        0.16678188620253437,
+        -0.0019530607417388617,
+        -0.2131703849703336
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Cylinder head gasket \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/head_01_obj_00/head_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA cylinder head gasket asset. A head gasket seals the joint between the engine block and cylinder head. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__goldPolished_a01"
+      ],
+      "center": [
+        0.08315860480070114,
+        0.002592655597254634,
+        0.10925737768411636
+      ],
+      "bounds": [
+        [
+          0.08015679568052292,
+          0.0017516750376671553,
+          0.10625559836626053
+        ],
+        [
+          0.08616041392087936,
+          0.0034336361568421125,
+          0.1122591570019722
+        ]
+      ],
+      "originalFaces": 768,
+      "displayFaces": 768,
+      "explode": [
+        0.1639267005351192,
+        -0.00191962609367715,
+        0.21537403958524365
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__plastic__black_a01": {
+      "sourcePrim": "/RootNode/Geometry/head_01_obj_00/VisualMaterials/m_opaque__plastic__black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engine_gasket_head_b01/simready_usd/Textures/t_plastic_black_a01_tile_alb.png"
+          ],
+          "image": "color/b6bccbf9f0086817688c53c8203e3563034d5704e750f81e6ed866382613c6d3.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engine_gasket_head_b01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engine_gasket_head_b01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__goldPolished_a01": {
+      "sourcePrim": "/RootNode/Geometry/head_01_obj_00/VisualMaterials/m_opaque__metal__goldPolished_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engine_gasket_head_b01/simready_usd/Textures/t_metal_goldPolished_a01_tile_alb.png"
+          ],
+          "image": "color/acfdf098531a1f15aa3afbf53bf0c885ee13e4cb67f5e9a90d8364da3ef60b95.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engine_gasket_head_b01/simready_usd/Textures/t_metal_goldPolished_a01_tile_orm.png"
+          ],
+          "image": "color/570babc418a8294d19ff4f4748b70edc22d570234ee31d85899e64b093b7a0f5.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engine_gasket_head_b01/simready_usd/Textures/t_metal_goldPolished_a01_tile_orm.png"
+          ],
+          "image": "color/570babc418a8294d19ff4f4748b70edc22d570234ee31d85899e64b093b7a0f5.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

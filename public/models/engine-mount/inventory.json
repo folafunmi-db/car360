@@ -1,0 +1,1184 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceFace": 10566,
+      "reason": "redundant coincident polygon corners removed; projected surface area preserved",
+      "corners": 4,
+      "triangles": 1
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceFace": 11280,
+      "reason": "redundant coincident polygon corners removed; projected surface area preserved",
+      "corners": 4,
+      "triangles": 1
+    }
+  ],
+  "title": "Engine mount",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_engineComponent_engine_mount_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/engineComponent_engine_mount_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 62424,
+  "displayFaces": 62424,
+  "islandCount": 17,
+  "bounds": [
+    [
+      -0.08189793175551993,
+      0.00023133307695388794,
+      -0.12167771835811446
+    ],
+    [
+      0.05715965607669252,
+      0.16131752729415894,
+      0.10035575996153047
+    ]
+  ],
+  "materials": [
+    "m_opaque__plastic__glossy_white_a01",
+    "m_opaque__rubber__new_black_a01",
+    "m_opaque__plastic__gray_a01",
+    "m_opaque__metal__steelMate_gray_a01",
+    "m_opaque__metal__rough_a01",
+    "m_opaque__plastic__black_a01",
+    "m_opaque__metal__chromeStains_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. 2 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Engine mount \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_white_a01"
+      ],
+      "center": [
+        3.166846000126483e-06,
+        0.12260794267058372,
+        0.061140612466260694
+      ],
+      "bounds": [
+        [
+          -0.009919662610627242,
+          0.11268510669469833,
+          0.056950331432744764
+        ],
+        [
+          0.009925996302627495,
+          0.13253077864646912,
+          0.06533089349977662
+        ]
+      ],
+      "originalFaces": 1512,
+      "displayFaces": 1512,
+      "explode": [
+        0.02027224873720435,
+        0.06854497946912233,
+        0.11764822827771344
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Engine mount \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_white_a01"
+      ],
+      "center": [
+        -0.05264737142715556,
+        0.1317242532968521,
+        -1.376029104091514e-06
+      ],
+      "bounds": [
+        [
+          -0.0546983653912316,
+          0.1259831190109253,
+          -0.005804408108815648
+        ],
+        [
+          -0.05059637746307952,
+          0.13746538758277893,
+          0.005801656050607465
+        ]
+      ],
+      "originalFaces": 536,
+      "displayFaces": 536,
+      "explode": [
+        -0.08424496958616205,
+        0.10656540558267522,
+        0.02229536563048513
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Engine mount \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__new_black_a01"
+      ],
+      "center": [
+        3.17150261300303e-06,
+        0.0792919248342514,
+        -1.3702083380001673e-06
+      ],
+      "bounds": [
+        [
+          -0.05089544004294974,
+          0.06956035643815994,
+          -0.050899978028610446
+        ],
+        [
+          0.05090178304817575,
+          0.08902349323034286,
+          0.050897237611934446
+        ]
+      ],
+      "originalFaces": 4232,
+      "displayFaces": 4232,
+      "explode": [
+        0.063923598267138,
+        -0.007659610981742541,
+        0.05507464644809564
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Engine mount \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__new_black_a01"
+      ],
+      "center": [
+        -0.04048609492019703,
+        0.11466958746314049,
+        -0.011757123516872622
+      ],
+      "bounds": [
+        [
+          -0.08189793175551993,
+          0.07750009745359421,
+          -0.10025492985732863
+        ],
+        [
+          0.0009257419151258686,
+          0.15183907747268677,
+          0.07674068282358339
+        ]
+      ],
+      "originalFaces": 2214,
+      "displayFaces": 2214,
+      "explode": [
+        -0.08786284344135183,
+        0.10591917499265172,
+        -0.0034253477848213082
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Engine mount \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__new_black_a01"
+      ],
+      "center": [
+        -0.018754167133010455,
+        0.13526248931884766,
+        0.07907832483761003
+      ],
+      "bounds": [
+        [
+          -0.02624562440905673,
+          0.13208213448524475,
+          0.06880249897949388
+        ],
+        [
+          -0.01126270985696418,
+          0.13844284415245056,
+          0.08935415069572618
+        ]
+      ],
+      "originalFaces": 288,
+      "displayFaces": 288,
+      "explode": [
+        -0.00835678714286715,
+        0.07131449067297434,
+        0.11745165569234657
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Engine mount \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__new_black_a01"
+      ],
+      "center": [
+        -0.01986238651443226,
+        0.13638798892498016,
+        0.07951101358048608
+      ],
+      "bounds": [
+        [
+          -0.02595004125032527,
+          0.13461041450500488,
+          0.06901504169218232
+        ],
+        [
+          -0.013774731778539249,
+          0.13816556334495544,
+          0.09000698546878984
+        ]
+      ],
+      "originalFaces": 312,
+      "displayFaces": 312,
+      "explode": [
+        -0.009712379688316806,
+        0.07208355437295767,
+        0.11687649364145593
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Engine mount \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__new_black_a01"
+      ],
+      "center": [
+        3.169639967853799e-06,
+        0.07050108909606934,
+        -1.3702083380001673e-06
+      ],
+      "bounds": [
+        [
+          -0.034249397576786106,
+          0.06307283788919449,
+          -0.03425392066128562
+        ],
+        [
+          0.03425573685672181,
+          0.07792934030294418,
+          0.034251180244609616
+        ]
+      ],
+      "originalFaces": 1664,
+      "displayFaces": 1664,
+      "explode": [
+        0.0639235886434714,
+        -0.05307892896234989,
+        0.05507464644809564
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Engine mount \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__gray_a01"
+      ],
+      "center": [
+        3.1621893872534057e-06,
+        0.06615143269300461,
+        -1.3702083380001673e-06
+      ],
+      "bounds": [
+        [
+          -0.03059741354081733,
+          0.06307283788919449,
+          -0.030601936625316836
+        ],
+        [
+          0.030603737919591836,
+          0.06923002749681473,
+          0.030599196208640836
+        ]
+      ],
+      "originalFaces": 1872,
+      "displayFaces": 1872,
+      "explode": [
+        0.06392355014880496,
+        -0.07555215371151765,
+        0.05507464644809564
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Engine mount \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__gray_a01"
+      ],
+      "center": [
+        0.010344276553951672,
+        0.0734761655330658,
+        -0.10643995110876868
+      ],
+      "bounds": [
+        [
+          -0.008267595083452293,
+          0.05984364449977875,
+          -0.12167771835811446
+        ],
+        [
+          0.028956148191355637,
+          0.08710868656635284,
+          -0.0912021838594229
+        ]
+      ],
+      "originalFaces": 2908,
+      "displayFaces": 2908,
+      "explode": [
+        0.031677524303603134,
+        -0.010178608636266084,
+        -0.13357924343398123
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Engine mount \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelMate_gray_a01"
+      ],
+      "center": [
+        0.0013722799485554014,
+        0.040902914479374886,
+        -1.3720709831493982e-06
+      ],
+      "bounds": [
+        [
+          -0.018439286039210388,
+          0.019042830914258957,
+          -0.05438730423338721
+        ],
+        [
+          0.02118384593632119,
+          0.06276299804449081,
+          0.05438456009142091
+        ]
+      ],
+      "originalFaces": 9042,
+      "displayFaces": 9042,
+      "explode": [
+        0.04348696975920234,
+        -0.12617994915243275,
+        0.03373407460153846
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Engine mount \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__rough_a01"
+      ],
+      "center": [
+        -0.0026261812308798482,
+        0.10458826646208763,
+        -1.3702083380001673e-06
+      ],
+      "bounds": [
+        [
+          -0.06241201853845221,
+          0.06723576039075851,
+          -0.07892408152110884
+        ],
+        [
+          0.05715965607669252,
+          0.14194077253341675,
+          0.07892134110443284
+        ]
+      ],
+      "originalFaces": 15018,
+      "displayFaces": 15018,
+      "explode": [
+        0.048157914096288335,
+        0.11770807648920055,
+        0.05268878377109765
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Engine mount \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__rough_a01"
+      ],
+      "center": [
+        3.1710369517122527e-06,
+        0.04811696708202362,
+        -1.3702083380001673e-06
+      ],
+      "bounds": [
+        [
+          -0.011823531822300979,
+          0.00023133307695388794,
+          -0.08724057604558776
+        ],
+        [
+          0.011829873896204404,
+          0.09600260108709335,
+          0.08723783562891176
+        ]
+      ],
+      "originalFaces": 12172,
+      "displayFaces": 12172,
+      "explode": [
+        0.04664568026973085,
+        -0.12312411511629084,
+        0.040188514343962214
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Engine mount \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.0038054204778741087,
+        0.12826457992196083,
+        0.08284333045594384
+      ],
+      "bounds": [
+        [
+          -0.02120777836535079,
+          0.11271027475595474,
+          0.06533090095035722
+        ],
+        [
+          0.013596937409602574,
+          0.14381888508796692,
+          0.10035575996153047
+        ]
+      ],
+      "originalFaces": 3048,
+      "displayFaces": 3048,
+      "explode": [
+        0.011203795559060328,
+        0.06213072036980228,
+        0.12233042322975375
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Engine mount \u00b7 region 014 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__chromeStains_a01"
+      ],
+      "center": [
+        3.078370355541482e-06,
+        0.1424850970506668,
+        -1.3702083380001673e-06
+      ],
+      "bounds": [
+        [
+          -0.05053775256965262,
+          0.12365266680717468,
+          -0.050542201148346164
+        ],
+        [
+          0.050543909310363705,
+          0.16131752729415894,
+          0.05053946073167016
+        ]
+      ],
+      "originalFaces": 7420,
+      "displayFaces": 7420,
+      "explode": [
+        0.02668080245269626,
+        0.13307964263929295,
+        0.02298754862199842
+      ]
+    },
+    {
+      "id": "mesh01-island0015",
+      "label": "Engine mount \u00b7 region 015 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__chromeStains_a01"
+      ],
+      "center": [
+        0.01590868446510332,
+        0.069590013474226,
+        -0.10666559939272711
+      ],
+      "bounds": [
+        [
+          0.012000110349618367,
+          0.06701407581567764,
+          -0.10954285343177626
+        ],
+        [
+          0.019817258580588273,
+          0.07216595113277435,
+          -0.10378834535367797
+        ]
+      ],
+      "originalFaces": 62,
+      "displayFaces": 62,
+      "explode": [
+        0.03865472475474348,
+        -0.01528867905255105,
+        -0.13123472270376302
+      ]
+    },
+    {
+      "id": "mesh01-island0016",
+      "label": "Engine mount \u00b7 region 016 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__chromeStains_a01"
+      ],
+      "center": [
+        0.012874785228632859,
+        0.06953179836273193,
+        -0.11102753062732527
+      ],
+      "bounds": [
+        [
+          0.008966210647486619,
+          0.06695586442947388,
+          -0.11390478839166472
+        ],
+        [
+          0.0167833598097791,
+          0.07210773229598999,
+          -0.10815027286298583
+        ]
+      ],
+      "originalFaces": 62,
+      "displayFaces": 62,
+      "explode": [
+        0.033381858992875005,
+        -0.014866942400620205,
+        -0.13272192512922237
+      ]
+    },
+    {
+      "id": "mesh01-island0017",
+      "label": "Engine mount \u00b7 region 017 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/engineMount_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA engine mount asset. An engine mount supports the engine and helps limit vibration transmitted to the body. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__chromeStains_a01"
+      ],
+      "center": [
+        0.01529336196836131,
+        0.07174528017640114,
+        -0.10950286616571257
+      ],
+      "bounds": [
+        [
+          0.01138489448931115,
+          0.06916944682598114,
+          -0.11237999727018187
+        ],
+        [
+          0.01920182944741147,
+          0.07432111352682114,
+          -0.10662573506124327
+        ]
+      ],
+      "originalFaces": 62,
+      "displayFaces": 62,
+      "explode": [
+        0.03695828001960086,
+        -0.012063329659149233,
+        -0.1320569782771737
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__plastic__glossy_white_a01": {
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/VisualMaterials/m_opaque__plastic__glossy_white_a01",
+      "baseColor": [
+        0.4846448302268982,
+        0.5368829369544983,
+        0.4096669852733612
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_plastic_glossy_white_a01_tile_orm.png"
+          ],
+          "image": "color/9a4389739da9ee7325972569e730a32a98ddeb6903d46a8d26fc0a136078f5ad.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_plastic_glossy_white_a01_tile_orm.png"
+          ],
+          "image": "color/9a4389739da9ee7325972569e730a32a98ddeb6903d46a8d26fc0a136078f5ad.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__rubber__new_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/VisualMaterials/m_opaque__rubber__new_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_rubber_new_a01_tile_alb.png"
+          ],
+          "image": "color/3ec67f9e1bf23eb38226c4722daaf691d0e4fef9313551cb27b1f2a1b6df5880.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_rubber_new_a01_tile_orm.png"
+          ],
+          "image": "color/60af1f5ed7df5be29668922a5be6f30e3d0ee1d52f3b3b865ca201def43f166e.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_rubber_new_a01_tile_orm.png"
+          ],
+          "image": "color/60af1f5ed7df5be29668922a5be6f30e3d0ee1d52f3b3b865ca201def43f166e.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__gray_a01": {
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/VisualMaterials/m_opaque__plastic__gray_a01",
+      "baseColor": [
+        0.20925669372081757,
+        0.13548150658607483,
+        0.057474710047245026
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_plastic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/8f2fecd0faff1f28426d6402944290f96b0302969582ff6fc4fc312b6de20b11.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_plastic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/8f2fecd0faff1f28426d6402944290f96b0302969582ff6fc4fc312b6de20b11.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steelMate_gray_a01": {
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/VisualMaterials/m_opaque__metal__steelMate_gray_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_metal_steelMate_gray_a01_tile_alb.png"
+          ],
+          "image": "color/a289c0493b8e889bb79e12bc5d3f3c82cb22407d1279689fe04b516f716c4210.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_metal_steelMate_gray_a01_tile_orm.png"
+          ],
+          "image": "color/954a59d01794d886d0887e27f0d179933cedf788d922a1c0978aba1c5572f1f3.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_metal_steelMate_gray_a01_tile_orm.png"
+          ],
+          "image": "color/954a59d01794d886d0887e27f0d179933cedf788d922a1c0978aba1c5572f1f3.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__rough_a01": {
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/VisualMaterials/m_opaque__metal__rough_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_metal_rough_a01_tile_alb.png"
+          ],
+          "image": "color/2dbe51946f73ea5559c8d8d3867a23a9ff4d3028290c9d0c2d77121c99917bd2.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_metal_rough_a01_tile_orm.png"
+          ],
+          "image": "color/3beb4bc13080a75d17206a296a63896e87e8a97854721a2270bcac4e602602f3.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_metal_rough_a01_tile_orm.png"
+          ],
+          "image": "color/3beb4bc13080a75d17206a296a63896e87e8a97854721a2270bcac4e602602f3.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__black_a01": {
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/VisualMaterials/m_opaque__plastic__black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_plastic_black_a01_tile_alb.png"
+          ],
+          "image": "color/b6bccbf9f0086817688c53c8203e3563034d5704e750f81e6ed866382613c6d3.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__chromeStains_a01": {
+      "sourcePrim": "/RootNode/Geometry/engineMount_01_obj_00/VisualMaterials/m_opaque__metal__chromeStains_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_metal_chromeStains_a01_tile_alb.png"
+          ],
+          "image": "color/a0c183e0d0cf8a666a9aa05e9eead8c89a8a2b77266e9863bc42be5c56139d68.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_metal_chromeStains_a01_tile_orm.png"
+          ],
+          "image": "color/b51b9d6398413b1c9b33bdfa8e763c05c6ff699c6eebf33ff33b9e1b937b543d.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_engine_mount_a01/simready_usd/Textures/t_metal_chromeStains_a01_tile_orm.png"
+          ],
+          "image": "color/b51b9d6398413b1c9b33bdfa8e763c05c6ff699c6eebf33ff33b9e1b937b543d.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

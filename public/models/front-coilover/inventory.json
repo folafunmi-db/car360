@@ -1,0 +1,1379 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 27648,
+      "reason": "redundant coincident polygon corners removed; projected surface area preserved",
+      "corners": 4,
+      "triangles": 1
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 27659,
+      "reason": "redundant coincident polygon corners removed; projected surface area preserved",
+      "corners": 4,
+      "triangles": 1
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 337280,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 591308,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    }
+  ],
+  "title": "Front coilover",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_suspension_coilover_front_remoteReservoir_b01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/suspension_coilover_front_remoteReservoir_b01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 1848332,
+  "displayFaces": 1848332,
+  "islandCount": 35,
+  "bounds": [
+    [
+      -0.08658795058727264,
+      0.003012207103893161,
+      -0.06972616794519126
+    ],
+    [
+      0.08658795058727264,
+      0.8085950613021851,
+      0.13901491579599679
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. 4 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Front coilover \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.5114036649465561,
+        -0.00014149281196296215
+      ],
+      "bounds": [
+        [
+          -0.05343620106577873,
+          0.3037342131137848,
+          -0.053594304947182536
+        ],
+        [
+          0.05343620106577873,
+          0.7190731167793274,
+          0.05331131932325661
+        ]
+      ],
+      "originalFaces": 197240,
+      "displayFaces": 197240,
+      "explode": [
+        0.0,
+        0.47438583655002814,
+        -0.15626815992509668
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Front coilover \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.44566358625888824,
+        -0.00014148536138236523
+      ],
+      "bounds": [
+        [
+          -0.04965290427207947,
+          0.43746379017829895,
+          -0.04979438963346183
+        ],
+        [
+          0.04965290427207947,
+          0.45386338233947754,
+          0.0495114189106971
+        ]
+      ],
+      "originalFaces": 66492,
+      "displayFaces": 66492,
+      "explode": [
+        0.0,
+        0.2059430856218872,
+        -0.17972693964838982
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Front coilover \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.03301332367118448,
+        -0.00013636681251227856
+      ],
+      "bounds": [
+        [
+          -0.0371340736746788,
+          0.003012207103893161,
+          -0.03727044048719108
+        ],
+        [
+          0.0371340736746788,
+          0.0630144402384758,
+          0.036997706862166524
+        ]
+      ],
+      "originalFaces": 32620,
+      "displayFaces": 32620,
+      "explode": [
+        0.0,
+        -0.49730165525828435,
+        -0.046397450393487145
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Front coilover \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.7988149225711823,
+        0.01708696153946221
+      ],
+      "bounds": [
+        [
+          -0.08658795058727264,
+          0.7929184436798096,
+          -0.06715229037217796
+        ],
+        [
+          0.08658795058727264,
+          0.8047114014625549,
+          0.10132621345110238
+        ]
+      ],
+      "originalFaces": 18972,
+      "displayFaces": 18972,
+      "explode": [
+        0.0,
+        0.4989637088323093,
+        -0.02229073785122691
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Front coilover \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.027036860585212708,
+        -0.0007690328639000654
+      ],
+      "bounds": [
+        [
+          -0.008553107269108295,
+          0.018483761698007584,
+          -0.0494921940844506
+        ],
+        [
+          0.008553107269108295,
+          0.03558995947241783,
+          0.04795412835665047
+        ]
+      ],
+      "originalFaces": 162344,
+      "displayFaces": 162344,
+      "explode": [
+        0.0,
+        -0.49729252920610595,
+        -0.046495162344483545
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Front coilover \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        -0.0002750437706708908,
+        0.35628746449947357,
+        -0.0019463736098259687
+      ],
+      "bounds": [
+        [
+          -0.043044108897447586,
+          0.34203585982322693,
+          -0.06797744217328727
+        ],
+        [
+          0.042494021356105804,
+          0.3705390691757202,
+          0.06408469495363533
+        ]
+      ],
+      "originalFaces": 15444,
+      "displayFaces": 15444,
+      "explode": [
+        -0.0014210594817996025,
+        -0.25583354346842196,
+        -0.18905219559868175
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Front coilover \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.7330367863178253,
+        -0.00014150026254355907
+      ],
+      "bounds": [
+        [
+          -0.050931233912706375,
+          0.7146545648574829,
+          -0.051072730449959636
+        ],
+        [
+          0.050931233912706375,
+          0.7514190077781677,
+          0.05078972992487252
+        ]
+      ],
+      "originalFaces": 32718,
+      "displayFaces": 32718,
+      "explode": [
+        0.0,
+        0.49666302410378826,
+        -0.052796782228895285
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Front coilover \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        -3.3676624298095703e-06,
+        0.7711762487888336,
+        0.019281105371192098
+      ],
+      "bounds": [
+        [
+          -0.04355737939476967,
+          0.7494837045669556,
+          -0.04372961702756584
+        ],
+        [
+          0.04355064406991005,
+          0.7928687930107117,
+          0.08229182776995003
+        ]
+      ],
+      "originalFaces": 18592,
+      "displayFaces": 18592,
+      "explode": [
+        -4.599502654167766e-06,
+        0.49902041715107603,
+        -0.020982920932422523
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Front coilover \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        -3.3713877201080322e-06,
+        0.791566014289856,
+        0.016865664394572377
+      ],
+      "bounds": [
+        [
+          -0.06713850051164627,
+          0.7905464768409729,
+          -0.06972616794519126
+        ],
+        [
+          0.06713175773620605,
+          0.792585551738739,
+          0.10345749673433602
+        ]
+      ],
+      "originalFaces": 6492,
+      "displayFaces": 6492,
+      "explode": [
+        -4.360436773395177e-06,
+        0.4989317775260518,
+        -0.022994370644281757
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Front coilover \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        5.241483449935913e-06,
+        0.6253015100955963,
+        -0.0001409489195793867
+      ],
+      "bounds": [
+        [
+          -0.0486435629427433,
+          0.5112875699996948,
+          -0.04878562572412193
+        ],
+        [
+          0.04865404590964317,
+          0.7393154501914978,
+          0.048503727884963155
+        ]
+      ],
+      "originalFaces": 479516,
+      "displayFaces": 479516,
+      "explode": [
+        1.1779843692891812e-05,
+        0.49330512890729517,
+        -0.07817742244815798
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Front coilover \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        3.9869919419288635e-05,
+        0.47874706983566284,
+        -0.0001427296083420515
+      ],
+      "bounds": [
+        [
+          -0.04776685684919357,
+          0.4537942409515381,
+          -0.047955601243302226
+        ],
+        [
+          0.04784659668803215,
+          0.5036998987197876,
+          0.04767014202661812
+        ]
+      ],
+      "originalFaces": 52346,
+      "displayFaces": 52346,
+      "explode": [
+        0.00020599458366632462,
+        0.3768744174352226,
+        -0.17973336825768152
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Front coilover \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        9.313225746154785e-10,
+        0.4043746590614319,
+        0.10890640434809029
+      ],
+      "bounds": [
+        [
+          -0.007184959482401609,
+          0.4041011333465576,
+          0.10172145185060799
+        ],
+        [
+          0.007184961345046759,
+          0.40464818477630615,
+          0.11609135684557259
+        ]
+      ],
+      "originalFaces": 1938,
+      "displayFaces": 1938,
+      "explode": [
+        4.811833302179973e-09,
+        -0.007383038231637329,
+        0.3836871571838856
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Front coilover \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.4318653643131256,
+        -0.00014149281196296215
+      ],
+      "bounds": [
+        [
+          -0.04340868070721626,
+          0.4263092875480652,
+          -0.04355017724446952
+        ],
+        [
+          0.04340868070721626,
+          0.43742144107818604,
+          0.0432671916205436
+        ]
+      ],
+      "originalFaces": 60894,
+      "displayFaces": 60894,
+      "explode": [
+        0.0,
+        0.1346522722354469,
+        -0.17972697814305624
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Front coilover \u00b7 region 014 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.2549809515476227,
+        0.10890641924925148
+      ],
+      "bounds": [
+        [
+          -0.03000633604824543,
+          0.2543114721775055,
+          0.0789000850636512
+        ],
+        [
+          0.03000633604824543,
+          0.25565043091773987,
+          0.13891275343485177
+        ]
+      ],
+      "originalFaces": 9970,
+      "displayFaces": 9970,
+      "explode": [
+        0.0,
+        -0.4480892867086023,
+        0.22063012229208775
+      ]
+    },
+    {
+      "id": "mesh01-island0015",
+      "label": "Front coilover \u00b7 region 015 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.3322456330060959,
+        0.10890641924925148
+      ],
+      "bounds": [
+        [
+          -0.03000633604824543,
+          0.25565478205680847,
+          0.0789000850636512
+        ],
+        [
+          0.03000633604824543,
+          0.4088364839553833,
+          0.13891275343485177
+        ]
+      ],
+      "originalFaces": 63934,
+      "displayFaces": 63934,
+      "explode": [
+        0.0,
+        -0.3514864283732464,
+        0.354850602923349
+      ]
+    },
+    {
+      "id": "mesh01-island0016",
+      "label": "Front coilover \u00b7 region 016 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.02992135565727949,
+        0.2318955510854721,
+        0.057690994115546346
+      ],
+      "bounds": [
+        [
+          0.02558218128979206,
+          0.22755637764930725,
+          0.055412934394553304
+        ],
+        [
+          0.03426053002476692,
+          0.23623472452163696,
+          0.05996905383653939
+        ]
+      ],
+      "originalFaces": 5424,
+      "displayFaces": 5424,
+      "explode": [
+        0.08397616056801123,
+        -0.48808393841616754,
+        0.06468178446876675
+      ]
+    },
+    {
+      "id": "mesh01-island0017",
+      "label": "Front coilover \u00b7 region 017 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        -0.02992135565727949,
+        0.2318955510854721,
+        0.057690994115546346
+      ],
+      "bounds": [
+        [
+          -0.03426053002476692,
+          0.22755637764930725,
+          0.055412934394553304
+        ],
+        [
+          -0.02558218128979206,
+          0.23623472452163696,
+          0.05996905383653939
+        ]
+      ],
+      "originalFaces": 5464,
+      "displayFaces": 5464,
+      "explode": [
+        -0.08397616056801123,
+        -0.48808393841616754,
+        0.06468178446876675
+      ]
+    },
+    {
+      "id": "mesh01-island0018",
+      "label": "Front coilover \u00b7 region 018 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.18826277926564217,
+        0.04550294694490731
+      ],
+      "bounds": [
+        [
+          -0.04786732420325279,
+          0.07280484586954117,
+          -0.04800902190618217
+        ],
+        [
+          0.04786732420325279,
+          0.30372071266174316,
+          0.13901491579599679
+        ]
+      ],
+      "originalFaces": 54598,
+      "displayFaces": 54598,
+      "explode": [
+        0.0,
+        -0.49884032163570813,
+        0.02489966337179867
+      ]
+    },
+    {
+      "id": "mesh01-island0019",
+      "label": "Front coilover \u00b7 region 019 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.17089424282312393,
+        0.10890627023763955
+      ],
+      "bounds": [
+        [
+          -0.021208614110946655,
+          0.16032832860946655,
+          0.08769838628359139
+        ],
+        [
+          0.021208614110946655,
+          0.1814601570367813,
+          0.1301141541916877
+        ]
+      ],
+      "originalFaces": 13502,
+      "displayFaces": 13502,
+      "explode": [
+        0.0,
+        -0.47623111922777234,
+        0.15055092429045003
+      ]
+    },
+    {
+      "id": "mesh01-island0020",
+      "label": "Front coilover \u00b7 region 020 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 20,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        -1.862645149230957e-09,
+        0.15423095226287842,
+        0.10890643415041268
+      ],
+      "bounds": [
+        [
+          -0.011894823051989079,
+          0.14792531728744507,
+          0.09579746541567147
+        ],
+        [
+          0.01189481932669878,
+          0.16053658723831177,
+          0.12201540288515389
+        ]
+      ],
+      "originalFaces": 6272,
+      "displayFaces": 6272,
+      "explode": [
+        -3.546714529325061e-09,
+        -0.47902655349400947,
+        0.14140445810969493
+      ]
+    },
+    {
+      "id": "mesh01-island0021",
+      "label": "Front coilover \u00b7 region 021 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 21,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.06789053604006767,
+        -0.00014147046022117138
+      ],
+      "bounds": [
+        [
+          -0.037776459008455276,
+          0.06305542588233948,
+          -0.03791792574338615
+        ],
+        [
+          0.037776459008455276,
+          0.07272564619779587,
+          0.03763498482294381
+        ]
+      ],
+      "originalFaces": 41986,
+      "displayFaces": 41986,
+      "explode": [
+        0.0,
+        -0.4968357497447239,
+        -0.0511458453957279
+      ]
+    },
+    {
+      "id": "mesh01-island0022",
+      "label": "Front coilover \u00b7 region 022 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 22,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.027036868035793304,
+        0.037382082315161824
+      ],
+      "bounds": [
+        [
+          -0.008475873619318008,
+          0.018560994416475296,
+          0.03705939766950905
+        ],
+        [
+          0.008475873619318008,
+          0.03551274165511131,
+          0.037704766960814595
+        ]
+      ],
+      "originalFaces": 2064,
+      "displayFaces": 2064,
+      "explode": [
+        0.0,
+        -0.49944832335783973,
+        0.0036099890149921448
+      ]
+    },
+    {
+      "id": "mesh01-island0023",
+      "label": "Front coilover \u00b7 region 023 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 23,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.02703686337918043,
+        -0.03816521051339805
+      ],
+      "bounds": [
+        [
+          -0.008475873619318008,
+          0.018567198887467384,
+          -0.03896300378255546
+        ],
+        [
+          0.008475873619318008,
+          0.03550652787089348,
+          -0.03736741724424064
+        ]
+      ],
+      "originalFaces": 2064,
+      "displayFaces": 2064,
+      "explode": [
+        0.0,
+        -0.4904815309424072,
+        -0.09428429100352853
+      ]
+    },
+    {
+      "id": "mesh01-island0024",
+      "label": "Front coilover \u00b7 region 024 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 24,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.7934184074401855,
+        0.06629493949003518
+      ],
+      "bounds": [
+        [
+          -0.004914798308163881,
+          0.7932312488555908,
+          0.06137861427851021
+        ],
+        [
+          0.004914798308163881,
+          0.7936055660247803,
+          0.07121126470156014
+        ]
+      ],
+      "originalFaces": 1548,
+      "displayFaces": 1548,
+      "explode": [
+        0.0,
+        0.497804573424762,
+        0.04064807994280123
+      ]
+    },
+    {
+      "id": "mesh01-island0025",
+      "label": "Front coilover \u00b7 region 025 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 25,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.7881463170051575,
+        0.06629495439119637
+      ],
+      "bounds": [
+        [
+          -0.004272344522178173,
+          0.7792093753814697,
+          0.06202261266298592
+        ],
+        [
+          0.004272344522178173,
+          0.7970832586288452,
+          0.07056729611940682
+        ]
+      ],
+      "originalFaces": 96478,
+      "displayFaces": 96478,
+      "explode": [
+        0.0,
+        0.49775880094955,
+        0.04120480315341709
+      ]
+    },
+    {
+      "id": "mesh01-island0026",
+      "label": "Front coilover \u00b7 region 026 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 26,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.7816342115402222,
+        0.06629495439119637
+      ],
+      "bounds": [
+        [
+          -0.004272344522178173,
+          0.7800637483596802,
+          0.06202261266298592
+        ],
+        [
+          0.004272344522178173,
+          0.7832046747207642,
+          0.07056729611940682
+        ]
+      ],
+      "originalFaces": 5768,
+      "displayFaces": 5768,
+      "explode": [
+        0.0,
+        0.49769960267925517,
+        0.041913783157299246
+      ]
+    },
+    {
+      "id": "mesh01-island0027",
+      "label": "Front coilover \u00b7 region 027 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 27,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.0,
+        0.7833999693393707,
+        0.06629493949003518
+      ],
+      "bounds": [
+        [
+          -0.004914798308163881,
+          0.7832127809524536,
+          0.06137861427851021
+        ],
+        [
+          0.004914798308163881,
+          0.7835871577262878,
+          0.07121126470156014
+        ]
+      ],
+      "originalFaces": 1548,
+      "displayFaces": 1548,
+      "explode": [
+        0.0,
+        0.49771595685866177,
+        0.04171913246835724
+      ]
+    },
+    {
+      "id": "mesh01-island0028",
+      "label": "Front coilover \u00b7 region 028 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 28,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        -8.216267451643944e-05,
+        0.8049302101135254,
+        0.09011007961817086
+      ],
+      "bounds": [
+        [
+          -0.004996961448341608,
+          0.8047430515289307,
+          0.0851937395054847
+        ],
+        [
+          0.004832636099308729,
+          0.8051173686981201,
+          0.09502641973085701
+        ]
+      ],
+      "originalFaces": 1548,
+      "displayFaces": 1548,
+      "explode": [
+        -0.00010183855829943997,
+        0.4947073024209211,
+        0.06874834024155774
+      ]
+    },
+    {
+      "id": "mesh01-island0029",
+      "label": "Front coilover \u00b7 region 029 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 29,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        -8.215662091970444e-05,
+        0.7996581494808197,
+        0.09011006471700966
+      ],
+      "bounds": [
+        [
+          -0.0043545011430978775,
+          0.7907212376594543,
+          0.08583770808763802
+        ],
+        [
+          0.004190187901258469,
+          0.8085950613021851,
+          0.0943824213463813
+        ]
+      ],
+      "originalFaces": 96478,
+      "displayFaces": 96478,
+      "explode": [
+        -0.00010316781030608872,
+        0.4945810509914624,
+        0.06965079383775195
+      ]
+    },
+    {
+      "id": "mesh01-island0030",
+      "label": "Front coilover \u00b7 region 030 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 30,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        -8.203345350921154e-05,
+        0.8049302101135254,
+        -0.054696476785466075
+      ],
+      "bounds": [
+        [
+          -0.004998357966542244,
+          0.8047430515289307,
+          -0.05961127462796867
+        ],
+        [
+          0.004834291059523821,
+          0.8051173686981201,
+          -0.04978167894296348
+        ]
+      ],
+      "originalFaces": 1548,
+      "displayFaces": 1548,
+      "explode": [
+        -0.00010017651820468524,
+        0.48740006652506485,
+        -0.10910006801864605
+      ]
+    },
+    {
+      "id": "mesh01-island0031",
+      "label": "Front coilover \u00b7 region 031 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 31,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        -8.203391917049885e-05,
+        0.7996581494808197,
+        -0.05469648423604667
+      ],
+      "bounds": [
+        [
+          -0.004354372154921293,
+          0.7907212376594543,
+          -0.05896882596425712
+        ],
+        [
+          0.0041903043165802956,
+          0.8085950613021851,
+          -0.05042414250783622
+        ]
+      ],
+      "originalFaces": 96478,
+      "displayFaces": 96478,
+      "explode": [
+        -0.00010145282783055152,
+        0.48708698466196926,
+        -0.1104894511067907
+      ]
+    },
+    {
+      "id": "mesh01-island0032",
+      "label": "Front coilover \u00b7 region 032 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 32,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.059792496263980865,
+        0.8049302101135254,
+        -0.02295350912027061
+      ],
+      "bounds": [
+        [
+          0.05487769842147827,
+          0.8047430515289307,
+          -0.027869834331795573
+        ],
+        [
+          0.06470729410648346,
+          0.8051173686981201,
+          -0.018037183908745646
+        ]
+      ],
+      "originalFaces": 1548,
+      "displayFaces": 1548,
+      "explode": [
+        0.07325546457673929,
+        0.48899451553520495,
+        -0.07056670894821379
+      ]
+    },
+    {
+      "id": "mesh01-island0033",
+      "label": "Front coilover \u00b7 region 033 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 33,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        0.059792494401335716,
+        0.7996581494808197,
+        -0.022953494219109416
+      ],
+      "bounds": [
+        [
+          0.05552015081048012,
+          0.7907212376594543,
+          -0.027225835947319865
+        ],
+        [
+          0.06406483799219131,
+          0.8085950613021851,
+          -0.018681152490898967
+        ]
+      ],
+      "originalFaces": 96478,
+      "displayFaces": 96478,
+      "explode": [
+        0.07419459264578639,
+        0.4887214627072957,
+        -0.07147135116263574
+      ]
+    },
+    {
+      "id": "mesh01-island0034",
+      "label": "Front coilover \u00b7 region 034 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 34,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        -0.05964907072484493,
+        0.8049302101135254,
+        -0.022906093625351787
+      ],
+      "bounds": [
+        [
+          -0.06456387042999268,
+          0.8047430515289307,
+          -0.02782241883687675
+        ],
+        [
+          -0.05473427101969719,
+          0.8051173686981201,
+          -0.017989768413826823
+        ]
+      ],
+      "originalFaces": 1548,
+      "displayFaces": 1548,
+      "explode": [
+        -0.07308471248665718,
+        0.48902775335361565,
+        -0.07051340990409913
+      ]
+    },
+    {
+      "id": "mesh01-island0035",
+      "label": "Front coilover \u00b7 region 035 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 35,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA front coilover asset. A front coilover combines a spring and damper in one suspension unit. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01"
+      ],
+      "center": [
+        -0.05964907072484493,
+        0.7996581494808197,
+        -0.022906078724190593
+      ],
+      "bounds": [
+        [
+          -0.06392141431570053,
+          0.7907212376594543,
+          -0.027178420452401042
+        ],
+        [
+          -0.055376727133989334,
+          0.8085950613021851,
+          -0.018633736995980144
+        ]
+      ],
+      "originalFaces": 96478,
+      "displayFaces": 96478,
+      "explode": [
+        -0.07402178362055238,
+        0.4887555389144784,
+        -0.07141749404519529
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01": {
+      "sourcePrim": "/RootNode/Materials/m_opaque__metal__suspensionCoiloverFrontRemoteReservoir_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "suspension_coilover_front_remoteReservoir_b01/simready_usd/textures/t_suspension_coilover_front_remoteReservoir_b01_alb.1001.png",
+            "suspension_coilover_front_remoteReservoir_b01/simready_usd/textures/t_suspension_coilover_front_remoteReservoir_b01_alb.1002.png"
+          ],
+          "image": "color/90bab2ae857dc0fac0195ed13364b3c4fdf3cfdfad8d9a34849b2bd85e62fcf9.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "suspension_coilover_front_remoteReservoir_b01/simready_usd/textures/t_suspension_coilover_front_remoteReservoir_b01_orm.1001.png",
+            "suspension_coilover_front_remoteReservoir_b01/simready_usd/textures/t_suspension_coilover_front_remoteReservoir_b01_orm.1002.png"
+          ],
+          "image": "color/50657780cb5403ded81cc842a4547c620d2d709b7ffbe50dc07ccf694bfe454c.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "suspension_coilover_front_remoteReservoir_b01/simready_usd/textures/t_suspension_coilover_front_remoteReservoir_b01_orm.1001.png",
+            "suspension_coilover_front_remoteReservoir_b01/simready_usd/textures/t_suspension_coilover_front_remoteReservoir_b01_orm.1002.png"
+          ],
+          "image": "color/50657780cb5403ded81cc842a4547c620d2d709b7ffbe50dc07ccf694bfe454c.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

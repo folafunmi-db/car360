@@ -1,0 +1,1600 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 104629,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 105736,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 131855,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 131857,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 132489,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 132495,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 132497,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 132499,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 133617,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 133619,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 134252,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 134258,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 134260,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 134262,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 135838,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 135840,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 136472,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 136478,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 136480,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 136482,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 146382,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 146384,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 147015,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 147021,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 147023,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 147025,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    }
+  ],
+  "title": "Turbocharger",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_engineComponent_turbocompressor_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/engineComponent_turbocompressor_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 3,
+  "originalFaces": 362825,
+  "displayFaces": 362825,
+  "islandCount": 37,
+  "bounds": [
+    [
+      -0.2973242402076721,
+      0.00033535808324813843,
+      -0.25582966208457947
+    ],
+    [
+      0.19407062232494354,
+      0.32086697220802307,
+      0.18695689737796783
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__turbocompressor_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. 26 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Turbine \u00b7 region 001",
+      "sourcePrim": "/RootNode/Geometry/turbine_01_obj_00/turbine_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cturbine\u201d. In a turbocharger, exhaust flow acts on the turbine wheel, driving the compressor through a shared shaft. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.14745874980817825,
+        0.14900497254943684,
+        0.029973618690371857
+      ],
+      "bounds": [
+        [
+          0.13859869538228303,
+          0.12050331012373999,
+          0.001368088651895867
+        ],
+        [
+          0.15631880423407346,
+          0.1775066349751337,
+          0.05857914872884785
+        ]
+      ],
+      "originalFaces": 23668,
+      "displayFaces": 23668,
+      "explode": [
+        0.2894275672654184,
+        -0.01685836900345629,
+        0.09363828309157819
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Turbine \u00b7 region 002",
+      "sourcePrim": "/RootNode/Geometry/turbine_01_obj_00/turbine_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cturbine\u201d. In a turbocharger, exhaust flow acts on the turbine wheel, driving the compressor through a shared shaft. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.1607621443248754,
+        0.14898275841055647,
+        0.029991192281693564
+      ],
+      "bounds": [
+        [
+          0.14930711685101777,
+          0.14606116619920567,
+          0.02706959913902019
+        ],
+        [
+          0.17221717179873303,
+          0.15190435062190727,
+          0.03291278542436694
+        ]
+      ],
+      "originalFaces": 7468,
+      "displayFaces": 7468,
+      "explode": [
+        0.2911473723997877,
+        -0.01592676332911698,
+        0.0883187132692223
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Turbine \u00b7 region 003",
+      "sourcePrim": "/RootNode/Geometry/turbine_01_obj_00/turbine_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cturbine\u201d. In a turbocharger, exhaust flow acts on the turbine wheel, driving the compressor through a shared shaft. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.15799586939047366,
+        0.1489827633,
+        0.029997712471038447
+      ],
+      "bounds": [
+        [
+          0.1563295889494875,
+          0.14289019723450974,
+          0.024630559146851645
+        ],
+        [
+          0.15966214983145982,
+          0.15507532936549023,
+          0.03536486579522525
+        ]
+      ],
+      "originalFaces": 720,
+      "displayFaces": 720,
+      "explode": [
+        0.2908098468441472,
+        -0.016118225795943755,
+        0.08938951356086566
+      ]
+    },
+    {
+      "id": "mesh02-island0001",
+      "label": "Turbocharger \u00b7 region 001 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.12286337465047836,
+        0.16096274927258492,
+        0.01790258288383484
+      ],
+      "bounds": [
+        [
+          0.0521693080663681,
+          0.00180748850107193,
+          -0.149680033326149
+        ],
+        [
+          0.19355744123458862,
+          0.3201180100440979,
+          0.18548519909381866
+        ]
+      ],
+      "originalFaces": 75004,
+      "displayFaces": 75004,
+      "explode": [
+        0.29181911639914265,
+        0.0006047168858342358,
+        0.08753220539027423
+      ]
+    },
+    {
+      "id": "mesh02-island0002",
+      "label": "Turbocharger \u00b7 region 002 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.16832102835178375,
+        0.14898205175995827,
+        0.029990676790475845
+      ],
+      "bounds": [
+        [
+          0.14505554735660553,
+          0.08663374930620193,
+          -0.03235761076211929
+        ],
+        [
+          0.19158650934696198,
+          0.2113303542137146,
+          0.09233896434307098
+        ]
+      ],
+      "originalFaces": 17088,
+      "displayFaces": 17088,
+      "explode": [
+        0.2920045429357583,
+        -0.015425629709563678,
+        0.08553388925984727
+      ]
+    },
+    {
+      "id": "mesh02-island0003",
+      "label": "Turbocharger \u00b7 region 003 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.14858803898096085,
+        0.14898202568292618,
+        0.029990685172379017
+      ],
+      "bounds": [
+        [
+          0.12799344956874847,
+          0.10935498774051666,
+          -0.009636318311095238
+        ],
+        [
+          0.16918262839317322,
+          0.1886090636253357,
+          0.06961768865585327
+        ]
+      ],
+      "originalFaces": 4416,
+      "displayFaces": 4416,
+      "explode": [
+        0.2895775433801963,
+        -0.016805156544177125,
+        0.09318305877352223
+      ]
+    },
+    {
+      "id": "mesh02-island0004",
+      "label": "Turbocharger \u00b7 region 004 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.13917044550180435,
+        0.24802428483963013,
+        0.002490393817424774
+      ],
+      "bounds": [
+        [
+          0.08427026867866516,
+          0.17541736364364624,
+          -0.15721900761127472
+        ],
+        [
+          0.19407062232494354,
+          0.320631206035614,
+          0.16219979524612427
+        ]
+      ],
+      "originalFaces": 7072,
+      "displayFaces": 7072,
+      "explode": [
+        0.27278391759916415,
+        0.12498933042022249,
+        0.05279442147926574
+      ]
+    },
+    {
+      "id": "mesh02-island0005",
+      "label": "Turbocharger \u00b7 region 005 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.194447360932827,
+        0.15382442995905876,
+        -0.035474471747875214
+      ],
+      "bounds": [
+        [
+          -0.2973242402076721,
+          0.0003653094172477722,
+          -0.25582966208457947
+        ],
+        [
+          -0.09157048165798187,
+          0.30728355050086975,
+          0.18488071858882904
+        ]
+      ],
+      "originalFaces": 40620,
+      "displayFaces": 40620,
+      "explode": [
+        -0.3043144056978063,
+        -0.014439505464156302,
+        -0.002211905448933325
+      ]
+    },
+    {
+      "id": "mesh02-island0006",
+      "label": "Turbocharger \u00b7 region 006 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.0997517853975296,
+        0.1549167837947607,
+        0.032412901520729065
+      ],
+      "bounds": [
+        [
+          -0.12164030969142914,
+          0.04882253333926201,
+          -0.07354818284511566
+        ],
+        [
+          -0.07786326110363007,
+          0.2610110342502594,
+          0.1383739858865738
+        ]
+      ],
+      "originalFaces": 5568,
+      "displayFaces": 5568,
+      "explode": [
+        -0.17757888828311416,
+        -0.02097509848727029,
+        0.2466706975677413
+      ]
+    },
+    {
+      "id": "mesh02-island0007",
+      "label": "Turbocharger \u00b7 region 007 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.008203282952308655,
+        0.15456193313002586,
+        0.03273314982652664
+      ],
+      "bounds": [
+        [
+          -0.0956077128648758,
+          0.01482962816953659,
+          -0.10711552202701569
+        ],
+        [
+          0.07920114696025848,
+          0.29429423809051514,
+          0.17258182168006897
+        ]
+      ],
+      "originalFaces": 58596,
+      "displayFaces": 58596,
+      "explode": [
+        0.16493502853752495,
+        -0.02293873844077924,
+        0.25512918296236686
+      ]
+    },
+    {
+      "id": "mesh02-island0008",
+      "label": "Turbocharger \u00b7 region 008 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.02733388915657997,
+        0.2156364470720291,
+        0.17056038975715637
+      ],
+      "bounds": [
+        [
+          -0.04127884283661842,
+          0.2022636979818344,
+          0.16557641327381134
+        ],
+        [
+          -0.01338893547654152,
+          0.22900919616222382,
+          0.1755443662405014
+        ]
+      ],
+      "originalFaces": 432,
+      "displayFaces": 432,
+      "explode": [
+        0.034643066773746824,
+        0.07848340024908043,
+        0.29233690011496305
+      ]
+    },
+    {
+      "id": "mesh02-island0009",
+      "label": "Turbocharger \u00b7 region 009 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.027346298098564148,
+        0.2156364694237709,
+        -0.10509409010410309
+      ],
+      "bounds": [
+        [
+          -0.0412912517786026,
+          0.2022637277841568,
+          -0.11007808148860931
+        ],
+        [
+          -0.013401344418525696,
+          0.229009211063385,
+          -0.10011009871959686
+        ]
+      ],
+      "originalFaces": 432,
+      "displayFaces": 432,
+      "explode": [
+        0.07971771646077831,
+        0.18069178240036926,
+        -0.23198322097563448
+      ]
+    },
+    {
+      "id": "mesh02-island0010",
+      "label": "Turbocharger \u00b7 region 010 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.027334414422512054,
+        0.15465030446648598,
+        0.1559784635901451
+      ],
+      "bounds": [
+        [
+          -0.0551823191344738,
+          0.12137659639120102,
+          0.1445705145597458
+        ],
+        [
+          0.0005134902894496918,
+          0.18792401254177094,
+          0.16738641262054443
+        ]
+      ],
+      "originalFaces": 12352,
+      "displayFaces": 12352,
+      "explode": [
+        0.03853696123799166,
+        -0.009440324507619316,
+        0.30207024390149034
+      ]
+    },
+    {
+      "id": "mesh02-island0011",
+      "label": "Turbocharger \u00b7 region 011 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.02733437903225422,
+        0.15465031564235687,
+        -0.09051220118999481
+      ],
+      "bounds": [
+        [
+          -0.055182285606861115,
+          0.12137660384178162,
+          -0.10192014276981354
+        ],
+        [
+          0.0005135275423526764,
+          0.18792402744293213,
+          -0.07910425961017609
+        ]
+      ],
+      "originalFaces": 12352,
+      "displayFaces": 12352,
+      "explode": [
+        0.12053709724477998,
+        -0.02952764000758773,
+        -0.2782437349202283
+      ]
+    },
+    {
+      "id": "mesh02-island0012",
+      "label": "Turbocharger \u00b7 region 012 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.22737877070903778,
+        0.15488742664456367,
+        0.03266945481300354
+      ],
+      "bounds": [
+        [
+          -0.2473609447479248,
+          0.098472960293293,
+          -0.023744985461235046
+        ],
+        [
+          -0.20739659667015076,
+          0.21130189299583435,
+          0.08908389508724213
+        ]
+      ],
+      "originalFaces": 7104,
+      "displayFaces": 7104,
+      "explode": [
+        -0.28449199612112896,
+        -0.009248903142446092,
+        0.10862509513298796
+      ]
+    },
+    {
+      "id": "mesh02-island0013",
+      "label": "Turbocharger \u00b7 region 013 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.06599430367350578,
+        0.15447066351771355,
+        0.03273150324821472
+      ],
+      "bounds": [
+        [
+          0.05936112254858017,
+          0.00033535808324813843,
+          -0.12149389088153839
+        ],
+        [
+          0.0726274847984314,
+          0.30860596895217896,
+          0.18695689737796783
+        ]
+      ],
+      "originalFaces": 3052,
+      "displayFaces": 3052,
+      "explode": [
+        0.26429536020627087,
+        -0.013775274693260732,
+        0.15092665019649862
+      ]
+    },
+    {
+      "id": "mesh02-island0014",
+      "label": "Turbocharger \u00b7 region 014 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.0660877600312233,
+        0.31495118141174316,
+        0.012559568509459496
+      ],
+      "bounds": [
+        [
+          0.055016905069351196,
+          0.3098699450492859,
+          -0.0002566725015640259
+        ],
+        [
+          0.0771586149930954,
+          0.32003241777420044,
+          0.025375809520483017
+        ]
+      ],
+      "originalFaces": 3112,
+      "displayFaces": 3112,
+      "explode": [
+        0.1795661585041851,
+        0.23545122517857334,
+        0.07168936211832361
+      ]
+    },
+    {
+      "id": "mesh02-island0015",
+      "label": "Turbocharger \u00b7 region 015 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.0660877451300621,
+        0.3146960586309433,
+        0.02251182682812214
+      ],
+      "bounds": [
+        [
+          0.059116944670677185,
+          0.310886949300766,
+          -0.003949806094169617
+        ],
+        [
+          0.07305854558944702,
+          0.3185051679611206,
+          0.048973459750413895
+        ]
+      ],
+      "originalFaces": 1110,
+      "displayFaces": 1110,
+      "explode": [
+        0.17745275316241502,
+        0.2322955161572027,
+        0.08584848820632376
+      ]
+    },
+    {
+      "id": "mesh02-island0016",
+      "label": "Turbocharger \u00b7 region 016 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.06608780473470688,
+        0.31495098769664764,
+        -0.0031661223620176315
+      ],
+      "bounds": [
+        [
+          0.060708723962306976,
+          0.30957192182540894,
+          -0.006742686033248901
+        ],
+        [
+          0.07146688550710678,
+          0.32033005356788635,
+          0.0004104413092136383
+        ]
+      ],
+      "originalFaces": 768,
+      "displayFaces": 768,
+      "explode": [
+        0.18240241858296982,
+        0.2391698028133602,
+        0.04845423073659286
+      ]
+    },
+    {
+      "id": "mesh02-island0017",
+      "label": "Turbocharger \u00b7 region 017 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.06608778610825539,
+        0.3149513900279999,
+        -0.011478244327008724
+      ],
+      "bounds": [
+        [
+          0.06316618621349335,
+          0.31202977895736694,
+          -0.022933265194296837
+        ],
+        [
+          0.06900938600301743,
+          0.3178730010986328,
+          -2.3223459720611572e-05
+        ]
+      ],
+      "originalFaces": 7468,
+      "displayFaces": 7468,
+      "explode": [
+        0.1834748886624751,
+        0.240576712797444,
+        0.03578351364583999
+      ]
+    },
+    {
+      "id": "mesh02-island0018",
+      "label": "Turbocharger \u00b7 region 018 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.0660877414047718,
+        0.314708948135376,
+        0.045146457850933075
+      ],
+      "bounds": [
+        [
+          0.05531924217939377,
+          0.30977147817611694,
+          0.04022398963570595
+        ],
+        [
+          0.07685624063014984,
+          0.319646418094635,
+          0.0500689260661602
+        ]
+      ],
+      "originalFaces": 1826,
+      "displayFaces": 1826,
+      "explode": [
+        0.1710903923827693,
+        0.22398557343526226,
+        0.1156684481012877
+      ]
+    },
+    {
+      "id": "mesh02-island0019",
+      "label": "Turbocharger \u00b7 region 019 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.0660877637565136,
+        0.3075960576534271,
+        -0.004916945472359657
+      ],
+      "bounds": [
+        [
+          0.054890356957912445,
+          0.2943251430988312,
+          -0.03627043217420578
+        ],
+        [
+          0.07728517055511475,
+          0.32086697220802307,
+          0.026436541229486465
+        ]
+      ],
+      "originalFaces": 3401,
+      "displayFaces": 3401,
+      "explode": [
+        0.18814222113581347,
+        0.23494071242153536,
+        0.04718067010882318
+      ]
+    },
+    {
+      "id": "mesh02-island0020",
+      "label": "Turbocharger \u00b7 region 020 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 20,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.0660877414047718,
+        0.3075953274965286,
+        0.07034622691571712
+      ],
+      "bounds": [
+        [
+          0.05489034205675125,
+          0.29432442784309387,
+          0.0389927439391613
+        ],
+        [
+          0.07728514075279236,
+          0.3208662271499634,
+          0.10169970989227295
+        ]
+      ],
+      "originalFaces": 3401,
+      "displayFaces": 3401,
+      "explode": [
+        0.16641423495511706,
+        0.2078071147412328,
+        0.14813222075632537
+      ]
+    },
+    {
+      "id": "mesh02-island0021",
+      "label": "Turbocharger \u00b7 region 021 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 21,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        0.06609400734305382,
+        0.31495141983032227,
+        -0.008192034438252449
+      ],
+      "bounds": [
+        [
+          0.06097215414047241,
+          0.3091373145580292,
+          -0.009693343192338943
+        ],
+        [
+          0.07121586054563522,
+          0.32076552510261536,
+          -0.006690725684165955
+        ]
+      ],
+      "originalFaces": 720,
+      "displayFaces": 720,
+      "explode": [
+        0.18309405692337072,
+        0.24006471590458597,
+        0.04081847444436686
+      ]
+    },
+    {
+      "id": "mesh02-island0022",
+      "label": "Turbocharger \u00b7 region 022 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 22,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.0851568952202797,
+        0.1110227145254612,
+        -0.06668695621192455
+      ],
+      "bounds": [
+        [
+          -0.09299507737159729,
+          0.09055940061807632,
+          -0.07927961647510529
+        ],
+        [
+          -0.0773187130689621,
+          0.13148602843284607,
+          -0.05409429594874382
+        ]
+      ],
+      "originalFaces": 3395,
+      "displayFaces": 3395,
+      "explode": [
+        -0.1502531993466144,
+        -0.22216825696072462,
+        -0.1445195178656277
+      ]
+    },
+    {
+      "id": "mesh02-island0023",
+      "label": "Turbocharger \u00b7 region 023 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 23,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.0851568914949894,
+        0.12165507674217224,
+        -0.07410218566656113
+      ],
+      "bounds": [
+        [
+          -0.09282378852367401,
+          0.11263114213943481,
+          -0.07865831255912781
+        ],
+        [
+          -0.07748999446630478,
+          0.13067901134490967,
+          -0.06954605877399445
+        ]
+      ],
+      "originalFaces": 3112,
+      "displayFaces": 3112,
+      "explode": [
+        -0.1573573294387885,
+        -0.18277475020989434,
+        -0.18615238627688027
+      ]
+    },
+    {
+      "id": "mesh02-island0024",
+      "label": "Turbocharger \u00b7 region 024 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 24,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.0851568914949894,
+        0.12854015827178955,
+        -0.07515298202633858
+      ],
+      "bounds": [
+        [
+          -0.08998090773820877,
+          0.11028756201267242,
+          -0.08059041202068329
+        ],
+        [
+          -0.08033287525177002,
+          0.14679275453090668,
+          -0.06971555203199387
+        ]
+      ],
+      "originalFaces": 1110,
+      "displayFaces": 1110,
+      "explode": [
+        -0.165498293189942,
+        -0.15824720702928471,
+        -0.20096961406546063
+      ]
+    },
+    {
+      "id": "mesh02-island0025",
+      "label": "Turbocharger \u00b7 region 025 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 25,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.0851568765938282,
+        0.1111942008137703,
+        -0.07242843508720398
+      ],
+      "bounds": [
+        [
+          -0.0888768807053566,
+          0.10820898413658142,
+          -0.0763612687587738
+        ],
+        [
+          -0.0814368724822998,
+          0.11417941749095917,
+          -0.06849560141563416
+        ]
+      ],
+      "originalFaces": 768,
+      "displayFaces": 768,
+      "explode": [
+        -0.14434236049837176,
+        -0.21269023166424325,
+        -0.1635505966951577
+      ]
+    },
+    {
+      "id": "mesh02-island0026",
+      "label": "Turbocharger \u00b7 region 026 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 26,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.0851568914949894,
+        0.10547681897878647,
+        -0.07134503498673439
+      ],
+      "bounds": [
+        [
+          -0.08718261867761612,
+          0.0973617434501648,
+          -0.07443312555551529
+        ],
+        [
+          -0.08313116431236267,
+          0.11359189450740814,
+          -0.06825694441795349
+        ]
+      ],
+      "originalFaces": 7468,
+      "displayFaces": 7468,
+      "explode": [
+        -0.1374303282173321,
+        -0.22593910928670993,
+        -0.15127813173019428
+      ]
+    },
+    {
+      "id": "mesh02-island0027",
+      "label": "Turbocharger \u00b7 region 027 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 27,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.0851568914949894,
+        0.1441635563969612,
+        -0.07796436920762062
+      ],
+      "bounds": [
+        [
+          -0.09263582527637482,
+          0.1407472789287567,
+          -0.08139269798994064
+        ],
+        [
+          -0.07767795771360397,
+          0.1475798338651657,
+          -0.0745360404253006
+        ]
+      ],
+      "originalFaces": 1826,
+      "displayFaces": 1826,
+      "explode": [
+        -0.17323875986039639,
+        -0.08492764520148438,
+        -0.22489459874729317
+      ]
+    },
+    {
+      "id": "mesh02-island0028",
+      "label": "Turbocharger \u00b7 region 028 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 28,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.08522161468863487,
+        0.1549682840704918,
+        0.03288433700799942
+      ],
+      "bounds": [
+        [
+          -0.0898207575082779,
+          0.04803730547428131,
+          -0.07404661178588867
+        ],
+        [
+          -0.08062247186899185,
+          0.26189926266670227,
+          0.1398152858018875
+        ]
+      ],
+      "originalFaces": 3052,
+      "displayFaces": 3052,
+      "explode": [
+        -0.13565817917549175,
+        -0.022745968406981468,
+        0.2718457811020658
+      ]
+    },
+    {
+      "id": "mesh02-island0029",
+      "label": "Turbocharger \u00b7 region 029 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 29,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.0851568952202797,
+        0.16268377006053925,
+        -0.0765000656247139
+      ],
+      "bounds": [
+        [
+          -0.09299507737159729,
+          0.13985329866409302,
+          -0.082270547747612
+        ],
+        [
+          -0.0773187130689621,
+          0.18551424145698547,
+          -0.0707295835018158
+        ]
+      ],
+      "originalFaces": 3396,
+      "displayFaces": 3396,
+      "explode": [
+        -0.1732387791077296,
+        0.010760125393668812,
+        -0.21732903023560843
+      ]
+    },
+    {
+      "id": "mesh02-island0030",
+      "label": "Turbocharger \u00b7 region 030 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 30,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.08515258133411407,
+        0.10777175426483154,
+        -0.07174580544233322
+      ],
+      "bounds": [
+        [
+          -0.08870568871498108,
+          0.10614572465419769,
+          -0.07583940029144287
+        ],
+        [
+          -0.08159947395324707,
+          0.1093977838754654,
+          -0.06765221059322357
+        ]
+      ],
+      "originalFaces": 816,
+      "displayFaces": 816,
+      "explode": [
+        -0.14021030720481892,
+        -0.22094130575941665,
+        -0.1560341581892496
+      ]
+    },
+    {
+      "id": "mesh02-island0031",
+      "label": "Turbocharger \u00b7 region 031 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 31,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA turbocharger asset. A turbocharger uses exhaust energy to increase the pressure of incoming air. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.26158593595027924,
+        0.1551279630511999,
+        0.03242705762386322
+      ],
+      "bounds": [
+        [
+          -0.27028366923332214,
+          0.02736438438296318,
+          -0.09533710777759552
+        ],
+        [
+          -0.25288820266723633,
+          0.28289154171943665,
+          0.16019122302532196
+        ]
+      ],
+      "originalFaces": 12672,
+      "displayFaces": 12672,
+      "explode": [
+        -0.2902101602657261,
+        -0.00756518127895172,
+        0.09242012913717278
+      ]
+    },
+    {
+      "id": "mesh03-island0001",
+      "label": "Turbine \u00b7 region 001",
+      "sourcePrim": "/RootNode/Geometry/turbine_02_obj_00/turbine_02_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cturbine\u201d. In a turbocharger, exhaust flow acts on the turbine wheel, driving the compressor through a shared shaft. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.23682857057543893,
+        0.15555155647836647,
+        0.03185812570454136
+      ],
+      "bounds": [
+        [
+          -0.2494452006369685,
+          0.11496547235094032,
+          -0.008875861760959475
+        ],
+        [
+          -0.22421194051390936,
+          0.1961376406057926,
+          0.07259211317004219
+        ]
+      ],
+      "originalFaces": 23668,
+      "displayFaces": 23668,
+      "explode": [
+        -0.2867470000267327,
+        -0.007818284901141071,
+        0.10264346913392532
+      ]
+    },
+    {
+      "id": "mesh03-island0002",
+      "label": "Turbine \u00b7 region 002",
+      "sourcePrim": "/RootNode/Geometry/turbine_02_obj_00/turbine_02_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cturbine\u201d. In a turbocharger, exhaust flow acts on the turbine wheel, driving the compressor through a shared shaft. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.25111105863405003,
+        0.1556779146,
+        0.03178067342677668
+      ],
+      "bounds": [
+        [
+          -0.2527773396844111,
+          0.14958534806884846,
+          0.026413519869759233
+        ],
+        [
+          -0.249444777583689,
+          0.16177048113115153,
+          0.037147826983794124
+        ]
+      ],
+      "originalFaces": 432,
+      "displayFaces": 432,
+      "explode": [
+        -0.2890716609592202,
+        -0.007134258542906181,
+        0.09595481511781538
+      ]
+    },
+    {
+      "id": "mesh03-island0003",
+      "label": "Turbine \u00b7 region 003",
+      "sourcePrim": "/RootNode/Geometry/turbine_02_obj_00/turbine_02_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cturbine\u201d. In a turbocharger, exhaust flow acts on the turbine wheel, driving the compressor through a shared shaft. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__turbocompressor_a01"
+      ],
+      "center": [
+        -0.09695027952081015,
+        0.15566881371580085,
+        0.0325459949702169
+      ],
+      "bounds": [
+        [
+          -0.2242117263097172,
+          0.12272074071608505,
+          -0.00040210038124069425
+        ],
+        [
+          0.030311167268096906,
+          0.18861688671551666,
+          0.0654940903216745
+        ]
+      ],
+      "originalFaces": 3360,
+      "displayFaces": 3360,
+      "explode": [
+        -0.17042056846585485,
+        -0.018546111403194482,
+        0.2518601218028942
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__turbocompressor_a01": {
+      "sourcePrim": "/RootNode/Geometry/turbine_02_obj_00/VisualMaterials/m_opaque__metal__turbocompressor_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_turbocompressor_a01/simready_usd/Textures/t_turbocompressor_a01_alb.png"
+          ],
+          "image": "color/13108b99c53507ef5b19ff65619c44cb2c62bcff3a788392901a7b6d00a6ebbc.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_turbocompressor_a01/simready_usd/Textures/t_turbocompressor_a01_orm.png"
+          ],
+          "image": "color/fbcea3f4dca786d352bda1f0b364ae5b7eb4c70b7f8e61ebfc6b0ebfb7a39c2d.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_turbocompressor_a01/simready_usd/Textures/t_turbocompressor_a01_orm.png"
+          ],
+          "image": "color/fbcea3f4dca786d352bda1f0b364ae5b7eb4c70b7f8e61ebfc6b0ebfb7a39c2d.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

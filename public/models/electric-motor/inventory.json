@@ -1,0 +1,3618 @@
+{
+  "topologyCleanup": [],
+  "title": "Electric motor assembly",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_engineAssembly_electric_engine_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/engineAssembly_electric_engine_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 544912,
+  "displayFaces": 544912,
+  "islandCount": 94,
+  "bounds": [
+    [
+      -0.31904155015945435,
+      0.00044083595275878906,
+      -0.31047743558883667
+    ],
+    [
+      0.31904155015945435,
+      0.28696778416633606,
+      0.31047743558883667
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__steelStainless_clean_a01",
+    "m_opaque__metal__paintedRough_white_a01",
+    "m_opaque__plastic__black_a01",
+    "m_opaque__metal__aluminiumClean_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Electric motor assembly \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.18056555837392807,
+        0.13806871324777603,
+        0.0953642837703228
+      ],
+      "bounds": [
+        [
+          -0.22537077963352203,
+          0.04450829327106476,
+          0.016205765306949615
+        ],
+        [
+          -0.1357603371143341,
+          0.2316291332244873,
+          0.17452280223369598
+        ]
+      ],
+      "originalFaces": 28334,
+      "displayFaces": 28334,
+      "explode": [
+        -0.34968701995844065,
+        -0.010914014126185522,
+        0.1846844575589358
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Electric motor assembly \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.22553706914186478,
+        0.13806858658790588,
+        -0.1728497166186571
+      ],
+      "bounds": [
+        [
+          0.1320325881242752,
+          0.00044083595275878906,
+          -0.3042333722114563
+        ],
+        [
+          0.31904155015945435,
+          0.275696337223053,
+          -0.041466061025857925
+        ]
+      ],
+      "originalFaces": 73034,
+      "displayFaces": 73034,
+      "explode": [
+        0.31393978040217224,
+        -0.007844731670170023,
+        -0.24060081247090312
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Electric motor assembly \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.08542303089052439,
+        0.267156645655632,
+        -0.07728661969304085
+      ],
+      "bounds": [
+        [
+          -0.16270771622657776,
+          0.26449114084243774,
+          -0.17790700495243073
+        ],
+        [
+          -0.008138345554471016,
+          0.2698221504688263,
+          0.02333376556634903
+        ]
+      ],
+      "originalFaces": 8576,
+      "displayFaces": 8576,
+      "explode": [
+        -0.2001424653605264,
+        0.28924348086384977,
+        -0.18107920596461113
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Electric motor assembly \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01",
+        "m_opaque__metal__paintedRough_white_a01"
+      ],
+      "center": [
+        0.05437203776091337,
+        0.10874737799167633,
+        0.27125822752714157
+      ],
+      "bounds": [
+        [
+          0.02695806883275509,
+          0.0732828676700592,
+          0.23579363524913788
+        ],
+        [
+          0.08178600668907166,
+          0.14421188831329346,
+          0.30672281980514526
+        ]
+      ],
+      "originalFaces": 24740,
+      "displayFaces": 24740,
+      "explode": [
+        0.07713798364355902,
+        -0.049593639766411186,
+        0.38483591161652936
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Electric motor assembly \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.06898589432239532,
+        0.1437043696641922,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.31904155015945435,
+          0.00044095516204833984,
+          -0.31047743558883667
+        ],
+        [
+          0.1810697615146637,
+          0.28696778416633606,
+          0.31047743558883667
+        ]
+      ],
+      "originalFaces": 202958,
+      "displayFaces": 202958,
+      "explode": [
+        -0.3564271206657092,
+        3.0795733133951825e-07,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Electric motor assembly \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01",
+        "m_opaque__metal__paintedRough_white_a01"
+      ],
+      "center": [
+        -0.27982238680124283,
+        0.10874738171696663,
+        -0.2768723964691162
+      ],
+      "bounds": [
+        [
+          -0.3152869939804077,
+          0.0732828751206398,
+          -0.3042863607406616
+        ],
+        [
+          -0.24435777962207794,
+          0.14421188831329346,
+          -0.2494584321975708
+        ]
+      ],
+      "originalFaces": 24740,
+      "displayFaces": 24740,
+      "explode": [
+        -0.2801157041268242,
+        -0.03499357113177717,
+        -0.2771626215357665
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Electric motor assembly \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01",
+        "m_opaque__metal__paintedRough_white_a01"
+      ],
+      "center": [
+        0.279822401702404,
+        0.10874738171696663,
+        -0.2768723890185356
+      ],
+      "bounds": [
+        [
+          0.24435780942440033,
+          0.0732828751206398,
+          -0.3042863607406616
+        ],
+        [
+          0.3152869939804077,
+          0.14421188831329346,
+          -0.2494584172964096
+        ]
+      ],
+      "originalFaces": 24740,
+      "displayFaces": 24740,
+      "explode": [
+        0.28011571526495455,
+        -0.0349935706597277,
+        -0.27716261033856154
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Electric motor assembly \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.24418027698993683,
+        0.13806863874197006,
+        -0.17284978926181793
+      ],
+      "bounds": [
+        [
+          0.22401770949363708,
+          0.12170474231243134,
+          -0.18921369314193726
+        ],
+        [
+          0.2643428444862366,
+          0.1544325351715088,
+          -0.1564858853816986
+        ]
+      ],
+      "originalFaces": 1660,
+      "displayFaces": 1660,
+      "explode": [
+        0.3228407791537122,
+        -0.0074511526551175366,
+        -0.22853180989773386
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Electric motor assembly \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.20064615458250046,
+        0.13806869462132454,
+        -0.17284972220659256
+      ],
+      "bounds": [
+        [
+          -0.2208087146282196,
+          0.12270406633615494,
+          -0.18821434676647186
+        ],
+        [
+          -0.1804835945367813,
+          0.15343332290649414,
+          -0.15748509764671326
+        ]
+      ],
+      "originalFaces": 1660,
+      "displayFaces": 1660,
+      "explode": [
+        -0.29966171276314896,
+        -0.008416698432154266,
+        -0.2581482008206875
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Electric motor assembly \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.2073051929473877,
+        0.05443617329001427,
+        -0.03748496249318123
+      ],
+      "bounds": [
+        [
+          -0.22746774554252625,
+          0.039071545004844666,
+          -0.05284959450364113
+        ],
+        [
+          -0.18714264035224915,
+          0.06980080157518387,
+          -0.02212033048272133
+        ]
+      ],
+      "originalFaces": 1660,
+      "displayFaces": 1660,
+      "explode": [
+        -0.35844572184790696,
+        -0.15435108627738892,
+        -0.06481422027242746
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Electric motor assembly \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.043431978672742844,
+        0.24500587582588196,
+        -0.011004319414496422
+      ],
+      "bounds": [
+        [
+          0.02706809714436531,
+          0.2248433232307434,
+          -0.02736821398139
+        ],
+        [
+          0.05979586020112038,
+          0.2651684284210205,
+          0.005359575152397156
+        ]
+      ],
+      "originalFaces": 1660,
+      "displayFaces": 1660,
+      "explode": [
+        0.15511942766080808,
+        0.361803477138822,
+        -0.03930246287500313
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Electric motor assembly \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__paintedRough_white_a01"
+      ],
+      "center": [
+        -0.21233973652124405,
+        0.13806870579719543,
+        0.09216217696666718
+      ],
+      "bounds": [
+        [
+          -0.22559823095798492,
+          0.1106427013874054,
+          0.06473617255687714
+        ],
+        [
+          -0.19908124208450317,
+          0.16549471020698547,
+          0.11958818137645721
+        ]
+      ],
+      "originalFaces": 7650,
+      "displayFaces": 7650,
+      "explode": [
+        -0.36279554811958964,
+        -0.00962877778244079,
+        0.15746476875359336
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Electric motor assembly \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15514598786830902,
+        0.12833678722381592
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15503361821174622,
+          0.1279718279838562
+        ],
+        [
+          0.17558567225933075,
+          0.15525835752487183,
+          0.12870174646377563
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3179874717338237,
+        0.020899922535362637,
+        0.23442618785866548
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Electric motor assembly \u00b7 region 014 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15514598786830902,
+        0.12683680653572083
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15503361821174622,
+          0.1264718472957611
+        ],
+        [
+          0.17558567225933075,
+          0.15525835752487183,
+          0.12720176577568054
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.31929286499826154,
+        0.020985720312099495,
+        0.23263736243300226
+      ]
+    },
+    {
+      "id": "mesh01-island0015",
+      "label": "Electric motor assembly \u00b7 region 015 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15514598786830902,
+        0.12533679604530334
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15503361821174622,
+          0.12497183680534363
+        ],
+        [
+          0.17558567225933075,
+          0.15525835752487183,
+          0.12570175528526306
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.32059886098860463,
+        0.021071557703367893,
+        0.23082642024768904
+      ]
+    },
+    {
+      "id": "mesh01-island0016",
+      "label": "Electric motor assembly \u00b7 region 016 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15514598786830902,
+        0.12383678555488586
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15503361821174622,
+          0.12347182631492615
+        ],
+        [
+          0.17558567225933075,
+          0.15525835752487183,
+          0.12420174479484558
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3219051893883698,
+        0.02115741694245039,
+        0.22899320786599953
+      ]
+    },
+    {
+      "id": "mesh01-island0017",
+      "label": "Electric motor assembly \u00b7 region 017 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15514598786830902,
+        0.12233680486679077
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15503361821174622,
+          0.12197184562683105
+        ],
+        [
+          0.17558567225933075,
+          0.15525835752487183,
+          0.12270176410675049
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3232115726374799,
+        0.021243279786539903,
+        0.2271375769720141
+      ]
+    },
+    {
+      "id": "mesh01-island0018",
+      "label": "Electric motor assembly \u00b7 region 018 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15514598786830902,
+        0.12083679437637329
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15503361821174622,
+          0.12047183513641357
+        ],
+        [
+          0.17558567225933075,
+          0.15525835752487183,
+          0.12120175361633301
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3245178037610392,
+        0.021329132632083837,
+        0.22525927203752208
+      ]
+    },
+    {
+      "id": "mesh01-island0019",
+      "label": "Electric motor assembly \u00b7 region 019 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15514598786830902,
+        0.11933678388595581
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15503361821174622,
+          0.1189718246459961
+        ],
+        [
+          0.17558567225933075,
+          0.15525835752487183,
+          0.11970174312591553
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.32582359056435356,
+        0.021414956274405858,
+        0.22335815179911736
+      ]
+    },
+    {
+      "id": "mesh01-island0020",
+      "label": "Electric motor assembly \u00b7 region 020 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 20,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15364597737789154,
+        0.12533679604530334
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15353360772132874,
+          0.12497183680534363
+        ],
+        [
+          0.17558567225933075,
+          0.15375834703445435,
+          0.12570175528526306
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3207103428965321,
+        0.018315431077814314,
+        0.23090668556631785
+      ]
+    },
+    {
+      "id": "mesh01-island0021",
+      "label": "Electric motor assembly \u00b7 region 021 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 21,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15364597737789154,
+        0.12683680653572083
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15353360772132874,
+          0.1264718472957611
+        ],
+        [
+          0.17558567225933075,
+          0.15375834703445435,
+          0.12720176577568054
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3194029895787109,
+        0.018240769501980347,
+        0.23271759940270376
+      ]
+    },
+    {
+      "id": "mesh01-island0022",
+      "label": "Electric motor assembly \u00b7 region 022 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 22,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15364597737789154,
+        0.12833678722381592
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15353360772132874,
+          0.1279718279838562
+        ],
+        [
+          0.17558567225933075,
+          0.15375834703445435,
+          0.12870174646377563
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3180962506734501,
+        0.018166143014602842,
+        0.23450638168516086
+      ]
+    },
+    {
+      "id": "mesh01-island0023",
+      "label": "Electric motor assembly \u00b7 region 023 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 23,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15514598786830902,
+        0.11333680152893066
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15503361821174622,
+          0.11297184228897095
+        ],
+        [
+          0.17558567225933075,
+          0.15525835752487183,
+          0.11370176076889038
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.33103665802365745,
+        0.021757588345653847,
+        0.2155221911764747
+      ]
+    },
+    {
+      "id": "mesh01-island0024",
+      "label": "Electric motor assembly \u00b7 region 024 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 24,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15514598786830902,
+        0.11183679103851318
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15503361821174622,
+          0.11147183179855347
+        ],
+        [
+          0.17558567225933075,
+          0.15525835752487183,
+          0.1122017502784729
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.33233596904124446,
+        0.021842986362968317,
+        0.21350448267838312
+      ]
+    },
+    {
+      "id": "mesh01-island0025",
+      "label": "Electric motor assembly \u00b7 region 025 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 25,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15514598786830902,
+        0.1103367805480957
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15503361821174622,
+          0.10997182130813599
+        ],
+        [
+          0.17558567225933075,
+          0.15525835752487183,
+          0.11070173978805542
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.33363308139803255,
+        0.021928239871946892,
+        0.21146298916966993
+      ]
+    },
+    {
+      "id": "mesh01-island0026",
+      "label": "Electric motor assembly \u00b7 region 026 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 26,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15364597737789154,
+        0.12383678555488586
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15353360772132874,
+          0.12347182631492615
+        ],
+        [
+          0.17558567225933075,
+          0.15375834703445435,
+          0.12420174479484558
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3220180400868182,
+        0.018390112291843834,
+        0.2290734862967286
+      ]
+    },
+    {
+      "id": "mesh01-island0027",
+      "label": "Electric motor assembly \u00b7 region 027 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 27,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15364597737789154,
+        0.12233680486679077
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15353360772132874,
+          0.12197184562683105
+        ],
+        [
+          0.17558567225933075,
+          0.15375834703445435,
+          0.12270176410675049
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3233258033490686,
+        0.018464797279173883,
+        0.22721785283229445
+      ]
+    },
+    {
+      "id": "mesh01-island0028",
+      "label": "Electric motor assembly \u00b7 region 028 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 28,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15364597737789154,
+        0.12083679437637329
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15353360772132874,
+          0.12047183513641357
+        ],
+        [
+          0.17558567225933075,
+          0.15375834703445435,
+          0.12120175361633301
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.324633425533962,
+        0.018539474209724148,
+        0.22533952919475167
+      ]
+    },
+    {
+      "id": "mesh01-island0029",
+      "label": "Electric motor assembly \u00b7 region 029 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 29,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15364597737789154,
+        0.11933678388595581
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15353360772132874,
+          0.1189718246459961
+        ],
+        [
+          0.17558567225933075,
+          0.15375834703445435,
+          0.11970174312591553
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.32594061417338877,
+        0.01861412638094785,
+        0.2234383736669867
+      ]
+    },
+    {
+      "id": "mesh01-island0030",
+      "label": "Electric motor assembly \u00b7 region 030 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 30,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15364597737789154,
+        0.11333680152893066
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15353360772132874,
+          0.11297184228897095
+        ],
+        [
+          0.17558567225933075,
+          0.15375834703445435,
+          0.11370176076889038
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.33115939113008697,
+        0.01891216525552112,
+        0.21560209685273876
+      ]
+    },
+    {
+      "id": "mesh01-island0031",
+      "label": "Electric motor assembly \u00b7 region 031 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 31,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15364597737789154,
+        0.11183679103851318
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15353360772132874,
+          0.11147183179855347
+        ],
+        [
+          0.17558567225933075,
+          0.15375834703445435,
+          0.1122017502784729
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3324601535442183,
+        0.018986450431762912,
+        0.21358426323340582
+      ]
+    },
+    {
+      "id": "mesh01-island0032",
+      "label": "Electric motor assembly \u00b7 region 032 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 32,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15364597737789154,
+        0.1103367805480957
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15353360772132874,
+          0.10997182130813599
+        ],
+        [
+          0.17558567225933075,
+          0.15375834703445435,
+          0.11070173978805542
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.33375872621660296,
+        0.01906061055415182,
+        0.21154262524411813
+      ]
+    },
+    {
+      "id": "mesh01-island0033",
+      "label": "Electric motor assembly \u00b7 region 033 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 33,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.14863905310630798,
+        0.12533679604530334
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.14852668344974518,
+          0.12497183680534363
+        ],
+        [
+          0.17558567225933075,
+          0.1487514227628708,
+          0.12570175528526306
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.32096967521112063,
+        0.009098577509828674,
+        0.23109340098273076
+      ]
+    },
+    {
+      "id": "mesh01-island0034",
+      "label": "Electric motor assembly \u00b7 region 034 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 34,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.14863905310630798,
+        0.12683680653572083
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.14852668344974518,
+          0.1264718472957611
+        ],
+        [
+          0.17558567225933075,
+          0.1487514227628708,
+          0.12720176577568054
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.31965916082496404,
+        0.009061428153858058,
+        0.232904246238861
+      ]
+    },
+    {
+      "id": "mesh01-island0035",
+      "label": "Electric motor assembly \u00b7 region 035 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 35,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.14863905310630798,
+        0.12833678722381592
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.14852668344974518,
+          0.1279718279838562
+        ],
+        [
+          0.17558567225933075,
+          0.1487514227628708,
+          0.12870174646377563
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3183492881418758,
+        0.009024296988344534,
+        0.23469292554107132
+      ]
+    },
+    {
+      "id": "mesh01-island0036",
+      "label": "Electric motor assembly \u00b7 region 036 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 36,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.14863905310630798,
+        0.12383678555488586
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.14852668344974518,
+          0.12347182631492615
+        ],
+        [
+          0.17558567225933075,
+          0.1487514227628708,
+          0.12420174479484558
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3222805602410822,
+        0.009135737372497116,
+        0.2292602348619462
+      ]
+    },
+    {
+      "id": "mesh01-island0037",
+      "label": "Electric motor assembly \u00b7 region 037 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 37,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.14863905310630798,
+        0.12233680486679077
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.14852668344974518,
+          0.12197184562683105
+        ],
+        [
+          0.17558567225933075,
+          0.1487514227628708,
+          0.12270176410675049
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3235915375559838,
+        0.009172899851181165,
+        0.22740459807592783
+      ]
+    },
+    {
+      "id": "mesh01-island0038",
+      "label": "Electric motor assembly \u00b7 region 038 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 38,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.14863905310630798,
+        0.12083679437637329
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.14852668344974518,
+          0.12047183513641357
+        ],
+        [
+          0.17558567225933075,
+          0.1487514227628708,
+          0.12120175361633301
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3249023996018066,
+        0.009210059062314634,
+        0.2255262335974607
+      ]
+    },
+    {
+      "id": "mesh01-island0039",
+      "label": "Electric motor assembly \u00b7 region 039 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 39,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.14863905310630798,
+        0.11933678388595581
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.14852668344974518,
+          0.1189718246459961
+        ],
+        [
+          0.17558567225933075,
+          0.1487514227628708,
+          0.11970174312591553
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.326212853275149,
+        0.009247206697249625,
+        0.22362499865172547
+      ]
+    },
+    {
+      "id": "mesh01-island0040",
+      "label": "Electric motor assembly \u00b7 region 040 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 40,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.14863905310630798,
+        0.11333680152893066
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.14852668344974518,
+          0.11297184228897095
+        ],
+        [
+          0.17558567225933075,
+          0.1487514227628708,
+          0.11370176076889038
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3314449290947967,
+        0.009395521167615255,
+        0.21578799701311893
+      ]
+    },
+    {
+      "id": "mesh01-island0041",
+      "label": "Electric motor assembly \u00b7 region 041 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 41,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.14863905310630798,
+        0.11183679103851318
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.14852668344974518,
+          0.11147183179855347
+        ],
+        [
+          0.17558567225933075,
+          0.1487514227628708,
+          0.1122017502784729
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3327490723820182,
+        0.009432489921049367,
+        0.21376987500205807
+      ]
+    },
+    {
+      "id": "mesh01-island0042",
+      "label": "Electric motor assembly \u00b7 region 042 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 42,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.14863905310630798,
+        0.1103367805480957
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.14852668344974518,
+          0.10997182130813599
+        ],
+        [
+          0.17558567225933075,
+          0.1487514227628708,
+          0.11070173978805542
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.33405104678611663,
+        0.009469397192814874,
+        0.21172790357792756
+      ]
+    },
+    {
+      "id": "mesh01-island0043",
+      "label": "Electric motor assembly \u00b7 region 043 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 43,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15013904869556427,
+        0.11333680152893066
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15002667903900146,
+          0.11297184228897095
+        ],
+        [
+          0.17558567225933075,
+          0.15025141835212708,
+          0.11370176076889038
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.33137948684942087,
+        0.012249023990991953,
+        0.21574539068606405
+      ]
+    },
+    {
+      "id": "mesh01-island0044",
+      "label": "Electric motor assembly \u00b7 region 044 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 44,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15013904869556427,
+        0.11183679103851318
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15002667903900146,
+          0.11147183179855347
+        ],
+        [
+          0.17558567225933075,
+          0.15025141835212708,
+          0.1122017502784729
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3326828547568344,
+        0.012297201338717319,
+        0.21372733443731015
+      ]
+    },
+    {
+      "id": "mesh01-island0045",
+      "label": "Electric motor assembly \u00b7 region 045 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 45,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.17408247292041779,
+        0.15013904869556427,
+        0.1103367805480957
+      ],
+      "bounds": [
+        [
+          0.17257927358150482,
+          0.15002667903900146,
+          0.10997182130813599
+        ],
+        [
+          0.17558567225933075,
+          0.15025141835212708,
+          0.11070173978805542
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.33398404898712786,
+        0.01234529833921466,
+        0.21168543909933754
+      ]
+    },
+    {
+      "id": "mesh01-island0046",
+      "label": "Electric motor assembly \u00b7 region 046 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 46,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.1741097867488861,
+        0.15495844185352325,
+        0.1175076812505722
+      ],
+      "bounds": [
+        [
+          0.1728389710187912,
+          0.15476587414741516,
+          0.11702224612236023
+        ],
+        [
+          0.17538060247898102,
+          0.15515100955963135,
+          0.11799311637878418
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3274467892514649,
+        0.02116554956824557,
+        0.22099569275436265
+      ]
+    },
+    {
+      "id": "mesh01-island0047",
+      "label": "Electric motor assembly \u00b7 region 047 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 47,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.1741097867488861,
+        0.15495844185352325,
+        0.11517740786075592
+      ],
+      "bounds": [
+        [
+          0.1728389710187912,
+          0.15476587414741516,
+          0.11469197273254395
+        ],
+        [
+          0.17538060247898102,
+          0.15515100955963135,
+          0.1156628429889679
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.329471660158947,
+        0.021296433446079833,
+        0.21795266359965362
+      ]
+    },
+    {
+      "id": "mesh01-island0048",
+      "label": "Electric motor assembly \u00b7 region 048 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 48,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.1741097867488861,
+        0.15291449427604675,
+        0.1175076812505722
+      ],
+      "bounds": [
+        [
+          0.1728389710187912,
+          0.15272192656993866,
+          0.11702224612236023
+        ],
+        [
+          0.17538060247898102,
+          0.15310706198215485,
+          0.11799311637878418
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.32760166485165254,
+        0.017329707532565776,
+        0.2211002191741588
+      ]
+    },
+    {
+      "id": "mesh01-island0049",
+      "label": "Electric motor assembly \u00b7 region 049 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 49,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.1741097867488861,
+        0.15291449427604675,
+        0.11517740786075592
+      ],
+      "bounds": [
+        [
+          0.1728389710187912,
+          0.15272192656993866,
+          0.11469197273254395
+        ],
+        [
+          0.17538060247898102,
+          0.15310706198215485,
+          0.1156628429889679
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.32962942811866897,
+        0.017436973606377058,
+        0.21805703053377926
+      ]
+    },
+    {
+      "id": "mesh01-island0050",
+      "label": "Electric motor assembly \u00b7 region 050 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 50,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.1741097867488861,
+        0.14868421852588654,
+        0.1175076812505722
+      ],
+      "bounds": [
+        [
+          0.1728389710187912,
+          0.14849165081977844,
+          0.11702224612236023
+        ],
+        [
+          0.17538060247898102,
+          0.14887678623199463,
+          0.11799311637878418
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.3278243137493635,
+        0.009376469330048782,
+        0.22125048617632767
+      ]
+    },
+    {
+      "id": "mesh01-island0051",
+      "label": "Electric motor assembly \u00b7 region 051 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 51,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.1741097867488861,
+        0.14868421852588654,
+        0.11517740786075592
+      ],
+      "bounds": [
+        [
+          0.1728389710187912,
+          0.14849165081977844,
+          0.11469197273254395
+        ],
+        [
+          0.17538060247898102,
+          0.14887678623199463,
+          0.1156628429889679
+        ]
+      ],
+      "originalFaces": 68,
+      "displayFaces": 68,
+      "explode": [
+        0.32985623993633456,
+        0.009434586720290994,
+        0.21820707148046423
+      ]
+    },
+    {
+      "id": "mesh01-island0052",
+      "label": "Electric motor assembly \u00b7 region 052 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 52,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.17509976774454117,
+        0.1518925204873085,
+        0.11928147077560425
+      ],
+      "bounds": [
+        [
+          0.16979974508285522,
+          0.13881205022335052,
+          0.10194984078407288
+        ],
+        [
+          0.1803997904062271,
+          0.16497299075126648,
+          0.13661310076713562
+        ]
+      ],
+      "originalFaces": 7148,
+      "displayFaces": 7148,
+      "explode": [
+        0.32671214948821503,
+        0.015278077542733,
+        0.22256286352172108
+      ]
+    },
+    {
+      "id": "mesh01-island0053",
+      "label": "Electric motor assembly \u00b7 region 053 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 53,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.2640131115913391,
+        0.13806862756609917,
+        -0.17284977436065674
+      ],
+      "bounds": [
+        [
+          0.2532825469970703,
+          0.12386927753686905,
+          -0.18704912066459656
+        ],
+        [
+          0.2747436761856079,
+          0.15226797759532928,
+          -0.15865042805671692
+        ]
+      ],
+      "originalFaces": 3856,
+      "displayFaces": 3856,
+      "explode": [
+        0.33093232420380914,
+        -0.007064154862575136,
+        -0.21666188176221096
+      ]
+    },
+    {
+      "id": "mesh01-island0054",
+      "label": "Electric motor assembly \u00b7 region 054 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 54,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.22047898173332214,
+        0.13806869462132454,
+        -0.17284973710775375
+      ],
+      "bounds": [
+        [
+          -0.23120954632759094,
+          0.12390262633562088,
+          -0.18701578676700592
+        ],
+        [
+          -0.20974841713905334,
+          0.1522347629070282,
+          -0.1586836874485016
+        ]
+      ],
+      "originalFaces": 3856,
+      "displayFaces": 3856,
+      "explode": [
+        -0.31127669614651166,
+        -0.007956476125620495,
+        -0.24403276300401647
+      ]
+    },
+    {
+      "id": "mesh01-island0055",
+      "label": "Electric motor assembly \u00b7 region 055 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 55,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.22713801264762878,
+        0.05443616956472397,
+        -0.037484973669052124
+      ],
+      "bounds": [
+        [
+          -0.23786857724189758,
+          0.04024955630302429,
+          -0.0516715832054615
+        ],
+        [
+          -0.21640744805335999,
+          0.06862278282642365,
+          -0.023298364132642746
+        ]
+      ],
+      "originalFaces": 3856,
+      "displayFaces": 3856,
+      "explode": [
+        -0.36392871500707286,
+        -0.1430286339246576,
+        -0.06005977661086361
+      ]
+    },
+    {
+      "id": "mesh01-island0056",
+      "label": "Electric motor assembly \u00b7 region 056 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 56,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.04343198612332344,
+        0.26483869552612305,
+        -0.011004311963915825
+      ],
+      "bounds": [
+        [
+          0.029229018837213516,
+          0.25410813093185425,
+          -0.025207284837961197
+        ],
+        [
+          0.057634953409433365,
+          0.27556926012039185,
+          0.003198660910129547
+        ]
+      ],
+      "originalFaces": 3856,
+      "displayFaces": 3856,
+      "explode": [
+        0.13303562363172414,
+        0.3710442453180266,
+        -0.03370708170242806
+      ]
+    },
+    {
+      "id": "mesh01-island0057",
+      "label": "Electric motor assembly \u00b7 region 057 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 57,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.22115426510572433,
+        0.07952230051159859,
+        -0.12873629480600357
+      ],
+      "bounds": [
+        [
+          -0.22670280933380127,
+          0.06719628721475601,
+          -0.14106231927871704
+        ],
+        [
+          -0.2156057208776474,
+          0.09184831380844116,
+          -0.1164102703332901
+        ]
+      ],
+      "originalFaces": 5958,
+      "displayFaces": 5958,
+      "explode": [
+        -0.33163069740841056,
+        -0.09624378972426431,
+        -0.19304582350188934
+      ]
+    },
+    {
+      "id": "mesh01-island0058",
+      "label": "Electric motor assembly \u00b7 region 058 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 58,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.04275285825133324,
+        0.26120172441005707,
+        0.10384248197078705
+      ],
+      "bounds": [
+        [
+          -0.048514943569898605,
+          0.2586764097213745,
+          0.09808038175106049
+        ],
+        [
+          -0.03699077293276787,
+          0.2637270390987396,
+          0.10960458219051361
+        ]
+      ],
+      "originalFaces": 3420,
+      "displayFaces": 3420,
+      "explode": [
+        -0.10406261133595872,
+        0.28599462732192615,
+        0.2527578338262408
+      ]
+    },
+    {
+      "id": "mesh01-island0059",
+      "label": "Electric motor assembly \u00b7 region 059 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 59,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.08542302995920181,
+        0.22058574855327606,
+        -0.2869599014520645
+      ],
+      "bounds": [
+        [
+          -0.097746342420578,
+          0.20845012366771698,
+          -0.29780635237693787
+        ],
+        [
+          -0.07309971749782562,
+          0.23272137343883514,
+          -0.27611345052719116
+        ]
+      ],
+      "originalFaces": 5958,
+      "displayFaces": 5958,
+      "explode": [
+        -0.10932509000145245,
+        0.09839349162377276,
+        -0.36725362080972956
+      ]
+    },
+    {
+      "id": "mesh01-island0060",
+      "label": "Electric motor assembly \u00b7 region 060 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 60,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.15231026709079742,
+        0.2696436047554016,
+        -0.027523117139935493
+      ],
+      "bounds": [
+        [
+          -0.15894143283367157,
+          0.26815059781074524,
+          -0.034154295921325684
+        ],
+        [
+          -0.14567910134792328,
+          0.271136611700058,
+          -0.020891938358545303
+        ]
+      ],
+      "originalFaces": 2674,
+      "displayFaces": 2674,
+      "explode": [
+        -0.30197137605519886,
+        0.24968810602936747,
+        -0.054567520068231255
+      ]
+    },
+    {
+      "id": "mesh01-island0061",
+      "label": "Electric motor assembly \u00b7 region 061 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 61,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.01853580679744482,
+        0.2696436047554016,
+        -0.02752310410141945
+      ],
+      "bounds": [
+        [
+          -0.025161435827612877,
+          0.26815059781074524,
+          -0.03414873406291008
+        ],
+        [
+          -0.011910177767276764,
+          0.271136611700058,
+          -0.020897474139928818
+        ]
+      ],
+      "originalFaces": 2674,
+      "displayFaces": 2674,
+      "explode": [
+        -0.056304669582733814,
+        0.382555259278496,
+        -0.08360463071589809
+      ]
+    },
+    {
+      "id": "mesh01-island0062",
+      "label": "Electric motor assembly \u00b7 region 062 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 62,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.15231028199195862,
+        0.2696436047554016,
+        -0.12705012410879135
+      ],
+      "bounds": [
+        [
+          -0.15893328189849854,
+          0.26815059781074524,
+          -0.13367319107055664
+        ],
+        [
+          -0.1456872820854187,
+          0.271136611700058,
+          -0.12042705714702606
+        ]
+      ],
+      "originalFaces": 2674,
+      "displayFaces": 2674,
+      "explode": [
+        -0.2564632989496682,
+        0.21205926850557907,
+        -0.21392970674577108
+      ]
+    },
+    {
+      "id": "mesh01-island0063",
+      "label": "Electric motor assembly \u00b7 region 063 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 63,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.018535772804170847,
+        0.2696436047554016,
+        -0.12705010175704956
+      ],
+      "bounds": [
+        [
+          -0.02516709454357624,
+          0.26815059781074524,
+          -0.13368143141269684
+        ],
+        [
+          -0.011904451064765453,
+          0.271136611700058,
+          -0.12041877210140228
+        ]
+      ],
+      "originalFaces": 2674,
+      "displayFaces": 2674,
+      "explode": [
+        -0.040772681702510916,
+        0.2770255565129366,
+        -0.2794689713744324
+      ]
+    },
+    {
+      "id": "mesh01-island0064",
+      "label": "Electric motor assembly \u00b7 region 064 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 64,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.11903561651706696,
+        0.2696435898542404,
+        -0.167509526014328
+      ],
+      "bounds": [
+        [
+          -0.12566405534744263,
+          0.26815056800842285,
+          -0.17413796484470367
+        ],
+        [
+          -0.11240717768669128,
+          0.271136611700058,
+          -0.16088108718395233
+        ]
+      ],
+      "originalFaces": 2674,
+      "displayFaces": 2674,
+      "explode": [
+        -0.1953874136710323,
+        0.206719223024728,
+        -0.27495344679890354
+      ]
+    },
+    {
+      "id": "mesh01-island0065",
+      "label": "Electric motor assembly \u00b7 region 065 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 65,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.05181049183011055,
+        0.2696435898542404,
+        -0.1675095409154892
+      ],
+      "bounds": [
+        [
+          -0.05843570455908775,
+          0.26815056800842285,
+          -0.174134761095047
+        ],
+        [
+          -0.04518527910113335,
+          0.271136611700058,
+          -0.1608843207359314
+        ]
+      ],
+      "originalFaces": 2674,
+      "displayFaces": 2674,
+      "explode": [
+        -0.09494516080090816,
+        0.23078964798223528,
+        -0.3069691048303158
+      ]
+    },
+    {
+      "id": "mesh01-island0066",
+      "label": "Electric motor assembly \u00b7 region 066 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 66,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.11903570592403412,
+        0.2696435898542404,
+        0.012936297804117203
+      ],
+      "bounds": [
+        [
+          -0.12566636502742767,
+          0.26815056800842285,
+          0.006305627524852753
+        ],
+        [
+          -0.11240504682064056,
+          0.271136611700058,
+          0.019566968083381653
+        ]
+      ],
+      "originalFaces": 2674,
+      "displayFaces": 2674,
+      "explode": [
+        -0.2709944112233487,
+        0.28671095544756675,
+        0.02945052813879119
+      ]
+    },
+    {
+      "id": "mesh01-island0067",
+      "label": "Electric motor assembly \u00b7 region 067 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 67,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.05181041359901428,
+        0.2696435898542404,
+        0.012936268001794815
+      ],
+      "bounds": [
+        [
+          -0.05843567103147507,
+          0.26815056800842285,
+          0.0063110217452049255
+        ],
+        [
+          -0.0451851561665535,
+          0.271136611700058,
+          0.019561514258384705
+        ]
+      ],
+      "originalFaces": 2674,
+      "displayFaces": 2674,
+      "explode": [
+        -0.14983787808420712,
+        0.36422165238706133,
+        0.03741222686850813
+      ]
+    },
+    {
+      "id": "mesh01-island0068",
+      "label": "Electric motor assembly \u00b7 region 068 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 68,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.1523706167936325,
+        0.22153081744909286,
+        0.09216217696666718
+      ],
+      "bounds": [
+        [
+          -0.1561729907989502,
+          0.21418310701847076,
+          0.08481447398662567
+        ],
+        [
+          -0.14856824278831482,
+          0.22887852787971497,
+          0.09950987994670868
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        -0.3101774712381823,
+        0.15842968785828077,
+        0.18761249115401163
+      ]
+    },
+    {
+      "id": "mesh01-island0069",
+      "label": "Electric motor assembly \u00b7 region 069 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 69,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.1523706614971161,
+        0.17979972809553146,
+        0.16444244980812073
+      ],
+      "bounds": [
+        [
+          -0.15617303550243378,
+          0.17245210707187653,
+          0.1570948213338852
+        ],
+        [
+          -0.1485682874917984,
+          0.1871473491191864,
+          0.17179007828235626
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        -0.26546639215809203,
+        0.06288691212141366,
+        0.2864983549935312
+      ]
+    },
+    {
+      "id": "mesh01-island0070",
+      "label": "Electric motor assembly \u00b7 region 070 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 70,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.15237069875001907,
+        0.0963376984000206,
+        0.1644425094127655
+      ],
+      "bounds": [
+        [
+          -0.15617308020591736,
+          0.08899793028831482,
+          0.15710274875164032
+        ],
+        [
+          -0.1485683172941208,
+          0.10367746651172638,
+          0.17178227007389069
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        -0.2630773392271642,
+        -0.08178135472121491,
+        0.28392005934896214
+      ]
+    },
+    {
+      "id": "mesh01-island0071",
+      "label": "Electric motor assembly \u00b7 region 071 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 71,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.15237070620059967,
+        0.054606664925813675,
+        0.09216224402189255
+      ],
+      "bounds": [
+        [
+          -0.15617308020591736,
+          0.047260820865631104,
+          0.08481639623641968
+        ],
+        [
+          -0.14856833219528198,
+          0.061952508985996246,
+          0.09950809180736542
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        -0.30272879779334555,
+        -0.1770184287394685,
+        0.18310714723572422
+      ]
+    },
+    {
+      "id": "mesh01-island0072",
+      "label": "Electric motor assembly \u00b7 region 072 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 72,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.0011072303168475628,
+        0.2500108331441879,
+        0.1567920595407486
+      ],
+      "bounds": [
+        [
+          -0.005274862051010132,
+          0.24195733666419983,
+          0.1487385630607605
+        ],
+        [
+          0.0030604014173150063,
+          0.258064329624176,
+          0.1648455560207367
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        -0.0023122993388083827,
+        0.22200665868641892,
+        0.3274388084303073
+      ]
+    },
+    {
+      "id": "mesh01-island0073",
+      "label": "Electric motor assembly \u00b7 region 073 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 73,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.14420027285814285,
+        0.2656472772359848,
+        -0.17284968495368958
+      ],
+      "bounds": [
+        [
+          0.14003263413906097,
+          0.2576003968715668,
+          -0.1808965504169464
+        ],
+        [
+          0.14836791157722473,
+          0.27369415760040283,
+          -0.16480281949043274
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        0.2228327809781719,
+        0.1884385511765767,
+        -0.2671047372241955
+      ]
+    },
+    {
+      "id": "mesh01-island0074",
+      "label": "Electric motor assembly \u00b7 region 074 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 74,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.14420027285814285,
+        0.2412818819284439,
+        -0.09786099568009377
+      ],
+      "bounds": [
+        [
+          0.14003263413906097,
+          0.23323097825050354,
+          -0.10591188818216324
+        ],
+        [
+          0.14836791157722473,
+          0.24933278560638428,
+          -0.08981010317802429
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        0.2856227429504682,
+        0.1932754576342457,
+        -0.193836845520462
+      ]
+    },
+    {
+      "id": "mesh01-island0075",
+      "label": "Electric motor assembly \u00b7 region 075 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 75,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.14420028030872345,
+        0.17749254405498505,
+        -0.051515188068151474
+      ],
+      "bounds": [
+        [
+          0.14003263413906097,
+          0.16943901777267456,
+          -0.05956870689988136
+        ],
+        [
+          0.14836792647838593,
+          0.18554607033729553,
+          -0.043461669236421585
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        0.36380026554527195,
+        0.08524372125719351,
+        -0.12996673140082915
+      ]
+    },
+    {
+      "id": "mesh01-island0076",
+      "label": "Electric motor assembly \u00b7 region 076 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 76,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.14420028030872345,
+        0.09864459186792374,
+        -0.05151522532105446
+      ],
+      "bounds": [
+        [
+          0.14003263413906097,
+          0.09059421718120575,
+          -0.05956560745835304
+        ],
+        [
+          0.14836792647838593,
+          0.10669496655464172,
+          -0.043464843183755875
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        0.3573987861756316,
+        -0.11168000889196676,
+        -0.1276799113003889
+      ]
+    },
+    {
+      "id": "mesh01-island0077",
+      "label": "Electric motor assembly \u00b7 region 077 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 77,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.14420030266046524,
+        0.034855227917432785,
+        -0.097860898822546
+      ],
+      "bounds": [
+        [
+          0.14003266394138336,
+          0.026809118688106537,
+          -0.10590700060129166
+        ],
+        [
+          0.14836794137954712,
+          0.04290133714675903,
+          -0.08981479704380035
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        0.2776407198832071,
+        -0.20957610328822554,
+        -0.18841964889272378
+      ]
+    },
+    {
+      "id": "mesh01-island0078",
+      "label": "Electric motor assembly \u00b7 region 078 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 78,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.14420030266046524,
+        0.010489918291568756,
+        -0.17284975945949554
+      ],
+      "bounds": [
+        [
+          0.14003266394138336,
+          0.002438098192214966,
+          -0.18090158700942993
+        ],
+        [
+          0.14836794137954712,
+          0.018541738390922546,
+          -0.16479793190956116
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        0.21809896048840519,
+        -0.20148307479701907,
+        -0.26143046972343453
+      ]
+    },
+    {
+      "id": "mesh01-island0079",
+      "label": "Electric motor assembly \u00b7 region 079 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 79,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.14420029520988464,
+        0.03485523909330368,
+        -0.24783863872289658
+      ],
+      "bounds": [
+        [
+          0.14003266394138336,
+          0.026801757514476776,
+          -0.25589215755462646
+        ],
+        [
+          0.14836792647838593,
+          0.042908720672130585,
+          -0.2397851198911667
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        0.18600264545736722,
+        -0.14040342376435164,
+        -0.3196847994098384
+      ]
+    },
+    {
+      "id": "mesh01-island0080",
+      "label": "Electric motor assembly \u00b7 region 080 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 80,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.14420029520988464,
+        0.09864462912082672,
+        -0.29418429732322693
+      ],
+      "bounds": [
+        [
+          0.14003264904022217,
+          0.09059110283851624,
+          -0.3022378087043762
+        ],
+        [
+          0.14836794137954712,
+          0.10669815540313721,
+          -0.28613078594207764
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        0.17249994145263078,
+        -0.05390274903730389,
+        -0.35191865585765725
+      ]
+    },
+    {
+      "id": "mesh01-island0081",
+      "label": "Electric motor assembly \u00b7 region 081 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 81,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.14420029520988464,
+        0.17749260365962982,
+        -0.29418429732322693
+      ],
+      "bounds": [
+        [
+          0.14003264904022217,
+          0.16943907737731934,
+          -0.3022378087043762
+        ],
+        [
+          0.14836794137954712,
+          0.1855461299419403,
+          -0.28613078594207764
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        0.1732051073858335,
+        0.040584556452317025,
+        -0.35335727111328885
+      ]
+    },
+    {
+      "id": "mesh01-island0082",
+      "label": "Electric motor assembly \u00b7 region 082 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 82,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.14420026540756226,
+        0.24128194153308868,
+        -0.2478386089205742
+      ],
+      "bounds": [
+        [
+          0.14003263413906097,
+          0.23323506116867065,
+          -0.2558854818344116
+        ],
+        [
+          0.14836789667606354,
+          0.2493288218975067,
+          -0.23979173600673676
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        0.1883466002449185,
+        0.12745063329841305,
+        -0.323713408346973
+      ]
+    },
+    {
+      "id": "mesh01-island0083",
+      "label": "Electric motor assembly \u00b7 region 083 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 83,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.0011072144843637943,
+        0.2594696879386902,
+        -0.21210461854934692
+      ],
+      "bounds": [
+        [
+          -0.005274846218526363,
+          0.2514168918132782,
+          -0.2201574146747589
+        ],
+        [
+          0.0030604172497987747,
+          0.2675224840641022,
+          -0.20405182242393494
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        -0.00181270412821131,
+        0.1895282091672087,
+        -0.34725242767936715
+      ]
+    },
+    {
+      "id": "mesh01-island0084",
+      "label": "Electric motor assembly \u00b7 region 084 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 84,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.0011072182096540928,
+        0.11512581259012222,
+        0.21936944127082825
+      ],
+      "bounds": [
+        [
+          -0.005274849943816662,
+          0.10707615315914154,
+          0.21131978929042816
+        ],
+        [
+          0.0030604135245084763,
+          0.1231754720211029,
+          0.22741909325122833
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        -0.0019800043274281675,
+        -0.05110604952797406,
+        0.39229163613325657
+      ]
+    },
+    {
+      "id": "mesh01-island0085",
+      "label": "Electric motor assembly \u00b7 region 085 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 85,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.0011071939952671528,
+        0.040857501327991486,
+        0.17735624313354492
+      ],
+      "bounds": [
+        [
+          -0.005274833180010319,
+          0.0328046977519989,
+          0.16930344700813293
+        ],
+        [
+          0.003060445189476013,
+          0.04891030490398407,
+          0.1854090392589569
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        -0.002136449643913589,
+        -0.19845395552309167,
+        0.3422279059570648
+      ]
+    },
+    {
+      "id": "mesh01-island0086",
+      "label": "Electric motor assembly \u00b7 region 086 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 86,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.1973186507821083,
+        0.13806862384080887,
+        -0.004300689324736595
+      ],
+      "bounds": [
+        [
+          -0.20197606086730957,
+          0.12906865775585175,
+          -0.013300660997629166
+        ],
+        [
+          -0.19266124069690704,
+          0.147068589925766,
+          0.004699282348155975
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        -0.3953564412271253,
+        -0.011291912034071445,
+        -0.00861705276978066
+      ]
+    },
+    {
+      "id": "mesh01-island0087",
+      "label": "Electric motor assembly \u00b7 region 087 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 87,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.0011072102934122086,
+        0.1379939168691635,
+        -0.30043959617614746
+      ],
+      "bounds": [
+        [
+          -0.005274842027574778,
+          0.12995029985904694,
+          -0.30848321318626404
+        ],
+        [
+          0.0030604214407503605,
+          0.1460375338792801,
+          -0.2923959791660309
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        -0.001457674300010925,
+        -0.0075178974094680644,
+        -0.3955373975994882
+      ]
+    },
+    {
+      "id": "mesh01-island0088",
+      "label": "Electric motor assembly \u00b7 region 088 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 88,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.0011071818880736828,
+        0.06312847137451172,
+        -0.27611231803894043
+      ],
+      "bounds": [
+        [
+          -0.005274813622236252,
+          0.05507925897836685,
+          -0.2841615080833435
+        ],
+        [
+          0.0030604498460888863,
+          0.07117768377065659,
+          -0.26806312799453735
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        -0.0015228317411847521,
+        -0.11082501081700202,
+        -0.3797683168150013
+      ]
+    },
+    {
+      "id": "mesh01-island0089",
+      "label": "Electric motor assembly \u00b7 region 089 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 89,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.0011071846820414066,
+        0.016774266958236694,
+        -0.21243345737457275
+      ],
+      "bounds": [
+        [
+          -0.005274816416203976,
+          0.008726030588150024,
+          -0.22048169374465942
+        ],
+        [
+          0.0030604470521211624,
+          0.024822503328323364,
+          -0.20438522100448608
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        -0.001769986138989973,
+        -0.20291503355744386,
+        -0.3396039351966479
+      ]
+    },
+    {
+      "id": "mesh01-island0090",
+      "label": "Electric motor assembly \u00b7 region 090 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 90,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.000921695027500391,
+        0.010176301002502441,
+        -0.04024275578558445
+      ],
+      "bounds": [
+        [
+          -0.004903814755380154,
+          0.0024813413619995117,
+          -0.04793773218989372
+        ],
+        [
+          0.0030604247003793716,
+          0.01787126064300537,
+          -0.03254777938127518
+        ]
+      ],
+      "originalFaces": 3404,
+      "displayFaces": 3404,
+      "explode": [
+        -0.002614542614316602,
+        -0.378774604905145,
+        -0.1141553298863836
+      ]
+    },
+    {
+      "id": "mesh01-island0091",
+      "label": "Electric motor assembly \u00b7 region 091 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 91,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.17187821865081787,
+        0.16039621084928513,
+        0.10647344589233398
+      ],
+      "bounds": [
+        [
+          0.17128242552280426,
+          0.15845318138599396,
+          0.10453042387962341
+        ],
+        [
+          0.17247401177883148,
+          0.1623392403125763,
+          0.10841646790504456
+        ]
+      ],
+      "originalFaces": 814,
+      "displayFaces": 814,
+      "explode": [
+        0.3351707771098511,
+        0.03255000780816099,
+        0.2076283305786254
+      ]
+    },
+    {
+      "id": "mesh01-island0092",
+      "label": "Electric motor assembly \u00b7 region 092 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 92,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.17187821120023727,
+        0.1603962406516075,
+        0.13208948075771332
+      ],
+      "bounds": [
+        [
+          0.17128241062164307,
+          0.1584533154964447,
+          0.1301465630531311
+        ],
+        [
+          0.17247401177883148,
+          0.16233916580677032,
+          0.13403239846229553
+        ]
+      ],
+      "originalFaces": 814,
+      "displayFaces": 814,
+      "explode": [
+        0.3127551282309747,
+        0.03037317444885693,
+        0.24035427296955988
+      ]
+    },
+    {
+      "id": "mesh01-island0093",
+      "label": "Electric motor assembly \u00b7 region 093 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 93,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.17187821865081787,
+        0.14338882267475128,
+        0.10647344589233398
+      ],
+      "bounds": [
+        [
+          0.17128242552280426,
+          0.14145123958587646,
+          0.10453587770462036
+        ],
+        [
+          0.17247401177883148,
+          0.1453264057636261,
+          0.10841101408004761
+        ]
+      ],
+      "originalFaces": 814,
+      "displayFaces": 814,
+      "explode": [
+        0.3363106499184952,
+        -0.000617307813955356,
+        0.20833444789103406
+      ]
+    },
+    {
+      "id": "mesh01-island0094",
+      "label": "Electric motor assembly \u00b7 region 094 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 94,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA electric motor assembly asset. An electric traction motor converts electrical energy into mechanical rotation. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.17187821120023727,
+        0.1433888077735901,
+        0.1320894956588745
+      ],
+      "bounds": [
+        [
+          0.17128241062164307,
+          0.1414477378129959,
+          0.13014844059944153
+        ],
+        [
+          0.17247401177883148,
+          0.14532987773418427,
+          0.1340305507183075
+        ]
+      ],
+      "originalFaces": 814,
+      "displayFaces": 814,
+      "explode": [
+        0.31368063597228474,
+        -0.0005757969961329824,
+        0.24106555865457424
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__steelStainless_clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__steelStainless_clean_a01",
+      "baseColor": [
+        0.28397226333618164,
+        0.28397226333618164,
+        0.28397226333618164
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "engineAssembly_electric_engine_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineAssembly_electric_engine_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__paintedRough_white_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__paintedRough_white_a01",
+      "baseColor": [
+        0.016827108338475227,
+        0.016827108338475227,
+        0.016827108338475227
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "engineAssembly_electric_engine_a01/simready_usd/Textures/t_metal_paintedRough_white_a01_tile_orm.png"
+          ],
+          "image": "color/6f7f9860122cb0d88b43a6ef255da3b6cda275fecae70463758b0a30d2cd9848.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineAssembly_electric_engine_a01/simready_usd/Textures/t_metal_paintedRough_white_a01_tile_orm.png"
+          ],
+          "image": "color/6f7f9860122cb0d88b43a6ef255da3b6cda275fecae70463758b0a30d2cd9848.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__black_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineAssembly_electric_engine_a01/simready_usd/Textures/t_plastic_black_b01_tile_alb.png"
+          ],
+          "image": "color/74fab2d505c4856048435abc2b466292a96f866172aaa4cd1202dbeea53e8762.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineAssembly_electric_engine_a01/simready_usd/Textures/t_plastic_black_b01_tile_orm.png"
+          ],
+          "image": "color/0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineAssembly_electric_engine_a01/simready_usd/Textures/t_plastic_black_b01_tile_orm.png"
+          ],
+          "image": "color/0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__aluminiumClean_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumClean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineAssembly_electric_engine_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_alb.png"
+          ],
+          "image": "color/a7765e297e26ad38cda8d081db4e51ea44e0ccc1eb8d427487c1a717bd590a3d.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineAssembly_electric_engine_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png"
+          ],
+          "image": "color/23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineAssembly_electric_engine_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png"
+          ],
+          "image": "color/23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

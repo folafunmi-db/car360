@@ -1,0 +1,3053 @@
+{
+  "topologyCleanup": [],
+  "title": "Exhaust assembly",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_exhaustSystem_exhaust_assembly_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/exhaustSystem_exhaust_assembly_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 681346,
+  "displayFaces": 681346,
+  "islandCount": 79,
+  "bounds": [
+    [
+      -1.1156165599822998,
+      1.9371509552001953e-07,
+      -0.797821581363678
+    ],
+    [
+      1.0978569984436035,
+      0.1863558292388916,
+      0.797821581363678
+    ]
+  ],
+  "materials": [
+    "m_opaque__carbon__exhaustSystem_exhaust_assembly_a01",
+    "m_opaque__metal__exhaustSystem_exhaust_assembly_a01",
+    "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Exhaust assembly \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__carbon__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9964445233345032,
+        0.06401252746582031,
+        0.5984664261341095
+      ],
+      "bounds": [
+        [
+          0.899855375289917,
+          1.9371509552001953e-07,
+          0.540904700756073
+        ],
+        [
+          1.0930336713790894,
+          0.1280248612165451,
+          0.656028151512146
+        ]
+      ],
+      "originalFaces": 1728,
+      "displayFaces": 1728,
+      "explode": [
+        1.178856991565739,
+        -0.03419984436725471,
+        0.7017698943371772
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Exhaust assembly \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__carbon__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9964445233345032,
+        0.06401252746582031,
+        0.7383985817432404
+      ],
+      "bounds": [
+        [
+          0.899855375289917,
+          1.9371509552001953e-07,
+          0.6808368563652039
+        ],
+        [
+          1.0930336713790894,
+          0.1280248612165451,
+          0.7959603071212769
+        ]
+      ],
+      "originalFaces": 1728,
+      "displayFaces": 1728,
+      "explode": [
+        1.1057612615732189,
+        -0.03207926264484003,
+        0.8121683161933548
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Exhaust assembly \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__carbon__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9964445233345032,
+        0.06401252746582031,
+        -0.5984664559364319
+      ],
+      "bounds": [
+        [
+          0.899855375289917,
+          1.9371509552001953e-07,
+          -0.6560282111167908
+        ],
+        [
+          1.0930336713790894,
+          0.1280248612165451,
+          -0.540904700756073
+        ]
+      ],
+      "originalFaces": 1728,
+      "displayFaces": 1728,
+      "explode": [
+        1.1788569762150154,
+        -0.03419984392191455,
+        -0.7017699201455485
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Exhaust assembly \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__carbon__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9964445233345032,
+        0.06401252746582031,
+        -0.7383985817432404
+      ],
+      "bounds": [
+        [
+          0.899855375289917,
+          1.9371509552001953e-07,
+          -0.7959603071212769
+        ],
+        [
+          1.0930336713790894,
+          0.1280248612165451,
+          -0.6808368563652039
+        ]
+      ],
+      "originalFaces": 1728,
+      "displayFaces": 1728,
+      "explode": [
+        1.1057612615732189,
+        -0.03207926264484003,
+        -0.8121683161933548
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Exhaust assembly \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        -1.0589147806167603,
+        0.08856791816651821,
+        0.014803331345319748
+      ],
+      "bounds": [
+        [
+          -1.060189962387085,
+          0.052567917853593826,
+          -0.021186158061027527
+        ],
+        [
+          -1.0576395988464355,
+          0.1245679184794426,
+          0.05079282075166702
+        ]
+      ],
+      "originalFaces": 35428,
+      "displayFaces": 35428,
+      "explode": [
+        -1.3722040251238685,
+        -0.006024550227135446,
+        0.019345251215666086
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Exhaust assembly \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.5684375464916229,
+        0.1655583530664444,
+        -0.5476141571998596
+      ],
+      "bounds": [
+        [
+          0.5589506030082703,
+          0.1609172523021698,
+          -0.5581323504447937
+        ],
+        [
+          0.5779244899749756,
+          0.170199453830719,
+          -0.5370959639549255
+        ]
+      ],
+      "originalFaces": 8934,
+      "displayFaces": 8934,
+      "explode": [
+        0.9915826456468398,
+        0.12431826868353489,
+        -0.9405653860523068
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Exhaust assembly \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9183892607688904,
+        0.12673615291714668,
+        -0.5984667837619781
+      ],
+      "bounds": [
+        [
+          0.9141074419021606,
+          0.12419087439775467,
+          -0.6027625203132629
+        ],
+        [
+          0.9226710796356201,
+          0.1292814314365387,
+          -0.5941710472106934
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.1525218849885484,
+        0.041710108605758585,
+        -0.7438467530202187
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Exhaust assembly \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9133678078651428,
+        0.06998531892895699,
+        -0.5414634346961975
+      ],
+      "bounds": [
+        [
+          0.9090883731842041,
+          0.06570590287446976,
+          -0.5438883900642395
+        ],
+        [
+          0.9176472425460815,
+          0.07426473498344421,
+          -0.5390384793281555
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.183180426725665,
+        -0.02975463444315781,
+        -0.6946604638660604
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Exhaust assembly \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9133673310279846,
+        0.06997985020279884,
+        -0.6554644107818604
+      ],
+      "bounds": [
+        [
+          0.9090878963470459,
+          0.06570043414831161,
+          -0.6578893661499023
+        ],
+        [
+          0.9176467657089233,
+          0.07425926625728607,
+          -0.6530394554138184
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.1183755909689945,
+        -0.02813156798491867,
+        -0.7948578947985888
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Exhaust assembly \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9083465337753296,
+        0.013228967785835266,
+        -0.5984613001346588
+      ],
+      "bounds": [
+        [
+          0.9040653705596924,
+          0.010683737695217133,
+          -0.6027570366859436
+        ],
+        [
+          0.9126276969909668,
+          0.0157741978764534,
+          -0.594165563583374
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.1462927604956865,
+        -0.09991537370711152,
+        -0.747919946149539
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Exhaust assembly \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9183892607688904,
+        0.12673615291714668,
+        0.7383988797664642
+      ],
+      "bounds": [
+        [
+          0.9141074419021606,
+          0.12419087439775467,
+          0.7341031432151794
+        ],
+        [
+          0.9226710796356201,
+          0.1292814314365387,
+          0.742694616317749
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.073124869645638,
+        0.038836707088564154,
+        0.8545461630870111
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Exhaust assembly \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9133678078651428,
+        0.06998531892895699,
+        0.6813955903053284
+      ],
+      "bounds": [
+        [
+          0.9090883731842041,
+          0.06570590287446976,
+          0.6789706349372864
+        ],
+        [
+          0.9176472425460815,
+          0.07426473498344421,
+          0.6838205456733704
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.1035402863061492,
+        -0.02775184331201794,
+        0.8153423159681521
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Exhaust assembly \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9133673310279846,
+        0.06997985020279884,
+        0.7953966557979584
+      ],
+      "bounds": [
+        [
+          0.9090878963470459,
+          0.06570043414831161,
+          0.7929717302322388
+        ],
+        [
+          0.9176467657089233,
+          0.07425926625728607,
+          0.797821581363678
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.039047368636993,
+        -0.0261361495426028,
+        0.896131624222586
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Exhaust assembly \u00b7 region 014 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9083465337753296,
+        0.013228967785835266,
+        0.7383933663368225
+      ],
+      "bounds": [
+        [
+          0.9040653705596924,
+          0.010683737695217133,
+          0.7340976595878601
+        ],
+        [
+          0.9126276969909668,
+          0.0157741978764534,
+          0.7426890730857849
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.0665453671693657,
+        -0.09296427806997096,
+        0.8585994661590903
+      ]
+    },
+    {
+      "id": "mesh01-island0015",
+      "label": "Exhaust assembly \u00b7 region 015 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.7647097408771515,
+        0.08301554806530476,
+        -0.5486309379339218
+      ],
+      "bounds": [
+        [
+          0.6377251744270325,
+          0.03935882821679115,
+          -0.6333687901496887
+        ],
+        [
+          0.8916943073272705,
+          0.12667226791381836,
+          -0.4638930857181549
+        ]
+      ],
+      "originalFaces": 29282,
+      "displayFaces": 29282,
+      "explode": [
+        1.1193512366681893,
+        -0.014704653655672433,
+        -0.7938457045587917
+      ]
+    },
+    {
+      "id": "mesh01-island0016",
+      "label": "Exhaust assembly \u00b7 region 016 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.5777509808540344,
+        0.17266999185085297,
+        -0.5469733774662018
+      ],
+      "bounds": [
+        [
+          0.5282997488975525,
+          0.15898415446281433,
+          -0.5861682891845703
+        ],
+        [
+          0.6272022128105164,
+          0.1863558292388916,
+          -0.5077784657478333
+        ]
+      ],
+      "originalFaces": 20168,
+      "displayFaces": 20168,
+      "explode": [
+        0.9988409057166178,
+        0.13534892281153182,
+        -0.9313173114879522
+      ]
+    },
+    {
+      "id": "mesh01-island0017",
+      "label": "Exhaust assembly \u00b7 region 017 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.5874975621700287,
+        0.09849216230213642,
+        0.4652883857488632
+      ],
+      "bounds": [
+        [
+          0.449978232383728,
+          0.03855559602379799,
+          0.4482665956020355
+        ],
+        [
+          0.7250168919563293,
+          0.15842872858047485,
+          0.4823101758956909
+        ]
+      ],
+      "originalFaces": 30424,
+      "displayFaces": 30424,
+      "explode": [
+        1.0819769201277125,
+        0.00964119212601726,
+        0.8441489277618737
+      ]
+    },
+    {
+      "id": "mesh01-island0018",
+      "label": "Exhaust assembly \u00b7 region 018 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        -0.7228735387325287,
+        0.05253791809082031,
+        -2.47955322265625e-05
+      ],
+      "bounds": [
+        [
+          -0.7398954033851624,
+          3.791600465774536e-05,
+          -0.13787083327770233
+        ],
+        [
+          -0.705851674079895,
+          0.10503792017698288,
+          0.1378212422132492
+        ]
+      ],
+      "originalFaces": 22214,
+      "displayFaces": 22214,
+      "explode": [
+        -1.3701359049522825,
+        -0.07798730802333037,
+        -4.758199719130688e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0019",
+      "label": "Exhaust assembly \u00b7 region 019 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.5874975025653839,
+        0.09849213249981403,
+        -0.1045609638094902
+      ],
+      "bounds": [
+        [
+          0.4499778151512146,
+          0.03855562582612038,
+          -0.12158279865980148
+        ],
+        [
+          0.7250171899795532,
+          0.1584286391735077,
+          -0.08753912895917892
+        ]
+      ],
+      "originalFaces": 22216,
+      "displayFaces": 22216,
+      "explode": [
+        1.3516829601829308,
+        0.012044400475369338,
+        -0.23698634577646224
+      ]
+    },
+    {
+      "id": "mesh01-island0020",
+      "label": "Exhaust assembly \u00b7 region 020 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 20,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.7108457088470459,
+        0.10111662745475769,
+        0.6195233762264252
+      ],
+      "bounds": [
+        [
+          0.5238345265388489,
+          0.038872748613357544,
+          0.46567338705062866
+        ],
+        [
+          0.8978568911552429,
+          0.16336050629615784,
+          0.7733733654022217
+        ]
+      ],
+      "originalFaces": 49314,
+      "displayFaces": 49314,
+      "explode": [
+        1.040062055060296,
+        0.011471947801332654,
+        0.895261825698818
+      ]
+    },
+    {
+      "id": "mesh01-island0021",
+      "label": "Exhaust assembly \u00b7 region 021 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 21,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.7108457088470459,
+        0.10111662745475769,
+        -0.6195233762264252
+      ],
+      "bounds": [
+        [
+          0.5238345265388489,
+          0.038872748613357544,
+          -0.7733733654022217
+        ],
+        [
+          0.8978568911552429,
+          0.16336050629615784,
+          -0.46567338705062866
+        ]
+      ],
+      "originalFaces": 49314,
+      "displayFaces": 49314,
+      "explode": [
+        1.040062055060296,
+        0.011471947801332654,
+        -0.895261825698818
+      ]
+    },
+    {
+      "id": "mesh01-island0022",
+      "label": "Exhaust assembly \u00b7 region 022 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 22,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.5631442964076996,
+        0.1137084886431694,
+        -0.5483384132385254
+      ],
+      "bounds": [
+        [
+          0.5281461477279663,
+          0.0656229704618454,
+          -0.5657020211219788
+        ],
+        [
+          0.5981424450874329,
+          0.1617940068244934,
+          -0.530974805355072
+        ]
+      ],
+      "originalFaces": 25640,
+      "displayFaces": 25640,
+      "explode": [
+        0.9903621210663203,
+        0.035545019386490614,
+        -0.9493544339549985
+      ]
+    },
+    {
+      "id": "mesh01-island0023",
+      "label": "Exhaust assembly \u00b7 region 023 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 23,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.7647097408771515,
+        0.08301554806530476,
+        0.5486309379339218
+      ],
+      "bounds": [
+        [
+          0.6377251744270325,
+          0.03935882821679115,
+          0.4638930857181549
+        ],
+        [
+          0.8916943073272705,
+          0.12667226791381836,
+          0.6333687901496887
+        ]
+      ],
+      "originalFaces": 29282,
+      "displayFaces": 29282,
+      "explode": [
+        1.1193512366681893,
+        -0.014704653655672433,
+        0.7938457045587917
+      ]
+    },
+    {
+      "id": "mesh01-island0024",
+      "label": "Exhaust assembly \u00b7 region 024 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 24,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.5852549076080322,
+        0.08985492028295994,
+        -0.001124843955039978
+      ],
+      "bounds": [
+        [
+          0.5040653347969055,
+          0.04765414074063301,
+          -0.10944197326898575
+        ],
+        [
+          0.6664444804191589,
+          0.13205569982528687,
+          0.10719228535890579
+        ]
+      ],
+      "originalFaces": 49284,
+      "displayFaces": 49284,
+      "explode": [
+        1.3723296813467625,
+        -0.007675661375451874,
+        -0.002598159603507868
+      ]
+    },
+    {
+      "id": "mesh01-island0025",
+      "label": "Exhaust assembly \u00b7 region 025 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 25,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        -0.27870355546474457,
+        0.05253791809082031,
+        -2.47955322265625e-05
+      ],
+      "bounds": [
+        [
+          -0.29572534561157227,
+          3.791600465774536e-05,
+          -0.13787083327770233
+        ],
+        [
+          -0.26168176531791687,
+          0.10503792017698288,
+          0.1378212422132492
+        ]
+      ],
+      "originalFaces": 22354,
+      "displayFaces": 22354,
+      "explode": [
+        -1.357047252504091,
+        -0.2043946169438754,
+        -0.000124706241769908
+      ]
+    },
+    {
+      "id": "mesh01-island0026",
+      "label": "Exhaust assembly \u00b7 region 026 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 26,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.12919920682907104,
+        0.0724494494497776,
+        -0.07128455303609371
+      ],
+      "bounds": [
+        [
+          -0.2817099094390869,
+          0.01499897986650467,
+          -0.17988385260105133
+        ],
+        [
+          0.540108323097229,
+          0.12989991903305054,
+          0.03731474652886391
+        ]
+      ],
+      "originalFaces": 49772,
+      "displayFaces": 49772,
+      "explode": [
+        0.7134081025918325,
+        -0.10709757047394912,
+        -0.36830352401981753
+      ]
+    },
+    {
+      "id": "mesh01-island0027",
+      "label": "Exhaust assembly \u00b7 region 027 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 27,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.5631442964076996,
+        0.1137084886431694,
+        0.5483384132385254
+      ],
+      "bounds": [
+        [
+          0.5281461477279663,
+          0.0656229704618454,
+          0.530974805355072
+        ],
+        [
+          0.5981424450874329,
+          0.1617940068244934,
+          0.5657020211219788
+        ]
+      ],
+      "originalFaces": 25640,
+      "displayFaces": 25640,
+      "explode": [
+        0.9903621210663203,
+        0.035545019386490614,
+        0.9493544339549985
+      ]
+    },
+    {
+      "id": "mesh01-island0028",
+      "label": "Exhaust assembly \u00b7 region 028 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 28,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        -0.9127103686332703,
+        0.0710529312491417,
+        0.06739412806928158
+      ],
+      "bounds": [
+        [
+          -1.1156165599822998,
+          0.015537947416305542,
+          -0.023196671158075333
+        ],
+        [
+          -0.7098041772842407,
+          0.12656791508197784,
+          0.1579849272966385
+        ]
+      ],
+      "originalFaces": 39310,
+      "displayFaces": 39310,
+      "explode": [
+        -1.3681467482916088,
+        -0.033491184051389844,
+        0.10201586271808931
+      ]
+    },
+    {
+      "id": "mesh01-island0029",
+      "label": "Exhaust assembly \u00b7 region 029 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 29,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.5684375464916229,
+        0.1655583530664444,
+        0.5476141571998596
+      ],
+      "bounds": [
+        [
+          0.5589506030082703,
+          0.1609172523021698,
+          0.5370959639549255
+        ],
+        [
+          0.5779244899749756,
+          0.170199453830719,
+          0.5581323504447937
+        ]
+      ],
+      "originalFaces": 8934,
+      "displayFaces": 8934,
+      "explode": [
+        0.9915826456468398,
+        0.12431826868353489,
+        0.9405653860523068
+      ]
+    },
+    {
+      "id": "mesh01-island0030",
+      "label": "Exhaust assembly \u00b7 region 030 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 30,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.5777509808540344,
+        0.17266999185085297,
+        0.5469733774662018
+      ],
+      "bounds": [
+        [
+          0.5282997488975525,
+          0.15898415446281433,
+          0.5077784657478333
+        ],
+        [
+          0.6272022128105164,
+          0.1863558292388916,
+          0.5861682891845703
+        ]
+      ],
+      "originalFaces": 20168,
+      "displayFaces": 20168,
+      "explode": [
+        0.9988409057166178,
+        0.13534892281153182,
+        0.9313173114879522
+      ]
+    },
+    {
+      "id": "mesh01-island0031",
+      "label": "Exhaust assembly \u00b7 region 031 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 31,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        -0.5007714629173279,
+        0.05349862575531006,
+        -3.3527612686157227e-06
+      ],
+      "bounds": [
+        [
+          -0.709992527961731,
+          0.003032781183719635,
+          -0.13484200835227966
+        ],
+        [
+          -0.2915503978729248,
+          0.10396447032690048,
+          0.13483530282974243
+        ]
+      ],
+      "originalFaces": 6112,
+      "displayFaces": 6112,
+      "explode": [
+        -1.3679102233327085,
+        -0.11034510107435386,
+        -9.323752732931276e-06
+      ]
+    },
+    {
+      "id": "mesh01-island0032",
+      "label": "Exhaust assembly \u00b7 region 032 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 32,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9183892607688904,
+        0.12673615291714668,
+        0.5984667241573334
+      ],
+      "bounds": [
+        [
+          0.9141074419021606,
+          0.12419087439775467,
+          0.5941709876060486
+        ],
+        [
+          0.9226710796356201,
+          0.1292814314365387,
+          0.6027624607086182
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.1525219187113864,
+        0.04171010982619809,
+        0.7438467007013567
+      ]
+    },
+    {
+      "id": "mesh01-island0033",
+      "label": "Exhaust assembly \u00b7 region 033 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 33,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9133678078651428,
+        0.06998531892895699,
+        0.5414634346961975
+      ],
+      "bounds": [
+        [
+          0.9090883731842041,
+          0.06570590287446976,
+          0.5390384793281555
+        ],
+        [
+          0.9176472425460815,
+          0.07426473498344421,
+          0.5438883900642395
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.183180426725665,
+        -0.02975463444315781,
+        0.6946604638660604
+      ]
+    },
+    {
+      "id": "mesh01-island0034",
+      "label": "Exhaust assembly \u00b7 region 034 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 34,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9133673310279846,
+        0.06997985020279884,
+        0.6554644703865051
+      ],
+      "bounds": [
+        [
+          0.9090878963470459,
+          0.06570043414831161,
+          0.6530394554138184
+        ],
+        [
+          0.9176467657089233,
+          0.07425926625728607,
+          0.6578894853591919
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.118375556852406,
+        -0.02813156712675158,
+        0.794857942831451
+      ]
+    },
+    {
+      "id": "mesh01-island0035",
+      "label": "Exhaust assembly \u00b7 region 035 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 35,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9083465337753296,
+        0.013228967785835266,
+        0.5984612107276917
+      ],
+      "bounds": [
+        [
+          0.9040653705596924,
+          0.010683737695217133,
+          0.5941655039787292
+        ],
+        [
+          0.9126276969909668,
+          0.0157741978764534,
+          0.602756917476654
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.1462928113595108,
+        -0.09991537814060199,
+        0.7479198676012767
+      ]
+    },
+    {
+      "id": "mesh01-island0036",
+      "label": "Exhaust assembly \u00b7 region 036 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 36,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.5874975621700287,
+        0.09849216230213642,
+        -0.4652883857488632
+      ],
+      "bounds": [
+        [
+          0.449978232383728,
+          0.03855559602379799,
+          -0.4823101758956909
+        ],
+        [
+          0.7250168919563293,
+          0.15842872858047485,
+          -0.4482665956020355
+        ]
+      ],
+      "originalFaces": 30424,
+      "displayFaces": 30424,
+      "explode": [
+        1.0819769201277125,
+        0.00964119212601726,
+        -0.8441489277618737
+      ]
+    },
+    {
+      "id": "mesh01-island0037",
+      "label": "Exhaust assembly \u00b7 region 037 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 37,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9183892607688904,
+        0.12673615291714668,
+        -0.7383988797664642
+      ],
+      "bounds": [
+        [
+          0.9141074419021606,
+          0.12419087439775467,
+          -0.742694616317749
+        ],
+        [
+          0.9226710796356201,
+          0.1292814314365387,
+          -0.7341031432151794
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.073124869645638,
+        0.038836707088564154,
+        -0.8545461630870111
+      ]
+    },
+    {
+      "id": "mesh01-island0038",
+      "label": "Exhaust assembly \u00b7 region 038 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 38,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9133678078651428,
+        0.06998531892895699,
+        -0.6813955903053284
+      ],
+      "bounds": [
+        [
+          0.9090883731842041,
+          0.06570590287446976,
+          -0.6838205456733704
+        ],
+        [
+          0.9176472425460815,
+          0.07426473498344421,
+          -0.6789706349372864
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.1035402863061492,
+        -0.02775184331201794,
+        -0.8153423159681521
+      ]
+    },
+    {
+      "id": "mesh01-island0039",
+      "label": "Exhaust assembly \u00b7 region 039 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 39,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9133673310279846,
+        0.06997985020279884,
+        -0.7953966557979584
+      ],
+      "bounds": [
+        [
+          0.9090878963470459,
+          0.06570043414831161,
+          -0.797821581363678
+        ],
+        [
+          0.9176467657089233,
+          0.07425926625728607,
+          -0.7929717302322388
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.039047368636993,
+        -0.0261361495426028,
+        -0.896131624222586
+      ]
+    },
+    {
+      "id": "mesh01-island0040",
+      "label": "Exhaust assembly \u00b7 region 040 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 40,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9083465337753296,
+        0.013228967785835266,
+        -0.7383933663368225
+      ],
+      "bounds": [
+        [
+          0.9040653705596924,
+          0.010683737695217133,
+          -0.7426890730857849
+        ],
+        [
+          0.9126276969909668,
+          0.0157741978764534,
+          -0.7340976595878601
+        ]
+      ],
+      "originalFaces": 2304,
+      "displayFaces": 2304,
+      "explode": [
+        1.0665453671693657,
+        -0.09296427806997096,
+        -0.8585994661590903
+      ]
+    },
+    {
+      "id": "mesh01-island0041",
+      "label": "Exhaust assembly \u00b7 region 041 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 41,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.5875972807407379,
+        0.09848086722195148,
+        0.2849247045814991
+      ],
+      "bounds": [
+        [
+          0.452972948551178,
+          0.041538361459970474,
+          0.11740786582231522
+        ],
+        [
+          0.7222216129302979,
+          0.1554233729839325,
+          0.452441543340683
+        ]
+      ],
+      "originalFaces": 5422,
+      "displayFaces": 5422,
+      "explode": [
+        1.2382875167862053,
+        0.011008738635606988,
+        0.591504229876075
+      ]
+    },
+    {
+      "id": "mesh01-island0042",
+      "label": "Exhaust assembly \u00b7 region 042 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 42,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.5874975025653839,
+        0.09849213249981403,
+        0.1045609638094902
+      ],
+      "bounds": [
+        [
+          0.4499778151512146,
+          0.03855562582612038,
+          0.08753912895917892
+        ],
+        [
+          0.7250171899795532,
+          0.1584286391735077,
+          0.12158279865980148
+        ]
+      ],
+      "originalFaces": 22216,
+      "displayFaces": 22216,
+      "explode": [
+        1.3516829601829308,
+        0.012044400475369338,
+        0.23698634577646224
+      ]
+    },
+    {
+      "id": "mesh01-island0043",
+      "label": "Exhaust assembly \u00b7 region 043 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 43,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.5875972807407379,
+        0.09848086722195148,
+        -0.2849247045814991
+      ],
+      "bounds": [
+        [
+          0.452972948551178,
+          0.041538361459970474,
+          -0.452441543340683
+        ],
+        [
+          0.7222216129302979,
+          0.1554233729839325,
+          -0.11740786582231522
+        ]
+      ],
+      "originalFaces": 5422,
+      "displayFaces": 5422,
+      "explode": [
+        1.2382875167862053,
+        0.011008738635606988,
+        -0.591504229876075
+      ]
+    },
+    {
+      "id": "mesh01-island0044",
+      "label": "Exhaust assembly \u00b7 region 044 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 44,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0767093300819397,
+        0.11215201765298843,
+        -0.6108724772930145
+      ],
+      "bounds": [
+        [
+          1.0737683773040771,
+          0.11147592216730118,
+          -0.6128971576690674
+        ],
+        [
+          1.0796502828598022,
+          0.11282811313867569,
+          -0.6088477969169617
+        ]
+      ],
+      "originalFaces": 58,
+      "displayFaces": 58,
+      "explode": [
+        1.1958634773686743,
+        0.020901389649576378,
+        -0.6729250299421187
+      ]
+    },
+    {
+      "id": "mesh01-island0045",
+      "label": "Exhaust assembly \u00b7 region 045 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 45,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0773144960403442,
+        0.1131485253572464,
+        -0.6034897565841675
+      ],
+      "bounds": [
+        [
+          1.0744398832321167,
+          0.11276565492153168,
+          -0.6059171557426453
+        ],
+        [
+          1.0801891088485718,
+          0.11353139579296112,
+          -0.6010623574256897
+        ]
+      ],
+      "originalFaces": 22,
+      "displayFaces": 22,
+      "explode": [
+        1.1994752507573954,
+        0.022053271367463875,
+        -0.6664286882770423
+      ]
+    },
+    {
+      "id": "mesh01-island0046",
+      "label": "Exhaust assembly \u00b7 region 046 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 46,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0758586525917053,
+        0.11088386550545692,
+        -0.6156207323074341
+      ],
+      "bounds": [
+        [
+          1.072923183441162,
+          0.11015329509973526,
+          -0.6175333261489868
+        ],
+        [
+          1.0787941217422485,
+          0.11161443591117859,
+          -0.6137081384658813
+        ]
+      ],
+      "originalFaces": 127,
+      "displayFaces": 127,
+      "explode": [
+        1.1934160172511323,
+        0.019479765026123516,
+        -0.6772984342512205
+      ]
+    },
+    {
+      "id": "mesh01-island0047",
+      "label": "Exhaust assembly \u00b7 region 047 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 47,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0772916078567505,
+        0.11325276643037796,
+        -0.5935007333755493
+      ],
+      "bounds": [
+        [
+          1.0743811130523682,
+          0.11284944415092468,
+          -0.5955924987792969
+        ],
+        [
+          1.0802021026611328,
+          0.11365608870983124,
+          -0.5914089679718018
+        ]
+      ],
+      "originalFaces": 17,
+      "displayFaces": 17,
+      "explode": [
+        1.2041380334819525,
+        0.022255029183540352,
+        -0.6579595204223727
+      ]
+    },
+    {
+      "id": "mesh01-island0048",
+      "label": "Exhaust assembly \u00b7 region 048 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 48,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0774009823799133,
+        0.11344008520245552,
+        -0.5985679626464844
+      ],
+      "bounds": [
+        [
+          1.0745729207992554,
+          0.1131773591041565,
+          -0.6006597280502319
+        ],
+        [
+          1.0802290439605713,
+          0.11370281130075455,
+          -0.5964761972427368
+        ]
+      ],
+      "originalFaces": 17,
+      "displayFaces": 17,
+      "explode": [
+        1.2017970457404314,
+        0.02241676477197179,
+        -0.6622203334411527
+      ]
+    },
+    {
+      "id": "mesh01-island0049",
+      "label": "Exhaust assembly \u00b7 region 049 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 49,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0768820643424988,
+        0.11254427582025528,
+        -0.5877715349197388
+      ],
+      "bounds": [
+        [
+          1.0739754438400269,
+          0.1120324581861496,
+          -0.5902640223503113
+        ],
+        [
+          1.0797886848449707,
+          0.11305609345436096,
+          -0.5852790474891663
+        ]
+      ],
+      "originalFaces": 111,
+      "displayFaces": 111,
+      "explode": [
+        1.20671369937794,
+        0.021523630245434792,
+        -0.6532481929487808
+      ]
+    },
+    {
+      "id": "mesh01-island0050",
+      "label": "Exhaust assembly \u00b7 region 050 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 50,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0759549736976624,
+        0.11096562817692757,
+        -0.5813611745834351
+      ],
+      "bounds": [
+        [
+          1.0726633071899414,
+          0.10985489934682846,
+          -0.5841324925422668
+        ],
+        [
+          1.0792466402053833,
+          0.11207635700702667,
+          -0.5785898566246033
+        ]
+      ],
+      "originalFaces": 20,
+      "displayFaces": 20,
+      "explode": [
+        1.2094832139517786,
+        0.01983142937317532,
+        -0.6481600806082365
+      ]
+    },
+    {
+      "id": "mesh01-island0051",
+      "label": "Exhaust assembly \u00b7 region 051 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 51,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0770070552825928,
+        0.1128498800098896,
+        -0.6071391701698303
+      ],
+      "bounds": [
+        [
+          1.0741618871688843,
+          0.11255478858947754,
+          -0.6074831485748291
+        ],
+        [
+          1.0798522233963013,
+          0.11314497143030167,
+          -0.6067951917648315
+        ]
+      ],
+      "originalFaces": 2,
+      "displayFaces": 2,
+      "explode": [
+        1.1976870444781738,
+        0.021697235200114795,
+        -0.6696487093917151
+      ]
+    },
+    {
+      "id": "mesh01-island0052",
+      "label": "Exhaust assembly \u00b7 region 052 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 52,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0767093300819397,
+        0.11215201765298843,
+        -0.7508047223091125
+      ],
+      "bounds": [
+        [
+          1.0737683773040771,
+          0.11147592216730118,
+          -0.752829372882843
+        ],
+        [
+          1.0796502828598022,
+          0.11282811313867569,
+          -0.7487800717353821
+        ]
+      ],
+      "originalFaces": 58,
+      "displayFaces": 58,
+      "explode": [
+        1.128590025600227,
+        0.019725579320810226,
+        -0.780544602282483
+      ]
+    },
+    {
+      "id": "mesh01-island0053",
+      "label": "Exhaust assembly \u00b7 region 053 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 53,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0773144960403442,
+        0.1131485253572464,
+        -0.7434219419956207
+      ],
+      "bounds": [
+        [
+          1.0744398832321167,
+          0.11276565492153168,
+          -0.7458493113517761
+        ],
+        [
+          1.0801891088485718,
+          0.11353139579296112,
+          -0.7409945726394653
+        ]
+      ],
+      "originalFaces": 22,
+      "displayFaces": 22,
+      "explode": [
+        1.1323681950720998,
+        0.020819456739971685,
+        -0.7750246715598093
+      ]
+    },
+    {
+      "id": "mesh01-island0054",
+      "label": "Exhaust assembly \u00b7 region 054 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 54,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0758586525917053,
+        0.11088386550545692,
+        -0.7555528581142426
+      ],
+      "bounds": [
+        [
+          1.072923183441162,
+          0.11015329509973526,
+          -0.7574654817581177
+        ],
+        [
+          1.0787941217422485,
+          0.11161443591117859,
+          -0.7536402344703674
+        ]
+      ],
+      "originalFaces": 127,
+      "displayFaces": 127,
+      "explode": [
+        1.1260076108903105,
+        0.018379478204333742,
+        -0.784298078229326
+      ]
+    },
+    {
+      "id": "mesh01-island0055",
+      "label": "Exhaust assembly \u00b7 region 055 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 55,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0772916078567505,
+        0.11325276643037796,
+        -0.7334329187870026
+      ],
+      "bounds": [
+        [
+          1.0743811130523682,
+          0.11284944415092468,
+          -0.7355246543884277
+        ],
+        [
+          1.0802021026611328,
+          0.11365608870983124,
+          -0.7313411831855774
+        ]
+      ],
+      "originalFaces": 17,
+      "displayFaces": 17,
+      "explode": [
+        1.1372102970248779,
+        0.02101806241841507,
+        -0.7678967390925336
+      ]
+    },
+    {
+      "id": "mesh01-island0056",
+      "label": "Exhaust assembly \u00b7 region 056 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 56,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0774009823799133,
+        0.11344008520245552,
+        -0.7385001182556152
+      ],
+      "bounds": [
+        [
+          1.0745729207992554,
+          0.1131773591041565,
+          -0.7405918836593628
+        ],
+        [
+          1.0802290439605713,
+          0.11370281130075455,
+          -0.7364083528518677
+        ]
+      ],
+      "originalFaces": 17,
+      "displayFaces": 17,
+      "explode": [
+        1.1347835357505032,
+        0.021166781594435455,
+        -0.7714743773209213
+      ]
+    },
+    {
+      "id": "mesh01-island0057",
+      "label": "Exhaust assembly \u00b7 region 057 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 57,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0768820643424988,
+        0.11254427582025528,
+        -0.7277037501335144
+      ],
+      "bounds": [
+        [
+          1.0739754438400269,
+          0.1120324581861496,
+          -0.7301962375640869
+        ],
+        [
+          1.0797886848449707,
+          0.11305609345436096,
+          -0.7252112627029419
+        ]
+      ],
+      "originalFaces": 111,
+      "displayFaces": 111,
+      "explode": [
+        1.1398669180596106,
+        0.0203313131242031,
+        -0.7639662736902151
+      ]
+    },
+    {
+      "id": "mesh01-island0058",
+      "label": "Exhaust assembly \u00b7 region 058 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 58,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0759549736976624,
+        0.11096562817692757,
+        -0.7212933301925659
+      ],
+      "bounds": [
+        [
+          1.0726633071899414,
+          0.10985489934682846,
+          -0.7240646481513977
+        ],
+        [
+          1.0792466402053833,
+          0.11207635700702667,
+          -0.7185220122337341
+        ]
+      ],
+      "originalFaces": 20,
+      "displayFaces": 20,
+      "explode": [
+        1.1426981327266252,
+        0.018736380176774314,
+        -0.7597659811001922
+      ]
+    },
+    {
+      "id": "mesh01-island0059",
+      "label": "Exhaust assembly \u00b7 region 059 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 59,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0770070552825928,
+        0.1128498800098896,
+        -0.7470713555812836
+      ],
+      "bounds": [
+        [
+          1.0741618871688843,
+          0.11255478858947754,
+          -0.74741530418396
+        ],
+        [
+          1.0798522233963013,
+          0.11314497143030167,
+          -0.7467274069786072
+        ]
+      ],
+      "originalFaces": 2,
+      "displayFaces": 2,
+      "explode": [
+        1.1304961619679446,
+        0.02048000872359153,
+        -0.7777617999970238
+      ]
+    },
+    {
+      "id": "mesh01-island0060",
+      "label": "Exhaust assembly \u00b7 region 060 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 60,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0767093300819397,
+        0.11215201765298843,
+        0.5860607624053955
+      ],
+      "bounds": [
+        [
+          1.0737683773040771,
+          0.11147592216730118,
+          0.584036111831665
+        ],
+        [
+          1.0796502828598022,
+          0.11282811313867569,
+          0.588085412979126
+        ]
+      ],
+      "originalFaces": 58,
+      "displayFaces": 58,
+      "explode": [
+        1.2074717203847882,
+        0.021104279373209914,
+        0.6518597045218548
+      ]
+    },
+    {
+      "id": "mesh01-island0061",
+      "label": "Exhaust assembly \u00b7 region 061 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 61,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0773144960403442,
+        0.1131485253572464,
+        0.5934435129165649
+      ],
+      "bounds": [
+        [
+          1.0744398832321167,
+          0.11276565492153168,
+          0.5910161733627319
+        ],
+        [
+          1.0801891088485718,
+          0.11353139579296112,
+          0.595870852470398
+        ]
+      ],
+      "originalFaces": 22,
+      "displayFaces": 22,
+      "explode": [
+        1.204172196850421,
+        0.022139628319574757,
+        0.6579008874492299
+      ]
+    },
+    {
+      "id": "mesh01-island0062",
+      "label": "Exhaust assembly \u00b7 region 062 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 62,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0758586525917053,
+        0.11088386550545692,
+        0.5813125669956207
+      ],
+      "bounds": [
+        [
+          1.072923183441162,
+          0.11015329509973526,
+          0.5793999433517456
+        ],
+        [
+          1.0787941217422485,
+          0.11161443591117859,
+          0.5832251906394958
+        ]
+      ],
+      "originalFaces": 127,
+      "displayFaces": 127,
+      "explode": [
+        1.2094829526813944,
+        0.01974202070423341,
+        0.648163297563038
+      ]
+    },
+    {
+      "id": "mesh01-island0063",
+      "label": "Exhaust assembly \u00b7 region 063 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 63,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0772916078567505,
+        0.11325276643037796,
+        0.6034325361251831
+      ],
+      "bounds": [
+        [
+          1.0743811130523682,
+          0.11284944415092468,
+          0.6013408303260803
+        ],
+        [
+          1.0802021026611328,
+          0.11365608870983124,
+          0.6055242419242859
+        ]
+      ],
+      "originalFaces": 17,
+      "displayFaces": 17,
+      "explode": [
+        1.1994944822858313,
+        0.022169206491696538,
+        0.666390226343061
+      ]
+    },
+    {
+      "id": "mesh01-island0064",
+      "label": "Exhaust assembly \u00b7 region 064 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 64,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0774009823799133,
+        0.11344008520245552,
+        0.598365306854248
+      ],
+      "bounds": [
+        [
+          1.0745729207992554,
+          0.1131773591041565,
+          0.5962735414505005
+        ],
+        [
+          1.0802290439605713,
+          0.11370281130075455,
+          0.6004570722579956
+        ]
+      ],
+      "originalFaces": 17,
+      "displayFaces": 17,
+      "explode": [
+        1.2018917844529657,
+        0.022418531905150568,
+        0.6620483127445204
+      ]
+    },
+    {
+      "id": "mesh01-island0065",
+      "label": "Exhaust assembly \u00b7 region 065 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 65,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0768820643424988,
+        0.11254427582025528,
+        0.6091617345809937
+      ],
+      "bounds": [
+        [
+          1.0739754438400269,
+          0.1120324581861496,
+          0.6066692471504211
+        ],
+        [
+          1.0797886848449707,
+          0.11305609345436096,
+          0.6116542220115662
+        ]
+      ],
+      "originalFaces": 111,
+      "displayFaces": 111,
+      "explode": [
+        1.1967082044137822,
+        0.02134516656002035,
+        0.6714076838028057
+      ]
+    },
+    {
+      "id": "mesh01-island0066",
+      "label": "Exhaust assembly \u00b7 region 066 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 66,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0759549736976624,
+        0.11096562817692757,
+        0.6155721247196198
+      ],
+      "bounds": [
+        [
+          1.0726633071899414,
+          0.10985489934682846,
+          0.6128007769584656
+        ],
+        [
+          1.0792466402053833,
+          0.11207635700702667,
+          0.6183434724807739
+        ]
+      ],
+      "originalFaces": 20,
+      "displayFaces": 20,
+      "explode": [
+        1.1934636834770187,
+        0.019568763315856812,
+        0.6772118724889109
+      ]
+    },
+    {
+      "id": "mesh01-island0067",
+      "label": "Exhaust assembly \u00b7 region 067 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 67,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0770070552825928,
+        0.1128498800098896,
+        0.5897940993309021
+      ],
+      "bounds": [
+        [
+          1.0741618871688843,
+          0.11255478858947754,
+          0.5894501209259033
+        ],
+        [
+          1.0798522233963013,
+          0.11314497143030167,
+          0.5901380777359009
+        ]
+      ],
+      "originalFaces": 2,
+      "displayFaces": 2,
+      "explode": [
+        1.2057992679554141,
+        0.021844195811898195,
+        0.6549239475112368
+      ]
+    },
+    {
+      "id": "mesh01-island0068",
+      "label": "Exhaust assembly \u00b7 region 068 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 68,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0767093300819397,
+        0.11215201765298843,
+        0.725992888212204
+      ],
+      "bounds": [
+        [
+          1.0737683773040771,
+          0.11147592216730118,
+          0.7239682674407959
+        ],
+        [
+          1.0796502828598022,
+          0.11282811313867569,
+          0.7280175089836121
+        ]
+      ],
+      "originalFaces": 58,
+      "displayFaces": 58,
+      "explode": [
+        1.1406462546857745,
+        0.019936298977853397,
+        0.7628126153719297
+      ]
+    },
+    {
+      "id": "mesh01-island0069",
+      "label": "Exhaust assembly \u00b7 region 069 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 69,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0773144960403442,
+        0.1131485253572464,
+        0.7333756983280182
+      ],
+      "bounds": [
+        [
+          1.0744398832321167,
+          0.11276565492153168,
+          0.7309483289718628
+        ],
+        [
+          1.0801891088485718,
+          0.11353139579296112,
+          0.7358030676841736
+        ]
+      ],
+      "originalFaces": 22,
+      "displayFaces": 22,
+      "explode": [
+        1.1372469645244299,
+        0.020909156653832847,
+        0.7678454072039359
+      ]
+    },
+    {
+      "id": "mesh01-island0070",
+      "label": "Exhaust assembly \u00b7 region 070 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 70,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0758586525917053,
+        0.11088386550545692,
+        0.7212447226047516
+      ],
+      "bounds": [
+        [
+          1.072923183441162,
+          0.11015329509973526,
+          0.7193320989608765
+        ],
+        [
+          1.0787941217422485,
+          0.11161443591117859,
+          0.7231573462486267
+        ]
+      ],
+      "originalFaces": 127,
+      "displayFaces": 127,
+      "explode": [
+        1.1426915953447818,
+        0.018651805785139294,
+        0.7597778942464259
+      ]
+    },
+    {
+      "id": "mesh01-island0071",
+      "label": "Exhaust assembly \u00b7 region 071 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 71,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0772916078567505,
+        0.11325276643037796,
+        0.7433647513389587
+      ],
+      "bounds": [
+        [
+          1.0743811130523682,
+          0.11284944415092468,
+          0.7412729859352112
+        ],
+        [
+          1.0802021026611328,
+          0.11365608870983124,
+          0.7454565167427063
+        ]
+      ],
+      "originalFaces": 17,
+      "displayFaces": 17,
+      "explode": [
+        1.1323869986942205,
+        0.0209289176176323,
+        0.7749942490830704
+      ]
+    },
+    {
+      "id": "mesh01-island0072",
+      "label": "Exhaust assembly \u00b7 region 072 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 72,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0774009823799133,
+        0.11344008520245552,
+        0.7382974922657013
+      ],
+      "bounds": [
+        [
+          1.0745729207992554,
+          0.1131773591041565,
+          0.7362057566642761
+        ],
+        [
+          1.0802290439605713,
+          0.11370281130075455,
+          0.7403892278671265
+        ]
+      ],
+      "originalFaces": 17,
+      "displayFaces": 17,
+      "explode": [
+        1.1348819290357683,
+        0.021168616895278266,
+        0.7713295776274735
+      ]
+    },
+    {
+      "id": "mesh01-island0073",
+      "label": "Exhaust assembly \u00b7 region 073 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 73,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0768820643424988,
+        0.11254427582025528,
+        0.7490939199924469
+      ],
+      "bounds": [
+        [
+          1.0739754438400269,
+          0.1120324581861496,
+          0.746601402759552
+        ],
+        [
+          1.0797886848449707,
+          0.11305609345436096,
+          0.7515864372253418
+        ]
+      ],
+      "originalFaces": 111,
+      "displayFaces": 111,
+      "explode": [
+        1.129475001903902,
+        0.020145957011156283,
+        0.7792527067687788
+      ]
+    },
+    {
+      "id": "mesh01-island0074",
+      "label": "Exhaust assembly \u00b7 region 074 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 74,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0759549736976624,
+        0.11096562817692757,
+        0.7555042803287506
+      ],
+      "bounds": [
+        [
+          1.0726633071899414,
+          0.10985489934682846,
+          0.7527329921722412
+        ],
+        [
+          1.0792466402053833,
+          0.11207635700702667,
+          0.75827556848526
+        ]
+      ],
+      "originalFaces": 20,
+      "displayFaces": 20,
+      "explode": [
+        1.126062990627926,
+        0.018463620173297123,
+        0.78421658767484
+      ]
+    },
+    {
+      "id": "mesh01-island0075",
+      "label": "Exhaust assembly \u00b7 region 075 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 75,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        1.0770070552825928,
+        0.1128498800098896,
+        0.729726254940033
+      ],
+      "bounds": [
+        [
+          1.0741618871688843,
+          0.11255478858947754,
+          0.7293822765350342
+        ],
+        [
+          1.0798522233963013,
+          0.11314497143030167,
+          0.7300702333450317
+        ]
+      ],
+      "originalFaces": 2,
+      "displayFaces": 2,
+      "explode": [
+        1.138921904432049,
+        0.020632649028771523,
+        0.7653663240012014
+      ]
+    },
+    {
+      "id": "mesh01-island0076",
+      "label": "Exhaust assembly \u00b7 region 076 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 76,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9695968925952911,
+        0.06517648510634899,
+        0.5984663963317871
+      ],
+      "bounds": [
+        [
+          0.8413367867469788,
+          0.0052408091723918915,
+          0.543407142162323
+        ],
+        [
+          1.0978569984436035,
+          0.1251121610403061,
+          0.6535256505012512
+        ]
+      ],
+      "originalFaces": 7200,
+      "displayFaces": 7200,
+      "explode": [
+        1.1703849227319107,
+        -0.03349345484649011,
+        0.7158433778700812
+      ]
+    },
+    {
+      "id": "mesh01-island0077",
+      "label": "Exhaust assembly \u00b7 region 077 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 77,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9695968925952911,
+        0.06517648510634899,
+        -0.5984664559364319
+      ],
+      "bounds": [
+        [
+          0.8413367867469788,
+          0.0052408091723918915,
+          -0.6535257697105408
+        ],
+        [
+          1.0978569984436035,
+          0.1251121610403061,
+          -0.543407142162323
+        ]
+      ],
+      "originalFaces": 7200,
+      "displayFaces": 7200,
+      "explode": [
+        1.1703848910163037,
+        -0.033493453938869704,
+        -0.7158434297667204
+      ]
+    },
+    {
+      "id": "mesh01-island0078",
+      "label": "Exhaust assembly \u00b7 region 078 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 78,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9695968925952911,
+        0.06517648510634899,
+        -0.738398551940918
+      ],
+      "bounds": [
+        [
+          0.8413367867469788,
+          0.0052408091723918915,
+          -0.7934578657150269
+        ],
+        [
+          1.0978569984436035,
+          0.1251121610403061,
+          -0.6833392381668091
+        ]
+      ],
+      "originalFaces": 7200,
+      "displayFaces": 7200,
+      "explode": [
+        1.095152123733037,
+        -0.03134048251465068,
+        -0.8264466229315419
+      ]
+    },
+    {
+      "id": "mesh01-island0079",
+      "label": "Exhaust assembly \u00b7 region 079 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/exhaust_01_mesh_00",
+      "sourceIsland": 79,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA exhaust assembly asset. An exhaust assembly carries combustion gases away from the engine and manages noise and emissions. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__exhaustSystem_exhaust_assembly_a01"
+      ],
+      "center": [
+        0.9695968925952911,
+        0.06517648510634899,
+        0.738398551940918
+      ],
+      "bounds": [
+        [
+          0.8413367867469788,
+          0.0052408091723918915,
+          0.6833392381668091
+        ],
+        [
+          1.0978569984436035,
+          0.1251121610403061,
+          0.7934578657150269
+        ]
+      ],
+      "originalFaces": 7200,
+      "displayFaces": 7200,
+      "explode": [
+        1.095152123733037,
+        -0.03134048251465068,
+        0.8264466229315419
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__carbon__exhaustSystem_exhaust_assembly_a01": {
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/VisualMaterials/m_opaque__carbon__exhaustSystem_exhaust_assembly_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "exhaustSystem_exhaust_assembly_a01/simready_usd/Textures/t_exhaustSystem_exhaust_assembly_a01_alb.png"
+          ],
+          "image": "color/2ae646b5c353e9d53fc3ff678b4a1d8ef1c00e06c58e74070d3041feb567cb71.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "exhaustSystem_exhaust_assembly_a01/simready_usd/Textures/t_exhaustSystem_exhaust_assembly_a01_orm.png"
+          ],
+          "image": "color/ad8efca8204be2c6c48f917aa48edc6c35990b8339f6d6548be12a75df88cfa8.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "exhaustSystem_exhaust_assembly_a01/simready_usd/Textures/t_exhaustSystem_exhaust_assembly_a01_orm.png"
+          ],
+          "image": "color/ad8efca8204be2c6c48f917aa48edc6c35990b8339f6d6548be12a75df88cfa8.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__exhaustSystem_exhaust_assembly_a01": {
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/VisualMaterials/m_opaque__metal__exhaustSystem_exhaust_assembly_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "exhaustSystem_exhaust_assembly_a01/simready_usd/Textures/t_exhaustSystem_exhaust_assembly_a01_alb.png"
+          ],
+          "image": "color/2ae646b5c353e9d53fc3ff678b4a1d8ef1c00e06c58e74070d3041feb567cb71.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "exhaustSystem_exhaust_assembly_a01/simready_usd/Textures/t_exhaustSystem_exhaust_assembly_a01_orm.png"
+          ],
+          "image": "color/ad8efca8204be2c6c48f917aa48edc6c35990b8339f6d6548be12a75df88cfa8.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "exhaustSystem_exhaust_assembly_a01/simready_usd/Textures/t_exhaustSystem_exhaust_assembly_a01_orm.png"
+          ],
+          "image": "color/ad8efca8204be2c6c48f917aa48edc6c35990b8339f6d6548be12a75df88cfa8.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__exhaustSystem_exhaust_assembly_a01": {
+      "sourcePrim": "/RootNode/Geometry/exhaust_01_obj_00/VisualMaterials/m_opaque__plastic__exhaustSystem_exhaust_assembly_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "exhaustSystem_exhaust_assembly_a01/simready_usd/Textures/t_exhaustSystem_exhaust_assembly_a01_alb.png"
+          ],
+          "image": "color/2ae646b5c353e9d53fc3ff678b4a1d8ef1c00e06c58e74070d3041feb567cb71.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "exhaustSystem_exhaust_assembly_a01/simready_usd/Textures/t_exhaustSystem_exhaust_assembly_a01_orm.png"
+          ],
+          "image": "color/ad8efca8204be2c6c48f917aa48edc6c35990b8339f6d6548be12a75df88cfa8.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "exhaustSystem_exhaust_assembly_a01/simready_usd/Textures/t_exhaustSystem_exhaust_assembly_a01_orm.png"
+          ],
+          "image": "color/ad8efca8204be2c6c48f917aa48edc6c35990b8339f6d6548be12a75df88cfa8.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

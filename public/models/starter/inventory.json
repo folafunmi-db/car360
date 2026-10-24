@@ -1,0 +1,2490 @@
+{
+  "topologyCleanup": [],
+  "title": "Starter motor",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_electricalSystem_starter_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/electricalSystem_starter_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 2,
+  "originalFaces": 103336,
+  "displayFaces": 103336,
+  "islandCount": 38,
+  "bounds": [
+    [
+      -0.13756219297613428,
+      0.00010394973651273176,
+      -0.06675781309604645
+    ],
+    [
+      0.12904771417413427,
+      0.13489294052124023,
+      0.06675811111927032
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__aluminiumClean_a01",
+    "m_opaque__metal__aluminiumRaw_a01",
+    "m_opaque__metal__aluminiumBrushed_d01",
+    "m_opaque__metal__steelStainless_clean_a01",
+    "m_opaque__metal__steelStainless_a01",
+    "m_opaque__plastic__gray_a01",
+    "m_opaque__plastic__glossy_black_a01",
+    "m_opaque__metal__anodizedSteel_semiGloss_orande_a01",
+    "m_opaque__rubber__new_black_a01",
+    "m_opaque__metal__steelMate_gray_a01",
+    "m_opaque__metal__paintedMetallic_black_a01",
+    "m_opaque__metal__steel_a01",
+    "m_opaque__plastic__black_a01",
+    "m_opaque__rubber__smooth_blue_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Starter motor \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.0754060260951519,
+        0.08289286121726036,
+        -0.01399933872744441
+      ],
+      "bounds": [
+        [
+          -0.07855631411075592,
+          0.08012332767248154,
+          -0.014958420768380165
+        ],
+        [
+          -0.07225573807954788,
+          0.08566239476203918,
+          -0.013040256686508656
+        ]
+      ],
+      "originalFaces": 324,
+      "displayFaces": 324,
+      "explode": [
+        -0.1586524345508925,
+        0.034327522708300535,
+        -0.03121701599514725
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Starter motor \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumRaw_a01",
+        "m_opaque__metal__aluminiumBrushed_d01"
+      ],
+      "center": [
+        -0.09792554005980492,
+        0.038984365379292285,
+        1.9632279872894287e-06
+      ],
+      "bounds": [
+        [
+          -0.11133231222629547,
+          0.00010394973651273176,
+          -0.04517683386802673
+        ],
+        [
+          -0.08451876789331436,
+          0.07786478102207184,
+          0.04518076032400131
+        ]
+      ],
+      "originalFaces": 8164,
+      "displayFaces": 8164,
+      "explode": [
+        -0.158133435479688,
+        -0.048138264051229986,
+        3.0628106426609483e-06
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Starter motor \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumRaw_a01",
+        "m_opaque__metal__aluminiumBrushed_d01"
+      ],
+      "center": [
+        0.05408491147682071,
+        0.06674739072332159,
+        1.4901161193847656e-07
+      ],
+      "bounds": [
+        [
+          0.006568870507180691,
+          0.0009797235252335668,
+          -0.06675781309604645
+        ],
+        [
+          0.10160095244646072,
+          0.1325150579214096,
+          0.06675811111927032
+        ]
+      ],
+      "originalFaces": 33942,
+      "displayFaces": 33942,
+      "explode": [
+        0.16528444743663628,
+        -0.0021277517292250595,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Starter motor \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumBrushed_d01"
+      ],
+      "center": [
+        0.016248947009444237,
+        0.02840173803269863,
+        0.0393542367964983
+      ],
+      "bounds": [
+        [
+          0.0125706996768713,
+          0.0262987669557333,
+          0.037251271307468414
+        ],
+        [
+          0.019927194342017174,
+          0.030504709109663963,
+          0.04145720228552818
+        ]
+      ],
+      "originalFaces": 96,
+      "displayFaces": 96,
+      "explode": [
+        0.05731329296976744,
+        -0.10927244018493652,
+        0.10999180040733254
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Starter motor \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.07390589639544487,
+        0.04946363531053066,
+        -0.039354024454951286
+      ],
+      "bounds": [
+        [
+          0.07337795197963715,
+          0.04567388817667961,
+          -0.04314350709319115
+        ],
+        [
+          0.0744338408112526,
+          0.053253382444381714,
+          -0.035564541816711426
+        ]
+      ],
+      "originalFaces": 384,
+      "displayFaces": 384,
+      "explode": [
+        0.1446018322298624,
+        -0.033364405318146564,
+        -0.07280523652450123
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Starter motor \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.03656631475314498,
+        0.028374758549034595,
+        0.039351047948002815
+      ],
+      "bounds": [
+        [
+          -0.08631642907857895,
+          0.026340007781982422,
+          0.037316761910915375
+        ],
+        [
+          0.01318379957228899,
+          0.03040950931608677,
+          0.041385333985090256
+        ]
+      ],
+      "originalFaces": 48,
+      "displayFaces": 48,
+      "explode": [
+        -0.08317333695693492,
+        -0.10071620841624206,
+        0.10130112177838735
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Starter motor \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.03656661743298173,
+        0.04946405068039894,
+        -0.039354076609015465
+      ],
+      "bounds": [
+        [
+          -0.08631635457277298,
+          0.04742930456995964,
+          -0.0413883775472641
+        ],
+        [
+          0.01318311970680952,
+          0.05149879679083824,
+          -0.03731977567076683
+        ]
+      ],
+      "originalFaces": 48,
+      "displayFaces": 48,
+      "explode": [
+        -0.09886944262604093,
+        -0.055186779685271976,
+        -0.12042727496144989
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Starter motor \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.1040438786149025,
+        0.04949205555021763,
+        -0.0393507182598114
+      ],
+      "bounds": [
+        [
+          -0.10628017783164978,
+          0.04425421357154846,
+          -0.044616907835006714
+        ],
+        [
+          -0.10180757939815521,
+          0.054729897528886795,
+          -0.03408452868461609
+        ]
+      ],
+      "originalFaces": 976,
+      "displayFaces": 976,
+      "explode": [
+        -0.15165134552512,
+        -0.027365318936131356,
+        -0.05980371737442317
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Starter motor \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.10404397174715996,
+        0.028374318033456802,
+        0.03935098648071289
+      ],
+      "bounds": [
+        [
+          -0.10628027468919754,
+          0.023136474192142487,
+          0.03408479690551758
+        ],
+        [
+          -0.10180766880512238,
+          0.03361216187477112,
+          0.0446171760559082
+        ]
+      ],
+      "originalFaces": 976,
+      "displayFaces": 976,
+      "explode": [
+        -0.14446378056034748,
+        -0.056640990023814106,
+        0.05696920437560419
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Starter motor \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.0739058144390583,
+        0.028401408344507217,
+        0.039354320615530014
+      ],
+      "bounds": [
+        [
+          0.07337784767150879,
+          0.024611663073301315,
+          0.0355648398399353
+        ],
+        [
+          0.07443378120660782,
+          0.03219115361571312,
+          0.043143801391124725
+        ]
+      ],
+      "originalFaces": 384,
+      "displayFaces": 384,
+      "explode": [
+        0.13479927243261977,
+        -0.06742638438345358,
+        0.06786983669102588
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Starter motor \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01"
+      ],
+      "center": [
+        0.09882830083370209,
+        0.03893241845071316,
+        1.862645149230957e-07
+      ],
+      "bounds": [
+        [
+          0.09634508937597275,
+          0.029154706746339798,
+          -0.009777607396245003
+        ],
+        [
+          0.10131151229143143,
+          0.04871013015508652,
+          0.009777979925274849
+        ]
+      ],
+      "originalFaces": 576,
+      "displayFaces": 576,
+      "explode": [
+        0.15929512460422315,
+        -0.04414226058073042,
+        5.75658410412665e-08
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Starter motor \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01",
+        "m_opaque__plastic__gray_a01"
+      ],
+      "center": [
+        0.09690934792160988,
+        0.038932304829359055,
+        1.4901161193847656e-07
+      ],
+      "bounds": [
+        [
+          0.0966460257768631,
+          0.022348351776599884,
+          -0.016583789139986038
+        ],
+        [
+          0.09717267006635666,
+          0.055516257882118225,
+          0.016584087163209915
+        ]
+      ],
+      "originalFaces": 4536,
+      "displayFaces": 4536,
+      "explode": [
+        0.1590780008165865,
+        -0.04491843216379562,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Starter motor \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01"
+      ],
+      "center": [
+        -0.04487268999218941,
+        0.09377533197402954,
+        -0.007677864516153932
+      ],
+      "bounds": [
+        [
+          -0.05142565444111824,
+          0.08394268155097961,
+          -0.017384003847837448
+        ],
+        [
+          -0.038319725543260574,
+          0.10360798239707947,
+          0.002028274815529585
+        ]
+      ],
+      "originalFaces": 902,
+      "displayFaces": 902,
+      "explode": [
+        -0.13706935476981133,
+        0.08867945259250162,
+        -0.025911822837022747
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Starter motor \u00b7 region 014 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01"
+      ],
+      "center": [
+        -0.057340750470757484,
+        0.09547077491879463,
+        -0.009726657190185506
+      ],
+      "bounds": [
+        [
+          -0.06324515491724014,
+          0.0839623287320137,
+          -0.019669612869620323
+        ],
+        [
+          -0.051436346024274826,
+          0.10697922110557556,
+          0.0002162984892493114
+        ]
+      ],
+      "originalFaces": 668,
+      "displayFaces": 668,
+      "explode": [
+        -0.1443527383025629,
+        0.07606660374387868,
+        -0.026450607389603236
+      ]
+    },
+    {
+      "id": "mesh01-island0015",
+      "label": "Starter motor \u00b7 region 015 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01"
+      ],
+      "center": [
+        -0.05278227478265762,
+        0.09709636867046356,
+        -0.01049859297927469
+      ],
+      "bounds": [
+        [
+          -0.053103722631931305,
+          0.08934547752141953,
+          -0.01824934221804142
+        ],
+        [
+          -0.05246082693338394,
+          0.1048472598195076,
+          -0.0027478437405079603
+        ]
+      ],
+      "originalFaces": 480,
+      "displayFaces": 480,
+      "explode": [
+        -0.13877125436996868,
+        0.08464375026844458,
+        -0.030024163484334405
+      ]
+    },
+    {
+      "id": "mesh01-island0016",
+      "label": "Starter motor \u00b7 region 016 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01"
+      ],
+      "center": [
+        -0.056322433054447174,
+        0.09709638357162476,
+        -0.010498578893020749
+      ],
+      "bounds": [
+        [
+          -0.06228448450565338,
+          0.09320743381977081,
+          -0.014387588948011398
+        ],
+        [
+          -0.05036038160324097,
+          0.1009853333234787,
+          -0.0066095688380301
+        ]
+      ],
+      "originalFaces": 2682,
+      "displayFaces": 2682,
+      "explode": [
+        -0.14154288890139796,
+        0.08046407626172271,
+        -0.028541529823217
+      ]
+    },
+    {
+      "id": "mesh01-island0017",
+      "label": "Starter motor \u00b7 region 017 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01"
+      ],
+      "center": [
+        -0.05495908670127392,
+        0.09709639474749565,
+        -0.01049851905554533
+      ],
+      "bounds": [
+        [
+          -0.056799471378326416,
+          0.09026142954826355,
+          -0.017333494499325752
+        ],
+        [
+          -0.05311870202422142,
+          0.10393135994672775,
+          -0.003663543611764908
+        ]
+      ],
+      "originalFaces": 1176,
+      "displayFaces": 1176,
+      "explode": [
+        -0.14052500524775752,
+        0.08203354013605833,
+        -0.02909805981021463
+      ]
+    },
+    {
+      "id": "mesh01-island0018",
+      "label": "Starter motor \u00b7 region 018 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01"
+      ],
+      "center": [
+        -0.05340875871479511,
+        0.11603322252631187,
+        -0.015852139331400394
+      ],
+      "bounds": [
+        [
+          -0.05564330518245697,
+          0.11239258944988251,
+          -0.019492771476507187
+        ],
+        [
+          -0.051174212247133255,
+          0.11967385560274124,
+          -0.012211507186293602
+        ]
+      ],
+      "originalFaces": 324,
+      "displayFaces": 324,
+      "explode": [
+        -0.11463898811379052,
+        0.11320052455852471,
+        -0.03697322728375806
+      ]
+    },
+    {
+      "id": "mesh01-island0019",
+      "label": "Starter motor \u00b7 region 019 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_black_a01"
+      ],
+      "center": [
+        -0.10859769582748413,
+        0.03893293906003237,
+        -5.476130172610283e-05
+      ],
+      "bounds": [
+        [
+          -0.11133216321468353,
+          0.024908000603318214,
+          -0.014079532586038113
+        ],
+        [
+          -0.10586322844028473,
+          0.05295787751674652,
+          0.013970009982585907
+        ]
+      ],
+      "originalFaces": 676,
+      "displayFaces": 676,
+      "explode": [
+        -0.1594312863221134,
+        -0.04364783836465929,
+        -8.390246878019352e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0020",
+      "label": "Starter motor \u00b7 region 020 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 20,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__anodizedSteel_semiGloss_orande_a01"
+      ],
+      "center": [
+        -0.06838978826999664,
+        0.08238497376441956,
+        -0.01554819755256176
+      ],
+      "bounds": [
+        [
+          -0.0785999521613121,
+          0.07894539088010788,
+          -0.01828777603805065
+        ],
+        [
+          -0.05817962437868118,
+          0.08582455664873123,
+          -0.012808619067072868
+        ]
+      ],
+      "originalFaces": 418,
+      "displayFaces": 418,
+      "explode": [
+        -0.15670655370054465,
+        0.03637492412481007,
+        -0.037992062514004436
+      ]
+    },
+    {
+      "id": "mesh01-island0021",
+      "label": "Starter motor \u00b7 region 021 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 21,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__anodizedSteel_semiGloss_orande_a01",
+        "m_opaque__rubber__new_black_a01"
+      ],
+      "center": [
+        -0.07202666252851486,
+        0.07816588878631592,
+        -0.009470483288168907
+      ],
+      "bounds": [
+        [
+          -0.08451946079730988,
+          0.0694311335682869,
+          -0.02325231209397316
+        ],
+        [
+          -0.05953386425971985,
+          0.08690064400434494,
+          0.0043113455176353455
+        ]
+      ],
+      "originalFaces": 2328,
+      "displayFaces": 2328,
+      "explode": [
+        -0.16175359331421799,
+        0.025461296015772468,
+        -0.02260471957338062
+      ]
+    },
+    {
+      "id": "mesh01-island0022",
+      "label": "Starter motor \u00b7 region 022 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 22,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelMate_gray_a01"
+      ],
+      "center": [
+        -0.04037630057428032,
+        0.03893295401940122,
+        1.3783574104309082e-07
+      ],
+      "bounds": [
+        [
+          -0.08451957255601883,
+          0.0011194889666512609,
+          -0.03781312704086304
+        ],
+        [
+          0.003766971407458186,
+          0.07674641907215118,
+          0.03781340271234512
+        ]
+      ],
+      "originalFaces": 1512,
+      "displayFaces": 1512,
+      "explode": [
+        -0.1296515533648079,
+        -0.10253755703129541,
+        -4.01164641251309e-08
+      ]
+    },
+    {
+      "id": "mesh01-island0023",
+      "label": "Starter motor \u00b7 region 023 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 23,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__new_black_a01"
+      ],
+      "center": [
+        0.007593565562274307,
+        0.0773761160671711,
+        2.7567148208618164e-07
+      ],
+      "bounds": [
+        [
+          0.0009176916209980845,
+          0.07504536211490631,
+          -0.015818415209650993
+        ],
+        [
+          0.01426943950355053,
+          0.07970687001943588,
+          0.015818966552615166
+        ]
+      ],
+      "originalFaces": 732,
+      "displayFaces": 732,
+      "explode": [
+        0.06122915897691729,
+        0.05103463318118884,
+        6.544093290964762e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0024",
+      "label": "Starter motor \u00b7 region 024 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 24,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__aluminiumBrushed_d01"
+      ],
+      "center": [
+        0.006187281804159284,
+        0.03893264883663505,
+        -4.1993334889411926e-05
+      ],
+      "bounds": [
+        [
+          0.0037659923546016216,
+          0.0011193256359547377,
+          -0.037855200469493866
+        ],
+        [
+          0.008608571253716946,
+          0.07674597203731537,
+          0.03777121379971504
+        ]
+      ],
+      "originalFaces": 2352,
+      "displayFaces": 2352,
+      "explode": [
+        0.05396335955998967,
+        -0.14758994750991405,
+        -0.00021773545692364374
+      ]
+    },
+    {
+      "id": "mesh01-island0025",
+      "label": "Starter motor \u00b7 region 025 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 25,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.10206446051597595,
+        0.03893222752958536,
+        1.4808028936386108e-07
+      ],
+      "bounds": [
+        [
+          0.10131121426820755,
+          0.02940531261265278,
+          -0.009526829235255718
+        ],
+        [
+          0.10281770676374435,
+          0.048459142446517944,
+          0.009527125395834446
+        ]
+      ],
+      "originalFaces": 1248,
+      "displayFaces": 1248,
+      "explode": [
+        0.15963665345828557,
+        -0.042890730519479815,
+        -1.3983337288424167e-09
+      ]
+    },
+    {
+      "id": "mesh01-island0026",
+      "label": "Starter motor \u00b7 region 026 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 26,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__paintedMetallic_black_a01"
+      ],
+      "center": [
+        0.04601491615176201,
+        0.10759551450610161,
+        -0.020077922381460667
+      ],
+      "bounds": [
+        [
+          0.04492904990911484,
+          0.10383660346269608,
+          -0.023836849257349968
+        ],
+        [
+          0.04710078239440918,
+          0.11135442554950714,
+          -0.016318995505571365
+        ]
+      ],
+      "originalFaces": 1056,
+      "displayFaces": 1056,
+      "explode": [
+        0.12335420915929299,
+        0.09838731258383775,
+        -0.04926613133858792
+      ]
+    },
+    {
+      "id": "mesh01-island0027",
+      "label": "Starter motor \u00b7 region 027 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 27,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__paintedMetallic_black_a01"
+      ],
+      "center": [
+        0.04601491615176201,
+        0.10759536921977997,
+        0.020078708417713642
+      ],
+      "bounds": [
+        [
+          0.04492904990911484,
+          0.10383646190166473,
+          0.016319820657372475
+        ],
+        [
+          0.04710078239440918,
+          0.1113542765378952,
+          0.02383759617805481
+        ]
+      ],
+      "originalFaces": 1056,
+      "displayFaces": 1056,
+      "explode": [
+        0.1233541011697314,
+        0.09838686995852525,
+        0.04926728565922125
+      ]
+    },
+    {
+      "id": "mesh01-island0028",
+      "label": "Starter motor \u00b7 region 028 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 28,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steel_a01",
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.02891882136464119,
+        0.10759525001049042,
+        3.8929283618927e-07
+      ],
+      "bounds": [
+        [
+          -0.07084480673074722,
+          0.0802975594997406,
+          -0.027308685705065727
+        ],
+        [
+          0.013007164001464844,
+          0.13489294052124023,
+          0.027309464290738106
+        ]
+      ],
+      "originalFaces": 8896,
+      "displayFaces": 8896,
+      "explode": [
+        -0.08659826332013185,
+        0.140798496728767,
+        8.43738927990557e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0029",
+      "label": "Starter motor \u00b7 region 029 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 29,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__smooth_blue_a01"
+      ],
+      "center": [
+        -0.06211467646062374,
+        0.08372041583061218,
+        -0.014921628404408693
+      ],
+      "bounds": [
+        [
+          -0.0700448527932167,
+          0.07882852852344513,
+          -0.020482052117586136
+        ],
+        [
+          -0.05418450012803078,
+          0.08861230313777924,
+          -0.00936120469123125
+        ]
+      ],
+      "originalFaces": 2800,
+      "displayFaces": 2800,
+      "explode": [
+        -0.15446890034195349,
+        0.04330972996771725,
+        -0.0398384488795241
+      ]
+    },
+    {
+      "id": "mesh01-island0030",
+      "label": "Starter motor \u00b7 region 030 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 30,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__rubber__smooth_blue_a01"
+      ],
+      "center": [
+        0.011111224070191383,
+        0.08076296001672745,
+        2.905726432800293e-07
+      ],
+      "bounds": [
+        [
+          0.008001373149454594,
+          0.07917699217796326,
+          -0.01705889217555523
+        ],
+        [
+          0.014221074990928173,
+          0.08234892785549164,
+          0.01705947332084179
+        ]
+      ],
+      "originalFaces": 420,
+      "displayFaces": 420,
+      "explode": [
+        0.07940372793448885,
+        0.06853332692056333,
+        7.313986619313557e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0031",
+      "label": "Starter motor \u00b7 region 031 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 31,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.011171625461429358,
+        0.015297917881980538,
+        0.025465257465839386
+      ],
+      "bounds": [
+        [
+          0.00840702187269926,
+          0.007364098448306322,
+          0.018098246306180954
+        ],
+        [
+          0.013936229050159454,
+          0.023231737315654755,
+          0.03283226862549782
+        ]
+      ],
+      "originalFaces": 34,
+      "displayFaces": 34,
+      "explode": [
+        0.04243880529437374,
+        -0.14358334406630172,
+        0.07004460724266823
+      ]
+    },
+    {
+      "id": "mesh01-island0032",
+      "label": "Starter motor \u00b7 region 032 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 32,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA starter motor asset. A starter motor turns the engine during starting. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.011171629186719656,
+        0.015298101818189025,
+        -0.025465150363743305
+      ],
+      "bounds": [
+        [
+          0.00840702559798956,
+          0.007364229764789343,
+          -0.032832108438014984
+        ],
+        [
+          0.013936232775449753,
+          0.023231973871588707,
+          -0.018098192289471626
+        ]
+      ],
+      "originalFaces": 34,
+      "displayFaces": 34,
+      "explode": [
+        0.042438870563534875,
+        -0.1435830242858894,
+        -0.07004522320661578
+      ]
+    },
+    {
+      "id": "mesh02-island0001",
+      "label": "Gear \u00b7 region 001",
+      "sourcePrim": "/RootNode/Geometry/gear_01_obj_00/gear_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cgear\u201d. Meshing gear teeth transmit rotation and torque. The source mesh name establishes a gear group; individual islands may be fragments of that group. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01"
+      ],
+      "center": [
+        0.1159325987104006,
+        0.03893216698922836,
+        1.9392541618541703e-07
+      ],
+      "bounds": [
+        [
+          0.10281748324666692,
+          0.030044551934382553,
+          -0.008887479802751825
+        ],
+        [
+          0.12904771417413427,
+          0.04781978204407417,
+          0.008887867653584196
+        ]
+      ],
+      "originalFaces": 3888,
+      "displayFaces": 3888,
+      "explode": [
+        0.16081822754177014,
+        -0.038222684130961186,
+        6.009624860677685e-08
+      ]
+    },
+    {
+      "id": "mesh02-island0002",
+      "label": "Gear \u00b7 region 002",
+      "sourcePrim": "/RootNode/Geometry/gear_01_obj_00/gear_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cgear\u201d. Meshing gear teeth transmit rotation and torque. The source mesh name establishes a gear group; individual islands may be fragments of that group. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01"
+      ],
+      "center": [
+        -0.12444707378711031,
+        0.03893297910251343,
+        1.259388682384871e-07
+      ],
+      "bounds": [
+        [
+          -0.13756219297613428,
+          0.030045367772957916,
+          -0.008887547789299772
+        ],
+        [
+          -0.11133195459808634,
+          0.04782059043206894,
+          0.00888779966703625
+        ]
+      ],
+      "originalFaces": 3888,
+      "displayFaces": 3888,
+      "explode": [
+        -0.1608184717305703,
+        -0.03822165671577063,
+        -3.087218981052406e-08
+      ]
+    },
+    {
+      "id": "mesh02-island0003",
+      "label": "Gear \u00b7 region 003",
+      "sourcePrim": "/RootNode/Geometry/gear_01_obj_00/gear_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cgear\u201d. Meshing gear teeth transmit rotation and torque. The source mesh name establishes a gear group; individual islands may be fragments of that group. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01"
+      ],
+      "center": [
+        0.11572716012631132,
+        0.03893215860732519,
+        1.5667251320253262e-07
+      ],
+      "bounds": [
+        [
+          0.10411812365089132,
+          0.02098437211968624,
+          -0.01794746497103004
+        ],
+        [
+          0.12733619660173132,
+          0.05687994509496414,
+          0.017947778316056446
+        ]
+      ],
+      "originalFaces": 6888,
+      "displayFaces": 6888,
+      "explode": [
+        0.16080349134289518,
+        -0.038284632214384946,
+        1.0267165356051163e-08
+      ]
+    },
+    {
+      "id": "mesh02-island0004",
+      "label": "Gear \u00b7 region 004",
+      "sourcePrim": "/RootNode/Geometry/gear_01_obj_00/gear_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cgear\u201d. Meshing gear teeth transmit rotation and torque. The source mesh name establishes a gear group; individual islands may be fragments of that group. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01"
+      ],
+      "center": [
+        -0.12424165382947253,
+        0.038932998660287495,
+        1.6505441637407192e-07
+      ],
+      "bounds": [
+        [
+          -0.13585070520605372,
+          0.020985228936454887,
+          -0.01794744634457855
+        ],
+        [
+          -0.11263260245289133,
+          0.0568807683841201,
+          0.017947776453411297
+        ]
+      ],
+      "originalFaces": 6888,
+      "displayFaces": 6888,
+      "explode": [
+        -0.16080374607646594,
+        -0.03828356226411549,
+        2.1500651256282666e-08
+      ]
+    },
+    {
+      "id": "mesh02-island0005",
+      "label": "Gear \u00b7 region 005",
+      "sourcePrim": "/RootNode/Geometry/gear_01_obj_00/gear_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cgear\u201d. Meshing gear teeth transmit rotation and torque. The source mesh name establishes a gear group; individual islands may be fragments of that group. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01"
+      ],
+      "center": [
+        0.12658003717694952,
+        0.03893212973632538,
+        1.566725132007979e-07
+      ],
+      "bounds": [
+        [
+          0.126337163150651,
+          0.028129998590132828,
+          -0.010802074125194834
+        ],
+        [
+          0.12682291120324804,
+          0.04973426088251793,
+          0.010802387470221235
+        ]
+      ],
+      "originalFaces": 768,
+      "displayFaces": 768,
+      "explode": [
+        0.16149374730542843,
+        -0.03525968623095989,
+        9.455926360956261e-09
+      ]
+    },
+    {
+      "id": "mesh02-island0006",
+      "label": "Gear \u00b7 region 006",
+      "sourcePrim": "/RootNode/Geometry/gear_01_obj_00/gear_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201cgear\u201d. Meshing gear teeth transmit rotation and torque. The source mesh name establishes a gear group; individual islands may be fragments of that group. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steelStainless_a01"
+      ],
+      "center": [
+        -0.13511390238966273,
+        0.038933012630126114,
+        2.041699645061873e-07
+      ],
+      "bounds": [
+        [
+          -0.13535679131712244,
+          0.028130881483933563,
+          -0.010802026627743528
+        ],
+        [
+          -0.134871013462203,
+          0.049735143776318665,
+          0.01080243496767254
+        ]
+      ],
+      "originalFaces": 768,
+      "displayFaces": 768,
+      "explode": [
+        -0.1614950629020424,
+        -0.035253660095316795,
+        6.807296941591152e-08
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__aluminiumClean_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumClean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_alb.png"
+          ],
+          "image": "color/a7765e297e26ad38cda8d081db4e51ea44e0ccc1eb8d427487c1a717bd590a3d.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png"
+          ],
+          "image": "color/23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png"
+          ],
+          "image": "color/23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__aluminiumRaw_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumRaw_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_alb.png"
+          ],
+          "image": "color/84446ff413f53f5a772c1b798f9426ae9af548ed3581a84b0348ad43e0ae85c0.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png"
+          ],
+          "image": "color/b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png"
+          ],
+          "image": "color/b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__aluminiumBrushed_d01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumBrushed_d01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_aluminiumBrushed_d01_tile_alb.png"
+          ],
+          "image": "color/457995572a7465ac53c2d21e1661055336672e0ae7395cc29fd22e3d2ab92216.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_aluminiumBrushed_d01_tile_orm.png"
+          ],
+          "image": "color/a6b59d5016a01d1e887fd941d74e068770c750f5987cddd12565fd160d48b393.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_aluminiumBrushed_d01_tile_orm.png"
+          ],
+          "image": "color/a6b59d5016a01d1e887fd941d74e068770c750f5987cddd12565fd160d48b393.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steelStainless_clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__steelStainless_clean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_alb.png"
+          ],
+          "image": "color/52a7df4cd76a31c6f00b4bde562ec880ed4d4446793d9e2d91aecd6df94b2e92.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steelStainless_a01": {
+      "sourcePrim": "/RootNode/Geometry/gear_01_obj_00/VisualMaterials/m_opaque__metal__steelStainless_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_steelStainless_a01_tile_alb.png"
+          ],
+          "image": "color/8c9d622cad928e17c3871fd6dfabdc09b7b69b6c2687731a4e319461b14a8468.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_steelStainless_a01_tile_orm.png"
+          ],
+          "image": "color/a7b4fe83bec1a8a26e8428af1a0142031326ebd9610ab37b64c3d47d5ba332cb.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_steelStainless_a01_tile_orm.png"
+          ],
+          "image": "color/a7b4fe83bec1a8a26e8428af1a0142031326ebd9610ab37b64c3d47d5ba332cb.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__glossy_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__glossy_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_alb.png"
+          ],
+          "image": "color/a256461383279637552d0ce7c21d0b54d4db8b5238ae6637e4b4b8ad88042c44.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/b481b6965cd5b4166332c8e3bd6bc1c51da44ac884bd6df5b785dec33c25469c.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/b481b6965cd5b4166332c8e3bd6bc1c51da44ac884bd6df5b785dec33c25469c.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__anodizedSteel_semiGloss_orande_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__anodizedSteel_semiGloss_orande_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_anodizedSteel_semiGloss_orange_a01_tile_alb.png"
+          ],
+          "image": "color/ad106b7f3ab8363e8b049286cc5080e7b7a4cde8675541a2ae2896f1bca25387.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_anodizedSteel_semiGloss_orange_a01_tile_orm.png"
+          ],
+          "image": "color/7f78353fe9ebee1190e397a92fb6d64d38a244ea12ca8d4a7a09784a1668a8bc.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_anodizedSteel_semiGloss_orange_a01_tile_orm.png"
+          ],
+          "image": "color/7f78353fe9ebee1190e397a92fb6d64d38a244ea12ca8d4a7a09784a1668a8bc.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__gray_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__gray_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_plastic_gray_a01_tile_alb.png"
+          ],
+          "image": "color/d6fe1469c0fd8f436d8056e09f17c67e738f2b19ad317d661d196bf66249a767.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_plastic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/8f2fecd0faff1f28426d6402944290f96b0302969582ff6fc4fc312b6de20b11.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_plastic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/8f2fecd0faff1f28426d6402944290f96b0302969582ff6fc4fc312b6de20b11.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steelMate_gray_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__steelMate_gray_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_steelMate_gray_a01_tile_alb.png"
+          ],
+          "image": "color/a289c0493b8e889bb79e12bc5d3f3c82cb22407d1279689fe04b516f716c4210.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_steelMate_gray_a01_tile_orm.png"
+          ],
+          "image": "color/954a59d01794d886d0887e27f0d179933cedf788d922a1c0978aba1c5572f1f3.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_steelMate_gray_a01_tile_orm.png"
+          ],
+          "image": "color/954a59d01794d886d0887e27f0d179933cedf788d922a1c0978aba1c5572f1f3.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__rubber__new_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__rubber__new_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_rubber_new_a01_tile_alb.png"
+          ],
+          "image": "color/3ec67f9e1bf23eb38226c4722daaf691d0e4fef9313551cb27b1f2a1b6df5880.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_rubber_new_a01_tile_orm.png"
+          ],
+          "image": "color/60af1f5ed7df5be29668922a5be6f30e3d0ee1d52f3b3b865ca201def43f166e.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_rubber_new_a01_tile_orm.png"
+          ],
+          "image": "color/60af1f5ed7df5be29668922a5be6f30e3d0ee1d52f3b3b865ca201def43f166e.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__paintedMetallic_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__paintedMetallic_black_a01",
+      "baseColor": [
+        0.1385103315114975,
+        0.1385103315114975,
+        0.1385103315114975
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_paintedMetallic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/270ae3cafadb1af11047fa230ea5742b1fb891e2b09de05c862c4a575b4c4647.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_paintedMetallic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/270ae3cafadb1af11047fa230ea5742b1fb891e2b09de05c862c4a575b4c4647.webp",
+          "mapping": {
+            "scale": [
+              4.0,
+              4.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steel_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__steel_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_steel_a01_tile_alb.png"
+          ],
+          "image": "color/e61898b1e1a7b64dba44ee6e3b8b0d66f873508c09e141394d5535d208d96b12.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_steel_a01_tile_orm.png"
+          ],
+          "image": "color/20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_metal_steel_a01_tile_orm.png"
+          ],
+          "image": "color/20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__black_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_plastic_black_a01_tile_alb.png"
+          ],
+          "image": "color/b6bccbf9f0086817688c53c8203e3563034d5704e750f81e6ed866382613c6d3.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__rubber__smooth_blue_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__rubber__smooth_blue_a01",
+      "baseColor": [
+        0.17505837976932526,
+        0.3326621651649475,
+        0.8000626564025879
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_rubber_smooth_black_a01_tile_orm.png"
+          ],
+          "image": "color/b080205d540a690a8c42c478fa6ea58109e9b7c50abd2ece24cd8068ff29010f.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "electricalSystem_starter_a01/simready_usd/Textures/t_rubber_smooth_black_a01_tile_orm.png"
+          ],
+          "image": "color/b080205d540a690a8c42c478fa6ea58109e9b7c50abd2ece24cd8068ff29010f.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

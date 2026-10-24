@@ -1,0 +1,252 @@
+{
+  "topologyCleanup": [],
+  "title": "Crankshaft timing sprocket",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_engineComponent_timing_chain_crankSprocket_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/engineComponent_timing_chain_crankSprocket_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 33720,
+  "displayFaces": 33720,
+  "islandCount": 2,
+  "bounds": [
+    [
+      -0.03597364202141762,
+      1.5040553989820182e-05,
+      -0.0358537882566452
+    ],
+    [
+      0.03597373515367508,
+      0.005641480907797813,
+      0.03609352931380272
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__painted_black_a03",
+    "m_opaque__metal__steel_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Crankshaft sprocket \u00b7 region 001",
+      "sourcePrim": "/RootNode/Geometry/crankSprocket_01_obj_00/crankSprocket_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrankSprocket\u201d. This sprocket transfers crankshaft rotation into the timing-chain drive. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__painted_black_a03"
+      ],
+      "center": [
+        4.6566128730773926e-08,
+        0.0028282604180276394,
+        0.00011987052857875824
+      ],
+      "bounds": [
+        [
+          -0.03597364202141762,
+          0.0010631261393427849,
+          -0.0358537882566452
+        ],
+        [
+          0.03597373515367508,
+          0.004593394696712494,
+          0.03609352931380272
+        ]
+      ],
+      "originalFaces": 11520,
+      "displayFaces": 11520,
+      "explode": [
+        0.0,
+        -1.6164752499510848e-09,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Crankshaft sprocket \u00b7 region 002",
+      "sourcePrim": "/RootNode/Geometry/crankSprocket_01_obj_00/crankSprocket_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "source mesh name",
+      "description": "The NVIDIA source names this mesh \u201ccrankSprocket\u201d. This sprocket transfers crankshaft rotation into the timing-chain drive. This selection is a disconnected region within that mesh, not a verified separately serviceable component.",
+      "materials": [
+        "m_opaque__metal__steel_a01"
+      ],
+      "center": [
+        1.4901161193847656e-08,
+        0.002828260730893817,
+        0.00011990126222372055
+      ],
+      "bounds": [
+        [
+          -0.02995792217552662,
+          1.5040553989820182e-05,
+          -0.02983786165714264
+        ],
+        [
+          0.029957951977849007,
+          0.005641480907797813,
+          0.03007766418159008
+        ]
+      ],
+      "originalFaces": 22200,
+      "displayFaces": 22200,
+      "explode": [
+        -1.6360233227411908e-07,
+        0.0,
+        1.5879049897193911e-07
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__painted_black_a03": {
+      "sourcePrim": "/RootNode/Geometry/crankSprocket_01_obj_00/VisualMaterials/m_opaque__metal__painted_black_a03",
+      "baseColor": [
+        0.005964613985270262,
+        0.005964613985270262,
+        0.005964613985270262
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "engineComponent_timing_chain_crankSprocket_a01/simready_usd/Textures/t_metal_painted_a03_tile_orm.png"
+          ],
+          "image": "color/948692ab8726cae5bb1cb592986e28f852cfc12c791e836908d99d52cbf4c38c.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_timing_chain_crankSprocket_a01/simready_usd/Textures/t_metal_painted_a03_tile_orm.png"
+          ],
+          "image": "color/948692ab8726cae5bb1cb592986e28f852cfc12c791e836908d99d52cbf4c38c.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steel_a01": {
+      "sourcePrim": "/RootNode/Geometry/crankSprocket_01_obj_00/VisualMaterials/m_opaque__metal__steel_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_timing_chain_crankSprocket_a01/simready_usd/Textures/t_metal_steel_a01_tile_alb.png"
+          ],
+          "image": "color/e61898b1e1a7b64dba44ee6e3b8b0d66f873508c09e141394d5535d208d96b12.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_timing_chain_crankSprocket_a01/simready_usd/Textures/t_metal_steel_a01_tile_orm.png"
+          ],
+          "image": "color/20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_timing_chain_crankSprocket_a01/simready_usd/Textures/t_metal_steel_a01_tile_orm.png"
+          ],
+          "image": "color/20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

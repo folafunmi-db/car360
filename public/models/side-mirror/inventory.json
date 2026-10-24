@@ -1,0 +1,799 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 71871,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 71872,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 71879,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 72063,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 72064,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 72071,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    }
+  ],
+  "title": "Side mirror",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_bodyPart_car_side_mirror_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/bodyPart_car_side_mirror_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 170878,
+  "displayFaces": 170878,
+  "islandCount": 13,
+  "bounds": [
+    [
+      -0.07567312568426132,
+      -6.850063800811768e-05,
+      -0.1421869844198227
+    ],
+    [
+      0.07567312568426132,
+      0.2889390289783478,
+      0.1421869844198227
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__steelStainless_clean_a01",
+    "m_opaque__plastic__glossy_black_a01",
+    "physics_mat_m_opaque__glass__mirror_a01",
+    "m_opaque__plastic__rough_black_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. 6 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Side mirror \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA side mirror asset. A side mirror gives the driver a view along the side and behind the vehicle. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.021344789303839207,
+        0.05035308375954628,
+        -0.10867558792233467
+      ],
+      "bounds": [
+        [
+          -0.025121528655290604,
+          0.04310368373990059,
+          -0.11818583309650421
+        ],
+        [
+          -0.01756804995238781,
+          0.05760248377919197,
+          -0.09916534274816513
+        ]
+      ],
+      "originalFaces": 9040,
+      "displayFaces": 9040,
+      "explode": [
+        -0.026319163610258493,
+        -0.11600790543253006,
+        -0.13400228684639653
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Side mirror \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA side mirror asset. A side mirror gives the driver a view along the side and behind the vehicle. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.02138011623173952,
+        0.056276289746165276,
+        -0.09733804687857628
+      ],
+      "bounds": [
+        [
+          -0.026157252490520477,
+          0.05008045956492424,
+          -0.10348483175039291
+        ],
+        [
+          -0.016602979972958565,
+          0.06247211992740631,
+          -0.09119126200675964
+        ]
+      ],
+      "originalFaces": 2784,
+      "displayFaces": 2784,
+      "explode": [
+        -0.028792378649381615,
+        -0.11872276770829175,
+        -0.1310841284650585
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Side mirror \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA side mirror asset. A side mirror gives the driver a view along the side and behind the vehicle. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.016753433737903833,
+        0.09006782621145248,
+        -0.1164521761238575
+      ],
+      "bounds": [
+        [
+          -0.021530572324991226,
+          0.083871990442276,
+          -0.12259896099567413
+        ],
+        [
+          -0.01197629515081644,
+          0.09626366198062897,
+          -0.11030539125204086
+        ]
+      ],
+      "originalFaces": 2784,
+      "displayFaces": 2784,
+      "explode": [
+        -0.02316226334292651,
+        -0.07516506377023988,
+        -0.16099959043829593
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Side mirror \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA side mirror asset. A side mirror gives the driver a view along the side and behind the vehicle. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.016718105413019657,
+        0.08414462208747864,
+        -0.1277897208929062
+      ],
+      "bounds": [
+        [
+          -0.020494844764471054,
+          0.07689522206783295,
+          -0.13729996979236603
+        ],
+        [
+          -0.01294136606156826,
+          0.09139402210712433,
+          -0.11827947199344635
+        ]
+      ],
+      "originalFaces": 9040,
+      "displayFaces": 9040,
+      "explode": [
+        -0.021053900330964014,
+        -0.07592685522309624,
+        -0.16093163552526005
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Side mirror \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA side mirror asset. A side mirror gives the driver a view along the side and behind the vehicle. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.03929091617465019,
+        0.06846425496041775,
+        -0.11123224720358849
+      ],
+      "bounds": [
+        [
+          -0.04556258022785187,
+          0.06026703491806984,
+          -0.11936011165380478
+        ],
+        [
+          -0.03301925212144852,
+          0.07666147500276566,
+          -0.10310438275337219
+        ]
+      ],
+      "originalFaces": 2784,
+      "displayFaces": 2784,
+      "explode": [
+        -0.05017557850017002,
+        -0.09701706418341091,
+        -0.1420466330310421
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Side mirror \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA side mirror asset. A side mirror gives the driver a view along the side and behind the vehicle. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.03924453258514404,
+        0.060185329988598824,
+        -0.12580060213804245
+      ],
+      "bounds": [
+        [
+          -0.04420282691717148,
+          0.05042479559779167,
+          -0.1381981521844864
+        ],
+        [
+          -0.03428623825311661,
+          0.06994586437940598,
+          -0.11340305209159851
+        ]
+      ],
+      "originalFaces": 9040,
+      "displayFaces": 9040,
+      "explode": [
+        -0.044958983646750154,
+        -0.09651768446703045,
+        -0.14411860306922328
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Side mirror \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA side mirror asset. A side mirror gives the driver a view along the side and behind the vehicle. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__glossy_black_a01"
+      ],
+      "center": [
+        0.002508886158466339,
+        0.19706754386425018,
+        0.009300630539655685
+      ],
+      "bounds": [
+        [
+          -0.056143619120121,
+          0.10519605875015259,
+          -0.12358572334051132
+        ],
+        [
+          0.06116139143705368,
+          0.2889390289783478,
+          0.1421869844198227
+        ]
+      ],
+      "originalFaces": 23232,
+      "displayFaces": 23232,
+      "explode": [
+        0.008401845393990573,
+        0.17625681230321377,
+        0.03114627564790824
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Side mirror \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA side mirror asset. A side mirror gives the driver a view along the side and behind the vehicle. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "physics_mat_m_opaque__glass__mirror_a01"
+      ],
+      "center": [
+        0.060424964874982834,
+        0.19802559167146683,
+        0.009410563856363297
+      ],
+      "bounds": [
+        [
+          0.05180501192808151,
+          0.1175462156534195,
+          -0.11243491619825363
+        ],
+        [
+          0.06904491782188416,
+          0.27850496768951416,
+          0.13125604391098022
+        ]
+      ],
+      "originalFaces": 2638,
+      "displayFaces": 2638,
+      "explode": [
+        0.13315640266300469,
+        0.11809514895654334,
+        0.02073773369560747
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Side mirror \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA side mirror asset. A side mirror gives the driver a view along the side and behind the vehicle. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__rough_black_a01"
+      ],
+      "center": [
+        0.0539623461663723,
+        0.19765132665634155,
+        0.00926530733704567
+      ],
+      "bounds": [
+        [
+          0.032251566648483276,
+          0.10740846395492554,
+          -0.1224849596619606
+        ],
+        [
+          0.07567312568426132,
+          0.28789418935775757,
+          0.14101557433605194
+        ]
+      ],
+      "originalFaces": 22068,
+      "displayFaces": 22068,
+      "explode": [
+        0.12663899318677344,
+        0.12488761244433982,
+        0.021743850593743903
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Side mirror \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA side mirror asset. A side mirror gives the driver a view along the side and behind the vehicle. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__rough_black_a01"
+      ],
+      "center": [
+        -0.003070306032896042,
+        0.13735855370759964,
+        -0.05798707529902458
+      ],
+      "bounds": [
+        [
+          -0.049946561455726624,
+          0.09579680860042572,
+          -0.11368357390165329
+        ],
+        [
+          0.04380594938993454,
+          0.17892029881477356,
+          -0.002290576696395874
+        ]
+      ],
+      "originalFaces": 29344,
+      "displayFaces": 29344,
+      "explode": [
+        -0.009404636926237917,
+        -0.021676631521257636,
+        -0.17761988015486216
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Side mirror \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA side mirror asset. A side mirror gives the driver a view along the side and behind the vehicle. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__rough_black_a01"
+      ],
+      "center": [
+        -0.017488103359937668,
+        0.05960550531744957,
+        -0.10943407565355301
+      ],
+      "bounds": [
+        [
+          -0.07567312568426132,
+          -6.850063800811768e-05,
+          -0.1421869844198227
+        ],
+        [
+          0.040696918964385986,
+          0.11927951127290726,
+          -0.07668116688728333
+        ]
+      ],
+      "originalFaces": 21952,
+      "displayFaces": 21952,
+      "explode": [
+        -0.022452995609066433,
+        -0.10891302297547042,
+        -0.14050253303970797
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Side mirror \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA side mirror asset. A side mirror gives the driver a view along the side and behind the vehicle. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__rough_black_a01"
+      ],
+      "center": [
+        -0.017044788226485252,
+        0.07075303979218006,
+        -0.10885128378868103
+      ],
+      "bounds": [
+        [
+          -0.05772942304611206,
+          0.03533373400568962,
+          -0.1299419403076172
+        ],
+        [
+          0.023639846593141556,
+          0.1061723455786705,
+          -0.08776062726974487
+        ]
+      ],
+      "originalFaces": 18028,
+      "displayFaces": 18028,
+      "explode": [
+        -0.02304246098561923,
+        -0.09960932092575332,
+        -0.14715357132087156
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Side mirror \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "This is a disconnected region of the NVIDIA side mirror asset. A side mirror gives the driver a view along the side and behind the vehicle. Its individual mechanical identity is not independently verified; one physical part may span several regions.",
+      "materials": [
+        "m_opaque__plastic__rough_black_a01"
+      ],
+      "center": [
+        -0.017152253538370132,
+        0.0778285339474678,
+        -0.0768846720457077
+      ],
+      "bounds": [
+        [
+          -0.07360897213220596,
+          0.004145190119743347,
+          -0.13833685219287872
+        ],
+        [
+          0.0393044650554657,
+          0.15151187777519226,
+          -0.015432491898536682
+        ]
+      ],
+      "originalFaces": 18144,
+      "displayFaces": 18144,
+      "explode": [
+        -0.02979286455504852,
+        -0.11569356105542873,
+        -0.1335459865663085
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__plastic__glossy_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__glossy_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_car_side_mirror_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_alb.png"
+          ],
+          "image": "color/a256461383279637552d0ce7c21d0b54d4db8b5238ae6637e4b4b8ad88042c44.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_car_side_mirror_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/b481b6965cd5b4166332c8e3bd6bc1c51da44ac884bd6df5b785dec33c25469c.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_car_side_mirror_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/b481b6965cd5b4166332c8e3bd6bc1c51da44ac884bd6df5b785dec33c25469c.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "physics_mat_m_opaque__glass__mirror_a01": {
+      "sourcePrim": "/RootNode/VisualMaterials/physics_mat_m_opaque__glass__mirror_a01",
+      "baseColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "metallic": 1.0,
+      "roughness": 0.0,
+      "opacity": 1.0,
+      "textures": {}
+    },
+    "m_opaque__plastic__rough_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__rough_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_car_side_mirror_a01/simready_usd/Textures/t_plastic_rough_black_a01_tile_alb.png"
+          ],
+          "image": "color/f95b8ae369f4b0bf27f5e0ed027d9a7aa9455327f2b3d37cb53cc785b72fe89a.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_car_side_mirror_a01/simready_usd/Textures/t_plastic_rough_black_a01_tile_orm.png"
+          ],
+          "image": "color/6277f473ed654861fe5ab49366bb431f3c2f4486dea3389d4111b4b4354b08f5.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_car_side_mirror_a01/simready_usd/Textures/t_plastic_rough_black_a01_tile_orm.png"
+          ],
+          "image": "color/6277f473ed654861fe5ab49366bb431f3c2f4486dea3389d4111b4b4354b08f5.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steelStainless_clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__steelStainless_clean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_car_side_mirror_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_alb.png"
+          ],
+          "image": "color/52a7df4cd76a31c6f00b4bde562ec880ed4d4446793d9e2d91aecd6df94b2e92.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_car_side_mirror_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_car_side_mirror_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

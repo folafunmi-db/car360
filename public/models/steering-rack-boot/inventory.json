@@ -1,0 +1,157 @@
+{
+  "topologyCleanup": [],
+  "title": "Steering rack boot",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_steering_rack_boot_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/steering_rack_boot_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 57364,
+  "displayFaces": 57364,
+  "islandCount": 1,
+  "bounds": [
+    [
+      -0.02370568737387657,
+      7.099898357409984e-05,
+      -0.02369954064488411
+    ],
+    [
+      0.02370568737387657,
+      0.1864420771598816,
+      0.02369954064488411
+    ]
+  ],
+  "materials": [
+    "m_opaque__rubber__glossy_black_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures, roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Steering rack boot",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source package",
+      "description": "A steering rack boot helps keep dirt and moisture away from the rack-end joint area. Its flexible bellows expand and contract as the rack moves. This selection covers the complete visible source mesh; hidden internals are not inferred.",
+      "materials": [
+        "m_opaque__rubber__glossy_black_a01"
+      ],
+      "center": [
+        0.0,
+        0.09325653807172785,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.02370568737387657,
+          7.099898357409984e-05,
+          -0.02369954064488411
+        ],
+        [
+          0.02370568737387657,
+          0.1864420771598816,
+          0.02369954064488411
+        ]
+      ],
+      "originalFaces": 57364,
+      "displayFaces": 57364,
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__rubber__glossy_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__rubber__glossy_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "steering_rack_boot_a01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_alb.png"
+          ],
+          "image": "color/747fdfb0184e6b15f41f97e13f8d2befa3fc6e043d300221601abb8c5d3a235f.webp",
+          "mapping": {
+            "scale": [
+              9.0,
+              9.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "steering_rack_boot_a01/simready_usd/Textures/t_rubber_glossy_black_a02_tile_orm.png"
+          ],
+          "image": "color/4a4dd6dd8b7b74299d4b44cf8405af6d12c585500c039103d151c54cc12123f2.webp",
+          "mapping": {
+            "scale": [
+              9.0,
+              9.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "steering_rack_boot_a01/simready_usd/Textures/t_rubber_glossy_black_a02_tile_orm.png"
+          ],
+          "image": "color/4a4dd6dd8b7b74299d4b44cf8405af6d12c585500c039103d151c54cc12123f2.webp",
+          "mapping": {
+            "scale": [
+              9.0,
+              9.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}
