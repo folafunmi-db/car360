@@ -10,7 +10,8 @@
     "test": "node --test tests/*.test.mjs",
     "predev": "node scripts/version-model-assets.mjs",
     "prebuild": "node scripts/version-model-assets.mjs",
-    "pretest": "node scripts/version-model-assets.mjs"
+    "pretest": "node scripts/version-model-assets.mjs",
+    "postbuild": "node scripts/offline-shell.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

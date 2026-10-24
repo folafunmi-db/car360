@@ -106,3 +106,20 @@ The material manifest and texture cache live under `/private/tmp/car360-source-m
 Production models, previews, inventories and textures use content-versioned URLs with `Cache-Control: public, max-age=31536000, immutable`. Unversioned requests revalidate; development requests use `no-store`. A prebuild/predev/pretest hook hashes the actual asset bytes into `lib/asset-versions.json`. Changing one asset changes only that file's URL. The GLTF loading manager also versions external texture requests, so a changed texture does not depend on manually updating a model revision. Inventory fetches allow the browser to reuse the matching version.
 
 Browser caching reduces repeat transfers while entries remain cached; first downloads and cache evictions still require network traffic. CDN hits sent to visitors still count as Vercel data transfer. There is no blanket predownload of all 83 models. Keep the version generator included in Vercel source uploads.
+
+### Connected learning tools
+
+- **Related by function** links related catalog assets by function; these are not a matched vehicle kit.
+- **Components → Named groups** highlights reviewed identities and source-named geometry together. Unverified islands remain in the geometry index.
+- **Guided breakdown** below the explode slider walks through the available reviewed groups, then shows their vehicle context. These are inspection steps, not service instructions.
+- **System** shows typical connected roles and opens linked parts while keeping the system view visible.
+- **Share current view** copies a URL containing the asset, selected region/group, camera, explosion, vehicle context and isolation settings. Clipboard fallback exposes a selectable link.
+- **Offline downloads** saves the current model, external textures, inventory, license and workbench files. It provides sizes, progress, cancel/update/remove controls, and a saved-model list. Storage is browser-local and may be evicted. `prebuild` derives model dependencies from the GLB JSON; `postbuild` adds all production runtime chunks so a downloaded workbench can start offline. Service workers require HTTPS or localhost.
+
+Verify offline use with a production build: `npm run build`, `npm start`, load a model, download it, then disconnect and reload. Open it from Offline downloads. Models not explicitly downloaded still require a connection.
+
+### Cross-sections and symptom explanations
+
+The scissors button in the viewport opens the cross-section controls: X/Y/Z axis, slice position, side flip and a plane guide. Clipping affects only source model surfaces; the car schematic stays intact. The viewer temporarily shows back faces and preserves the source material settings when the section is disabled. Selected geometry receives clipped orange edges, and removed surfaces cannot intercept picking. The cut is open: it does not add caps or invent missing internals. Reset and asset changes clear the cut; shared links retain it.
+
+Overview now includes **Common symptoms & causes** with functional links and manufacturer references. Coverage is labeled by system, rather than asserting that a symptom uniquely identifies the selected part. Structural and mirror entries are explicitly general visual observations. These are educational relationships, not diagnoses or repair procedures; the source links are included alongside each sourced explanation.

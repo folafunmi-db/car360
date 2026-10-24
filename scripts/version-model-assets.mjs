@@ -24,3 +24,5 @@ const encoded=JSON.stringify(versions,null,2)+'\n';
 let current;try{current=await readFile(output,'utf8');}catch(error){if(error.code!=='ENOENT')throw error;}
 if(current!==encoded)await writeFile(output,encoded);
 console.log(`Versioned ${Object.keys(versions).length} model, preview, inventory and texture assets.`);
+const {offlineManifest}=await import('./offline-manifest.mjs');
+await offlineManifest(versions);

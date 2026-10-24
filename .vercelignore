@@ -5,3 +5,5 @@ scripts/*
 !scripts/version-model-assets.mjs
 tests
 *.tsbuildinfo
+!scripts/offline-manifest.mjs
+!scripts/offline-shell.mjs
