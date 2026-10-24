@@ -114,7 +114,7 @@ Browser caching reduces repeat transfers while entries remain cached; first down
 - **Guided breakdown** below the explode slider walks through the available reviewed groups, then shows their vehicle context. These are inspection steps, not service instructions.
 - **System** shows typical connected roles and opens linked parts while keeping the system view visible.
 - **Share current view** copies a URL containing the asset, selected region/group, camera, explosion, vehicle context and isolation settings. Clipboard fallback exposes a selectable link.
-- **Offline downloads** saves the current model, external textures, inventory, license and workbench files. It provides sizes, progress, cancel/update/remove controls, and a saved-model list. Storage is browser-local and may be evicted. `prebuild` derives model dependencies from the GLB JSON; `postbuild` adds all production runtime chunks so a downloaded workbench can start offline. Service workers require HTTPS or localhost.
+- **Offline downloads** saves the current model, external textures, inventory, license and workbench files. It provides sizes, progress, cancel/update/remove controls, and a saved-model list. Storage is browser-local and may be evicted. `prebuild` derives model dependencies from the GLB JSON; Next’s production compile hook adds runtime chunks before Vercel snapshots public assets; `postbuild` refreshes the complete local list. Service workers require HTTPS or localhost.
 
 Verify offline use with a production build: `npm run build`, `npm start`, load a model, download it, then disconnect and reload. Open it from Offline downloads. Models not explicitly downloaded still require a connection.
 

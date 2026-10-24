@@ -1,5 +1,13 @@
 import type { NextConfig } from 'next';
 const config: NextConfig = {
+ compiler:{
+  async runAfterProductionCompile({projectDir,distDir}){
+   // Vercel snapshots public files inside Next's onBuildComplete adapter,
+   // before npm postbuild runs. Include runtime chunks before that snapshot.
+   const {prepareOfflineShell}=await import('./scripts/offline-shell.mjs');
+   await prepareOfflineShell({projectDir,distDir});
+  },
+ },
  async headers() {
   const paths=['/models/:path*','/textures/:path*'];
   const production=process.env.NODE_ENV==='production';

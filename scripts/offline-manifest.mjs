@@ -24,6 +24,7 @@ export async function offlineManifest(versions){
  async function sources(dir){for(const e of (await readdir(path.join(root,dir),{withFileTypes:true})).sort((a,b)=>a.name.localeCompare(b.name))){const p=path.join(dir,e.name);if(e.isDirectory())await sources(p);else if(/\.(tsx?|mjs|css|json)$/.test(e.name))hash.update(await readFile(path.join(root,p)));}}
  for(const dir of ['app','components','lib'])await sources(dir);
  hash.update(await readFile(path.join(publicRoot,'offline-worker.js')));
+ for(const file of ['scripts/offline-shell.mjs','next.config.ts'])hash.update(await readFile(path.join(root,file)));
  const manifest={shellVersion:hash.digest('hex').slice(0,20),assets};
  const output=path.join(publicRoot,'offline-manifest.json'),encoded=JSON.stringify(manifest);
  let existing;try{existing=await readFile(output,'utf8');}catch{}
