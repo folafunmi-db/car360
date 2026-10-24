@@ -15,11 +15,12 @@ test('source-named transmission groups retain all authored regions',async()=>{
  const data=await inventory('manual-transmission'),groups=componentGroups(data);
  const output=groups.find(g=>g.label==='Output shaft');assert.ok(output);assert.ok(output.ids.length>1);assert.equal(output.confidence,'Source-named geometry');
 });
-test('guided breakdown only targets groups present in its model and finishes assembled',async()=>{
- const groups=componentGroups(await inventory('brakes')),asset={function:'Clamps the rotor.',connection:'Joins the hub.'};
- const steps=breakdownSteps(asset,groups);assert.equal(steps[0].explosion,0);assert.equal(steps.at(-1).explosion,0);assert.equal(steps.at(-1).car,true);
- for(const step of steps){assert.ok(step.explosion>=0&&step.explosion<=1);if(step.group)assert.ok(groups.some(g=>g.id===step.group));}
- const unknown=breakdownSteps(asset,[]);assert.ok(unknown[1].body.includes('not yet identified'));
+test('guided breakdown targets only identified components and adds no generic chapters',async()=>{
+ const groups=componentGroups(await inventory('brakes')),asset={function:'Clamps the rotor.',connection:'Joins the hub.',lessons:[{title:'How it works',body:'System lesson.'}]};
+ const steps=breakdownSteps(asset,groups);
+ assert.equal(steps.length,groups.length);
+ for(const step of steps){assert.ok(step.explosion>=0&&step.explosion<=1);assert.ok(groups.some(g=>g.id===step.group));assert.notEqual(step.body,asset.function);assert.notEqual(step.body,asset.connection);assert.notEqual(step.kind,'How it works');}
+ assert.deepEqual(breakdownSteps(asset,[]),[]);
 });
 test('system links and related navigation only link catalog assets',async()=>{
  const additional=JSON.parse(await readFile(new URL('../lib/additional-assets.json',import.meta.url)));
@@ -41,4 +42,26 @@ test('invalid shared states cannot choose unknown assets or invalid cameras',()=
  const view=parseView(encodeView({asset:'brakes',explosion:10,camera:{position:[0,0,0],target:[0,0,0]}}),['brakes']);
  assert.equal(view.explosion,1);assert.equal(view.camera,undefined);
  assert.equal(parseView('#view='+'x'.repeat(6001),['brakes']),null);
+});
+
+test('component guides include every identified group without the former six-step limit',()=>{
+ const groups=Array.from({length:10},(_,i)=>({id:`group-${i}`,label:`Identified group ${i}`,description:`Reviewed description ${i}`,ids:[`part-${i}`]}));
+ const asset={id:'brakes',category:'Braking',title:'Disc brake assembly',function:'An assembly overview.',connection:'The assembly connection.',lessons:[{title:'Repeated overview',body:'An assembly overview.'},{title:'Apply pressure',body:'A separate mechanism explanation.'},{title:'Repeated context',body:'The assembly connection.'}]};
+ const steps=breakdownSteps(asset,groups);
+ assert.deepEqual(steps.map(s=>s.group),groups.map(g=>g.id));
+ assert.equal(steps.filter(s=>s.kind==='How it works').length,0);
+ assert.equal(steps.filter(s=>s.body===asset.function).length,0);
+ assert.equal(steps.filter(s=>s.body===asset.connection).length,0);
+ assert.ok(steps.every(step=>!step.car));
+});
+
+test('guided breakdowns stay within the selected assembly',async()=>{
+ const assets=JSON.parse(await readFile(new URL('../lib/additional-assets.json',import.meta.url)));
+ for(const asset of assets){
+  const groups=componentGroups(await inventory(asset.id)),steps=breakdownSteps(asset,groups);
+  assert.equal(steps.length,groups.length);
+  assert.ok(steps.every(step=>step.kind!=='Related model'&&!('references' in step)));
+  for(const group of groups)assert.ok(steps.some(step=>step.group===group.id));
+  for(const step of steps)if(step.group)assert.ok(groups.some(group=>group.id===step.group));
+ }
 });

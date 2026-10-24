@@ -111,7 +111,9 @@ Browser caching reduces repeat transfers while entries remain cached; first down
 
 - **Related by function** links related catalog assets by function; these are not a matched vehicle kit.
 - **Components → Named groups** highlights reviewed identities and source-named geometry together. Unverified islands remain in the geometry index.
-- **Guided breakdown** below the explode slider walks through the available reviewed groups, then shows their vehicle context. These are inspection steps, not service instructions.
+- **Guided breakdown** below the explode slider explains each identified component group in the selected assembly, with no mechanism or related-model chapters. Use Jump to a step to browse the components. Models need at least two identified groups to enable the guide. These are inspection steps, not service instructions.
+- **Glossary** offers title search, clickable definitions, and desktop hover tooltips for technical terms.
+- **Component reference** provides typical anatomy and technical links across all 83 models; only supported geometry matches are selectable. See [the component research audit](docs/component-research-audit.md).
 - **System** shows typical connected roles and opens linked parts while keeping the system view visible.
 - **Share current view** copies a URL containing the asset, selected region/group, camera, explosion, vehicle context and isolation settings. Clipboard fallback exposes a selectable link.
 - **Offline downloads** saves the current model, external textures, inventory, license and workbench files. It provides sizes, progress, cancel/update/remove controls, and a saved-model list. Storage is browser-local and may be evicted. `prebuild` derives model dependencies from the GLB JSON; Next’s production compile hook adds runtime chunks before Vercel snapshots public assets; `postbuild` refreshes the complete local list. Service workers require HTTPS or localhost.
