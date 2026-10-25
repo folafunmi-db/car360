@@ -1,0 +1,660 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 3185,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 3217,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 3358,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 3390,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 3532,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 3564,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 3707,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 3739,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    }
+  ],
+  "title": "H1 headlight bulb",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_consumable_lightBulb_h1_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/consumable_lightBulb_h1_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 2,
+  "originalFaces": 15026,
+  "displayFaces": 15026,
+  "islandCount": 11,
+  "bounds": [
+    [
+      -0.02714512310922146,
+      3.4898522609882673e-05,
+      -0.011778433807194233
+    ],
+    [
+      0.02587221254465586,
+      0.024408084343487436,
+      0.01258819829672575
+    ]
+  ],
+  "materials": [
+    "m_opaque__plastic__black_a01",
+    "m_opaque__metal__glossy_a01",
+    "m_trans__glass__clean_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. 8 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "H1 headlight bulb \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.014423624612390995,
+        0.012231284522751384,
+        0.00015336647629737854
+      ],
+      "bounds": [
+        [
+          -0.019010992720723152,
+          0.010249783986548,
+          -0.0052371337078511715
+        ],
+        [
+          -0.009836256504058838,
+          0.014212785058954768,
+          0.005543866660445929
+        ]
+      ],
+      "originalFaces": 360,
+      "displayFaces": 360,
+      "explode": [
+        -0.03286527152877061,
+        2.3344353324417703e-05,
+        -0.000599552658458271
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "H1 headlight bulb \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.010923941154032946,
+        0.01222149143304866,
+        0.0004048822447657585
+      ],
+      "bounds": [
+        [
+          -0.01285275723785162,
+          3.4898522609882673e-05,
+          -0.011778433807194233
+        ],
+        [
+          -0.008995125070214272,
+          0.024408084343487436,
+          0.01258819829672575
+        ]
+      ],
+      "originalFaces": 4234,
+      "displayFaces": 4234,
+      "explode": [
+        -0.03287074810540394,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "H1 headlight bulb \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.0032292217947542667,
+        0.012246158442759926,
+        0.00014874106273055077
+      ],
+      "bounds": [
+        [
+          -0.01864912360906601,
+          0.008185861635321789,
+          -0.005792627576738596
+        ],
+        [
+          0.012190680019557476,
+          0.01630645525019806,
+          0.0060901097021996975
+        ]
+      ],
+      "originalFaces": 2984,
+      "displayFaces": 2984,
+      "explode": [
+        -0.013395960314435918,
+        0.00012744621684153876,
+        -0.001323396107181907
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "H1 headlight bulb \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.01570912916213274,
+        0.012231338481253051,
+        0.00016461405903100967
+      ],
+      "bounds": [
+        [
+          -0.02714512310922146,
+          0.011732728922108226,
+          -0.0037706359289586544
+        ],
+        [
+          -0.004273135215044022,
+          0.012729948040397876,
+          0.004099864047020674
+        ]
+      ],
+      "originalFaces": 740,
+      "displayFaces": 740,
+      "explode": [
+        -0.032866565590654345,
+        2.1471880720287713e-05,
+        -0.0005239143465019534
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "H1 headlight bulb \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.011751347687095404,
+        0.011917521649049167,
+        4.111428279429674e-05
+      ],
+      "bounds": [
+        [
+          0.007340497337281704,
+          0.011367521426474713,
+          -0.0012606356758624315
+        ],
+        [
+          0.016162198036909103,
+          0.012467521871623621,
+          0.001342864241451025
+        ]
+      ],
+      "originalFaces": 4332,
+      "displayFaces": 4332,
+      "explode": [
+        0.03284670640004596,
+        -0.0008059868464325359,
+        -0.0009645438722391497
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "H1 headlight bulb \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.00396762415766716,
+        0.012261988911088128,
+        0.00185886409599334
+      ],
+      "bounds": [
+        [
+          -0.008743124082684517,
+          0.012010238733093292,
+          0.0016078641638159752
+        ],
+        [
+          0.0008078757673501968,
+          0.012513739089082964,
+          0.002109864028170705
+        ]
+      ],
+      "originalFaces": 216,
+      "displayFaces": 216,
+      "explode": [
+        -0.01721103918948587,
+        0.00020923696987058382,
+        0.007512239564675839
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "H1 headlight bulb \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.00396762415766716,
+        0.012261222803683058,
+        -0.0019231357146054506
+      ],
+      "bounds": [
+        [
+          -0.008743124082684517,
+          0.012009472589308434,
+          -0.0021741357631981373
+        ],
+        [
+          0.0008078757673501968,
+          0.012512973018057682,
+          -0.001672135666012764
+        ]
+      ],
+      "originalFaces": 216,
+      "displayFaces": 216,
+      "explode": [
+        -0.01721103918948587,
+        0.00020527874827772104,
+        -0.012028092790084582
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "H1 headlight bulb \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.004255625884979963,
+        0.01224703374046091,
+        0.0019102391670458019
+      ],
+      "bounds": [
+        [
+          0.0007553771138191223,
+          0.011746783511081748,
+          0.0009098640875890851
+        ],
+        [
+          0.007755874656140804,
+          0.012747283969840073,
+          0.0029106142465025187
+        ]
+      ],
+      "originalFaces": 108,
+      "displayFaces": 108,
+      "explode": [
+        0.025275752697524273,
+        0.00013196858829662552,
+        0.007777677431780225
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "H1 headlight bulb \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.004255625884979963,
+        0.012247033507630267,
+        -0.0017133858054876328
+      ],
+      "bounds": [
+        [
+          0.0007553771138191223,
+          0.011746783278251105,
+          -0.002712635789066553
+        ],
+        [
+          0.007755874656140804,
+          0.012747283737009429,
+          -0.0007141358219087124
+        ]
+      ],
+      "originalFaces": 108,
+      "displayFaces": 108,
+      "explode": [
+        0.025275752697524273,
+        0.00013196738533829998,
+        -0.010944384926309189
+      ]
+    },
+    {
+      "id": "mesh02-island0001",
+      "label": "H1 headlight bulb \u00b7 region 001 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_00/glass_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_trans__glass__clean_a01"
+      ],
+      "center": [
+        0.012935612671535908,
+        0.01224214933190685,
+        1.3271345106332863e-07
+      ],
+      "bounds": [
+        [
+          -9.872015840442889e-07,
+          0.008003138940149956,
+          -0.005123523850217438
+        ],
+        [
+          0.02587221254465586,
+          0.016481159723663742,
+          0.005123789277119564
+        ]
+      ],
+      "originalFaces": 1504,
+      "displayFaces": 1504,
+      "explode": [
+        0.03285610275474431,
+        5.000992110349837e-05,
+        -0.0009798427355404223
+      ]
+    },
+    {
+      "id": "mesh02-island0002",
+      "label": "H1 headlight bulb \u00b7 region 002 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_00/glass_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_trans__glass__clean_a01"
+      ],
+      "center": [
+        0.022695473483954953,
+        0.012373476816175543,
+        -8.349887962730632e-07
+      ],
+      "bounds": [
+        [
+          0.022330070978005705,
+          0.011216288435572796,
+          -0.001157500061068237
+        ],
+        [
+          0.023060875989904202,
+          0.01353066519677829,
+          0.0011558300834756908
+        ]
+      ],
+      "originalFaces": 224,
+      "displayFaces": 224,
+      "explode": [
+        0.0328650825271723,
+        0.0002140848366816932,
+        -0.0005714885596173663
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__plastic__black_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "consumable_lightBulb_h1_a01/simready_usd/Textures/t_plastic_black_a01_tile_alb.png"
+          ],
+          "image": "color/4b54c37b58c4dd43aeecb8b823577eb0000f6d37ec6b4ad3b18e7975eaad9332.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "consumable_lightBulb_h1_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/ba024787cf979d1c9382a5657a6bbd55eeab02400e12b7a217695c03dbdc5093.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "consumable_lightBulb_h1_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/ba024787cf979d1c9382a5657a6bbd55eeab02400e12b7a217695c03dbdc5093.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__glossy_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__glossy_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "consumable_lightBulb_h1_a01/simready_usd/Textures/t_metal_glossy_a01_tile_alb.png"
+          ],
+          "image": "color/16cc6fcd767b1a52bc032da59d969ff011623324d93fd9e5dc268490b0009dec.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "consumable_lightBulb_h1_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/d20e52b8896853613a6c1aa84b7ddd1387986b4fe3ec2fae1b8a56ac496e3399.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "consumable_lightBulb_h1_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/d20e52b8896853613a6c1aa84b7ddd1387986b4fe3ec2fae1b8a56ac496e3399.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_trans__glass__clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_00/VisualMaterials/m_trans__glass__clean_a01",
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.02727273851633072,
+      "opacity": 1.0,
+      "textures": {}
+    }
+  },
+  "catalogImportVersion": 1
+}

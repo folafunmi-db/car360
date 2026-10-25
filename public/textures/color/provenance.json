@@ -10,17 +10,17 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "6f7f9860122cb0d88b43a6ef255da3b6cda275fecae70463758b0a30d2cd9848": {
-    "source": "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_painted_gray_a01_tile_orm.png",
+    "source": "coolingSystem_windshield_washer_reservoir_a01/simready_usd/Textures/t_metal_paintedRough_white_a01_tile_orm.png",
     "sourceSha256": "6f7f9860122cb0d88b43a6ef255da3b6cda275fecae70463758b0a30d2cd9848",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "52a7df4cd76a31c6f00b4bde562ec880ed4d4446793d9e2d91aecd6df94b2e92": {
-    "source": "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_alb.png",
+    "source": "bodyPart_grille_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_alb.png",
     "sourceSha256": "52a7df4cd76a31c6f00b4bde562ec880ed4d4446793d9e2d91aecd6df94b2e92",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc": {
-    "source": "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png",
+    "source": "bodyPart_grille_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png",
     "sourceSha256": "394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -35,12 +35,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "84446ff413f53f5a772c1b798f9426ae9af548ed3581a84b0348ad43e0ae85c0": {
-    "source": "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_alb.png",
+    "source": "engineComponent_timing_chain_tensioner_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_alb.png",
     "sourceSha256": "84446ff413f53f5a772c1b798f9426ae9af548ed3581a84b0348ad43e0ae85c0",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045": {
-    "source": "drivetrain_transfer_case_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png",
+    "source": "engineComponent_timing_chain_tensioner_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png",
     "sourceSha256": "b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -55,12 +55,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "a256461383279637552d0ce7c21d0b54d4db8b5238ae6637e4b4b8ad88042c44": {
-    "source": "drivetrain_transfer_case_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_alb.png",
+    "source": "bodyPart_tailLight_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_alb.png",
     "sourceSha256": "a256461383279637552d0ce7c21d0b54d4db8b5238ae6637e4b4b8ad88042c44",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "b481b6965cd5b4166332c8e3bd6bc1c51da44ac884bd6df5b785dec33c25469c": {
-    "source": "drivetrain_transfer_case_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_orm.png",
+    "source": "bodyPart_bumper_front_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_orm.png",
     "sourceSha256": "b481b6965cd5b4166332c8e3bd6bc1c51da44ac884bd6df5b785dec33c25469c",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -85,12 +85,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "a7765e297e26ad38cda8d081db4e51ea44e0ccc1eb8d427487c1a717bd590a3d": {
-    "source": "drivetrain_transmission_manual_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_alb.png",
+    "source": "bodyPart_exterior_roof_panel_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_alb.png",
     "sourceSha256": "a7765e297e26ad38cda8d081db4e51ea44e0ccc1eb8d427487c1a717bd590a3d",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9": {
-    "source": "drivetrain_transmission_manual_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png",
+    "source": "bodyPart_exterior_roof_panel_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png",
     "sourceSha256": "23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -105,12 +105,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "74fab2d505c4856048435abc2b466292a96f866172aaa4cd1202dbeea53e8762": {
-    "source": "drivetrain_transmission_manual_a01/simready_usd/Textures/t_plastic_black_b01_tile_alb.png",
+    "source": "bodyPart_headLight_left_a01/simready_usd/Textures/t_plastic_black_b01_tile_alb.png",
     "sourceSha256": "74fab2d505c4856048435abc2b466292a96f866172aaa4cd1202dbeea53e8762",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347": {
-    "source": "drivetrain_transmission_manual_a01/simready_usd/Textures/t_plastic_black_b01_tile_orm.png",
+    "source": "bodyPart_headLight_left_a01/simready_usd/Textures/t_plastic_emissive_a01_tile_orm.png",
     "sourceSha256": "0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -120,42 +120,42 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "8b7dc725b13765edf8872962b784b1f965e12d0826809afbd7757d198b908df3": {
-    "source": "drivetrain_transmission_manual_a01/simready_usd/Textures/t_plastic_red_a01_tile_alb.png",
+    "source": "consumable_lightBulb_h11_a01/simready_usd/Textures/t_plastic_red_a01_tile_alb.png",
     "sourceSha256": "8b7dc725b13765edf8872962b784b1f965e12d0826809afbd7757d198b908df3",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "fa399c8d5f221d3bcff5e82d5ee049145778b3aace5adad43e74cf6345cfb2a5": {
-    "source": "drivetrain_transmission_manual_a01/simready_usd/Textures/t_plastic_red_a01_tile_orm.png",
+    "source": "consumable_lightBulb_h11_a01/simready_usd/Textures/t_plastic_red_a01_tile_orm.png",
     "sourceSha256": "fa399c8d5f221d3bcff5e82d5ee049145778b3aace5adad43e74cf6345cfb2a5",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "fb0b238d43a1ca1e7adf83782629cd6f8fb5e2f7eb98bf42839e63aa0bdad223": {
-    "source": "drivetrain_transmission_manual_a01/simready_usd/Textures/t_plastic_glossy_white_a01_tile_alb.png",
+    "source": "coolingSystem_windshield_washer_reservoir_a01/simready_usd/Textures/t_plastic_glossy_white_a01_tile_alb.png",
     "sourceSha256": "fb0b238d43a1ca1e7adf83782629cd6f8fb5e2f7eb98bf42839e63aa0bdad223",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "9a4389739da9ee7325972569e730a32a98ddeb6903d46a8d26fc0a136078f5ad": {
-    "source": "drivetrain_transmission_manual_a01/simready_usd/Textures/t_plastic_glossy_white_a01_tile_orm.png",
+    "source": "coolingSystem_windshield_washer_reservoir_a01/simready_usd/Textures/t_plastic_glossy_white_a01_tile_orm.png",
     "sourceSha256": "9a4389739da9ee7325972569e730a32a98ddeb6903d46a8d26fc0a136078f5ad",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "6643a45636f62a056291378c9b62d3ae453176b458500478dec9d4c53692eea8": {
-    "source": "drivetrain_transmission_manual_a01/simready_usd/Textures/t_plastic_yellow_a01_tile_alb.png",
+    "source": "engineComponent_timing_chain_guide_a01/simready_usd/Textures/t_plastic_yellow_a01_tile_alb.png",
     "sourceSha256": "6643a45636f62a056291378c9b62d3ae453176b458500478dec9d4c53692eea8",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "2ac9dea18c5b6a1971addc6b3fd8a935853256b736aedb5fc5a6e105c1a1c9b7": {
-    "source": "drivetrain_transmission_manual_a01/simready_usd/Textures/t_plastic_yellow_a01_tile_orm.png",
+    "source": "engineComponent_timing_chain_guide_a01/simready_usd/Textures/t_plastic_yellow_a01_tile_orm.png",
     "sourceSha256": "2ac9dea18c5b6a1971addc6b3fd8a935853256b736aedb5fc5a6e105c1a1c9b7",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "e61898b1e1a7b64dba44ee6e3b8b0d66f873508c09e141394d5535d208d96b12": {
-    "source": "drivetrain_transmission_auto_a01/simready_usd/Textures/t_metal_steel_a01_tile_alb.png",
+    "source": "engineComponent_timing_chain_guide_a01/simready_usd/Textures/t_metal_steel_a01_tile_alb.png",
     "sourceSha256": "e61898b1e1a7b64dba44ee6e3b8b0d66f873508c09e141394d5535d208d96b12",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335": {
-    "source": "drivetrain_transmission_auto_a01/simready_usd/Textures/t_metal_steel_a01_tile_orm.png",
+    "source": "engineComponent_timing_chain_guide_a01/simready_usd/Textures/t_metal_steel_a01_tile_orm.png",
     "sourceSha256": "20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -165,32 +165,32 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "747fdfb0184e6b15f41f97e13f8d2befa3fc6e043d300221601abb8c5d3a235f": {
-    "source": "drivetrain_transmission_auto_a01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_alb.png",
+    "source": "coolingSystem_windshield_washer_reservoir_a01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_alb.png",
     "sourceSha256": "747fdfb0184e6b15f41f97e13f8d2befa3fc6e043d300221601abb8c5d3a235f",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "380c45c7a96f18c5778cbe9dd5dd07c2ef095a6ef43489058d91936a9af8d9cd": {
-    "source": "drivetrain_transmission_auto_a01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_orm.png",
+    "source": "coolingSystem_windshield_washer_reservoir_a01/simready_usd/Textures/t_rubber_glossy_black_a01_tile_orm.png",
     "sourceSha256": "380c45c7a96f18c5778cbe9dd5dd07c2ef095a6ef43489058d91936a9af8d9cd",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "bbb6a7fd1d0627aa44115b96a93c293d11b8eb164b5e0cbd767813644e47e65b": {
-    "source": "drivetrain_transmission_auto_a01/simready_usd/Textures/t_metal_glossy_a01_tile_alb.png",
+    "source": "airSystem_air_filter_box_a01/simready_usd/Textures/t_metal_glossy_a01_tile_alb.png",
     "sourceSha256": "bbb6a7fd1d0627aa44115b96a93c293d11b8eb164b5e0cbd767813644e47e65b",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "6d9b0891ee9d4a8dca391cfe5f0f0800d40754465d0b0ca25b95352565457e8d": {
-    "source": "drivetrain_transmission_auto_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png",
+    "source": "airSystem_air_filter_box_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png",
     "sourceSha256": "6d9b0891ee9d4a8dca391cfe5f0f0800d40754465d0b0ca25b95352565457e8d",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "b6bccbf9f0086817688c53c8203e3563034d5704e750f81e6ed866382613c6d3": {
-    "source": "drivetrain_transmission_auto_a01/simready_usd/Textures/t_plastic_black_a01_tile_alb.png",
+    "source": "bodyPart_side_skirt_left_a01/simready_usd/Textures/t_plastic_black_a01_tile_alb.png",
     "sourceSha256": "b6bccbf9f0086817688c53c8203e3563034d5704e750f81e6ed866382613c6d3",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9": {
-    "source": "drivetrain_transmission_auto_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png",
+    "source": "bodyPart_side_skirt_left_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png",
     "sourceSha256": "c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -285,12 +285,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "abd1a44e96a2192d073f407a033346f781ecb4806dbe9bb06786713c37ffbbf7": {
-    "source": "engineComponent_water_pump_a01/simready_usd/Textures/t_metal_chrome_a01_tile_alb.png",
+    "source": "bodyPart_tailLight_a01/simready_usd/Textures/t_metal_chrome_a01_tile_alb.png",
     "sourceSha256": "abd1a44e96a2192d073f407a033346f781ecb4806dbe9bb06786713c37ffbbf7",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "8929777eff60f6e624755f79c4a05bc69184664f911058bc150415af648ecbec": {
-    "source": "engineComponent_water_pump_a01/simready_usd/Textures/t_metal_chrome_a01_tile_orm.png",
+    "source": "bodyPart_headLight_left_a01/simready_usd/Textures/t_metal_chrome_a01_tile_orm.png",
     "sourceSha256": "8929777eff60f6e624755f79c4a05bc69184664f911058bc150415af648ecbec",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -300,7 +300,7 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "270ae3cafadb1af11047fa230ea5742b1fb891e2b09de05c862c4a575b4c4647": {
-    "source": "electricalSystem_engine_control_module_a01/simready_usd/Textures/t_metal_paintedMetallic_gray_a01_tile_orm.png",
+    "source": "bodyPart_bumper_front_a01/simready_usd/Textures/t_metal_paintedMetallic_gray_a01_tile_orm.png",
     "sourceSha256": "270ae3cafadb1af11047fa230ea5742b1fb891e2b09de05c862c4a575b4c4647",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -310,12 +310,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "f95b8ae369f4b0bf27f5e0ed027d9a7aa9455327f2b3d37cb53cc785b72fe89a": {
-    "source": "electricalSystem_engine_control_module_a01/simready_usd/Textures/t_plastic_rough_black_a01_tile_alb.png",
+    "source": "bodyPart_headLight_left_a01/simready_usd/Textures/t_plastic_rough_black_a01_tile_alb.png",
     "sourceSha256": "f95b8ae369f4b0bf27f5e0ed027d9a7aa9455327f2b3d37cb53cc785b72fe89a",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "6277f473ed654861fe5ab49366bb431f3c2f4486dea3389d4111b4b4354b08f5": {
-    "source": "electricalSystem_engine_control_module_a01/simready_usd/Textures/t_plastic_rough_black_a01_tile_orm.png",
+    "source": "bodyPart_grille_a01/simready_usd/Textures/t_plastic_rough_black_a01_tile_orm.png",
     "sourceSha256": "6277f473ed654861fe5ab49366bb431f3c2f4486dea3389d4111b4b4354b08f5",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -355,12 +355,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "27c57f024eb8eb2617bf13f85ea84c43935da379871996273261b618dbe556a3": {
-    "source": "bodyPart_car_view_mirror_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_alb.png",
+    "source": "bodyPart_fender_front_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_alb.png",
     "sourceSha256": "27c57f024eb8eb2617bf13f85ea84c43935da379871996273261b618dbe556a3",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "564b1b83c7f07e236f79d9e7767fe3ee45ac555bf58b3d904edfb3c07b68a212": {
-    "source": "bodyPart_car_view_mirror_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_orm.png",
+    "source": "bodyPart_fender_front_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_orm.png",
     "sourceSha256": "564b1b83c7f07e236f79d9e7767fe3ee45ac555bf58b3d904edfb3c07b68a212",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -415,17 +415,17 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "3ec67f9e1bf23eb38226c4722daaf691d0e4fef9313551cb27b1f2a1b6df5880": {
-    "source": "engineAssembly_v6_engine_a01/simready_usd/Textures/t_rubber_new_a01_tile_alb.png",
+    "source": "engineComponent_belt_serpentine_a01/simready_usd/Textures/t_rubber_new_a01_tile_alb.png",
     "sourceSha256": "3ec67f9e1bf23eb38226c4722daaf691d0e4fef9313551cb27b1f2a1b6df5880",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "60af1f5ed7df5be29668922a5be6f30e3d0ee1d52f3b3b865ca201def43f166e": {
-    "source": "engineAssembly_v6_engine_a01/simready_usd/Textures/t_rubber_new_a01_tile_orm.png",
+    "source": "engineComponent_belt_serpentine_a01/simready_usd/Textures/t_rubber_new_a01_tile_orm.png",
     "sourceSha256": "60af1f5ed7df5be29668922a5be6f30e3d0ee1d52f3b3b865ca201def43f166e",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "ed04854247be3caaa7d32802563147cd31651516e9ac7069798677eb3a221aa8": {
-    "source": "suspension_wheelHubABS_assembly_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_alb.png",
+    "source": "bodyPart_door_front_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_alb.png",
     "sourceSha256": "ed04854247be3caaa7d32802563147cd31651516e9ac7069798677eb3a221aa8",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -440,7 +440,7 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "8007e641dfcc7383f2c5a0bc470eeaf3c3277472c38a3de1b8b2366efad92674": {
-    "source": "suspension_strut_assembly_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_orm.png",
+    "source": "bodyPart_door_front_a01/simready_usd/Textures/t_metal_aluminiumBrushed_e01_tile_orm.png",
     "sourceSha256": "8007e641dfcc7383f2c5a0bc470eeaf3c3277472c38a3de1b8b2366efad92674",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -460,7 +460,7 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "8f2fecd0faff1f28426d6402944290f96b0302969582ff6fc4fc312b6de20b11": {
-    "source": "electricalSystem_starter_a01/simready_usd/Textures/t_plastic_gray_a01_tile_orm.png",
+    "source": "bodyPart_wiper_blades_a01/simready_usd/Textures/t_plastic_gray_a01_tile_orm.png",
     "sourceSha256": "8f2fecd0faff1f28426d6402944290f96b0302969582ff6fc4fc312b6de20b11",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -500,12 +500,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "16cc6fcd767b1a52bc032da59d969ff011623324d93fd9e5dc268490b0009dec": {
-    "source": "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_glossy_a01_tile_alb.png",
+    "source": "consumable_lightBulb_h1_a01/simready_usd/Textures/t_metal_glossy_a01_tile_alb.png",
     "sourceSha256": "16cc6fcd767b1a52bc032da59d969ff011623324d93fd9e5dc268490b0009dec",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "d20e52b8896853613a6c1aa84b7ddd1387986b4fe3ec2fae1b8a56ac496e3399": {
-    "source": "steeringSystem_power_steering_pump_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png",
+    "source": "consumable_lightBulb_h1_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png",
     "sourceSha256": "d20e52b8896853613a6c1aa84b7ddd1387986b4fe3ec2fae1b8a56ac496e3399",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -540,22 +540,22 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "6ccbd24783d1c29b78017d0d5749fd178abefbe8ec11ff9410fd0169cdf9d36b": {
-    "source": "suspension_coilover_rear_b01/simready_usd/Textures/t_suspension_coilover_rear_b01_alb.1001.png",
+    "source": "suspension_topMount_camperPlate_a01/simready_usd/Textures/t_suspension_topMount_camperPlate_a01_alb.1001.png",
     "sourceSha256": "6ccbd24783d1c29b78017d0d5749fd178abefbe8ec11ff9410fd0169cdf9d36b",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "670bbdea8a9c1c567c7d174a9706bd7913154f302380df38593c7068c9b4f78d": {
-    "source": "suspension_coilover_rear_b01/simready_usd/Textures/t_suspension_coilover_rear_b01_alb.1002.png",
+    "source": "suspension_topMount_camperPlate_a01/simready_usd/Textures/t_suspension_topMount_camperPlate_a01_alb.1002.png",
     "sourceSha256": "670bbdea8a9c1c567c7d174a9706bd7913154f302380df38593c7068c9b4f78d",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "b89eac62b7a0e33be20eed27e6b9a656a0f37303b13572d0919f8c0cd1f6aa4c": {
-    "source": "suspension_coilover_rear_b01/simready_usd/Textures/t_suspension_coilover_rear_b01_orm.1001.png",
+    "source": "suspension_topMount_camperPlate_a01/simready_usd/Textures/t_suspension_topMount_camperPlate_a01_orm.1001.png",
     "sourceSha256": "b89eac62b7a0e33be20eed27e6b9a656a0f37303b13572d0919f8c0cd1f6aa4c",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "b7fb6110782e4a4f0e6b55e63133b7bc74e02d78e8c6f6fa5a85cae95a617668": {
-    "source": "suspension_coilover_rear_b01/simready_usd/Textures/t_suspension_coilover_rear_b01_orm.1002.png",
+    "source": "suspension_topMount_camperPlate_a01/simready_usd/Textures/t_suspension_topMount_camperPlate_a01_orm.1002.png",
     "sourceSha256": "b7fb6110782e4a4f0e6b55e63133b7bc74e02d78e8c6f6fa5a85cae95a617668",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -645,12 +645,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "a0c183e0d0cf8a666a9aa05e9eead8c89a8a2b77266e9863bc42be5c56139d68": {
-    "source": "engineComponent_engine_mount_a01/simready_usd/Textures/t_metal_chromeStains_a01_tile_alb.png",
+    "source": "bodyPart_windscreen_a01/simready_usd/Textures/t_metal_chromeStains_a01_tile_alb.png",
     "sourceSha256": "a0c183e0d0cf8a666a9aa05e9eead8c89a8a2b77266e9863bc42be5c56139d68",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "b51b9d6398413b1c9b33bdfa8e763c05c6ff699c6eebf33ff33b9e1b937b543d": {
-    "source": "engineComponent_engine_mount_a01/simready_usd/Textures/t_metal_chromeStains_a01_tile_orm.png",
+    "source": "bodyPart_windscreen_a01/simready_usd/Textures/t_metal_chromeStains_a01_tile_orm.png",
     "sourceSha256": "b51b9d6398413b1c9b33bdfa8e763c05c6ff699c6eebf33ff33b9e1b937b543d",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -750,12 +750,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "e03228ddfb49cd5455918688dcd6730140c831379ab24787fb153f8557cdd2ad": {
-    "source": "consumable_air_filter_engine_a01/simready_usd/Textures/t_fabric_gray_c01_tile_alb.jpg",
+    "source": "consumable_cabin_filter_carbon_a01/simready_usd/Textures/t_fabric_gray_c01_tile_alb.jpg",
     "sourceSha256": "e03228ddfb49cd5455918688dcd6730140c831379ab24787fb153f8557cdd2ad",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "156ca05fe4e087ccc0defc20c25297182d47c6347d083509d4c7df13bf0cf53a": {
-    "source": "consumable_air_filter_engine_a01/simready_usd/Textures/t_fabric_c01_tile_orm.png",
+    "source": "consumable_cabin_filter_carbon_a01/simready_usd/Textures/t_fabric_c01_tile_orm.png",
     "sourceSha256": "156ca05fe4e087ccc0defc20c25297182d47c6347d083509d4c7df13bf0cf53a",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -770,12 +770,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "4b54c37b58c4dd43aeecb8b823577eb0000f6d37ec6b4ad3b18e7975eaad9332": {
-    "source": "engineComponent_idler_pulley_a01/simready_usd/Textures/t_plastic_black_a01_tile_alb.png",
+    "source": "consumable_lightBulb_h1_a01/simready_usd/Textures/t_plastic_black_a01_tile_alb.png",
     "sourceSha256": "4b54c37b58c4dd43aeecb8b823577eb0000f6d37ec6b4ad3b18e7975eaad9332",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "ba024787cf979d1c9382a5657a6bbd55eeab02400e12b7a217695c03dbdc5093": {
-    "source": "engineComponent_idler_pulley_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png",
+    "source": "consumable_lightBulb_h1_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png",
     "sourceSha256": "ba024787cf979d1c9382a5657a6bbd55eeab02400e12b7a217695c03dbdc5093",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -865,12 +865,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "5cb33cbee8f161b8342f0ec27544a1cffd0f96c70153dde9e19d8df5ce1da47b": {
-    "source": "steeringSystem_steering_wheel_b01/simready_usd/Textures/t_carbon_a01_tile_orm.png",
+    "source": "bodyPart_spoiler_a01/simready_usd/Textures/t_carbon_a01_tile_orm.png",
     "sourceSha256": "5cb33cbee8f161b8342f0ec27544a1cffd0f96c70153dde9e19d8df5ce1da47b",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "a6d8a0cc0d6224ae2043a5a4adb6ee5050f2baa044ed1e9c16046370679c52a2": {
-    "source": "steeringSystem_steering_wheel_b01/simready_usd/Textures/t_metal_powderMidgloss_gray_a01_tile_orm.png",
+    "source": "bodyPart_spoiler_a01/simready_usd/Textures/t_metal_powderMidgloss_gray_a01_tile_orm.png",
     "sourceSha256": "a6d8a0cc0d6224ae2043a5a4adb6ee5050f2baa044ed1e9c16046370679c52a2",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -910,12 +910,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "194ad479225d70650fd2e2f92563e48999c0deb0a2753260acbaefe38bc0940a": {
-    "source": "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_chromeClean_a01_tile_alb.png",
+    "source": "bodyPart_spoiler_a01/simready_usd/Textures/t_metal_chromeClean_a01_tile_alb.png",
     "sourceSha256": "194ad479225d70650fd2e2f92563e48999c0deb0a2753260acbaefe38bc0940a",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "ef42bfa0e588806865a94a3206b0dc256e216e700e2c426ad850c7343f7b9cae": {
-    "source": "brakeSystem_brake_master_cylinder_a01/simready_usd/Textures/t_metal_chromeClean_a01_tile_orm.png",
+    "source": "bodyPart_spoiler_a01/simready_usd/Textures/t_metal_chromeClean_a01_tile_orm.png",
     "sourceSha256": "ef42bfa0e588806865a94a3206b0dc256e216e700e2c426ad850c7343f7b9cae",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -975,12 +975,12 @@
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "4e63ebbafa3e4f2014300eb82d888723e340c878fa4f34665ad988800daf262d": {
-    "source": "consumable_hose_coolant_a01/simready_usd/Textures/t_factoryHose_alb.png",
+    "source": "consumable_hose_fuel_a01/simready_usd/Textures/t_factoryHose_alb.png",
     "sourceSha256": "4e63ebbafa3e4f2014300eb82d888723e340c878fa4f34665ad988800daf262d",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
   "7f364d051f079ea68fe5a9234da3f919cbf053e56844c4b28c31cc9f17ba60a3": {
-    "source": "consumable_hose_coolant_a01/simready_usd/Textures/t_factoryHose_orm.png",
+    "source": "consumable_hose_fuel_a01/simready_usd/Textures/t_factoryHose_orm.png",
     "sourceSha256": "7f364d051f079ea68fe5a9234da3f919cbf053e56844c4b28c31cc9f17ba60a3",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
@@ -1009,5 +1009,115 @@
     "sourceSha256": "1e9b38ab48c6928931b71a56ec741d19a7070c6c56c3b25195d3da493bb10207",
     "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
   },
-  "browserTextureResolution": "1024 pixels per UDIM tile; resized with Lanczos and losslessly WebP-encoded after resizing"
+  "browserTextureResolution": "1024 pixels per UDIM tile; resized with Lanczos and losslessly WebP-encoded after resizing",
+  "e9207ffb1c1c2131b491c00a8ccfdfffba3c62084e54c692b891341fd6a84286": {
+    "source": "consumable_belt_timing_a01/simready_usd/Textures/t_rubber_lined_black_a01_tile_alb.png",
+    "sourceSha256": "e9207ffb1c1c2131b491c00a8ccfdfffba3c62084e54c692b891341fd6a84286",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "a76f6cb7c55636ae8b0cc6b7065093a30a8b909379d58fd426f715bafb05a849": {
+    "source": "consumable_belt_timing_a01/simready_usd/Textures/t_rubber_lined_black_a01_tile_orm.png",
+    "sourceSha256": "a76f6cb7c55636ae8b0cc6b7065093a30a8b909379d58fd426f715bafb05a849",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "1dae0220e2f6142ad604acb4b55bd501f1bbc5c50922ceb2ed8c33725ec8755b": {
+    "source": "consumable_bearing_ball_a01/simready_usd/Textures/t_consumable_bearing_ball_a01_alb.png",
+    "sourceSha256": "1dae0220e2f6142ad604acb4b55bd501f1bbc5c50922ceb2ed8c33725ec8755b",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "f092cadc78eac29819040bd8db9e860ebdeb7fdb0e9b72d23ba35dfec3b42446": {
+    "source": "consumable_bearing_ball_a01/simready_usd/Textures/t_consumable_bearing_ball_a01_orm.png",
+    "sourceSha256": "f092cadc78eac29819040bd8db9e860ebdeb7fdb0e9b72d23ba35dfec3b42446",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "30a757c7c7ce1d9eaa965850730c92e8e2e4dadfad34ec4cd3861a8da58fb74b": {
+    "source": "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_alb.1001.png",
+    "sourceSha256": "30a757c7c7ce1d9eaa965850730c92e8e2e4dadfad34ec4cd3861a8da58fb74b",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "8631eecfbd073fbb58ab387b49a24a50b39d2b4c7661699b3f63ff23f70d70bc": {
+    "source": "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_alb.1002.png",
+    "sourceSha256": "8631eecfbd073fbb58ab387b49a24a50b39d2b4c7661699b3f63ff23f70d70bc",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "11e5c3d1a7cff580c599b145fa48e1c7e9b7c0ae58beb20443575d6157aef8c0": {
+    "source": "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_alb.1003.png",
+    "sourceSha256": "11e5c3d1a7cff580c599b145fa48e1c7e9b7c0ae58beb20443575d6157aef8c0",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "3282b7164e639e27190664c4ead79bd10e3b0a486b925c2af2ae267c2de63908": {
+    "source": "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_alb.1004.png",
+    "sourceSha256": "3282b7164e639e27190664c4ead79bd10e3b0a486b925c2af2ae267c2de63908",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "dff2c921190b646e427e186c6d565b422d3a558c085733289f2ff21133f0d4b3": {
+    "source": "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_rou.1001.png",
+    "sourceSha256": "dff2c921190b646e427e186c6d565b422d3a558c085733289f2ff21133f0d4b3",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "02afe1812de7ea1ea3eacfb6d9540ae4144ab5413b6dc543b14ce037eced136a": {
+    "source": "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_rou.1002.png",
+    "sourceSha256": "02afe1812de7ea1ea3eacfb6d9540ae4144ab5413b6dc543b14ce037eced136a",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "24f907d6f889ced13578958774b075a8e2955613e2919bc2a8133c38b0d9fede": {
+    "source": "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_rou.1003.png",
+    "sourceSha256": "24f907d6f889ced13578958774b075a8e2955613e2919bc2a8133c38b0d9fede",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "217f916f211cca437b9de93789a6bef1458f08de9be6c809e8854ee82b74301a": {
+    "source": "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_rou.1004.png",
+    "sourceSha256": "217f916f211cca437b9de93789a6bef1458f08de9be6c809e8854ee82b74301a",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "796b7c545e5aae391c375ef258cced5cea51b42a6036e3f05616974655d2d451": {
+    "source": "bodyPart_wiper_blades_a01/simready_usd/Textures/t_rubber_lined_black_a01_tile_alb.png",
+    "sourceSha256": "796b7c545e5aae391c375ef258cced5cea51b42a6036e3f05616974655d2d451",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "3cd39ada20b24e29df851d07d9f95599a7e65cdacedfe649c92d1bd605c448af": {
+    "source": "bodyPart_wiper_blades_a01/simready_usd/Textures/t_rubber_lined_black_a01_tile_orm.png",
+    "sourceSha256": "3cd39ada20b24e29df851d07d9f95599a7e65cdacedfe649c92d1bd605c448af",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "ae9a3981dd2bbb1d87bfd5998a2a7f5fa0035246160f933837beee708f1a1f2c": {
+    "source": "consumable_cabin_filter_carbon_a01/simready_usd/Textures/t_cardboard_standard_white_a01_tile_alb.png",
+    "sourceSha256": "ae9a3981dd2bbb1d87bfd5998a2a7f5fa0035246160f933837beee708f1a1f2c",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "01af5071a5fe63725809dc0ca577434c75dc39e91fec45cf358538deac3d5544": {
+    "source": "consumable_cabin_filter_carbon_a01/simready_usd/Textures/t_cardboard_standard_white_a01_tile_orm.png",
+    "sourceSha256": "01af5071a5fe63725809dc0ca577434c75dc39e91fec45cf358538deac3d5544",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "b9e1fc5f1ed4b0aa327158d8fc1eda99b77bd30a8fe48aaec92215f80dce73b7": {
+    "source": "bodyPart_interior_roof_panel_a01/simready_usd/Textures/t_fabric_black_p01_tile_alb.jpg",
+    "sourceSha256": "b9e1fc5f1ed4b0aa327158d8fc1eda99b77bd30a8fe48aaec92215f80dce73b7",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "9a80c90cb856d5f8226dcd4be767fbd6897e4ad9e540e3067e914b36a7627864": {
+    "source": "bodyPart_interior_roof_panel_a01/simready_usd/Textures/t_fabric_p01_tile_orm.png",
+    "sourceSha256": "9a80c90cb856d5f8226dcd4be767fbd6897e4ad9e540e3067e914b36a7627864",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "d78818b592e14014f2b6d68947a3ddcca7648a1dac0a952310168483e4dc9525": {
+    "source": "bodyPart_interior_roof_panel_a01/simready_usd/Textures/t_fabric_black_c01_tile_alb.jpg",
+    "sourceSha256": "d78818b592e14014f2b6d68947a3ddcca7648a1dac0a952310168483e4dc9525",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "c0244a0a641dc0a1d1ffa4eae12d18c015582ac4f21a4d1c58f18081b8f7664e": {
+    "source": "consumable_fuse_mini_yellow_a01/simready_usd/Textures/t_consumable_fuse_mini_yellow_a01_alb.png",
+    "sourceSha256": "c0244a0a641dc0a1d1ffa4eae12d18c015582ac4f21a4d1c58f18081b8f7664e",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "809f3136f4b66aa7994575f96580f0d6deb535f0776bac4d0ec927db2cd69dd4": {
+    "source": "consumable_fuse_mini_yellow_a01/simready_usd/Textures/t_consumable_fuse_mini_yellow_a01_orm.png",
+    "sourceSha256": "809f3136f4b66aa7994575f96580f0d6deb535f0776bac4d0ec927db2cd69dd4",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  },
+  "caed5c7bf941bde474a556972e50cd26299fe3f5f58e1abdc8e99fba5ea12f4b": {
+    "source": "engine_gasket_intakeManifold_a01/simready_usd/Textures/t_rubber_matSurface_a01_tile_orm.png",
+    "sourceSha256": "caed5c7bf941bde474a556972e50cd26299fe3f5f58e1abdc8e99fba5ea12f4b",
+    "encoding": "Source textures limited to 1024 pixels per tile with Lanczos; lossless WebP encoding after resizing"
+  }
 }

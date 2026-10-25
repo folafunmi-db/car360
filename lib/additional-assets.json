@@ -3925,5 +3925,1487 @@
       "label": "Upper cabin / windshield",
       "detail": "Approximate teaching position in a generic vehicle. It mounts near the upper windshield or roof area in a conventional passenger car."
     }
+  },
+  {
+    "id": "serpentine-belt",
+    "title": "Serpentine belt",
+    "package": "engineComponent_belt_serpentine_a01",
+    "category": "Engine accessories",
+    "short": "Serpentine belt",
+    "eyebrow": "Understand the engine accessories",
+    "description": "An accessory belt carries engine rotation to belt-driven equipment.",
+    "function": "An accessory belt carries engine rotation to belt-driven equipment.",
+    "principle": "Its flexible ribbed surface follows the grooves of accessory pulleys. A tensioner helps maintain contact.",
+    "connection": "The belt runs around the crankshaft pulley and the accessories used by the particular engine.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An accessory belt carries engine rotation to belt-driven equipment."
+      },
+      {
+        "title": "How it works",
+        "body": "Its flexible ribbed surface follows the grooves of accessory pulleys. A tensioner helps maintain contact."
+      },
+      {
+        "title": "Where it connects",
+        "body": "The belt runs around the crankshaft pulley and the accessories used by the particular engine."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.3,
+        0.7,
+        0
+      ],
+      "yaw": 0,
+      "label": "Engine accessory drive",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "timing-belt",
+    "title": "Timing belt",
+    "package": "consumable_belt_timing_a01",
+    "category": "Engine accessories",
+    "short": "Timing belt",
+    "eyebrow": "Understand the engine accessories",
+    "description": "A timing belt synchronizes crankshaft and camshaft rotation.",
+    "function": "A timing belt synchronizes crankshaft and camshaft rotation.",
+    "principle": "Teeth engage matching sprockets to maintain the timing relationship. It has a different role from an accessory belt.",
+    "connection": "It connects the engine timing sprockets; the routing depends on the engine.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A timing belt synchronizes crankshaft and camshaft rotation."
+      },
+      {
+        "title": "How it works",
+        "body": "Teeth engage matching sprockets to maintain the timing relationship. It has a different role from an accessory belt."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects the engine timing sprockets; the routing depends on the engine."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.3,
+        0.7,
+        0
+      ],
+      "yaw": 0,
+      "label": "Engine timing drive",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "timing-chain-guide",
+    "title": "Timing chain guide",
+    "package": "engineComponent_timing_chain_guide_a01",
+    "category": "Engine accessories",
+    "short": "Timing chain guide",
+    "eyebrow": "Understand the engine accessories",
+    "description": "A timing chain guide supports and directs the chain along its intended path.",
+    "function": "A timing chain guide supports and directs the chain along its intended path.",
+    "principle": "The chain runs along a wear surface supported by the guide structure.",
+    "connection": "The guide mounts beside the timing chain.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A timing chain guide supports and directs the chain along its intended path."
+      },
+      {
+        "title": "How it works",
+        "body": "The chain runs along a wear surface supported by the guide structure."
+      },
+      {
+        "title": "Where it connects",
+        "body": "The guide mounts beside the timing chain."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.3,
+        0.7,
+        0
+      ],
+      "yaw": 0,
+      "label": "Engine timing drive",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "timing-chain-tensioner",
+    "title": "Timing chain tensioner",
+    "package": "engineComponent_timing_chain_tensioner_a01",
+    "category": "Engine accessories",
+    "short": "Timing chain tensioner",
+    "eyebrow": "Understand the engine accessories",
+    "description": "A timing chain tensioner takes up slack in the timing drive.",
+    "function": "A timing chain tensioner takes up slack in the timing drive.",
+    "principle": "It loads the chain or its guide. Spring and hydraulic arrangements differ between engines.",
+    "connection": "It works with the timing chain and guide.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A timing chain tensioner takes up slack in the timing drive."
+      },
+      {
+        "title": "How it works",
+        "body": "It loads the chain or its guide. Spring and hydraulic arrangements differ between engines."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It works with the timing chain and guide."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.3,
+        0.7,
+        0
+      ],
+      "yaw": 0,
+      "label": "Engine timing drive",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "timing-chain-clip",
+    "title": "Timing drive retaining clip",
+    "package": "engineComponent_timing_chain_clip_a01",
+    "category": "Engine accessories",
+    "short": "Timing drive retaining clip",
+    "eyebrow": "Understand the engine accessories",
+    "description": "This retaining clip belongs to the engine timing-drive hardware.",
+    "function": "This retaining clip belongs to the engine timing-drive hardware.",
+    "principle": "Its formed metal body and mounting holes provide retaining and attachment surfaces. The exact mating hardware is not established by this model.",
+    "connection": "It attaches within the timing-drive area; vehicle-specific fitment is not supplied.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This retaining clip belongs to the engine timing-drive hardware."
+      },
+      {
+        "title": "How it works",
+        "body": "Its formed metal body and mounting holes provide retaining and attachment surfaces. The exact mating hardware is not established by this model."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It attaches within the timing-drive area; vehicle-specific fitment is not supplied."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.3,
+        0.7,
+        0
+      ],
+      "yaw": 0,
+      "label": "Engine timing drive",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "intake-manifold-gasket",
+    "title": "Intake manifold gasket",
+    "package": "engine_gasket_intakeManifold_a01",
+    "category": "Fuel & intake",
+    "short": "Intake manifold gasket",
+    "eyebrow": "Understand the fuel & intake",
+    "description": "An intake manifold gasket seals the manifold joint against unwanted leakage.",
+    "function": "An intake manifold gasket seals the manifold joint against unwanted leakage.",
+    "principle": "Its sealing contour follows the mating ports and surfaces. The passages it seals depend on the engine.",
+    "connection": "It sits between the intake manifold and its mating engine surface.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An intake manifold gasket seals the manifold joint against unwanted leakage."
+      },
+      {
+        "title": "How it works",
+        "body": "Its sealing contour follows the mating ports and surfaces. The passages it seals depend on the engine."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It sits between the intake manifold and its mating engine surface."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.3,
+        0.7,
+        0
+      ],
+      "yaw": 0,
+      "label": "Intake manifold joint",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "strut-top-mount",
+    "title": "Strut top mount / camber plate",
+    "package": "suspension_topMount_camperPlate_a01",
+    "category": "Suspension",
+    "short": "Strut top mount / camber plate",
+    "eyebrow": "Understand the suspension",
+    "description": "An upper strut mount connects a suspension strut to the vehicle body.",
+    "function": "An upper strut mount connects a suspension strut to the vehicle body.",
+    "principle": "The mounting structure transfers suspension forces. Some designs incorporate a bearing or alignment adjustment.",
+    "connection": "It mounts at the top of a suspension tower.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An upper strut mount connects a suspension strut to the vehicle body."
+      },
+      {
+        "title": "How it works",
+        "body": "The mounting structure transfers suspension forces. Some designs incorporate a bearing or alignment adjustment."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It mounts at the top of a suspension tower."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.75,
+        0.78
+      ],
+      "yaw": 0,
+      "label": "Suspension tower",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "cabin-filter",
+    "title": "Cabin air filter",
+    "package": "consumable_cabin_filter_carbon_a01",
+    "category": "Body & structure",
+    "short": "Cabin air filter",
+    "eyebrow": "Understand the body & structure",
+    "description": "A cabin filter cleans air entering the passenger ventilation system.",
+    "function": "A cabin filter cleans air entering the passenger ventilation system.",
+    "principle": "Its filter medium captures airborne particles. Activated-carbon media can also reduce some odors.",
+    "connection": "It fits in the cabin air intake or HVAC filter housing.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A cabin filter cleans air entering the passenger ventilation system."
+      },
+      {
+        "title": "How it works",
+        "body": "Its filter medium captures airborne particles. Activated-carbon media can also reduce some odors."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It fits in the cabin air intake or HVAC filter housing."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.65,
+        0.8,
+        0
+      ],
+      "yaw": 0,
+      "label": "Cabin ventilation intake",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "air-filter-housing",
+    "title": "Air filter housing",
+    "package": "airSystem_air_filter_box_a01",
+    "category": "Fuel & intake",
+    "short": "Air filter housing",
+    "eyebrow": "Understand the fuel & intake",
+    "description": "An air filter housing supports the engine air filter and directs intake airflow.",
+    "function": "An air filter housing supports the engine air filter and directs intake airflow.",
+    "principle": "The enclosure routes incoming air through the filtering element.",
+    "connection": "It joins the air inlet to the downstream intake duct.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An air filter housing supports the engine air filter and directs intake airflow."
+      },
+      {
+        "title": "How it works",
+        "body": "The enclosure routes incoming air through the filtering element."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It joins the air inlet to the downstream intake duct."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.2,
+        0.8,
+        -0.35
+      ],
+      "yaw": 0,
+      "label": "Engine air intake",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "ball-bearing",
+    "title": "Ball bearing",
+    "package": "consumable_bearing_ball_a01",
+    "category": "Drivetrain",
+    "short": "Ball bearing",
+    "eyebrow": "Understand the drivetrain",
+    "description": "A ball bearing supports relative rotation between its inner and outer rings.",
+    "function": "A ball bearing supports relative rotation between its inner and outer rings.",
+    "principle": "Balls roll along raceways. The specific design determines its load capacity and permitted load directions.",
+    "connection": "Bearings support rotating shafts or hubs in many vehicle systems.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A ball bearing supports relative rotation between its inner and outer rings."
+      },
+      {
+        "title": "How it works",
+        "body": "Balls roll along raceways. The specific design determines its load capacity and permitted load directions."
+      },
+      {
+        "title": "Where it connects",
+        "body": "Bearings support rotating shafts or hubs in many vehicle systems."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.36,
+        0.86
+      ],
+      "yaw": 0,
+      "label": "Rotating shaft or hub",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "oil-seal",
+    "title": "Oil seal",
+    "package": "consumable_oil_seal_large_b01",
+    "category": "Engine accessories",
+    "short": "Oil seal",
+    "eyebrow": "Understand the engine accessories",
+    "description": "A shaft oil seal helps retain lubricant and exclude contamination at a rotating interface.",
+    "function": "A shaft oil seal helps retain lubricant and exclude contamination at a rotating interface.",
+    "principle": "A sealing lip runs against the shaft while the outer body locates in a housing.",
+    "connection": "It fits between a shaft and its surrounding housing.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A shaft oil seal helps retain lubricant and exclude contamination at a rotating interface."
+      },
+      {
+        "title": "How it works",
+        "body": "A sealing lip runs against the shaft while the outer body locates in a housing."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It fits between a shaft and its surrounding housing."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.3,
+        0.7,
+        0
+      ],
+      "yaw": 0,
+      "label": "Shaft housing interface",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "fuel-hose",
+    "title": "Fuel hose",
+    "package": "consumable_hose_fuel_a01",
+    "category": "Fuel & intake",
+    "short": "Fuel hose",
+    "eyebrow": "Understand the fuel & intake",
+    "description": "A fuel hose carries fuel between supply-system connections.",
+    "function": "A fuel hose carries fuel between supply-system connections.",
+    "principle": "The hose construction must suit its intended fuel, temperature and pressure. These ratings are not established by this model.",
+    "connection": "It connects sections of a vehicle fuel supply system.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A fuel hose carries fuel between supply-system connections."
+      },
+      {
+        "title": "How it works",
+        "body": "The hose construction must suit its intended fuel, temperature and pressure. These ratings are not established by this model."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects sections of a vehicle fuel supply system."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.3,
+        0.2,
+        0.3
+      ],
+      "yaw": 0,
+      "label": "Fuel supply line",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "washer-reservoir",
+    "title": "Windscreen washer reservoir",
+    "package": "coolingSystem_windshield_washer_reservoir_a01",
+    "category": "Body & structure",
+    "short": "Windscreen washer reservoir",
+    "eyebrow": "Understand the body & structure",
+    "description": "A washer reservoir stores fluid for cleaning the vehicle glass.",
+    "function": "A washer reservoir stores fluid for cleaning the vehicle glass.",
+    "principle": "A washer pump draws fluid from the reservoir and sends it toward the spray nozzles.",
+    "connection": "It supplies the windscreen washer circuit; some vehicles also supply other washer jets.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A washer reservoir stores fluid for cleaning the vehicle glass."
+      },
+      {
+        "title": "How it works",
+        "body": "A washer pump draws fluid from the reservoir and sends it toward the spray nozzles."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It supplies the windscreen washer circuit; some vehicles also supply other washer jets."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.2,
+        0.8,
+        -0.35
+      ],
+      "yaw": 0,
+      "label": "Front washer system",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "automotive-relay",
+    "title": "Automotive relay",
+    "package": "consumable_fuse_relay_a01",
+    "category": "Electrical",
+    "short": "Automotive relay",
+    "eyebrow": "Understand the electrical",
+    "description": "A relay lets a control circuit switch a separate electrical load.",
+    "function": "A relay lets a control circuit switch a separate electrical load.",
+    "principle": "In an electromechanical relay, an energized coil moves contacts. Other relay designs use electronics.",
+    "connection": "It connects a control signal to the switching path for a vehicle circuit.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A relay lets a control circuit switch a separate electrical load."
+      },
+      {
+        "title": "How it works",
+        "body": "In an electromechanical relay, an energized coil moves contacts. Other relay designs use electronics."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects a control signal to the switching path for a vehicle circuit."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.2,
+        0.8,
+        -0.35
+      ],
+      "yaw": 0,
+      "label": "Vehicle relay box",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "cartridge-fuse",
+    "title": "Cartridge fuse",
+    "package": "consumable_fuse_mini_yellow_a01",
+    "category": "Electrical",
+    "short": "Cartridge fuse",
+    "eyebrow": "Understand the electrical",
+    "description": "A fuse protects an electrical circuit by opening under specified overcurrent conditions.",
+    "function": "A fuse protects an electrical circuit by opening under specified overcurrent conditions.",
+    "principle": "A calibrated element melts when its operating limits are exceeded. The correct rating and type depend on the circuit.",
+    "connection": "It connects in series with the circuit it protects.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A fuse protects an electrical circuit by opening under specified overcurrent conditions."
+      },
+      {
+        "title": "How it works",
+        "body": "A calibrated element melts when its operating limits are exceeded. The correct rating and type depend on the circuit."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects in series with the circuit it protects."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.2,
+        0.8,
+        -0.35
+      ],
+      "yaw": 0,
+      "label": "Electrical circuit protection",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "h1-bulb",
+    "title": "H1 headlight bulb",
+    "package": "consumable_lightBulb_h1_a01",
+    "category": "Electrical",
+    "short": "H1 headlight bulb",
+    "eyebrow": "Understand the electrical",
+    "description": "An automotive bulb converts electrical energy into visible light.",
+    "function": "An automotive bulb converts electrical energy into visible light.",
+    "principle": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp.",
+    "connection": "This bulb format is used in a headlight in suitable vehicles; the vehicle specifies the correct bulb.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An automotive bulb converts electrical energy into visible light."
+      },
+      {
+        "title": "How it works",
+        "body": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp."
+      },
+      {
+        "title": "Where it connects",
+        "body": "This bulb format is used in a headlight in suitable vehicles; the vehicle specifies the correct bulb."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.95,
+        0.75,
+        0.65
+      ],
+      "yaw": 0,
+      "label": "Vehicle lamp",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "h7-bulb",
+    "title": "H7 headlight bulb",
+    "package": "consumable_lightBulb_h7_a01",
+    "category": "Electrical",
+    "short": "H7 headlight bulb",
+    "eyebrow": "Understand the electrical",
+    "description": "An automotive bulb converts electrical energy into visible light.",
+    "function": "An automotive bulb converts electrical energy into visible light.",
+    "principle": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp.",
+    "connection": "This bulb format is used in a headlight in suitable vehicles; the vehicle specifies the correct bulb.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An automotive bulb converts electrical energy into visible light."
+      },
+      {
+        "title": "How it works",
+        "body": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp."
+      },
+      {
+        "title": "Where it connects",
+        "body": "This bulb format is used in a headlight in suitable vehicles; the vehicle specifies the correct bulb."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.95,
+        0.75,
+        0.65
+      ],
+      "yaw": 0,
+      "label": "Vehicle lamp",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "h11-bulb",
+    "title": "H11 automotive bulb",
+    "package": "consumable_lightBulb_h11_a01",
+    "category": "Electrical",
+    "short": "H11 automotive bulb",
+    "eyebrow": "Understand the electrical",
+    "description": "An automotive bulb converts electrical energy into visible light.",
+    "function": "An automotive bulb converts electrical energy into visible light.",
+    "principle": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp.",
+    "connection": "This bulb format is used in a headlight or fog lamp in suitable vehicles; the vehicle specifies the correct bulb.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An automotive bulb converts electrical energy into visible light."
+      },
+      {
+        "title": "How it works",
+        "body": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp."
+      },
+      {
+        "title": "Where it connects",
+        "body": "This bulb format is used in a headlight or fog lamp in suitable vehicles; the vehicle specifies the correct bulb."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.95,
+        0.75,
+        0.65
+      ],
+      "yaw": 0,
+      "label": "Vehicle lamp",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "p21w-bulb",
+    "title": "P21W bulb",
+    "package": "consumable_lightBulb_p21w_clear_a01",
+    "category": "Electrical",
+    "short": "P21W bulb",
+    "eyebrow": "Understand the electrical",
+    "description": "An automotive bulb converts electrical energy into visible light.",
+    "function": "An automotive bulb converts electrical energy into visible light.",
+    "principle": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp.",
+    "connection": "This bulb format is used in a signal lamp in suitable vehicles; the vehicle specifies the correct bulb.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An automotive bulb converts electrical energy into visible light."
+      },
+      {
+        "title": "How it works",
+        "body": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp."
+      },
+      {
+        "title": "Where it connects",
+        "body": "This bulb format is used in a signal lamp in suitable vehicles; the vehicle specifies the correct bulb."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.95,
+        0.75,
+        0.65
+      ],
+      "yaw": 0,
+      "label": "Vehicle lamp",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "py21w-bulb",
+    "title": "PY21W amber bulb",
+    "package": "consumable_lightBulb_py21w_amber_a01",
+    "category": "Electrical",
+    "short": "PY21W amber bulb",
+    "eyebrow": "Understand the electrical",
+    "description": "An automotive bulb converts electrical energy into visible light.",
+    "function": "An automotive bulb converts electrical energy into visible light.",
+    "principle": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp.",
+    "connection": "This bulb format is used in a turn indicator in suitable vehicles; the vehicle specifies the correct bulb.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An automotive bulb converts electrical energy into visible light."
+      },
+      {
+        "title": "How it works",
+        "body": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp."
+      },
+      {
+        "title": "Where it connects",
+        "body": "This bulb format is used in a turn indicator in suitable vehicles; the vehicle specifies the correct bulb."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.95,
+        0.75,
+        0.65
+      ],
+      "yaw": 0,
+      "label": "Vehicle lamp",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "w5w-bulb",
+    "title": "W5W bulb",
+    "package": "consumable_lightBulb_w5w_a01",
+    "category": "Electrical",
+    "short": "W5W bulb",
+    "eyebrow": "Understand the electrical",
+    "description": "An automotive bulb converts electrical energy into visible light.",
+    "function": "An automotive bulb converts electrical energy into visible light.",
+    "principle": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp.",
+    "connection": "This bulb format is used in a small position or interior lamp in suitable vehicles; the vehicle specifies the correct bulb.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An automotive bulb converts electrical energy into visible light."
+      },
+      {
+        "title": "How it works",
+        "body": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp."
+      },
+      {
+        "title": "Where it connects",
+        "body": "This bulb format is used in a small position or interior lamp in suitable vehicles; the vehicle specifies the correct bulb."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.95,
+        0.75,
+        0.65
+      ],
+      "yaw": 0,
+      "label": "Vehicle lamp",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "c5w-bulb",
+    "title": "C5W festoon bulb",
+    "package": "consumable_lightBulb_c5w_a01",
+    "category": "Electrical",
+    "short": "C5W festoon bulb",
+    "eyebrow": "Understand the electrical",
+    "description": "An automotive bulb converts electrical energy into visible light.",
+    "function": "An automotive bulb converts electrical energy into visible light.",
+    "principle": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp.",
+    "connection": "This bulb format is used in a interior or number-plate lamp in suitable vehicles; the vehicle specifies the correct bulb.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "An automotive bulb converts electrical energy into visible light."
+      },
+      {
+        "title": "How it works",
+        "body": "In a filament bulb, electrical current heats the filament until it emits light. The base locates the bulb in the lamp."
+      },
+      {
+        "title": "Where it connects",
+        "body": "This bulb format is used in a interior or number-plate lamp in suitable vehicles; the vehicle specifies the correct bulb."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.95,
+        0.75,
+        0.65
+      ],
+      "yaw": 0,
+      "label": "Vehicle lamp",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "headlight",
+    "title": "Headlight assembly",
+    "package": "bodyPart_headLight_left_a01",
+    "category": "Electrical",
+    "short": "Headlight assembly",
+    "eyebrow": "Understand the electrical",
+    "description": "A headlight illuminates the road ahead and helps make the vehicle visible.",
+    "function": "A headlight illuminates the road ahead and helps make the vehicle visible.",
+    "principle": "The light source and optical surfaces shape the beam; the housing supports and protects the assembly.",
+    "connection": "It mounts at the front of the vehicle and connects to the lighting circuit.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A headlight illuminates the road ahead and helps make the vehicle visible."
+      },
+      {
+        "title": "How it works",
+        "body": "The light source and optical surfaces shape the beam; the housing supports and protects the assembly."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It mounts at the front of the vehicle and connects to the lighting circuit."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.95,
+        0.75,
+        0.65
+      ],
+      "yaw": 0,
+      "label": "Front lighting",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "tail-light",
+    "title": "Tail light assembly",
+    "package": "bodyPart_tailLight_a01",
+    "category": "Electrical",
+    "short": "Tail light assembly",
+    "eyebrow": "Understand the electrical",
+    "description": "A rear lamp assembly provides rearward lighting and signaling functions.",
+    "function": "A rear lamp assembly provides rearward lighting and signaling functions.",
+    "principle": "Separate lamp sections may serve tail, stop, indicator or reversing functions depending on the vehicle.",
+    "connection": "It mounts at the rear of the vehicle and connects to the lighting circuit.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A rear lamp assembly provides rearward lighting and signaling functions."
+      },
+      {
+        "title": "How it works",
+        "body": "Separate lamp sections may serve tail, stop, indicator or reversing functions depending on the vehicle."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It mounts at the rear of the vehicle and connects to the lighting circuit."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -1.95,
+        0.75,
+        0.65
+      ],
+      "yaw": 0,
+      "label": "Rear lighting",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "wiper-blade",
+    "title": "Wiper blade",
+    "package": "bodyPart_wiper_blades_a01",
+    "category": "Body & structure",
+    "short": "Wiper blade",
+    "eyebrow": "Understand the body & structure",
+    "description": "A wiper blade clears water and washer fluid from vehicle glass.",
+    "function": "A wiper blade clears water and washer fluid from vehicle glass.",
+    "principle": "A flexible wiping edge follows the glass surface as the wiper arm moves it.",
+    "connection": "The blade attaches to a wiper arm.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "A wiper blade clears water and washer fluid from vehicle glass."
+      },
+      {
+        "title": "How it works",
+        "body": "A flexible wiping edge follows the glass surface as the wiper arm moves it."
+      },
+      {
+        "title": "Where it connects",
+        "body": "The blade attaches to a wiper arm."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.65,
+        1,
+        0.3
+      ],
+      "yaw": 0,
+      "label": "Base of windscreen",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "windscreen",
+    "title": "Windscreen",
+    "package": "bodyPart_windscreen_a01",
+    "category": "Body & structure",
+    "short": "Windscreen",
+    "eyebrow": "Understand the body & structure",
+    "description": "The windscreen provides forward visibility while enclosing the front of the cabin.",
+    "function": "The windscreen provides forward visibility while enclosing the front of the cabin.",
+    "principle": "Its curved glazing is shaped to the body opening. Vehicle glazing construction depends on the application.",
+    "connection": "It fits the front cabin opening and seals to the surrounding body.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "The windscreen provides forward visibility while enclosing the front of the cabin."
+      },
+      {
+        "title": "How it works",
+        "body": "Its curved glazing is shaped to the body opening. Vehicle glazing construction depends on the application."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It fits the front cabin opening and seals to the surrounding body."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.55,
+        1.1,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front cabin glazing",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "bonnet",
+    "title": "Bonnet / hood",
+    "package": "bodyPart_hood_a01",
+    "category": "Body & structure",
+    "short": "Bonnet / hood",
+    "eyebrow": "Understand the body & structure",
+    "description": "This panel covers the engine compartment.",
+    "function": "This panel covers the engine compartment.",
+    "principle": "It opens on hinges to provide access to the compartment beneath.",
+    "connection": "Hinges and a latch connect the panel to the body.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This panel covers the engine compartment."
+      },
+      {
+        "title": "How it works",
+        "body": "It opens on hinges to provide access to the compartment beneath."
+      },
+      {
+        "title": "Where it connects",
+        "body": "Hinges and a latch connect the panel to the body."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.3,
+        1,
+        0
+      ],
+      "yaw": 0,
+      "label": "Engine compartment cover",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "front-door",
+    "title": "Front door",
+    "package": "bodyPart_door_front_a01",
+    "category": "Body & structure",
+    "short": "Front door",
+    "eyebrow": "Understand the body & structure",
+    "description": "This panel provides access to the front seating area.",
+    "function": "This panel provides access to the front seating area.",
+    "principle": "A hinged panel closes the cabin opening. The vehicle door assembly also carries its latch, glazing and other equipment.",
+    "connection": "It connects to the body through hinges and a latch.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This panel provides access to the front seating area."
+      },
+      {
+        "title": "How it works",
+        "body": "A hinged panel closes the cabin opening. The vehicle door assembly also carries its latch, glazing and other equipment."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects to the body through hinges and a latch."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0.3,
+        0.8,
+        0.85
+      ],
+      "yaw": 0,
+      "label": "Front cabin side",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "rear-door",
+    "title": "Rear door",
+    "package": "bodyPart_door_rear_a01",
+    "category": "Body & structure",
+    "short": "Rear door",
+    "eyebrow": "Understand the body & structure",
+    "description": "This panel provides access to the rear seating area.",
+    "function": "This panel provides access to the rear seating area.",
+    "principle": "A hinged panel closes the rear cabin opening. Its equipment varies by vehicle.",
+    "connection": "It connects to the body through hinges and a latch.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This panel provides access to the rear seating area."
+      },
+      {
+        "title": "How it works",
+        "body": "A hinged panel closes the rear cabin opening. Its equipment varies by vehicle."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It connects to the body through hinges and a latch."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -0.6,
+        0.8,
+        0.85
+      ],
+      "yaw": 0,
+      "label": "Rear cabin side",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "front-bumper",
+    "title": "Front bumper cover",
+    "package": "bodyPart_bumper_front_a01",
+    "category": "Body & structure",
+    "short": "Front bumper cover",
+    "eyebrow": "Understand the body & structure",
+    "description": "This panel forms the outer front bumper surface.",
+    "function": "This panel forms the outer front bumper surface.",
+    "principle": "The cover provides exterior shape and attachment surfaces. It is distinct from the structural reinforcement behind it.",
+    "connection": "It attaches to the front body mounting structure.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This panel forms the outer front bumper surface."
+      },
+      {
+        "title": "How it works",
+        "body": "The cover provides exterior shape and attachment surfaces. It is distinct from the structural reinforcement behind it."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It attaches to the front body mounting structure."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        2.1,
+        0.4,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front bodywork",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "rear-bumper",
+    "title": "Rear bumper cover",
+    "package": "bodyPart_bumper_rear_a01",
+    "category": "Body & structure",
+    "short": "Rear bumper cover",
+    "eyebrow": "Understand the body & structure",
+    "description": "This panel forms the outer rear bumper surface.",
+    "function": "This panel forms the outer rear bumper surface.",
+    "principle": "The cover provides exterior shape and attachment surfaces. Its hidden impact structure is not established by the cover model.",
+    "connection": "It attaches to the rear body mounting structure.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This panel forms the outer rear bumper surface."
+      },
+      {
+        "title": "How it works",
+        "body": "The cover provides exterior shape and attachment surfaces. Its hidden impact structure is not established by the cover model."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It attaches to the rear body mounting structure."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -2.1,
+        0.4,
+        0
+      ],
+      "yaw": 0,
+      "label": "Rear bodywork",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "front-fender",
+    "title": "Front wing / fender",
+    "package": "bodyPart_fender_front_a01",
+    "category": "Body & structure",
+    "short": "Front wing / fender",
+    "eyebrow": "Understand the body & structure",
+    "description": "This panel encloses the body area beside the front wheel.",
+    "function": "This panel encloses the body area beside the front wheel.",
+    "principle": "The curved wheel opening provides clearance around the wheel.",
+    "connection": "It joins the adjacent front body panels.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This panel encloses the body area beside the front wheel."
+      },
+      {
+        "title": "How it works",
+        "body": "The curved wheel opening provides clearance around the wheel."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It joins the adjacent front body panels."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        1.35,
+        0.7,
+        0.85
+      ],
+      "yaw": 0,
+      "label": "Front wheel arch",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "rear-fender",
+    "title": "Rear wing / fender",
+    "package": "bodyPart_fender_rear_a01",
+    "category": "Body & structure",
+    "short": "Rear wing / fender",
+    "eyebrow": "Understand the body & structure",
+    "description": "This panel encloses the body area beside the rear wheel.",
+    "function": "This panel encloses the body area beside the rear wheel.",
+    "principle": "The wheel opening provides clearance around the rear wheel. Panel construction varies between vehicles.",
+    "connection": "It joins the adjacent rear body panels.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This panel encloses the body area beside the rear wheel."
+      },
+      {
+        "title": "How it works",
+        "body": "The wheel opening provides clearance around the rear wheel. Panel construction varies between vehicles."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It joins the adjacent rear body panels."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -1.3,
+        0.7,
+        0.85
+      ],
+      "yaw": 0,
+      "label": "Rear wheel arch",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "grille",
+    "title": "Grille",
+    "package": "bodyPart_grille_a01",
+    "category": "Body & structure",
+    "short": "Grille",
+    "eyebrow": "Understand the body & structure",
+    "description": "This panel forms an exterior opening at the front of the vehicle.",
+    "function": "This panel forms an exterior opening at the front of the vehicle.",
+    "principle": "Openings can admit cooling air while the surrounding frame locates the grille.",
+    "connection": "It attaches to the front bodywork.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This panel forms an exterior opening at the front of the vehicle."
+      },
+      {
+        "title": "How it works",
+        "body": "Openings can admit cooling air while the surrounding frame locates the grille."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It attaches to the front bodywork."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        2.1,
+        0.65,
+        0
+      ],
+      "yaw": 0,
+      "label": "Front grille opening",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "boot-lid",
+    "title": "Boot lid / trunk lid",
+    "package": "bodyPart_trunk_lid_a01",
+    "category": "Body & structure",
+    "short": "Boot lid / trunk lid",
+    "eyebrow": "Understand the body & structure",
+    "description": "This panel closes the rear luggage compartment.",
+    "function": "This panel closes the rear luggage compartment.",
+    "principle": "The hinged panel permits luggage access and closes against the compartment seal.",
+    "connection": "Hinges and a latch connect it to the rear body.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This panel closes the rear luggage compartment."
+      },
+      {
+        "title": "How it works",
+        "body": "The hinged panel permits luggage access and closes against the compartment seal."
+      },
+      {
+        "title": "Where it connects",
+        "body": "Hinges and a latch connect it to the rear body."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -1.4,
+        1,
+        0
+      ],
+      "yaw": 0,
+      "label": "Rear luggage compartment",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "roof-panel",
+    "title": "Exterior roof panel",
+    "package": "bodyPart_exterior_roof_panel_a01",
+    "category": "Body & structure",
+    "short": "Exterior roof panel",
+    "eyebrow": "Understand the body & structure",
+    "description": "This panel forms the outer roof surface above the cabin.",
+    "function": "This panel forms the outer roof surface above the cabin.",
+    "principle": "The panel spans the cabin roof area; supporting structure and joining methods depend on the vehicle.",
+    "connection": "It joins the roof frame and adjacent body structure.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This panel forms the outer roof surface above the cabin."
+      },
+      {
+        "title": "How it works",
+        "body": "The panel spans the cabin roof area; supporting structure and joining methods depend on the vehicle."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It joins the roof frame and adjacent body structure."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -0.1,
+        1.35,
+        0
+      ],
+      "yaw": 0,
+      "label": "Cabin roof",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "headlining",
+    "title": "Interior roof panel / headlining",
+    "package": "bodyPart_interior_roof_panel_a01",
+    "category": "Body & structure",
+    "short": "Interior roof panel / headlining",
+    "eyebrow": "Understand the body & structure",
+    "description": "This panel covers the cabin-facing roof area.",
+    "function": "This panel covers the cabin-facing roof area.",
+    "principle": "The interior panel provides a finished cabin surface beneath the roof.",
+    "connection": "It is retained below the exterior roof structure.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This panel covers the cabin-facing roof area."
+      },
+      {
+        "title": "How it works",
+        "body": "The interior panel provides a finished cabin surface beneath the roof."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It is retained below the exterior roof structure."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -0.1,
+        1.25,
+        0
+      ],
+      "yaw": 0,
+      "label": "Cabin roof lining",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "side-skirt",
+    "title": "Side skirt",
+    "package": "bodyPart_side_skirt_left_a01",
+    "category": "Body & structure",
+    "short": "Side skirt",
+    "eyebrow": "Understand the body & structure",
+    "description": "This panel covers or trims the lower body side.",
+    "function": "This panel covers or trims the lower body side.",
+    "principle": "The panel follows the sill area between the wheel openings. Its styling and aerodynamic role depend on its design.",
+    "connection": "It attaches along the lower body side.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This panel covers or trims the lower body side."
+      },
+      {
+        "title": "How it works",
+        "body": "The panel follows the sill area between the wheel openings. Its styling and aerodynamic role depend on its design."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It attaches along the lower body side."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        0,
+        0.25,
+        0.85
+      ],
+      "yaw": 0,
+      "label": "Lower body side",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
+  },
+  {
+    "id": "spoiler",
+    "title": "Rear spoiler",
+    "package": "bodyPart_spoiler_a01",
+    "category": "Body & structure",
+    "short": "Rear spoiler",
+    "eyebrow": "Understand the body & structure",
+    "description": "This panel modifies airflow around the rear body.",
+    "function": "This panel modifies airflow around the rear body.",
+    "principle": "Aerodynamic effects depend on the spoiler shape and the vehicle. This static model does not establish a downforce value.",
+    "connection": "It attaches to the rear body or luggage compartment area.",
+    "facts": [],
+    "lessons": [
+      {
+        "title": "What it does",
+        "body": "This panel modifies airflow around the rear body."
+      },
+      {
+        "title": "How it works",
+        "body": "Aerodynamic effects depend on the spoiler shape and the vehicle. This static model does not establish a downforce value."
+      },
+      {
+        "title": "Where it connects",
+        "body": "It attaches to the rear body or luggage compartment area."
+      }
+    ],
+    "color": "#f46632",
+    "location": {
+      "point": [
+        -1.65,
+        1.05,
+        0
+      ],
+      "yaw": 0,
+      "label": "Rear body upper surface",
+      "detail": "Typical position in a generic passenger car; exact layout varies."
+    }
   }
 ]

@@ -1,9 +1,10 @@
 """Pack source metallic/roughness channels without modulating authored constant inputs."""
-import hashlib,json
+import hashlib,json,sys
 from pathlib import Path
 from PIL import Image
 ROOT=Path(__file__).resolve().parents[1];public=ROOT/'public/textures'
 for path in Path('/private/tmp/car360-source-materials').glob('*.json'):
+ if sys.argv[1:] and path.stem not in sys.argv[1:]:continue
  d=json.loads(path.read_text())
  for material in d['materials'].values():
   maps=material['textures'];orm=maps['metallic'] or maps['roughness']

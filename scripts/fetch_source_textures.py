@@ -1,5 +1,5 @@
 """Fetch exact pinned source texture bytes, deduplicated by their Hugging Face SHA-256."""
-import concurrent.futures,hashlib,json,time,urllib.request,re
+import concurrent.futures,hashlib,json,time,urllib.request,re,sys
 from pathlib import Path
 from PIL import Image,ImageChops
 ROOT=Path(__file__).resolve().parents[1];REV='524747d9b5e1f21b5b18b56041788c01d745f1a1'
@@ -18,6 +18,7 @@ def list_asset(d):
  data=get(f'https://huggingface.co/api/datasets/nvidia/simready-assets/tree/{REV}/{d["package"]}?recursive=true&limit=1000');p.write_bytes(data);return json.loads(data)
 by_hash={};manifests=[]
 for p in META.glob('*.json'):
+ if sys.argv[1:] and p.stem not in sys.argv[1:]:continue
  d=json.loads(p.read_text());files={e['path']:e for e in list_asset(d) if e['type']=='file' and '/.thumbs/' not in e['path']};folder=Path(d['entrypoint']).parent.parent
  for material in d['materials'].values():
   for role,tex in material['textures'].items():
@@ -78,7 +79,11 @@ for p,d in manifests:
     tex['publicFile']='color/'+target.name;tex['atlas']={'columns':columns,'rows':rows}
    used.add(tex['publicFile'])
  p.write_text(json.dumps(d,indent=2)+'\n')
-for image in PUBLIC.glob('*.webp'):
- if 'color/'+image.name not in used:image.unlink()
-(PUBLIC/'provenance.json').write_text(json.dumps({sha:{'source':r['remote'],'sourceSha256':sha,'encoding':'Source textures limited to 2048 pixels per tile with Lanczos; WebP encoding verified lossless against the resized RGB pixels'} for sha,r in by_hash.items()},indent=2)+'\n')
+if not sys.argv[1:]:
+ for image in PUBLIC.glob('*.webp'):
+  if 'color/'+image.name not in used:image.unlink()
+provenance=PUBLIC/'provenance.json'
+previous=json.loads(provenance.read_text()) if sys.argv[1:] and provenance.exists() else {}
+previous.update({sha:{'source':r['remote'],'sourceSha256':sha,'encoding':'Source textures limited to 2048 pixels per tile with Lanczos; WebP encoding verified lossless against the resized RGB pixels'} for sha,r in by_hash.items()})
+provenance.write_text(json.dumps(previous,indent=2)+'\n')
 print('FINISHED',len(by_hash),'source textures;',len(used),'deduplicated browser images',flush=True)

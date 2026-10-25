@@ -1,0 +1,297 @@
+{
+  "topologyCleanup": [],
+  "title": "Cartridge fuse",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_consumable_fuse_mini_yellow_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/consumable_fuse_mini_yellow_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 44096,
+  "displayFaces": 44096,
+  "islandCount": 5,
+  "bounds": [
+    [
+      -0.006624102592468262,
+      1.8354971311500788e-05,
+      -0.037238240242004395
+    ],
+    [
+      0.0066241249442100525,
+      0.013900202233694009,
+      0.03723824769258499
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__consumable_fuse_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Cartridge fuse \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/consumableFuse_01_obj_00/consumableFuse_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__consumable_fuse_a01"
+      ],
+      "center": [
+        6.891787052154541e-08,
+        0.007276090560830645,
+        1.862645149230957e-09
+      ],
+      "bounds": [
+        [
+          -0.006122339516878128,
+          0.0011536828245739253,
+          -0.014578627422451973
+        ],
+        [
+          0.006122477352619171,
+          0.013398498297087363,
+          0.014578631147742271
+        ]
+      ],
+      "originalFaces": 960,
+      "displayFaces": 960,
+      "explode": [
+        2.9833366473515827e-07,
+        0.0016368617846940956,
+        -9.623666604359944e-09
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Cartridge fuse \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/consumableFuse_01_obj_00/consumableFuse_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__consumable_fuse_a01"
+      ],
+      "center": [
+        -1.8964055925607681e-06,
+        0.0009303647096971781,
+        0.02741825208067894
+      ],
+      "bounds": [
+        [
+          -0.004160771146416664,
+          1.8354971311500788e-05,
+          0.017598256468772888
+        ],
+        [
+          0.004156978335231543,
+          0.0018423744480828555,
+          0.03723824769258499
+        ]
+      ],
+      "originalFaces": 11536,
+      "displayFaces": 11536,
+      "explode": [
+        -3.137625186647443e-06,
+        -0.009916468806486839,
+        0.04509804077135268
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Cartridge fuse \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/consumableFuse_01_obj_00/consumableFuse_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__consumable_fuse_a01"
+      ],
+      "center": [
+        -1.9026920199394226e-06,
+        0.0009303705304632695,
+        -0.027418245561420918
+      ],
+      "bounds": [
+        [
+          -0.004160775803029537,
+          1.8363353214672327e-05,
+          -0.037238240242004395
+        ],
+        [
+          0.004156970418989658,
+          0.0018423777077118666,
+          -0.01759825088083744
+        ]
+      ],
+      "originalFaces": 11536,
+      "displayFaces": 11536,
+      "explode": [
+        -3.1479652565151e-06,
+        -0.009916459352492402,
+        -0.04509804284944069
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Cartridge fuse \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/consumableFuse_01_obj_00/consumableFuse_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__consumable_fuse_a01"
+      ],
+      "center": [
+        1.3969838619232178e-08,
+        0.007276088465354852,
+        0.01982107711955905
+      ],
+      "bounds": [
+        [
+          -0.006624097004532814,
+          0.0006519784223059924,
+          0.013163705356419086
+        ],
+        [
+          0.0066241249442100525,
+          0.01390019850840371,
+          0.026478448882699013
+        ]
+      ],
+      "originalFaces": 10032,
+      "displayFaces": 10032,
+      "explode": [
+        6.508031184615243e-09,
+        0.0007379499947109787,
+        0.04616952538909806
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Cartridge fuse \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/consumableFuse_01_obj_00/consumableFuse_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__consumable_fuse_a01"
+      ],
+      "center": [
+        8.381903171539307e-09,
+        0.00727609219064515,
+        -0.01982107199728489
+      ],
+      "bounds": [
+        [
+          -0.006624102592468262,
+          0.0006519821475962908,
+          -0.026478445157408714
+        ],
+        [
+          0.006624119356274605,
+          0.013900202233694009,
+          -0.013163698837161064
+        ]
+      ],
+      "originalFaces": 10032,
+      "displayFaces": 10032,
+      "explode": [
+        -6.5080304007913604e-09,
+        0.0007379585832065339,
+        -0.04616952525182317
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__consumable_fuse_a01": {
+      "sourcePrim": "/RootNode/Geometry/consumableFuse_01_obj_00/VisualMaterials/m_opaque__metal__consumable_fuse_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "consumable_fuse_mini_yellow_a01/simready_usd/Textures/t_consumable_fuse_mini_yellow_a01_alb.png"
+          ],
+          "image": "color/c0244a0a641dc0a1d1ffa4eae12d18c015582ac4f21a4d1c58f18081b8f7664e.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "consumable_fuse_mini_yellow_a01/simready_usd/Textures/t_consumable_fuse_mini_yellow_a01_orm.png"
+          ],
+          "image": "color/809f3136f4b66aa7994575f96580f0d6deb535f0776bac4d0ec927db2cd69dd4.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "consumable_fuse_mini_yellow_a01/simready_usd/Textures/t_consumable_fuse_mini_yellow_a01_orm.png"
+          ],
+          "image": "color/809f3136f4b66aa7994575f96580f0d6deb535f0776bac4d0ec927db2cd69dd4.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

@@ -1,0 +1,450 @@
+{
+  "topologyCleanup": [],
+  "title": "Fuel hose",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_consumable_hose_fuel_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/consumable_hose_fuel_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 34328,
+  "displayFaces": 34328,
+  "islandCount": 7,
+  "bounds": [
+    [
+      -0.4920327572614854,
+      7.996801744270324e-05,
+      -0.10475102090281664
+    ],
+    [
+      0.05439414246967386,
+      0.06727818493257332,
+      0.014388281619127408
+    ]
+  ],
+  "materials": [
+    "m_opaque__plastic__hoseFuel_a01",
+    "m_opaque__metal__hoseFuel_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Fuel hose \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/hose_01_obj_00/hose_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__hoseFuel_a01"
+      ],
+      "center": [
+        0.02612646273365568,
+        0.028896444481714245,
+        -0.01535711972979127
+      ],
+      "bounds": [
+        [
+          -0.002141217002362503,
+          0.0013271803082065582,
+          -0.043796893442098486
+        ],
+        [
+          0.05439414246967386,
+          0.056465708655221936,
+          0.013082653982515947
+        ]
+      ],
+      "originalFaces": 4736,
+      "displayFaces": 4736,
+      "explode": [
+        0.33623784169295096,
+        -0.0065651342261846875,
+        0.04093984319564194
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Fuel hose \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/hose_01_obj_00/hose_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__hoseFuel_a01"
+      ],
+      "center": [
+        -0.24479034531367622,
+        0.03384807985733318,
+        -0.04534893878740488
+      ],
+      "bounds": [
+        [
+          -0.4920327572614854,
+          0.0004179747820930481,
+          -0.10475102090281664
+        ],
+        [
+          0.002452066634132968,
+          0.06727818493257332,
+          0.01405314332800688
+        ]
+      ],
+      "originalFaces": 11520,
+      "displayFaces": 11520,
+      "explode": [
+        -0.13418369590848062,
+        0.0008731841420133909,
+        -0.0008657739187280337
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Fuel hose \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/hose_01_obj_00/hose_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__hoseFuel_a01"
+      ],
+      "center": [
+        -0.00096628686850567,
+        0.03125931043635177,
+        0.004914005519773379
+      ],
+      "bounds": [
+        [
+          -0.0019640347451870574,
+          0.030351177793844223,
+          0.004286615876432076
+        ],
+        [
+          3.146100817571747e-05,
+          0.032167443078859326,
+          0.005541395163114682
+        ]
+      ],
+      "originalFaces": 164,
+      "displayFaces": 164,
+      "explode": [
+        0.33014860420531655,
+        -0.0036670704782140297,
+        0.07591778230437575
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Fuel hose \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/hose_01_obj_00/hose_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__hoseFuel_a01"
+      ],
+      "center": [
+        -0.0009662664958243502,
+        0.031360694211824414,
+        0.004145441809620276
+      ],
+      "bounds": [
+        [
+          -0.0020974783689682616,
+          0.030227282089097977,
+          0.003943566931362763
+        ],
+        [
+          0.00016494537731956112,
+          0.032494106334550854,
+          0.004347316687877789
+        ]
+      ],
+      "originalFaces": 636,
+      "displayFaces": 636,
+      "explode": [
+        0.3304028844739774,
+        -0.0035161326364982633,
+        0.07481061874616197
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Fuel hose \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/hose_01_obj_00/hose_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__hoseFuel_a01"
+      ],
+      "center": [
+        -0.00099408416980554,
+        0.03144087736020851,
+        0.0017842284286837431
+      ],
+      "bounds": [
+        [
+          -0.001960472436339153,
+          0.03039194737087059,
+          -0.00017140840650765583
+        ],
+        [
+          -2.7695903271926763e-05,
+          0.03248980734954643,
+          0.003739865263875142
+        ]
+      ],
+      "originalFaces": 5322,
+      "displayFaces": 5322,
+      "explode": [
+        0.3311575579237604,
+        -0.003402712238861202,
+        0.0714013397214389
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Fuel hose \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/hose_01_obj_00/hose_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__hoseFuel_a01"
+      ],
+      "center": [
+        -0.0009989558017780317,
+        0.01533927303264904,
+        -0.00040558935147939554
+      ],
+      "bounds": [
+        [
+          -0.003406560281008972,
+          7.996801744270324e-05,
+          -0.0151994603220862
+        ],
+        [
+          0.0014086486774529086,
+          0.030598578047855377,
+          0.014388281619127408
+        ]
+      ],
+      "originalFaces": 10244,
+      "displayFaces": 10244,
+      "explode": [
+        0.33072312699323914,
+        -0.027845869766109803,
+        0.06798440073581744
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Fuel hose \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/hose_01_obj_00/hose_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__hoseFuel_a01"
+      ],
+      "center": [
+        -0.0010070535351489915,
+        0.03090150934170055,
+        0.0011048641753825695
+      ],
+      "bounds": [
+        [
+          -0.0036822373510306014,
+          0.02902059723149109,
+          -0.0017790012062084523
+        ],
+        [
+          0.0016681302807326184,
+          0.032782421451910015,
+          0.003988729556973591
+        ]
+      ],
+      "originalFaces": 1706,
+      "displayFaces": 1706,
+      "explode": [
+        0.3313591045458145,
+        -0.00422552974772953,
+        0.07041552859684139
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__plastic__hoseFuel_a01": {
+      "sourcePrim": "/RootNode/Geometry/hose_01_obj_00/VisualMaterials/m_opaque__plastic__hoseFuel_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "consumable_hose_fuel_a01/simready_usd/Textures/t_factoryHose_alb.png"
+          ],
+          "image": "color/4e63ebbafa3e4f2014300eb82d888723e340c878fa4f34665ad988800daf262d.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "consumable_hose_fuel_a01/simready_usd/Textures/t_factoryHose_orm.png"
+          ],
+          "image": "color/7f364d051f079ea68fe5a9234da3f919cbf053e56844c4b28c31cc9f17ba60a3.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "consumable_hose_fuel_a01/simready_usd/Textures/t_factoryHose_orm.png"
+          ],
+          "image": "color/7f364d051f079ea68fe5a9234da3f919cbf053e56844c4b28c31cc9f17ba60a3.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__hoseFuel_a01": {
+      "sourcePrim": "/RootNode/Geometry/hose_01_obj_00/VisualMaterials/m_opaque__metal__hoseFuel_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "consumable_hose_fuel_a01/simready_usd/Textures/t_factoryHose_alb.png"
+          ],
+          "image": "color/4e63ebbafa3e4f2014300eb82d888723e340c878fa4f34665ad988800daf262d.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "consumable_hose_fuel_a01/simready_usd/Textures/t_factoryHose_orm.png"
+          ],
+          "image": "color/7f364d051f079ea68fe5a9234da3f919cbf053e56844c4b28c31cc9f17ba60a3.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "consumable_hose_fuel_a01/simready_usd/Textures/t_factoryHose_orm.png"
+          ],
+          "image": "color/7f364d051f079ea68fe5a9234da3f919cbf053e56844c4b28c31cc9f17ba60a3.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

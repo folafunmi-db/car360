@@ -1,0 +1,470 @@
+{
+  "serpentine-belt": [
+    {
+      "label": "Belt ribs",
+      "description": "Engage grooved pulleys to transmit drive.",
+      "source": "belt"
+    },
+    {
+      "label": "Belt body",
+      "description": "Flexes around the accessory drive path.",
+      "source": "belt"
+    }
+  ],
+  "timing-belt": [
+    {
+      "label": "Belt teeth",
+      "description": "Engage the timing sprockets.",
+      "source": "timingbelt"
+    },
+    {
+      "label": "Belt body",
+      "description": "Carries tension around the timing drive.",
+      "source": "timingbelt"
+    }
+  ],
+  "timing-chain-guide": [
+    {
+      "label": "Guide surface",
+      "description": "Supports the moving chain.",
+      "source": "timing"
+    },
+    {
+      "label": "Mounting structure",
+      "description": "Locates the guide in the engine.",
+      "source": "timing"
+    }
+  ],
+  "timing-chain-tensioner": [
+    {
+      "label": "Tensioner body",
+      "description": "Supports the tensioning mechanism.",
+      "source": "timing"
+    },
+    {
+      "label": "Loading mechanism",
+      "description": "Maintains tension in the chain drive.",
+      "source": "timing"
+    }
+  ],
+  "timing-chain-clip": [
+    {
+      "label": "Clip body",
+      "description": "Provides a formed retaining surface.",
+      "source": "timing"
+    },
+    {
+      "label": "Mounting holes",
+      "description": "Provide attachment interfaces for mating hardware.",
+      "source": "timing"
+    }
+  ],
+  "intake-manifold-gasket": [
+    {
+      "label": "Sealing contour",
+      "description": "Closes the manifold joint around its ports.",
+      "source": "gasket"
+    }
+  ],
+  "strut-top-mount": [
+    {
+      "label": "Mounting plate",
+      "description": "Transfers load toward the suspension tower.",
+      "source": "mount"
+    },
+    {
+      "label": "Central support",
+      "description": "Supports the strut upper attachment.",
+      "source": "mount"
+    }
+  ],
+  "cabin-filter": [
+    {
+      "label": "Filter medium",
+      "description": "Captures particles from ventilation air.",
+      "source": "cabinfilter"
+    },
+    {
+      "label": "Frame and seal",
+      "description": "Locate the element and limit bypass air.",
+      "source": "cabinfilter"
+    }
+  ],
+  "air-filter-housing": [
+    {
+      "label": "Housing",
+      "description": "Contains the air filter and directs airflow.",
+      "source": "filter"
+    },
+    {
+      "label": "Connections",
+      "description": "Join the inlet and outlet ducts.",
+      "source": "filter"
+    }
+  ],
+  "ball-bearing": [
+    {
+      "label": "Inner and outer rings",
+      "description": "Provide the bearing raceways.",
+      "source": "bearing"
+    },
+    {
+      "label": "Balls",
+      "description": "Roll between the raceways.",
+      "source": "bearing"
+    },
+    {
+      "label": "Cage",
+      "description": "Spaces the rolling elements where fitted.",
+      "source": "bearing"
+    }
+  ],
+  "oil-seal": [
+    {
+      "label": "Sealing lip",
+      "description": "Controls leakage at the shaft interface.",
+      "source": "seal"
+    },
+    {
+      "label": "Seal body",
+      "description": "Locates the seal in its housing.",
+      "source": "seal"
+    }
+  ],
+  "fuel-hose": [
+    {
+      "label": "Hose body",
+      "description": "Carries fuel between connections.",
+      "source": "fuel"
+    },
+    {
+      "label": "End connections",
+      "description": "Join the hose to the fuel circuit.",
+      "source": "fuel"
+    }
+  ],
+  "washer-reservoir": [
+    {
+      "label": "Reservoir",
+      "description": "Stores washer fluid.",
+      "source": "washer"
+    },
+    {
+      "label": "Filler neck and cap",
+      "description": "Provide the filling opening.",
+      "source": "washer"
+    }
+  ],
+  "automotive-relay": [
+    {
+      "label": "Control circuit",
+      "description": "Operates the switching mechanism.",
+      "source": "relay"
+    },
+    {
+      "label": "Load contacts",
+      "description": "Switch the controlled circuit.",
+      "source": "relay"
+    }
+  ],
+  "h1-bulb": [
+    {
+      "label": "Filament",
+      "description": "Emits light when heated by current.",
+      "source": "bulb"
+    },
+    {
+      "label": "Base and contacts",
+      "description": "Locate and electrically connect the bulb.",
+      "source": "bulb"
+    }
+  ],
+  "h7-bulb": [
+    {
+      "label": "Filament",
+      "description": "Emits light when heated by current.",
+      "source": "bulb"
+    },
+    {
+      "label": "Base and contacts",
+      "description": "Locate and electrically connect the bulb.",
+      "source": "bulb"
+    }
+  ],
+  "h11-bulb": [
+    {
+      "label": "Filament",
+      "description": "Emits light when heated by current.",
+      "source": "bulb"
+    },
+    {
+      "label": "Base and contacts",
+      "description": "Locate and electrically connect the bulb.",
+      "source": "bulb"
+    }
+  ],
+  "p21w-bulb": [
+    {
+      "label": "Filament",
+      "description": "Emits light when heated by current.",
+      "source": "bulb"
+    },
+    {
+      "label": "Base and contacts",
+      "description": "Locate and electrically connect the bulb.",
+      "source": "bulb"
+    }
+  ],
+  "py21w-bulb": [
+    {
+      "label": "Filament",
+      "description": "Emits light when heated by current.",
+      "source": "bulb"
+    },
+    {
+      "label": "Base and contacts",
+      "description": "Locate and electrically connect the bulb.",
+      "source": "bulb"
+    }
+  ],
+  "w5w-bulb": [
+    {
+      "label": "Filament",
+      "description": "Emits light when heated by current.",
+      "source": "bulb"
+    },
+    {
+      "label": "Base and contacts",
+      "description": "Locate and electrically connect the bulb.",
+      "source": "bulb"
+    }
+  ],
+  "c5w-bulb": [
+    {
+      "label": "Filament",
+      "description": "Emits light when heated by current.",
+      "source": "bulb"
+    },
+    {
+      "label": "Base and contacts",
+      "description": "Locate and electrically connect the bulb.",
+      "source": "bulb"
+    }
+  ],
+  "headlight": [
+    {
+      "label": "Lens and optics",
+      "description": "Shape and transmit the beam.",
+      "source": "headlight"
+    },
+    {
+      "label": "Housing",
+      "description": "Supports and protects the lighting assembly.",
+      "source": "headlight"
+    }
+  ],
+  "tail-light": [
+    {
+      "label": "Lens",
+      "description": "Transmits and distributes lamp light.",
+      "source": "bulb"
+    },
+    {
+      "label": "Housing",
+      "description": "Supports the rear lamp assembly.",
+      "source": "bulb"
+    }
+  ],
+  "wiper-blade": [
+    {
+      "label": "Wiping element",
+      "description": "Clears liquid from the glass.",
+      "source": "wiper"
+    },
+    {
+      "label": "Blade support",
+      "description": "Maintains contact along the wiping element.",
+      "source": "wiper"
+    }
+  ],
+  "windscreen": [
+    {
+      "label": "Glazing",
+      "description": "Provides the forward viewing surface.",
+      "source": "glazing"
+    },
+    {
+      "label": "Perimeter joint",
+      "description": "Connects and seals the glass to the body.",
+      "source": "glazing"
+    }
+  ],
+  "bonnet": [
+    {
+      "label": "Panel body",
+      "description": "Covers the engine compartment.",
+      "source": "body"
+    },
+    {
+      "label": "Attachment interfaces",
+      "description": "Locate the panel on the surrounding body.",
+      "source": "body"
+    }
+  ],
+  "front-door": [
+    {
+      "label": "Panel body",
+      "description": "Provides access to the front seating area.",
+      "source": "body"
+    },
+    {
+      "label": "Attachment interfaces",
+      "description": "Locate the panel on the surrounding body.",
+      "source": "body"
+    }
+  ],
+  "rear-door": [
+    {
+      "label": "Panel body",
+      "description": "Provides access to the rear seating area.",
+      "source": "body"
+    },
+    {
+      "label": "Attachment interfaces",
+      "description": "Locate the panel on the surrounding body.",
+      "source": "body"
+    }
+  ],
+  "front-bumper": [
+    {
+      "label": "Panel body",
+      "description": "Forms the outer front bumper surface.",
+      "source": "body"
+    },
+    {
+      "label": "Attachment interfaces",
+      "description": "Locate the panel on the surrounding body.",
+      "source": "body"
+    }
+  ],
+  "rear-bumper": [
+    {
+      "label": "Panel body",
+      "description": "Forms the outer rear bumper surface.",
+      "source": "body"
+    },
+    {
+      "label": "Attachment interfaces",
+      "description": "Locate the panel on the surrounding body.",
+      "source": "body"
+    }
+  ],
+  "front-fender": [
+    {
+      "label": "Panel body",
+      "description": "Encloses the body area beside the front wheel.",
+      "source": "body"
+    },
+    {
+      "label": "Attachment interfaces",
+      "description": "Locate the panel on the surrounding body.",
+      "source": "body"
+    }
+  ],
+  "rear-fender": [
+    {
+      "label": "Panel body",
+      "description": "Encloses the body area beside the rear wheel.",
+      "source": "body"
+    },
+    {
+      "label": "Attachment interfaces",
+      "description": "Locate the panel on the surrounding body.",
+      "source": "body"
+    }
+  ],
+  "grille": [
+    {
+      "label": "Panel body",
+      "description": "Forms an exterior opening at the front of the vehicle.",
+      "source": "body"
+    },
+    {
+      "label": "Attachment interfaces",
+      "description": "Locate the panel on the surrounding body.",
+      "source": "body"
+    }
+  ],
+  "boot-lid": [
+    {
+      "label": "Panel body",
+      "description": "Closes the rear luggage compartment.",
+      "source": "body"
+    },
+    {
+      "label": "Attachment interfaces",
+      "description": "Locate the panel on the surrounding body.",
+      "source": "body"
+    }
+  ],
+  "roof-panel": [
+    {
+      "label": "Panel body",
+      "description": "Forms the outer roof surface above the cabin.",
+      "source": "body"
+    },
+    {
+      "label": "Attachment interfaces",
+      "description": "Locate the panel on the surrounding body.",
+      "source": "body"
+    }
+  ],
+  "headlining": [
+    {
+      "label": "Panel body",
+      "description": "Covers the cabin-facing roof area.",
+      "source": "body"
+    },
+    {
+      "label": "Attachment interfaces",
+      "description": "Locate the panel on the surrounding body.",
+      "source": "body"
+    }
+  ],
+  "side-skirt": [
+    {
+      "label": "Panel body",
+      "description": "Covers or trims the lower body side.",
+      "source": "body"
+    },
+    {
+      "label": "Attachment interfaces",
+      "description": "Locate the panel on the surrounding body.",
+      "source": "body"
+    }
+  ],
+  "spoiler": [
+    {
+      "label": "Panel body",
+      "description": "Modifies airflow around the rear body.",
+      "source": "body"
+    },
+    {
+      "label": "Attachment interfaces",
+      "description": "Locate the panel on the surrounding body.",
+      "source": "body"
+    }
+  ],
+  "cartridge-fuse": [
+    {
+      "label": "Fuse element",
+      "description": "Opens the circuit under specified overcurrent conditions.",
+      "source": "fuse"
+    },
+    {
+      "label": "Terminals",
+      "description": "Connect the fuse to its holder.",
+      "source": "fuse"
+    }
+  ]
+}

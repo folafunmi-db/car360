@@ -15,6 +15,13 @@ def rebuild(manifest):
    shutil.move(out/'model.glb',out/'uncompressed.glb');shutil.move(out/'packed.glb',out/'model.glb')
   else:shutil.copyfile(out/'model.glb',out/'uncompressed.glb')
  fresh=json.loads((out/'inventory.json').read_text());old_parts={p['id']:p for p in original['parts']}
+ packed=(out/'model.glb').read_bytes();length=struct.unpack_from('<I',packed,12)[0];document=json.loads(packed[20:20+length])
+ packed_faces=sum(document['accessors'][primitive['indices']]['count']//3 for mesh in document['meshes'] for primitive in mesh['primitives'])
+ if packed_faces!=fresh['displayFaces']:
+  # Some exports contain authored degenerate triangles. Keep the exact source
+  # topology rather than accepting optimizer cleanup as a lossless rebuild.
+  shutil.copyfile(out/'uncompressed.glb',out/'model.glb')
+  fresh['changes']+=' Uncompressed delivery retains authored triangles removed by the optimizer.'
  if set(old_parts)!={p['id'] for p in fresh['parts']}:raise ValueError(key+': selection IDs changed')
  if original['displayFaces']!=fresh['displayFaces']:raise ValueError(key+': triangle counts changed')
  for p in fresh['parts']:

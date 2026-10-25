@@ -1,0 +1,576 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/tensioner_01_obj_00/tensioner_01_mesh_00",
+      "sourceFace": 8619,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    }
+  ],
+  "title": "Timing chain tensioner",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_engineComponent_timing_chain_tensioner_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/engineComponent_timing_chain_tensioner_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 50102,
+  "displayFaces": 50102,
+  "islandCount": 8,
+  "bounds": [
+    [
+      -0.06881153583526611,
+      5.83185137656983e-05,
+      -0.06139381602406502
+    ],
+    [
+      0.06380932033061981,
+      0.040276799350976944,
+      0.06741434335708618
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__steel_a01",
+    "m_opaque__metal__aluminiumRaw_a01",
+    "m_opaque__plastic__yellow_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. 1 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Timing chain tensioner \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/tensioner_01_obj_00/tensioner_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__steel_a01"
+      ],
+      "center": [
+        0.041917575523257256,
+        0.021331033552996814,
+        0.016843807883560658
+      ],
+      "bounds": [
+        [
+          0.03266957774758339,
+          0.0023852677550166845,
+          0.013182012364268303
+        ],
+        [
+          0.05116557329893112,
+          0.040276799350976944,
+          0.020505603402853012
+        ]
+      ],
+      "originalFaces": 3500,
+      "displayFaces": 3500,
+      "explode": [
+        0.07848127212007487,
+        0.002055688317899988,
+        0.024441835462517065
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Timing chain tensioner \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/tensioner_01_obj_00/tensioner_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__steel_a01"
+      ],
+      "center": [
+        0.05309344083070755,
+        0.00827654218301177,
+        -0.02140218298882246
+      ],
+      "bounds": [
+        [
+          0.04630247876048088,
+          0.0039056194946169853,
+          -0.02575688064098358
+        ],
+        [
+          0.05988440290093422,
+          0.012647464871406555,
+          -0.01704748533666134
+        ]
+      ],
+      "originalFaces": 1628,
+      "displayFaces": 1628,
+      "explode": [
+        0.0738827557758066,
+        -0.015802648079907552,
+        -0.03244308803824723
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Timing chain tensioner \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/tensioner_01_obj_00/tensioner_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumRaw_a01"
+      ],
+      "center": [
+        0.054667768999934196,
+        0.008276911219581962,
+        -0.052215518429875374
+      ],
+      "bounds": [
+        [
+          0.05256056785583496,
+          0.004090189468115568,
+          -0.05432271957397461
+        ],
+        [
+          0.05677497014403343,
+          0.012463632971048355,
+          -0.05010831728577614
+        ]
+      ],
+      "originalFaces": 1148,
+      "displayFaces": 1148,
+      "explode": [
+        0.05848734086709159,
+        -0.012164877209712781,
+        -0.056499433356376215
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Timing chain tensioner \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/tensioner_01_obj_00/tensioner_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumRaw_a01"
+      ],
+      "center": [
+        0.04995123669505119,
+        0.008276612497866154,
+        -0.0021710116416215897
+      ],
+      "bounds": [
+        [
+          0.039043013006448746,
+          0.004976585507392883,
+          -0.056339070200920105
+        ],
+        [
+          0.06085946038365364,
+          0.011576639488339424,
+          0.051997046917676926
+        ]
+      ],
+      "originalFaces": 3416,
+      "displayFaces": 3416,
+      "explode": [
+        0.07982060680412868,
+        -0.018095331483798053,
+        -0.007884729338062245
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Timing chain tensioner \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/tensioner_01_obj_00/tensioner_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumRaw_a01"
+      ],
+      "center": [
+        -0.002890506759285927,
+        0.009350518243081751,
+        0.00020772777497768402
+      ],
+      "bounds": [
+        [
+          -0.06399919837713242,
+          5.83185137656983e-05,
+          -0.06139381602406502
+        ],
+        [
+          0.05821818485856056,
+          0.018642717972397804,
+          0.061809271574020386
+        ]
+      ],
+      "originalFaces": 30636,
+      "displayFaces": 30636,
+      "explode": [
+        -0.0020118948693076772,
+        -0.05588804356132945,
+        -0.014479768772919973
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Timing chain tensioner \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/tensioner_01_obj_00/tensioner_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumRaw_a01"
+      ],
+      "center": [
+        -0.05542599596083164,
+        0.008276620181277394,
+        0.011514207348227501
+      ],
+      "bounds": [
+        [
+          -0.06585144996643066,
+          0.004976592492312193,
+          -0.04275968298316002
+        ],
+        [
+          -0.04500054195523262,
+          0.011576647870242596,
+          0.06578809767961502
+        ]
+      ],
+      "originalFaces": 3230,
+      "displayFaces": 3230,
+      "explode": [
+        -0.0792569643601377,
+        -0.017807117609603566,
+        0.012734968067331707
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Timing chain tensioner \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/tensioner_01_obj_00/tensioner_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__yellow_a01"
+      ],
+      "center": [
+        -0.05876469053328037,
+        0.008276620297692716,
+        0.01078147441148758
+      ],
+      "bounds": [
+        [
+          -0.06881153583526611,
+          0.003690476296469569,
+          -0.04585139453411102
+        ],
+        [
+          -0.04871784523129463,
+          0.012862764298915863,
+          0.06741434335708618
+        ]
+      ],
+      "originalFaces": 3272,
+      "displayFaces": 3272,
+      "explode": [
+        -0.0797232578262851,
+        -0.01684898685282212,
+        0.011011496375127532
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Timing chain tensioner \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/tensioner_01_obj_00/tensioner_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__yellow_a01"
+      ],
+      "center": [
+        0.054753243923187256,
+        0.00827661354560405,
+        -0.0016995053738355637
+      ],
+      "bounds": [
+        [
+          0.0456971675157547,
+          0.0036904693115502596,
+          -0.05846116319298744
+        ],
+        [
+          0.06380932033061981,
+          0.01286275777965784,
+          0.055062152445316315
+        ]
+      ],
+      "originalFaces": 3272,
+      "displayFaces": 3272,
+      "explode": [
+        0.08024712252586674,
+        -0.016666229264254376,
+        -0.006601164840555706
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__steel_a01": {
+      "sourcePrim": "/RootNode/Geometry/tensioner_01_obj_00/VisualMaterials/m_opaque__metal__steel_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_timing_chain_tensioner_a01/simready_usd/Textures/t_metal_steel_a01_tile_alb.png"
+          ],
+          "image": "color/e61898b1e1a7b64dba44ee6e3b8b0d66f873508c09e141394d5535d208d96b12.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_timing_chain_tensioner_a01/simready_usd/Textures/t_metal_steel_a01_tile_orm.png"
+          ],
+          "image": "color/20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_timing_chain_tensioner_a01/simready_usd/Textures/t_metal_steel_a01_tile_orm.png"
+          ],
+          "image": "color/20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__aluminiumRaw_a01": {
+      "sourcePrim": "/RootNode/Geometry/tensioner_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumRaw_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_timing_chain_tensioner_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_alb.png"
+          ],
+          "image": "color/84446ff413f53f5a772c1b798f9426ae9af548ed3581a84b0348ad43e0ae85c0.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_timing_chain_tensioner_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png"
+          ],
+          "image": "color/b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_timing_chain_tensioner_a01/simready_usd/Textures/t_metal_aluminiumRaw_a01_tile_orm.png"
+          ],
+          "image": "color/b7f093c074033e9eddf45c447758929c58f6bc37ea1b9100b327e0e0e3fb3045.webp",
+          "mapping": {
+            "scale": [
+              10.0,
+              10.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__yellow_a01": {
+      "sourcePrim": "/RootNode/Geometry/tensioner_01_obj_00/VisualMaterials/m_opaque__plastic__yellow_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engineComponent_timing_chain_tensioner_a01/simready_usd/Textures/t_plastic_yellow_a01_tile_alb.png"
+          ],
+          "image": "color/6643a45636f62a056291378c9b62d3ae453176b458500478dec9d4c53692eea8.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engineComponent_timing_chain_tensioner_a01/simready_usd/Textures/t_plastic_yellow_a01_tile_orm.png"
+          ],
+          "image": "color/2ac9dea18c5b6a1971addc6b3fd8a935853256b736aedb5fc5a6e105c1a1c9b7.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engineComponent_timing_chain_tensioner_a01/simready_usd/Textures/t_plastic_yellow_a01_tile_orm.png"
+          ],
+          "image": "color/2ac9dea18c5b6a1971addc6b3fd8a935853256b736aedb5fc5a6e105c1a1c9b7.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

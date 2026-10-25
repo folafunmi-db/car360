@@ -4,9 +4,9 @@ import {readFile,stat} from 'node:fs/promises';
 import {carLocations} from '../lib/car-locations.mjs';
 const additions=JSON.parse(await readFile(new URL('../lib/additional-assets.json',import.meta.url),'utf8'));
 test('all requested catalog additions have distinct real assets, lessons, provenance, and vehicle anchors',async()=>{
- assert.equal(additions.length,77);
- assert.equal(new Set(additions.map(a=>a.id)).size,77);
- assert.equal(new Set(additions.map(a=>a.package)).size,77);
+ assert.equal(additions.length,116);
+ assert.equal(new Set(additions.map(a=>a.id)).size,116);
+ assert.equal(new Set(additions.map(a=>a.package)).size,116);
  for(const asset of additions){
   const base=new URL(`../public/models/${asset.id}/`,import.meta.url);
   const inventory=JSON.parse(await readFile(new URL('inventory.json',base),'utf8'));

@@ -15,7 +15,7 @@ for(const id of await readdir(new URL('../public/models/',import.meta.url))){
     const texture=doc.textures[pbr.baseColorTexture.index];const image=doc.images[texture.extensions.EXT_texture_webp.source];
     assert.ok(image.uri.endsWith(source.textures.baseColor.image));
    }else source.baseColor.forEach((value,i)=>assert.ok(Math.abs(factor[i]-value)<1e-6,'authored constant color'));
-   assert.equal(factor[3],source.opacity);
+   assert.ok(Math.abs(factor[3]-source.opacity)<1e-7,'authored opacity survives GLB JSON float serialization');
    assert.ok(Math.abs((pbr.metallicFactor??1)-(source.textures.metallic?1:source.metallic))<1e-6,'authored metallic input');
    assert.ok(Math.abs((pbr.roughnessFactor??1)-(source.textures.roughness?1:source.roughness))<1e-6,'authored roughness input');
    assert.equal(material.occlusionTexture,undefined,'do not add unauthored occlusion modulation');

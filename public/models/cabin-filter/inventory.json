@@ -1,0 +1,415 @@
+{
+  "topologyCleanup": [],
+  "title": "Cabin air filter",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_consumable_cabin_filter_carbon_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/consumable_cabin_filter_carbon_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 180020,
+  "displayFaces": 180020,
+  "islandCount": 6,
+  "bounds": [
+    [
+      -0.09993524104356766,
+      7.395121792796999e-05,
+      -0.09896597266197205
+    ],
+    [
+      0.09986717998981476,
+      0.030073998495936394,
+      0.09882733225822449
+    ]
+  ],
+  "materials": [
+    "m_opaque__fabric__white_a01",
+    "m_opaque__fabric__cotton_gray_c01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Cabin air filter \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__fabric__white_a01"
+      ],
+      "center": [
+        -0.07533443160355091,
+        0.015073969363584183,
+        0.04647530033253133
+      ],
+      "bounds": [
+        [
+          -0.09956212341785431,
+          0.0001622147101443261,
+          -0.002967220265418291
+        ],
+        [
+          -0.05110673978924751,
+          0.02998572401702404,
+          0.09591782093048096
+        ]
+      ],
+      "originalFaces": 4864,
+      "displayFaces": 4864,
+      "explode": [
+        -0.10537248266555903,
+        -7.687179729366688e-09,
+        0.06513275029495005
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Cabin air filter \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__fabric__white_a01"
+      ],
+      "center": [
+        0.09843358024954796,
+        0.015073981910973089,
+        -0.00012037530541419983
+      ],
+      "bounds": [
+        [
+          0.09699998050928116,
+          7.39653260097839e-05,
+          -0.09625750035047531
+        ],
+        [
+          0.09986717998981476,
+          0.030073998495936394,
+          0.09601674973964691
+        ]
+      ],
+      "originalFaces": 2036,
+      "displayFaces": 2036,
+      "explode": [
+        0.12387748438917712,
+        8.874358130974745e-09,
+        -6.42300320069361e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Cabin air filter \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__fabric__white_a01"
+      ],
+      "center": [
+        -0.09846761077642441,
+        0.015073959955770988,
+        -0.050692879827693105
+      ],
+      "bounds": [
+        [
+          -0.09993524104356766,
+          7.395121792796999e-05,
+          -0.09869638830423355
+        ],
+        [
+          -0.09699998050928116,
+          0.030073968693614006,
+          -0.0026893713511526585
+        ]
+      ],
+      "originalFaces": 1136,
+      "displayFaces": 1136,
+      "explode": [
+        -0.11016248870318492,
+        -1.6676717412085787e-08,
+        -0.056655638261414766
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Cabin air filter \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__fabric__white_a01"
+      ],
+      "center": [
+        0.023344576358795166,
+        0.015073991216922877,
+        0.09722121804952621
+      ],
+      "bounds": [
+        [
+          -0.05315837264060974,
+          7.398393790936098e-05,
+          0.09561510384082794
+        ],
+        [
+          0.09984752535820007,
+          0.030073998495936394,
+          0.09882733225822449
+        ]
+      ],
+      "originalFaces": 1676,
+      "displayFaces": 1676,
+      "explode": [
+        0.028943461412767213,
+        2.0254190582176936e-08,
+        0.12044879121657949
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Cabin air filter \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__fabric__white_a01"
+      ],
+      "center": [
+        0.0011660903692245483,
+        0.015073960112204077,
+        -0.09752994775772095
+      ],
+      "bounds": [
+        [
+          -0.09727153182029724,
+          7.39515307941474e-05,
+          -0.09896597266197205
+        ],
+        [
+          0.09960371255874634,
+          0.030073968693614006,
+          -0.09609392285346985
+        ]
+      ],
+      "originalFaces": 2156,
+      "displayFaces": 2156,
+      "explode": [
+        0.0015253001251402823,
+        -1.8739891703411294e-08,
+        -0.12386811019635283
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Cabin air filter \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__fabric__cotton_gray_c01"
+      ],
+      "center": [
+        0.00036315247416496277,
+        0.014596814871765673,
+        0.0006330795586109161
+      ],
+      "bounds": [
+        [
+          -0.09820688515901566,
+          0.0004455049056559801,
+          -0.09664920717477798
+        ],
+        [
+          0.09893319010734558,
+          0.028748124837875366,
+          0.09791536629199982
+        ]
+      ],
+      "originalFaces": 168152,
+      "displayFaces": 168152,
+      "explode": [
+        0.0020521121720472974,
+        -0.0024653265900269616,
+        0.0036290654291709266
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__fabric__cotton_gray_c01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__fabric__cotton_gray_c01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "consumable_cabin_filter_carbon_a01/simready_usd/Textures/t_fabric_gray_c01_tile_alb.jpg"
+          ],
+          "image": "color/e03228ddfb49cd5455918688dcd6730140c831379ab24787fb153f8557cdd2ad.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "consumable_cabin_filter_carbon_a01/simready_usd/Textures/t_fabric_c01_tile_orm.png"
+          ],
+          "image": "color/156ca05fe4e087ccc0defc20c25297182d47c6347d083509d4c7df13bf0cf53a.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "consumable_cabin_filter_carbon_a01/simready_usd/Textures/t_fabric_c01_tile_orm.png"
+          ],
+          "image": "color/156ca05fe4e087ccc0defc20c25297182d47c6347d083509d4c7df13bf0cf53a.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__fabric__white_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__fabric__white_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "consumable_cabin_filter_carbon_a01/simready_usd/Textures/t_cardboard_standard_white_a01_tile_alb.png"
+          ],
+          "image": "color/ae9a3981dd2bbb1d87bfd5998a2a7f5fa0035246160f933837beee708f1a1f2c.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "consumable_cabin_filter_carbon_a01/simready_usd/Textures/t_cardboard_standard_white_a01_tile_orm.png"
+          ],
+          "image": "color/01af5071a5fe63725809dc0ca577434c75dc39e91fec45cf358538deac3d5544.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "consumable_cabin_filter_carbon_a01/simready_usd/Textures/t_cardboard_standard_white_a01_tile_orm.png"
+          ],
+          "image": "color/01af5071a5fe63725809dc0ca577434c75dc39e91fec45cf358538deac3d5544.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

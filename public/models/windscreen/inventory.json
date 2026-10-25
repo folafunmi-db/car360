@@ -1,0 +1,748 @@
+{
+  "topologyCleanup": [],
+  "title": "Windscreen",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_bodyPart_windscreen_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/bodyPart_windscreen_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 2,
+  "originalFaces": 43790,
+  "displayFaces": 43790,
+  "islandCount": 10,
+  "bounds": [
+    [
+      -0.46645069122314453,
+      0.0003087930381298065,
+      -0.8003854751586914
+    ],
+    [
+      0.4369501769542694,
+      0.0940968245267868,
+      0.8003855347633362
+    ]
+  ],
+  "materials": [
+    "m_opaque__rubber__black_a01",
+    "m_opaque__plastic__black_a01",
+    "m_opaque__metal__chromeStains_a01",
+    "m_trans__glass__bodyPart_windscreen_a01",
+    "m_trans__glass__bodyPart_windscreen_black_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Windscreen \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/base_01_obj_00/base_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__rubber__black_a01"
+      ],
+      "center": [
+        -0.447809636592865,
+        0.04095390113070607,
+        -8.940696716308594e-08
+      ],
+      "bounds": [
+        [
+          -0.4635700583457947,
+          0.008993544615805149,
+          -0.7471991777420044
+        ],
+        [
+          -0.4320492148399353,
+          0.072914257645607,
+          0.7471989989280701
+        ]
+      ],
+      "originalFaces": 5696,
+      "displayFaces": 5696,
+      "explode": [
+        -0.9923747175684595,
+        -0.014319648205689801,
+        -2.731733583450761e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Windscreen \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/base_01_obj_00/base_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__rubber__black_a01"
+      ],
+      "center": [
+        0.3690108060836792,
+        0.023241203976795077,
+        5.960464477539063e-08
+      ],
+      "bounds": [
+        [
+          0.30347374081611633,
+          0.006660205777734518,
+          -0.7286567687988281
+        ],
+        [
+          0.43454787135124207,
+          0.03982220217585564,
+          0.7286568880081177
+        ]
+      ],
+      "originalFaces": 5696,
+      "displayFaces": 5696,
+      "explode": [
+        0.9905490214167876,
+        -0.06184875555844302,
+        7.692458695399401e-08
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Windscreen \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/base_01_obj_00/base_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.4478081464767456,
+        0.03767063142731786,
+        -8.940696716308594e-08
+      ],
+      "bounds": [
+        [
+          -0.46645069122314453,
+          0.002059885300695896,
+          -0.7474572062492371
+        ],
+        [
+          -0.4291656017303467,
+          0.07328137755393982,
+          0.7474570274353027
+        ]
+      ],
+      "originalFaces": 6556,
+      "displayFaces": 6556,
+      "explode": [
+        -0.9922376864891632,
+        -0.02184046484047028,
+        -2.731365773096149e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Windscreen \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/base_01_obj_00/base_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.36862239241600037,
+        0.02019622703664936,
+        5.960464477539063e-08
+      ],
+      "bounds": [
+        [
+          0.3002946078777313,
+          0.00032634969102218747,
+          -0.7297908663749695
+        ],
+        [
+          0.4369501769542694,
+          0.040066104382276535,
+          0.729790985584259
+        ]
+      ],
+      "originalFaces": 7004,
+      "displayFaces": 7004,
+      "explode": [
+        0.9900245876465478,
+        -0.06974201208143212,
+        7.696175501144022e-08
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Windscreen \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/base_01_obj_00/base_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chromeStains_a01"
+      ],
+      "center": [
+        -0.24226529151201248,
+        0.08218928426504135,
+        1.3969838619232178e-09
+      ],
+      "bounds": [
+        [
+          -0.2601219713687897,
+          0.07921047508716583,
+          -0.01343518029898405
+        ],
+        [
+          -0.2244086116552353,
+          0.08516809344291687,
+          0.013435183092951775
+        ]
+      ],
+      "originalFaces": 1492,
+      "displayFaces": 1492,
+      "explode": [
+        -0.9809474517331038,
+        0.15084670805889083,
+        -1.2247166222971476e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Windscreen \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/base_01_obj_00/base_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chromeStains_a01"
+      ],
+      "center": [
+        -0.09978947415947914,
+        0.08545740693807602,
+        -0.09598584100604057
+      ],
+      "bounds": [
+        [
+          -0.10780932754278183,
+          0.08311805129051208,
+          -0.10400230437517166
+        ],
+        [
+          -0.09176962077617645,
+          0.08779676258563995,
+          -0.08796937763690948
+        ]
+      ],
+      "originalFaces": 644,
+      "displayFaces": 644,
+      "explode": [
+        -0.43936928796271485,
+        0.1976487571373582,
+        -0.495926999176542
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Windscreen \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/base_01_obj_00/base_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chromeStains_a01"
+      ],
+      "center": [
+        -0.2297494038939476,
+        0.08179572969675064,
+        -0.09597329795360565
+      ],
+      "bounds": [
+        [
+          -0.2377602905035019,
+          0.07933326065540314,
+          -0.10398976504802704
+        ],
+        [
+          -0.2217385172843933,
+          0.08425819873809814,
+          -0.08795683085918427
+        ]
+      ],
+      "originalFaces": 644,
+      "displayFaces": 644,
+      "explode": [
+        -0.8966562611718044,
+        0.14427014989374265,
+        -0.40025779885584656
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Windscreen \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/base_01_obj_00/base_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chromeStains_a01"
+      ],
+      "center": [
+        -0.09978945925831795,
+        0.08545740693807602,
+        0.09598585590720177
+      ],
+      "bounds": [
+        [
+          -0.10780931264162064,
+          0.08311805129051208,
+          0.08796939253807068
+        ],
+        [
+          -0.09176960587501526,
+          0.08779676258563995,
+          0.10400231927633286
+        ]
+      ],
+      "originalFaces": 644,
+      "displayFaces": 644,
+      "explode": [
+        -0.439369210973382,
+        0.1976487571373582,
+        0.4959267682085435
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Windscreen \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/base_01_obj_00/base_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chromeStains_a01"
+      ],
+      "center": [
+        -0.2297494038939476,
+        0.08179572969675064,
+        0.09597331658005714
+      ],
+      "bounds": [
+        [
+          -0.2377602905035019,
+          0.07933326065540314,
+          0.08795684576034546
+        ],
+        [
+          -0.2217385172843933,
+          0.08425819873809814,
+          0.10398978739976883
+        ]
+      ],
+      "originalFaces": 644,
+      "displayFaces": 644,
+      "explode": [
+        -0.8966563234399592,
+        0.14427015991256079,
+        0.4002576557516781
+      ]
+    },
+    {
+      "id": "mesh02-island0001",
+      "label": "Windscreen \u00b7 region 001 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_01/glass_01_mesh_01",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_trans__glass__bodyPart_windscreen_a01",
+        "m_trans__glass__bodyPart_windscreen_black_a01"
+      ],
+      "center": [
+        -0.014632612466812134,
+        0.047202808782458305,
+        2.9802322387695312e-08
+      ],
+      "bounds": [
+        [
+          -0.4615865647792816,
+          0.0003087930381298065,
+          -0.8003854751586914
+        ],
+        [
+          0.43232133984565735,
+          0.0940968245267868,
+          0.8003855347633362
+        ]
+      ],
+      "originalFaces": 14770,
+      "displayFaces": 14770,
+      "explode": [
+        0.0006078307827313741,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__rubber__black_a01": {
+      "sourcePrim": "/RootNode/Geometry/base_01_obj_00/VisualMaterials/m_opaque__rubber__black_a01",
+      "baseColor": [
+        0.016632964834570885,
+        0.016632964834570885,
+        0.016632964834570885
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__black_a01": {
+      "sourcePrim": "/RootNode/Geometry/base_01_obj_00/VisualMaterials/m_opaque__plastic__black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_plastic_black_a01_tile_alb.png"
+          ],
+          "image": "color/b6bccbf9f0086817688c53c8203e3563034d5704e750f81e6ed866382613c6d3.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__chromeStains_a01": {
+      "sourcePrim": "/RootNode/Geometry/base_01_obj_00/VisualMaterials/m_opaque__metal__chromeStains_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_metal_chromeStains_a01_tile_alb.png"
+          ],
+          "image": "color/a0c183e0d0cf8a666a9aa05e9eead8c89a8a2b77266e9863bc42be5c56139d68.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_metal_chromeStains_a01_tile_orm.png"
+          ],
+          "image": "color/b51b9d6398413b1c9b33bdfa8e763c05c6ff699c6eebf33ff33b9e1b937b543d.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_metal_chromeStains_a01_tile_orm.png"
+          ],
+          "image": "color/b51b9d6398413b1c9b33bdfa8e763c05c6ff699c6eebf33ff33b9e1b937b543d.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_trans__glass__bodyPart_windscreen_a01": {
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_01/VisualMaterials/m_trans__glass__bodyPart_windscreen_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "opacity": 0.009999999776482582,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_alb.1001.png",
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_alb.1002.png",
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_alb.1003.png",
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_alb.1004.png"
+          ],
+          "image": "color/5c0f5053832730675319e2c6831381a1a411b471c8b4b89a825994758ce0ee7b.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 4,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_rou.1001.png",
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_rou.1002.png",
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_rou.1003.png",
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_rou.1004.png"
+          ],
+          "image": "color/73e79e13d353fa3e7bf009ca68a22eb911478ccf639312c761e9b717bfbbd313.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 4,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_trans__glass__bodyPart_windscreen_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_01/VisualMaterials/m_trans__glass__bodyPart_windscreen_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "opacity": 0.8500000238418579,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_alb.1001.png",
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_alb.1002.png",
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_alb.1003.png",
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_alb.1004.png"
+          ],
+          "image": "color/5c0f5053832730675319e2c6831381a1a411b471c8b4b89a825994758ce0ee7b.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 4,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_rou.1001.png",
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_rou.1002.png",
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_rou.1003.png",
+            "bodyPart_windscreen_a01/simready_usd/Textures/t_bodyPart_windscreen_rou.1004.png"
+          ],
+          "image": "color/73e79e13d353fa3e7bf009ca68a22eb911478ccf639312c761e9b717bfbbd313.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 4,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

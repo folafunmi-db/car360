@@ -1,0 +1,637 @@
+{
+  "topologyCleanup": [],
+  "title": "Intake manifold gasket",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_engine_gasket_intakeManifold_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/engine_gasket_intakeManifold_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 27440,
+  "displayFaces": 27440,
+  "islandCount": 13,
+  "bounds": [
+    [
+      -0.04774424413335483,
+      8.21421854197979e-05,
+      -0.15839879191480558
+    ],
+    [
+      0.04205241819727261,
+      0.03631564974784851,
+      0.1628736408893021
+    ]
+  ],
+  "materials": [
+    "m_opaque__rubber__matSurface_gray_a01",
+    "m_opaque__metal__glossy_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Intake manifold gasket \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/gasket_01_mesh_01",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__rubber__matSurface_gray_a01"
+      ],
+      "center": [
+        1.393462298701631e-06,
+        0.0016911583952605724,
+        -3.292923793002389e-06
+      ],
+      "bounds": [
+        [
+          -0.042049564217449834,
+          0.001479435246437788,
+          -0.15837001777254026
+        ],
+        [
+          0.04205235114204724,
+          0.0019028815440833569,
+          0.15836343192495425
+        ]
+      ],
+      "originalFaces": 2400,
+      "displayFaces": 2400,
+      "explode": [
+        0.014711083223422369,
+        -0.08528997745209685,
+        -0.011577039957046509
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Intake manifold gasket \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/gasket_01_mesh_01",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.03274997064727385,
+        0.0014131772331893444,
+        -0.14911395288072507
+      ],
+      "bounds": [
+        [
+          0.02712406797218163,
+          0.0003758030943572521,
+          -0.15473984158597867
+        ],
+        [
+          0.03837587332236607,
+          0.0024505513720214367,
+          -0.14348806417547147
+        ]
+      ],
+      "originalFaces": 1024,
+      "displayFaces": 1024,
+      "explode": [
+        0.04533896735319166,
+        -0.02138020120191861,
+        -0.19277833446996498
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Intake manifold gasket \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/gasket_01_mesh_01",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.03277856836211841,
+        0.0014131772331893444,
+        -0.1008297575172035
+      ],
+      "bounds": [
+        [
+          -0.03840444216621082,
+          0.0003758030943572521,
+          -0.1064556387718765
+        ],
+        [
+          -0.027152694558026005,
+          0.0024505513720214367,
+          -0.09520387626253049
+        ]
+      ],
+      "originalFaces": 1024,
+      "displayFaces": 1024,
+      "explode": [
+        -0.05488566585780379,
+        -0.03077893816828639,
+        -0.18898794102714675
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Intake manifold gasket \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/gasket_01_mesh_01",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.032778564636828114,
+        0.0014131772331893444,
+        0.006448289175750884
+      ],
+      "bounds": [
+        [
+          -0.03840443844092052,
+          0.0003758030943572521,
+          0.0008224074845204234
+        ],
+        [
+          -0.027152690832735707,
+          0.0024505513720214367,
+          0.012074170866981345
+        ]
+      ],
+      "originalFaces": 1024,
+      "displayFaces": 1024,
+      "explode": [
+        -0.1546520336220662,
+        -0.08672621345613152,
+        0.02175613422393024
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Intake manifold gasket \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/gasket_01_mesh_01",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.03256845122086842,
+        0.0014131772331893444,
+        0.016250333050266106
+      ],
+      "bounds": [
+        [
+          0.026942577416776012,
+          0.0003758030943572521,
+          0.010624459246173697
+        ],
+        [
+          0.038194325024960826,
+          0.0024505513720214367,
+          0.021876206854358513
+        ]
+      ],
+      "originalFaces": 1024,
+      "displayFaces": 1024,
+      "explode": [
+        0.1694857362648669,
+        -0.08033293731032994,
+        0.06706284806770854
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Intake manifold gasket \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/gasket_01_mesh_01",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.03274997344124157,
+        0.0014131772331893444,
+        -0.09847000217996518
+      ],
+      "bounds": [
+        [
+          0.027124069834826778,
+          0.0003758030943572521,
+          -0.10409588343463819
+        ],
+        [
+          0.03837587704765637,
+          0.0024505513720214367,
+          -0.09284412092529218
+        ]
+      ],
+      "originalFaces": 1024,
+      "displayFaces": 1024,
+      "explode": [
+        0.06557564964651998,
+        -0.03092307909046352,
+        -0.18552578946902176
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Intake manifold gasket \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/gasket_01_mesh_01",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.03238696159678538,
+        0.0014131772331893444,
+        0.13714234554208835
+      ],
+      "bounds": [
+        [
+          0.026761086861370395,
+          0.0003758030943572521,
+          0.13151647173799594
+        ],
+        [
+          0.03801283633220036,
+          0.0024505513720214367,
+          0.14276821934618075
+        ]
+      ],
+      "originalFaces": 1024,
+      "displayFaces": 1024,
+      "explode": [
+        0.04997269351184991,
+        -0.023808093662615,
+        0.19134295331792295
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Intake manifold gasket \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/gasket_01_mesh_01",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.032778560911537816,
+        0.0014131772331893444,
+        0.09993081563152392
+      ],
+      "bounds": [
+        [
+          -0.03840443471563022,
+          0.0003758030943572521,
+          0.09430495672859271
+        ],
+        [
+          -0.02715268710744541,
+          0.0024505513720214367,
+          0.10555667453445514
+        ]
+      ],
+      "originalFaces": 1024,
+      "displayFaces": 1024,
+      "explode": [
+        -0.057580841712112744,
+        -0.03229035450652554,
+        0.18793084067994134
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Intake manifold gasket \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/gasket_01_mesh_01",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.0017732886772139772,
+        0.0014298534952104092,
+        -0.10753917298279683
+      ],
+      "bounds": [
+        [
+          -0.019201973249437024,
+          8.21421854197979e-05,
+          -0.12851445353589933
+        ],
+        [
+          0.022748550603864978,
+          0.0027775648050010204,
+          -0.08656389242969434
+        ]
+      ],
+      "originalFaces": 2560,
+      "displayFaces": 2560,
+      "explode": [
+        0.008278242270805229,
+        -0.03005242180117084,
+        -0.19673470424379208
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Intake manifold gasket \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/gasket_01_mesh_01",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.0017732924025042757,
+        0.0014298534952104092,
+        -0.05834738886915128
+      ],
+      "bounds": [
+        [
+          -0.019201969524146725,
+          8.21421854197979e-05,
+          -0.07932266569696347
+        ],
+        [
+          0.022748554329155277,
+          0.0027775648050010204,
+          -0.037372112041339084
+        ]
+      ],
+      "originalFaces": 2560,
+      "displayFaces": 2560,
+      "explode": [
+        0.014597214850534487,
+        -0.05299208330375859,
+        -0.19145490756529807
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Intake manifold gasket \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/gasket_01_mesh_01",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.013971389009384702,
+        0.0014172266237437725,
+        0.10981231578625758
+      ],
+      "bounds": [
+        [
+          -0.007003872451605012,
+          0.00024344725534319878,
+          0.08883703523315509
+        ],
+        [
+          0.034946650470374416,
+          0.0025910059921443462,
+          0.13078759633936007
+        ]
+      ],
+      "originalFaces": 2560,
+      "displayFaces": 2560,
+      "explode": [
+        0.030406701951838744,
+        -0.030342275987463956,
+        0.19450192793238477
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Intake manifold gasket \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/gasket_01_mesh_01",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.013971387845231484,
+        0.0014172266237437725,
+        0.057534680003300503
+      ],
+      "bounds": [
+        [
+          -0.007003874779911448,
+          0.00024344725534319878,
+          0.036559410626068906
+        ],
+        [
+          0.034946650470374416,
+          0.0025910059921443462,
+          0.0785099493805321
+        ]
+      ],
+      "originalFaces": 2560,
+      "displayFaces": 2560,
+      "explode": [
+        0.05565872871555648,
+        -0.055540802398737855,
+        0.1830124214138877
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Intake manifold gasket \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/gasket_01_mesh_01",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        -0.0028459129680411116,
+        0.018591940170153975,
+        0.0022374244872482574
+      ],
+      "bounds": [
+        [
+          -0.04774424413335483,
+          0.0008682305924594402,
+          -0.15839879191480558
+        ],
+        [
+          0.04205241819727261,
+          0.03631564974784851,
+          0.1628736408893021
+        ]
+      ],
+      "originalFaces": 7632,
+      "displayFaces": 7632,
+      "explode": [
+        0.0,
+        0.0020307283848524094,
+        0.0
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__rubber__matSurface_gray_a01": {
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/VisualMaterials/m_opaque__rubber__matSurface_gray_a01",
+      "baseColor": [
+        0.1388491988182068,
+        0.1388491988182068,
+        0.1388491988182068
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "engine_gasket_intakeManifold_a01/simready_usd/Textures/t_rubber_matSurface_a01_tile_orm.png"
+          ],
+          "image": "color/caed5c7bf941bde474a556972e50cd26299fe3f5f58e1abdc8e99fba5ea12f4b.webp",
+          "mapping": {
+            "scale": [
+              15.0,
+              15.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engine_gasket_intakeManifold_a01/simready_usd/Textures/t_rubber_matSurface_a01_tile_orm.png"
+          ],
+          "image": "color/caed5c7bf941bde474a556972e50cd26299fe3f5f58e1abdc8e99fba5ea12f4b.webp",
+          "mapping": {
+            "scale": [
+              15.0,
+              15.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__glossy_a01": {
+      "sourcePrim": "/RootNode/Geometry/gasket_01_obj_01/VisualMaterials/m_opaque__metal__glossy_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "engine_gasket_intakeManifold_a01/simready_usd/Textures/t_metal_glossy_a01_tile_alb.png"
+          ],
+          "image": "color/bbb6a7fd1d0627aa44115b96a93c293d11b8eb164b5e0cbd767813644e47e65b.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "engine_gasket_intakeManifold_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/6d9b0891ee9d4a8dca391cfe5f0f0800d40754465d0b0ca25b95352565457e8d.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "engine_gasket_intakeManifold_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/6d9b0891ee9d4a8dca391cfe5f0f0800d40754465d0b0ca25b95352565457e8d.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

@@ -1,0 +1,380 @@
+{
+  "topologyCleanup": [],
+  "title": "W5W bulb",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_consumable_lightBulb_w5w_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/consumable_lightBulb_w5w_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 2,
+  "originalFaces": 8464,
+  "displayFaces": 8464,
+  "islandCount": 7,
+  "bounds": [
+    [
+      -0.0111065823584795,
+      1.7186161570113823e-05,
+      -0.004951955788413891
+    ],
+    [
+      0.015228921547532082,
+      0.009941312950543922,
+      0.004950853958149544
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__aluminiumClean_a01",
+    "m_trans__glass__clean_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "W5W bulb \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.0012240400537848473,
+        0.005031001288883251,
+        -3.7532678049889082e-06
+      ],
+      "bounds": [
+        [
+          -0.00020108884200453758,
+          0.00384638877629475,
+          -0.00174094728717477
+        ],
+        [
+          0.002649168949574232,
+          0.006215613801471752,
+          0.0017334407515647921
+        ]
+      ],
+      "originalFaces": 400,
+      "displayFaces": 400,
+      "explode": [
+        -0.004325169293830792,
+        0.00026738395293553674,
+        -1.654548880954696e-05
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "W5W bulb \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.007371965330094099,
+        0.004979249556057018,
+        -5.512643781388493e-07
+      ],
+      "bounds": [
+        [
+          0.004841561429202557,
+          0.004892628640375894,
+          -0.0034794637846005047
+        ],
+        [
+          0.009902369230985641,
+          0.005065870471738142,
+          0.003478361255844227
+        ]
+      ],
+      "originalFaces": 172,
+      "displayFaces": 172,
+      "explode": [
+        0.016328012421727146,
+        0.0,
+        -1.0737548093626648e-09
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "W5W bulb \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.005725968861952424,
+        0.004795014393024009,
+        -5.512098084568649e-07
+      ],
+      "bounds": [
+        [
+          0.0008680657483637333,
+          0.004187076352976125,
+          -5.2541950566358086e-05
+        ],
+        [
+          0.010583871975541115,
+          0.005402952433071893,
+          5.1439530949444357e-05
+        ]
+      ],
+      "originalFaces": 172,
+      "displayFaces": 172,
+      "explode": [
+        0.0163074191301253,
+        -0.0008197993403868725,
+        -1.3112340709613778e-09
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "W5W bulb \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.00251659844070673,
+        0.00543789588890211,
+        -0.002090151896112495
+      ],
+      "bounds": [
+        [
+          -0.010921118780970573,
+          0.0046325940643175065,
+          -0.00342929669713498
+        ],
+        [
+          0.005887921899557114,
+          0.006243197713486713,
+          -0.0007510070950900103
+        ]
+      ],
+      "originalFaces": 412,
+      "displayFaces": 412,
+      "explode": [
+        -0.014792388939022096,
+        0.0014820486509328854,
+        -0.0067522404368507115
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "W5W bulb \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.002515551168471575,
+        0.004550263751737636,
+        0.0020890513464166885
+      ],
+      "bounds": [
+        [
+          -0.010921118780970573,
+          0.003772807773642105,
+          0.000749906196148238
+        ],
+        [
+          0.005890016444027424,
+          0.005327719729833168,
+          0.003428196496685139
+        ]
+      ],
+      "originalFaces": 412,
+      "displayFaces": 412,
+      "explode": [
+        -0.01479941552081156,
+        -0.001387180800275328,
+        0.006756997803298926
+      ]
+    },
+    {
+      "id": "mesh02-island0001",
+      "label": "W5W bulb \u00b7 region 001 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_00/glass_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_trans__glass__clean_a01"
+      ],
+      "center": [
+        0.002061169594526291,
+        0.004979249556057018,
+        -5.509151321733685e-07
+      ],
+      "bounds": [
+        [
+          -0.0111065823584795,
+          1.7186161570113823e-05,
+          -0.004951955788413891
+        ],
+        [
+          0.015228921547532082,
+          0.009941312950543922,
+          0.004950853958149544
+        ]
+      ],
+      "originalFaces": 5664,
+      "displayFaces": 5664,
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh02-island0002",
+      "label": "W5W bulb \u00b7 region 002 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_00/glass_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_trans__glass__clean_a01"
+      ],
+      "center": [
+        0.006298833177424967,
+        0.004979249788887662,
+        -5.467241805875989e-07
+      ],
+      "bounds": [
+        [
+          -0.0024374171625822783,
+          0.00021365284963683479,
+          -0.00475589376000584
+        ],
+        [
+          0.015035083517432213,
+          0.009744846728138488,
+          0.004754800311644665
+        ]
+      ],
+      "originalFaces": 1232,
+      "displayFaces": 1232,
+      "explode": [
+        0.01632801242171917,
+        8.97112658276855e-10,
+        1.614802784898339e-08
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__aluminiumClean_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumClean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "consumable_lightBulb_w5w_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_alb.png"
+          ],
+          "image": "color/a7765e297e26ad38cda8d081db4e51ea44e0ccc1eb8d427487c1a717bd590a3d.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "consumable_lightBulb_w5w_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png"
+          ],
+          "image": "color/23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "consumable_lightBulb_w5w_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png"
+          ],
+          "image": "color/23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_trans__glass__clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_00/VisualMaterials/m_trans__glass__clean_a01",
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.02727273851633072,
+      "opacity": 1.0,
+      "textures": {}
+    }
+  },
+  "catalogImportVersion": 1
+}

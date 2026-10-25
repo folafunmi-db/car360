@@ -12,7 +12,7 @@ npm test
 npm run build
 ```
 
-83 real NVIDIA SimReady parts and assemblies are included: the original V6, V8, V12, brake, strut, and alternator models, plus 77 additional assets across engine internals, accessories, forced induction, drivetrain, cooling, fuel/intake, exhaust, braking, steering, suspension, wheels, electrical, electric drive, and body/structure. One representative source model is included for each listed part; style variants are not duplicated. Select a model, orbit/zoom, and select a region to inspect it. The explosion slider adds radial inspection offsets to source coordinates. Per-region Restore and global Reset are available. Isolate, surrounding transparency, source details, a searchable geometry index, lesson steps and light/dark themes are included. The renderer draws on changes and suspends offscreen and hidden views. No CDN is required for the primary 3D runtime.
+122 real NVIDIA SimReady parts and assemblies are included: the original V6, V8, V12, brake, strut, and alternator models, plus 116 additional assets across engine internals, accessories, forced induction, drivetrain, cooling, fuel/intake, exhaust, braking, steering, suspension, wheels, electrical, electric drive, and body/structure. One representative source model is included for each listed part; style variants are not duplicated. Select a model, orbit/zoom, and select a region to inspect it. The explosion slider adds radial inspection offsets to source coordinates. Per-region Restore and global Reset are available. Isolate, surrounding transparency, source details, a searchable geometry index, lesson steps and light/dark themes are included. The renderer draws on changes and suspends offscreen and hidden views. No CDN is required for the primary 3D runtime.
 
 ## Source & conversion
 
@@ -37,7 +37,7 @@ python scripts/enrich_inventory.py
 
 ## Checks
 
-`npm test` decodes all 83 compressed GLBs and checks inventory agreement, retained face totals, finite/unit normals, source-to-display bounds, material coverage, and centre-pivot/restoration invariants. Material checks verify authored colors, texture references, UV coverage and preservation of source appearance during selection/context fading. External source links and licenses remain available.
+`npm test` decodes all 122 compressed GLBs and checks inventory agreement, retained face totals, finite/unit normals, source-to-display bounds, material coverage, and centre-pivot/restoration invariants. Material checks verify authored colors, texture references, UV coverage and preservation of source appearance during selection/context fading. External source links and licenses remain available.
 
 ## Deploy
 
@@ -58,7 +58,7 @@ The V8 and V12 use the same pinned NVIDIA dataset revision and independent sourc
 
 ## Expanded automotive catalog
 
-`lib/additional-assets.json` lists the 77 additional source packages, original educational copy, and approximate vehicle anchors. The catalog and vehicle schematic consume this same manifest. Small individual parts have three lesson steps; the original assemblies keep four. Models, inventories, original NVIDIA previews, and original licenses live under their stable `public/models/<id>/` paths. Only the selected model is fetched; the parts library uses text-only cards and filters cover every system.
+`lib/additional-assets.json` lists the 116 additional source packages, original educational copy, and approximate vehicle anchors. The catalog and vehicle schematic consume this same manifest. Small individual parts have three lesson steps; the original assemblies keep four. Models, inventories, original NVIDIA previews, and original licenses live under their stable `public/models/<id>/` paths. Only the selected model is fetched; the parts library uses text-only cards and filters cover every system.
 
 To regenerate the extension using the conversion environment:
 
@@ -85,7 +85,7 @@ The script requires the local uncompressed conversion cache. It reuses the viewe
 
 ## Restore authored source materials
 
-After downloading/converting the source catalog, rebuild all 83 models using:
+After downloading/converting the source catalog, rebuild all 122 models using:
 
 ```sh
 # Requires usd-core in the conversion Python and Pillow with WebP support in python3.
@@ -105,7 +105,7 @@ The material manifest and texture cache live under `/private/tmp/car360-source-m
 
 Production models, previews, inventories and textures use content-versioned URLs with `Cache-Control: public, max-age=31536000, immutable`. Unversioned requests revalidate; development requests use `no-store`. A prebuild/predev/pretest hook hashes the actual asset bytes into `lib/asset-versions.json`. Changing one asset changes only that file's URL. The GLTF loading manager also versions external texture requests, so a changed texture does not depend on manually updating a model revision. Inventory fetches allow the browser to reuse the matching version.
 
-Browser caching reduces repeat transfers while entries remain cached; first downloads and cache evictions still require network traffic. CDN hits sent to visitors still count as Vercel data transfer. There is no blanket predownload of all 83 models. Keep the version generator included in Vercel source uploads.
+Browser caching reduces repeat transfers while entries remain cached; first downloads and cache evictions still require network traffic. CDN hits sent to visitors still count as Vercel data transfer. There is no blanket predownload of all 122 models. Keep the version generator included in Vercel source uploads.
 
 ### Connected learning tools
 
@@ -113,7 +113,7 @@ Browser caching reduces repeat transfers while entries remain cached; first down
 - **Components → Named groups** highlights reviewed identities and source-named geometry together. Unverified islands remain in the geometry index.
 - **Guided breakdown** below the explode slider explains each identified component group in the selected assembly, with no mechanism or related-model chapters. Use Jump to a step to browse the components. Models need at least two identified groups to enable the guide. These are inspection steps, not service instructions.
 - **Glossary** offers title search, clickable definitions, and desktop hover tooltips for technical terms.
-- **Component reference** provides typical anatomy and technical links across all 83 models; only supported geometry matches are selectable. See [the component research audit](docs/component-research-audit.md).
+- **Component reference** provides typical anatomy and technical links across all 122 models; only supported geometry matches are selectable. See [the component research audit](docs/component-research-audit.md).
 - **System** shows typical connected roles and opens linked parts while keeping the system view visible.
 - **Share current view** copies a URL containing the asset, selected region/group, camera, explosion, vehicle context and isolation settings. Clipboard fallback exposes a selectable link.
 - **Offline downloads** saves the current model, external textures, inventory, license and workbench files. It provides sizes, progress, cancel/update/remove controls, and a saved-model list. Storage is browser-local and may be evicted. `prebuild` derives model dependencies from the GLB JSON; Next’s production compile hook adds runtime chunks before Vercel snapshots public assets; `postbuild` refreshes the complete local list. Service workers require HTTPS or localhost.

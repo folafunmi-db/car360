@@ -1,0 +1,545 @@
+{
+  "topologyCleanup": [],
+  "title": "Strut top mount / camber plate",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_suspension_topMount_camperPlate_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/suspension_topMount_camperPlate_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 581938,
+  "displayFaces": 581938,
+  "islandCount": 12,
+  "bounds": [
+    [
+      -0.10658667981624603,
+      -8.670960596646182e-06,
+      -0.10658618062734604
+    ],
+    [
+      0.10658667981624603,
+      0.03208329156041145,
+      0.10658660531044006
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__SuspensionTopMountCamperPlate_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Strut top mount / camber plate \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__SuspensionTopMountCamperPlate_a01"
+      ],
+      "center": [
+        0.08160383999347687,
+        0.022101033478975296,
+        -0.04708962142467499
+      ],
+      "bounds": [
+        [
+          0.07430648803710938,
+          0.021856490522623062,
+          -0.05438537523150444
+        ],
+        [
+          0.08890119194984436,
+          0.02234557643532753,
+          -0.039793867617845535
+        ]
+      ],
+      "originalFaces": 1040,
+      "displayFaces": 1040,
+      "explode": [
+        0.11423871900573249,
+        0.008488717791190424,
+        -0.06592192583187391
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Strut top mount / camber plate \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__SuspensionTopMountCamperPlate_a01"
+      ],
+      "center": [
+        0.08160414546728134,
+        0.01461905774067418,
+        -0.04709136113524437
+      ],
+      "bounds": [
+        [
+          0.07512224465608597,
+          -8.667402653372847e-06,
+          -0.053573258221149445
+        ],
+        [
+          0.08808604627847672,
+          0.029246782884001732,
+          -0.040609464049339294
+        ]
+      ],
+      "originalFaces": 68674,
+      "displayFaces": 68674,
+      "explode": [
+        0.114461157016868,
+        -0.0019892963518263426,
+        -0.06605247754306236
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Strut top mount / camber plate \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__SuspensionTopMountCamperPlate_a01"
+      ],
+      "center": [
+        -0.08160383999347687,
+        0.022101040929555893,
+        0.04708962142467499
+      ],
+      "bounds": [
+        [
+          -0.08890119194984436,
+          0.02185649797320366,
+          0.039793867617845535
+        ],
+        [
+          -0.07430648803710938,
+          0.022345583885908127,
+          0.05438537523150444
+        ]
+      ],
+      "originalFaces": 1040,
+      "displayFaces": 1040,
+      "explode": [
+        -0.1142389747341199,
+        0.008488747223786234,
+        0.06592147887798058
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Strut top mount / camber plate \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__SuspensionTopMountCamperPlate_a01"
+      ],
+      "center": [
+        -0.08160414546728134,
+        0.014619065021179267,
+        0.04709135554730892
+      ],
+      "bounds": [
+        [
+          -0.08808604627847672,
+          -8.660292223794386e-06,
+          0.0406094565987587
+        ],
+        [
+          -0.07512224465608597,
+          0.02924679033458233,
+          0.053573254495859146
+        ]
+      ],
+      "originalFaces": 68674,
+      "displayFaces": 68674,
+      "explode": [
+        -0.11446141835740858,
+        -0.0019892906818932093,
+        0.06605202483940582
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Strut top mount / camber plate \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__SuspensionTopMountCamperPlate_a01"
+      ],
+      "center": [
+        -2.2359658032655716e-05,
+        0.02210104465484619,
+        0.09421693533658981
+      ],
+      "bounds": [
+        [
+          -0.007317389827221632,
+          0.021856501698493958,
+          0.0869206041097641
+        ],
+        [
+          0.007272670511156321,
+          0.022345587611198425,
+          0.10151326656341553
+        ]
+      ],
+      "originalFaces": 1040,
+      "displayFaces": 1040,
+      "explode": [
+        -3.1301429655063884e-05,
+        0.008488660876696206,
+        0.13189459887324123
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Strut top mount / camber plate \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__SuspensionTopMountCamperPlate_a01"
+      ],
+      "center": [
+        -1.9741710275411606e-05,
+        0.014619068662796053,
+        0.09421693906188011
+      ],
+      "bounds": [
+        [
+          -0.006501638330519199,
+          -8.65673428052105e-06,
+          0.08773503452539444
+        ],
+        [
+          0.006462154909968376,
+          0.029246794059872627,
+          0.10069884359836578
+        ]
+      ],
+      "originalFaces": 68674,
+      "displayFaces": 68674,
+      "explode": [
+        -2.7690587725151747e-05,
+        -0.0019892878539914585,
+        0.1321525085734568
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Strut top mount / camber plate \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__SuspensionTopMountCamperPlate_a01"
+      ],
+      "center": [
+        2.2359658032655716e-05,
+        0.022101029753684998,
+        -0.09421693533658981
+      ],
+      "bounds": [
+        [
+          -0.007272670511156321,
+          0.021856486797332764,
+          -0.10151326656341553
+        ],
+        [
+          0.007317389827221632,
+          0.02234557271003723,
+          -0.0869206041097641
+        ]
+      ],
+      "originalFaces": 1040,
+      "displayFaces": 1040,
+      "explode": [
+        3.13012894634108e-05,
+        0.00848860199786626,
+        -0.1318946026626691
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Strut top mount / camber plate \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__SuspensionTopMountCamperPlate_a01"
+      ],
+      "center": [
+        1.9741710275411606e-05,
+        0.014619054099057394,
+        -0.09421693906188011
+      ],
+      "bounds": [
+        [
+          -0.006462154909968376,
+          -8.670960596646182e-06,
+          -0.10069884359836578
+        ],
+        [
+          0.006501638330519199,
+          0.029246779158711433,
+          -0.08773503452539444
+        ]
+      ],
+      "originalFaces": 68674,
+      "displayFaces": 68674,
+      "explode": [
+        2.7690462873902457e-05,
+        -0.001989299312341384,
+        -0.13215250840100026
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Strut top mount / camber plate \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__SuspensionTopMountCamperPlate_a01"
+      ],
+      "center": [
+        -0.0570501983165741,
+        0.0177475125528872,
+        0.03222867101430893
+      ],
+      "bounds": [
+        [
+          -0.06401138752698898,
+          0.0034117335453629494,
+          0.02526944875717163
+        ],
+        [
+          -0.05008900910615921,
+          0.03208329156041145,
+          0.03918789327144623
+        ]
+      ],
+      "originalFaces": 84586,
+      "displayFaces": 84586,
+      "explode": [
+        -0.11503587278035772,
+        0.003448447413114606,
+        0.0649853809659726
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Strut top mount / camber plate \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__SuspensionTopMountCamperPlate_a01"
+      ],
+      "center": [
+        0.0570501983165741,
+        0.0177475125528872,
+        0.03222867101430893
+      ],
+      "bounds": [
+        [
+          0.05008900910615921,
+          0.0034117335453629494,
+          0.02526944875717163
+        ],
+        [
+          0.06401138752698898,
+          0.03208329156041145,
+          0.03918789327144623
+        ]
+      ],
+      "originalFaces": 84586,
+      "displayFaces": 84586,
+      "explode": [
+        0.11503587278035772,
+        0.003448447413114606,
+        0.0649853809659726
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Strut top mount / camber plate \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__SuspensionTopMountCamperPlate_a01"
+      ],
+      "center": [
+        0.0570501983165741,
+        0.017747506382875144,
+        -0.03222867660224438
+      ],
+      "bounds": [
+        [
+          0.05008900910615921,
+          0.0034117286559194326,
+          -0.039187900722026825
+        ],
+        [
+          0.06401138752698898,
+          0.032083284109830856,
+          -0.02526945248246193
+        ]
+      ],
+      "originalFaces": 84586,
+      "displayFaces": 84586,
+      "explode": [
+        0.11503550176818103,
+        0.0034484238500713032,
+        -0.0649860389705769
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Strut top mount / camber plate \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__SuspensionTopMountCamperPlate_a01"
+      ],
+      "center": [
+        0.0,
+        0.021223776042461395,
+        2.123415470123291e-07
+      ],
+      "bounds": [
+        [
+          -0.10658667981624603,
+          0.012452283874154091,
+          -0.10658618062734604
+        ],
+        [
+          0.10658667981624603,
+          0.0299952682107687,
+          0.10658660531044006
+        ]
+      ],
+      "originalFaces": 49324,
+      "displayFaces": 49324,
+      "explode": [
+        0.0,
+        0.02679673966986229,
+        0.0
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__SuspensionTopMountCamperPlate_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__SuspensionTopMountCamperPlate_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "suspension_topMount_camperPlate_a01/simready_usd/Textures/t_suspension_topMount_camperPlate_a01_alb.1001.png",
+            "suspension_topMount_camperPlate_a01/simready_usd/Textures/t_suspension_topMount_camperPlate_a01_alb.1002.png"
+          ],
+          "image": "color/90bab2ae857dc0fac0195ed13364b3c4fdf3cfdfad8d9a34849b2bd85e62fcf9.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "suspension_topMount_camperPlate_a01/simready_usd/Textures/t_suspension_topMount_camperPlate_a01_orm.1001.png",
+            "suspension_topMount_camperPlate_a01/simready_usd/Textures/t_suspension_topMount_camperPlate_a01_orm.1002.png"
+          ],
+          "image": "color/50657780cb5403ded81cc842a4547c620d2d709b7ffbe50dc07ccf694bfe454c.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "suspension_topMount_camperPlate_a01/simready_usd/Textures/t_suspension_topMount_camperPlate_a01_orm.1001.png",
+            "suspension_topMount_camperPlate_a01/simready_usd/Textures/t_suspension_topMount_camperPlate_a01_orm.1002.png"
+          ],
+          "image": "color/50657780cb5403ded81cc842a4547c620d2d709b7ffbe50dc07ccf694bfe454c.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 2,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

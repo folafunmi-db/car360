@@ -1,0 +1,459 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/bumperFront_01_obj_00/bumperFront_01_mesh_00",
+      "sourceFace": 17388,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/bumperFront_01_obj_00/bumperFront_01_mesh_00",
+      "sourceFace": 35790,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/bumperFront_01_obj_00/bumperFront_01_mesh_00",
+      "sourceFace": 37773,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    },
+    {
+      "sourcePrim": "/RootNode/Geometry/bumperFront_01_obj_00/bumperFront_01_mesh_00",
+      "sourceFace": 39889,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    }
+  ],
+  "title": "Front bumper cover",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_bodyPart_bumper_front_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/bodyPart_bumper_front_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 257208,
+  "displayFaces": 257208,
+  "islandCount": 6,
+  "bounds": [
+    [
+      -0.37766095995903015,
+      0.0012588948011398315,
+      -0.8744904398918152
+    ],
+    [
+      0.25200527906417847,
+      0.5743666887283325,
+      0.8744904398918152
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__paintedMetallic_gray_a01",
+    "m_opaque__plastic__rough_black_a01",
+    "m_opaque__plastic__glossy_black_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. 4 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Front bumper cover \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/bumperFront_01_obj_00/bumperFront_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__paintedMetallic_gray_a01",
+        "m_opaque__plastic__rough_black_a01"
+      ],
+      "center": [
+        -0.06282784044742584,
+        0.25492116063833237,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.37766095995903015,
+          0.0012588948011398315,
+          -0.8744904398918152
+        ],
+        [
+          0.25200527906417847,
+          0.5085834264755249,
+          0.8744904398918152
+        ]
+      ],
+      "originalFaces": 94040,
+      "displayFaces": 94040,
+      "explode": [
+        0.0,
+        -0.16994009415308634,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Front bumper cover \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/bumperFront_01_obj_00/bumperFront_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__paintedMetallic_gray_a01"
+      ],
+      "center": [
+        0.032137397676706314,
+        0.5294411778450012,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.0698012039065361,
+          0.4845156669616699,
+          -0.6330214142799377
+        ],
+        [
+          0.13407599925994873,
+          0.5743666887283325,
+          0.6330214142799377
+        ]
+      ],
+      "originalFaces": 7892,
+      "displayFaces": 7892,
+      "explode": [
+        0.39664579229945923,
+        1.0092206846632619,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Front bumper cover \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/bumperFront_01_obj_00/bumperFront_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__rough_black_a01"
+      ],
+      "center": [
+        0.16919342428445816,
+        0.13832177966833115,
+        -5.960464477539063e-08
+      ],
+      "bounds": [
+        [
+          0.1355477124452591,
+          0.06183949112892151,
+          -0.3883664608001709
+        ],
+        [
+          0.20283913612365723,
+          0.21480406820774078,
+          0.38836634159088135
+        ]
+      ],
+      "originalFaces": 74460,
+      "displayFaces": 74460,
+      "explode": [
+        0.9115489197926471,
+        -0.5873098345216535,
+        -2.3417056028212175e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Front bumper cover \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/bumperFront_01_obj_00/bumperFront_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__rough_black_a01"
+      ],
+      "center": [
+        0.005544830113649368,
+        0.1736219897866249,
+        0.6077027320861816
+      ],
+      "bounds": [
+        [
+          -0.08766940981149673,
+          0.08524806797504425,
+          0.45295894145965576
+        ],
+        [
+          0.09875907003879547,
+          0.26199591159820557,
+          0.7624465227127075
+        ]
+      ],
+      "originalFaces": 31000,
+      "displayFaces": 31000,
+      "explode": [
+        0.11917750500778883,
+        -0.19904114850148052,
+        1.0592608830710113
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Front bumper cover \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/bumperFront_01_obj_00/bumperFront_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__rough_black_a01"
+      ],
+      "center": [
+        0.005544830113649368,
+        0.1736220419406891,
+        -0.6077029407024384
+      ],
+      "bounds": [
+        [
+          -0.08766940981149673,
+          0.08524817228317261,
+          -0.7624467611312866
+        ],
+        [
+          0.09875907003879547,
+          0.26199591159820557,
+          -0.4529591202735901
+        ]
+      ],
+      "originalFaces": 31000,
+      "displayFaces": 31000,
+      "explode": [
+        0.11917746780228923,
+        -0.1990409954561913,
+        -1.0592609160150728
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Front bumper cover \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/bumperFront_01_obj_00/bumperFront_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__glossy_black_a01"
+      ],
+      "center": [
+        0.12504213117063046,
+        0.4359934628009796,
+        2.9802322387695312e-08
+      ],
+      "bounds": [
+        [
+          0.03798390552401543,
+          0.34562915563583374,
+          -0.3916432857513428
+        ],
+        [
+          0.21210035681724548,
+          0.5263577699661255,
+          0.39164334535598755
+        ]
+      ],
+      "originalFaces": 18816,
+      "displayFaces": 18816,
+      "explode": [
+        0.8514053439074315,
+        0.6715379477489704,
+        1.3506073548209967e-07
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__paintedMetallic_gray_a01": {
+      "sourcePrim": "/RootNode/Geometry/bumperFront_01_obj_00/VisualMaterials/m_opaque__metal__paintedMetallic_gray_a01",
+      "baseColor": [
+        0.11443457752466202,
+        0.1195385679602623,
+        0.124771848320961
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "bodyPart_bumper_front_a01/simready_usd/Textures/t_metal_paintedMetallic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/270ae3cafadb1af11047fa230ea5742b1fb891e2b09de05c862c4a575b4c4647.webp",
+          "mapping": {
+            "scale": [
+              5.5,
+              5.5
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_bumper_front_a01/simready_usd/Textures/t_metal_paintedMetallic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/270ae3cafadb1af11047fa230ea5742b1fb891e2b09de05c862c4a575b4c4647.webp",
+          "mapping": {
+            "scale": [
+              5.5,
+              5.5
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__rough_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/bumperFront_01_obj_00/VisualMaterials/m_opaque__plastic__rough_black_a01",
+      "baseColor": [
+        0.004776920657604933,
+        0.004776958376169205,
+        0.004776955582201481
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "bodyPart_bumper_front_a01/simready_usd/Textures/t_plastic_rough_black_a01_tile_orm.png"
+          ],
+          "image": "color/6277f473ed654861fe5ab49366bb431f3c2f4486dea3389d4111b4b4354b08f5.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_bumper_front_a01/simready_usd/Textures/t_plastic_rough_black_a01_tile_orm.png"
+          ],
+          "image": "color/6277f473ed654861fe5ab49366bb431f3c2f4486dea3389d4111b4b4354b08f5.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__glossy_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/bumperFront_01_obj_00/VisualMaterials/m_opaque__plastic__glossy_black_a01",
+      "baseColor": [
+        0.004776920657604933,
+        0.004776958376169205,
+        0.004776955582201481
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "bodyPart_bumper_front_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/b481b6965cd5b4166332c8e3bd6bc1c51da44ac884bd6df5b785dec33c25469c.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_bumper_front_a01/simready_usd/Textures/t_plastic_glossy_black_a01_tile_orm.png"
+          ],
+          "image": "color/b481b6965cd5b4166332c8e3bd6bc1c51da44ac884bd6df5b785dec33c25469c.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

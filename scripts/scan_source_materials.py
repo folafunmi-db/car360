@@ -1,10 +1,13 @@
 """Read authored USD Preview Surface color/finish graphs for every catalog asset."""
-import json
+import json,argparse
 from pathlib import Path
 from pxr import Usd,UsdShade
 ROOT=Path(__file__).resolve().parents[1]
 BASE={'engine':'engineAssembly_v6_engine_a01','v8':'engineAssembly_v8_engine_a01','v12':'engineAssembly_v12_engine_a01','brakes':'brakeSystem_brakes_assembly_a01','suspension':'suspension_strut_assembly_a01','alternator':'electricalSystem_alternator_a01'}
 ASSETS=[{'id':k,'package':v} for k,v in BASE.items()]+json.loads((ROOT/'lib/additional-assets.json').read_text())
+parser=argparse.ArgumentParser();parser.add_argument('--catalog',type=Path);parser.add_argument('ids',nargs='*');args=parser.parse_args()
+if args.catalog:ASSETS=json.loads(args.catalog.read_text())
+if args.ids:ASSETS=[asset for asset in ASSETS if asset['id'] in args.ids]
 CACHE=Path('/private/tmp/car360-sources')
 OUT=Path('/private/tmp/car360-source-materials');OUT.mkdir(exist_ok=True)
 def value(shader,name,default):

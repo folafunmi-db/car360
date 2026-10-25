@@ -1,0 +1,2496 @@
+{
+  "topologyCleanup": [
+    {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceFace": 497184,
+      "reason": "warped or non-simple projected quad tessellated as an authored-corner fan; all four source corners retained",
+      "corners": 4,
+      "triangles": 2
+    }
+  ],
+  "title": "Headlight assembly",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_bodyPart_headlight_left_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/bodyPart_headLight_left_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 2,
+  "originalFaces": 549366,
+  "displayFaces": 549366,
+  "islandCount": 58,
+  "bounds": [
+    [
+      -0.1952904760837555,
+      0.00011789798736572266,
+      -0.26230812072753906
+    ],
+    [
+      0.1952904760837555,
+      0.16490012407302856,
+      0.26230812072753906
+    ]
+  ],
+  "materials": [
+    "m_trans__glass__clean_a01",
+    "m_opaque__plastic__emissive_white_a01",
+    "m_opaque__plastic__emissive_yellow_a01",
+    "m_opaque__metal__glossy_a01",
+    "m_opaque__metal__chrome_a01",
+    "m_opaque__plastic__black_b01",
+    "m_opaque__plastic__rough_black_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. 1 source polygon tessellation or cleanup records: collapsed zero-area faces may be omitted, redundant coincident corners removed where projected area is preserved, and warped or non-simple projected quads tessellated using all authored corners. See topologyCleanup for exact source face records. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Headlight assembly \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_00/glass_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_trans__glass__clean_a01"
+      ],
+      "center": [
+        0.04152537509400886,
+        0.06645836122579547,
+        0.13299921527504416
+      ],
+      "bounds": [
+        [
+          0.004148863251996454,
+          0.0498934276426551,
+          0.07269568368792029
+        ],
+        [
+          0.07890188693602126,
+          0.08302329480893585,
+          0.19330274686216803
+        ]
+      ],
+      "originalFaces": 1420,
+      "displayFaces": 1420,
+      "explode": [
+        0.09630221795786012,
+        -0.03722334048348632,
+        0.3084407880397346
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Headlight assembly \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_00/glass_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_trans__glass__clean_a01"
+      ],
+      "center": [
+        0.018335394557309564,
+        0.10388451442368003,
+        0.148627258837218
+      ],
+      "bounds": [
+        [
+          -0.01071728021304566,
+          0.08599867671973678,
+          0.1021903939545104
+        ],
+        [
+          0.04738806932766479,
+          0.12177035212762329,
+          0.1950641237199256
+        ]
+      ],
+      "originalFaces": 1676,
+      "displayFaces": 1676,
+      "explode": [
+        0.03942445277405236,
+        0.045961242962290406,
+        0.3195757979818764
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Headlight assembly \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_00/glass_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_trans__glass__clean_a01"
+      ],
+      "center": [
+        0.09436745941240829,
+        0.09681978449470968,
+        0.0014790110289999991
+      ],
+      "bounds": [
+        [
+          0.0013536587317709292,
+          0.04119705409057113,
+          -0.237137932330375
+        ],
+        [
+          0.18738126009304565,
+          0.15244251489884825,
+          0.240095954388375
+        ]
+      ],
+      "originalFaces": 5324,
+      "displayFaces": 5324,
+      "explode": [
+        0.3215466493960582,
+        0.048762373030199105,
+        0.005039566008833694
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Headlight assembly \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_00/glass_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_trans__glass__clean_a01"
+      ],
+      "center": [
+        0.15145090967018646,
+        0.0642816294009206,
+        -0.07941257394850759
+      ],
+      "bounds": [
+        [
+          0.12269540875752014,
+          0.047923866661858286,
+          -0.1853684820234826
+        ],
+        [
+          0.18020641058285278,
+          0.0806393921399829,
+          0.02654333412646742
+        ]
+      ],
+      "originalFaces": 2452,
+      "displayFaces": 2452,
+      "explode": [
+        0.28644140241800914,
+        -0.03447372331845435,
+        -0.1501942055083753
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Headlight assembly \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_00/glass_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_trans__glass__clean_a01"
+      ],
+      "center": [
+        0.07904164492685836,
+        0.09765261970705957,
+        -0.0006614439189484567
+      ],
+      "bounds": [
+        [
+          0.0008219853003744448,
+          0.04347574338562461,
+          -0.23341896012425928
+        ],
+        [
+          0.15726130455334228,
+          0.15182949602849455,
+          0.23209607228636236
+        ]
+      ],
+      "originalFaces": 2536,
+      "displayFaces": 2536,
+      "explode": [
+        0.3194410868769165,
+        0.06120179836150978,
+        -0.0026731777226111962
+      ]
+    },
+    {
+      "id": "mesh02-island0001",
+      "label": "Headlight assembly \u00b7 region 001 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_white_a01"
+      ],
+      "center": [
+        0.028672832995653152,
+        0.06822853535413742,
+        0.12275362014770508
+      ],
+      "bounds": [
+        [
+          -0.005490422248840332,
+          0.05411749333143234,
+          0.09718894958496094
+        ],
+        [
+          0.06283608824014664,
+          0.0823395773768425,
+          0.14831829071044922
+        ]
+      ],
+      "originalFaces": 1188,
+      "displayFaces": 1188,
+      "explode": [
+        0.07351315886207271,
+        -0.03661315493865902,
+        0.31472322181002577
+      ]
+    },
+    {
+      "id": "mesh02-island0002",
+      "label": "Headlight assembly \u00b7 region 002 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_white_a01"
+      ],
+      "center": [
+        0.02773679606616497,
+        0.06801062077283859,
+        0.1073617935180664
+      ],
+      "bounds": [
+        [
+          -0.005601048469543457,
+          0.05417852848768234,
+          0.08172416687011719
+        ],
+        [
+          0.0610746406018734,
+          0.08184271305799484,
+          0.13299942016601562
+        ]
+      ],
+      "originalFaces": 828,
+      "displayFaces": 828,
+      "explode": [
+        0.08067314284911195,
+        -0.042168919060584856,
+        0.31226437560988907
+      ]
+    },
+    {
+      "id": "mesh02-island0003",
+      "label": "Headlight assembly \u00b7 region 003 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_white_a01"
+      ],
+      "center": [
+        0.01276538334786892,
+        0.1059916540980339,
+        0.14214849472045898
+      ],
+      "bounds": [
+        [
+          -0.00619853287935257,
+          0.09154253453016281,
+          0.12424373626708984
+        ],
+        [
+          0.03172929957509041,
+          0.120440773665905,
+          0.16005325317382812
+        ]
+      ],
+      "originalFaces": 1204,
+      "displayFaces": 1204,
+      "explode": [
+        0.028706508904905205,
+        0.05280724314872244,
+        0.31966035945116744
+      ]
+    },
+    {
+      "id": "mesh02-island0004",
+      "label": "Headlight assembly \u00b7 region 004 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_white_a01"
+      ],
+      "center": [
+        0.016283297911286354,
+        0.10644703358411789,
+        0.1544961929321289
+      ],
+      "bounds": [
+        [
+          -0.0013605430722236633,
+          0.09205561131238937,
+          0.1382312774658203
+        ],
+        [
+          0.03392713889479637,
+          0.1208384558558464,
+          0.1707611083984375
+        ]
+      ],
+      "originalFaces": 1196,
+      "displayFaces": 1196,
+      "explode": [
+        0.03369485559531293,
+        0.04953469607852825,
+        0.3196973327660776
+      ]
+    },
+    {
+      "id": "mesh02-island0005",
+      "label": "Headlight assembly \u00b7 region 005 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_white_a01"
+      ],
+      "center": [
+        0.023342959582805634,
+        0.10730152577161789,
+        0.17957782745361328
+      ],
+      "bounds": [
+        [
+          0.008303992450237274,
+          0.09308557957410812,
+          0.16620445251464844
+        ],
+        [
+          0.03838192671537399,
+          0.12151747196912766,
+          0.19295120239257812
+        ]
+      ],
+      "originalFaces": 834,
+      "displayFaces": 834,
+      "explode": [
+        0.041539921301564586,
+        0.044119474549624116,
+        0.31956739647631477
+      ]
+    },
+    {
+      "id": "mesh02-island0006",
+      "label": "Headlight assembly \u00b7 region 006 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_white_a01"
+      ],
+      "center": [
+        0.009111883118748665,
+        0.10551004856824875,
+        0.1298823356628418
+      ],
+      "bounds": [
+        [
+          -0.011307835578918457,
+          0.0909770056605339,
+          0.11041831970214844
+        ],
+        [
+          0.029531601816415787,
+          0.12004309147596359,
+          0.14934635162353516
+        ]
+      ],
+      "originalFaces": 812,
+      "displayFaces": 812,
+      "explode": [
+        0.022415698319663963,
+        0.056583728278006735,
+        0.31951718600089074
+      ]
+    },
+    {
+      "id": "mesh02-island0007",
+      "label": "Headlight assembly \u00b7 region 007 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_white_a01"
+      ],
+      "center": [
+        0.019801849499344826,
+        0.10690241307020187,
+        0.16684293746948242
+      ],
+      "bounds": [
+        [
+          0.0034788772463798523,
+          0.09256868809461594,
+          0.15221881866455078
+        ],
+        [
+          0.0361248217523098,
+          0.12123613804578781,
+          0.18146705627441406
+        ]
+      ],
+      "originalFaces": 1204,
+      "displayFaces": 1204,
+      "explode": [
+        0.037937104717220706,
+        0.04673376835994756,
+        0.3196437782399004
+      ]
+    },
+    {
+      "id": "mesh02-island0008",
+      "label": "Headlight assembly \u00b7 region 008 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_white_a01"
+      ],
+      "center": [
+        0.031471334397792816,
+        0.06889276951551437,
+        0.16953134536743164
+      ],
+      "bounds": [
+        [
+          -0.005178578197956085,
+          0.05393534153699875,
+          0.14380359649658203
+        ],
+        [
+          0.06812124699354172,
+          0.08385019749403,
+          0.19525909423828125
+        ]
+      ],
+      "originalFaces": 820,
+      "displayFaces": 820,
+      "explode": [
+        0.05918226215962298,
+        -0.025605522942402266,
+        0.3188059457215957
+      ]
+    },
+    {
+      "id": "mesh02-island0009",
+      "label": "Headlight assembly \u00b7 region 009 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_white_a01"
+      ],
+      "center": [
+        0.029605530202388763,
+        0.06844668835401535,
+        0.1381821632385254
+      ],
+      "bounds": [
+        [
+          -0.005386479198932648,
+          0.054056935012340546,
+          0.11272716522216797
+        ],
+        [
+          0.06459753960371017,
+          0.08283644169569016,
+          0.1636371612548828
+        ]
+      ],
+      "originalFaces": 1188,
+      "displayFaces": 1188,
+      "explode": [
+        0.06780613082100682,
+        -0.032207215493524864,
+        0.31648133891299723
+      ]
+    },
+    {
+      "id": "mesh02-island0010",
+      "label": "Headlight assembly \u00b7 region 010 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_white_a01"
+      ],
+      "center": [
+        0.03053821623325348,
+        0.06866507977247238,
+        0.1536102294921875
+      ],
+      "bounds": [
+        [
+          -0.0052825286984443665,
+          0.05399685353040695,
+          0.128265380859375
+        ],
+        [
+          0.06635896116495132,
+          0.08333330601453781,
+          0.178955078125
+        ]
+      ],
+      "originalFaces": 1196,
+      "displayFaces": 1196,
+      "explode": [
+        0.06317567196494657,
+        -0.028639513623291663,
+        0.31777984001211285
+      ]
+    },
+    {
+      "id": "mesh02-island0011",
+      "label": "Headlight assembly \u00b7 region 011 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_yellow_a01"
+      ],
+      "center": [
+        0.0805579274892807,
+        0.07696347683668137,
+        0.11020612716674805
+      ],
+      "bounds": [
+        [
+          0.07334992289543152,
+          0.06981449574232101,
+          0.06376266479492188
+        ],
+        [
+          0.08776593208312988,
+          0.08411245793104172,
+          0.15664958953857422
+        ]
+      ],
+      "originalFaces": 618,
+      "displayFaces": 618,
+      "explode": [
+        0.19178705765063997,
+        -0.013202445981705856,
+        0.26237155700406156
+      ]
+    },
+    {
+      "id": "mesh02-island0012",
+      "label": "Headlight assembly \u00b7 region 012 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_yellow_a01"
+      ],
+      "center": [
+        0.04589626006782055,
+        0.11707668751478195,
+        0.13751554489135742
+      ],
+      "bounds": [
+        [
+          0.03932434692978859,
+          0.1106761023402214,
+          0.09545230865478516
+        ],
+        [
+          0.05246817320585251,
+          0.1234772726893425,
+          0.1795787811279297
+        ]
+      ],
+      "originalFaces": 660,
+      "displayFaces": 660,
+      "explode": [
+        0.10016539486859706,
+        0.07544154926026364,
+        0.3001181105880725
+      ]
+    },
+    {
+      "id": "mesh02-island0013",
+      "label": "Headlight assembly \u00b7 region 013 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_yellow_a01"
+      ],
+      "center": [
+        0.14137708023190498,
+        0.07446295768022537,
+        -0.07508258521556854
+      ],
+      "bounds": [
+        [
+          0.11297119408845901,
+          0.0677449032664299,
+          -0.17128309607505798
+        ],
+        [
+          0.16978296637535095,
+          0.08118101209402084,
+          0.0211179256439209
+        ]
+      ],
+      "originalFaces": 1176,
+      "displayFaces": 1176,
+      "explode": [
+        0.2869020514224714,
+        -0.016328171498343046,
+        -0.1523680336948127
+      ]
+    },
+    {
+      "id": "mesh02-island0014",
+      "label": "Headlight assembly \u00b7 region 014 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_yellow_a01"
+      ],
+      "center": [
+        0.13634482398629189,
+        0.05886726826429367,
+        0.002543902024626732
+      ],
+      "bounds": [
+        [
+          0.11517036706209183,
+          0.04966907948255539,
+          -0.011923352256417274
+        ],
+        [
+          0.15751928091049194,
+          0.06806545704603195,
+          0.017011156305670738
+        ]
+      ],
+      "originalFaces": 704,
+      "displayFaces": 704,
+      "explode": [
+        0.32042576788722704,
+        -0.05556077127444567,
+        0.005978457676932757
+      ]
+    },
+    {
+      "id": "mesh02-island0015",
+      "label": "Headlight assembly \u00b7 region 015 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_yellow_a01"
+      ],
+      "center": [
+        0.06516231223940849,
+        0.13464480265974998,
+        0.00340946763753891
+      ],
+      "bounds": [
+        [
+          -0.011494763195514679,
+          0.12143736332654953,
+          -0.2203350067138672
+        ],
+        [
+          0.14181938767433167,
+          0.14785224199295044,
+          0.227153941988945
+        ]
+      ],
+      "originalFaces": 1618,
+      "displayFaces": 1618,
+      "explode": [
+        0.25376400981751324,
+        0.20303434737425408,
+        0.013277616298607445
+      ]
+    },
+    {
+      "id": "mesh02-island0016",
+      "label": "Headlight assembly \u00b7 region 016 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_yellow_a01"
+      ],
+      "center": [
+        0.04205365106463432,
+        0.09333259984850883,
+        0.19415400922298431
+      ],
+      "bounds": [
+        [
+          -0.010897763073444366,
+          0.047782234847545624,
+          0.16138102114200592
+        ],
+        [
+          0.09500506520271301,
+          0.13888296484947205,
+          0.2269269973039627
+        ]
+      ],
+      "originalFaces": 1306,
+      "displayFaces": 1306,
+      "explode": [
+        0.06875295024181571,
+        0.01769534022906906,
+        0.317419786330577
+      ]
+    },
+    {
+      "id": "mesh02-island0017",
+      "label": "Headlight assembly \u00b7 region 017 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.05891549214720726,
+        0.09551745280623436,
+        0.0037288591265678406
+      ],
+      "bounds": [
+        [
+          -0.04959595948457718,
+          0.038784317672252655,
+          -0.2324676513671875
+        ],
+        [
+          0.1674269437789917,
+          0.15225058794021606,
+          0.23992536962032318
+        ]
+      ],
+      "originalFaces": 2828,
+      "displayFaces": 2828,
+      "explode": [
+        0.3043967094272375,
+        0.06721028250952561,
+        0.019265772153933842
+      ]
+    },
+    {
+      "id": "mesh02-island0018",
+      "label": "Headlight assembly \u00b7 region 018 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__glossy_a01"
+      ],
+      "center": [
+        0.13660313189029694,
+        0.06500082463026047,
+        -0.07330488972365856
+      ],
+      "bounds": [
+        [
+          0.10818922519683838,
+          0.048316292464733124,
+          -0.18368911743164062
+        ],
+        [
+          0.1650170385837555,
+          0.08168535679578781,
+          0.0370793379843235
+        ]
+      ],
+      "originalFaces": 1454,
+      "displayFaces": 1454,
+      "explode": [
+        0.28479266716028784,
+        -0.03650138201795956,
+        -0.15282735301454967
+      ]
+    },
+    {
+      "id": "mesh02-island0019",
+      "label": "Headlight assembly \u00b7 region 019 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chrome_a01"
+      ],
+      "center": [
+        0.04784930869936943,
+        0.0673103854060173,
+        0.12433123588562012
+      ],
+      "bounds": [
+        [
+          -9.872019290924072e-06,
+          0.04556923359632492,
+          0.04876089096069336
+        ],
+        [
+          0.09570848941802979,
+          0.08905153721570969,
+          0.19990158081054688
+        ]
+      ],
+      "originalFaces": 1234,
+      "displayFaces": 1234,
+      "explode": [
+        0.11607230477481632,
+        -0.036868651889873254,
+        0.3016012873961429
+      ]
+    },
+    {
+      "id": "mesh02-island0020",
+      "label": "Headlight assembly \u00b7 region 020 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 20,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chrome_a01"
+      ],
+      "center": [
+        0.023140188306570053,
+        0.1053512655198574,
+        0.13853120803833008
+      ],
+      "bounds": [
+        [
+          -0.014945149421691895,
+          0.08216219395399094,
+          0.07713031768798828
+        ],
+        [
+          0.061225526034832,
+          0.12854033708572388,
+          0.19993209838867188
+        ]
+      ],
+      "originalFaces": 1408,
+      "displayFaces": 1408,
+      "explode": [
+        0.05289417196370232,
+        0.05221315060222299,
+        0.3166566081157776
+      ]
+    },
+    {
+      "id": "mesh02-island0021",
+      "label": "Headlight assembly \u00b7 region 021 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 21,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chrome_a01"
+      ],
+      "center": [
+        0.09311547502875328,
+        0.08705414459109306,
+        -0.04257535561919212
+      ],
+      "bounds": [
+        [
+          0.012824125587940216,
+          0.04792051762342453,
+          -0.18786238133907318
+        ],
+        [
+          0.17340682446956635,
+          0.1261877715587616,
+          0.10271167010068893
+        ]
+      ],
+      "originalFaces": 2436,
+      "displayFaces": 2436,
+      "explode": [
+        0.2955165707073628,
+        0.014424694530185765,
+        -0.1351195715357192
+      ]
+    },
+    {
+      "id": "mesh02-island0022",
+      "label": "Headlight assembly \u00b7 region 022 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 22,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chrome_a01"
+      ],
+      "center": [
+        0.06280327774584293,
+        0.10831575840711594,
+        -0.001662231981754303
+      ],
+      "bounds": [
+        [
+          0.038825634866952896,
+          0.10382109135389328,
+          -0.06370492279529572
+        ],
+        [
+          0.08678092062473297,
+          0.11281042546033859,
+          0.06038045883178711
+        ]
+      ],
+      "originalFaces": 112,
+      "displayFaces": 112,
+      "explode": [
+        0.30076262514447905,
+        0.1235875795994781,
+        -0.007960368827479322
+      ]
+    },
+    {
+      "id": "mesh02-island0023",
+      "label": "Headlight assembly \u00b7 region 023 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 23,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chrome_a01"
+      ],
+      "center": [
+        0.08689307048916817,
+        0.10887651890516281,
+        -0.1260526180267334
+      ],
+      "bounds": [
+        [
+          0.06452901661396027,
+          0.10444384068250656,
+          -0.18968772888183594
+        ],
+        [
+          0.10925712436437607,
+          0.11330919712781906,
+          -0.06241750717163086
+        ]
+      ],
+      "originalFaces": 112,
+      "displayFaces": 112,
+      "explode": [
+        0.18192638509955614,
+        0.05520515462017833,
+        -0.2639139922302253
+      ]
+    },
+    {
+      "id": "mesh02-island0024",
+      "label": "Headlight assembly \u00b7 region 024 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 24,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chrome_a01"
+      ],
+      "center": [
+        0.10194988548755646,
+        0.09419947117567062,
+        -0.14259694516658783
+      ],
+      "bounds": [
+        [
+          0.0827498584985733,
+          0.09148245304822922,
+          -0.17630240321159363
+        ],
+        [
+          0.12114991247653961,
+          0.09691648930311203,
+          -0.10889148712158203
+        ]
+      ],
+      "originalFaces": 114,
+      "displayFaces": 114,
+      "explode": [
+        0.18875206122842542,
+        0.02164395220861926,
+        -0.26400684214947345
+      ]
+    },
+    {
+      "id": "mesh02-island0025",
+      "label": "Headlight assembly \u00b7 region 025 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 25,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chrome_a01"
+      ],
+      "center": [
+        0.05577569641172886,
+        0.11562614887952805,
+        0.006538579240441322
+      ],
+      "bounds": [
+        [
+          0.034179333597421646,
+          0.11126261204481125,
+          -0.05576334521174431
+        ],
+        [
+          0.07737205922603607,
+          0.11998968571424484,
+          0.06884050369262695
+        ]
+      ],
+      "originalFaces": 118,
+      "displayFaces": 118,
+      "explode": [
+        0.27826730723518456,
+        0.1652228007095192,
+        0.03262124823956255
+      ]
+    },
+    {
+      "id": "mesh02-island0026",
+      "label": "Headlight assembly \u00b7 region 026 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 26,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chrome_a01"
+      ],
+      "center": [
+        0.09338866546750069,
+        0.1021459624171257,
+        -0.12972569465637207
+      ],
+      "bounds": [
+        [
+          0.07123120129108429,
+          0.09825354069471359,
+          -0.1834716796875
+        ],
+        [
+          0.11554612964391708,
+          0.10603838413953781,
+          -0.07597970962524414
+        ]
+      ],
+      "originalFaces": 112,
+      "displayFaces": 112,
+      "explode": [
+        0.18861563699277575,
+        0.03966044568578442,
+        -0.2620049704046465
+      ]
+    },
+    {
+      "id": "mesh02-island0027",
+      "label": "Headlight assembly \u00b7 region 027 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 27,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chrome_a01"
+      ],
+      "center": [
+        0.012890692800283432,
+        0.10561133176088333,
+        0.15121078491210938
+      ],
+      "bounds": [
+        [
+          -0.01335442066192627,
+          0.08941622823476791,
+          0.10573768615722656
+        ],
+        [
+          0.039135806262493134,
+          0.12180643528699875,
+          0.1966838836669922
+        ]
+      ],
+      "originalFaces": 3318,
+      "displayFaces": 3318,
+      "explode": [
+        0.027313650527425622,
+        0.048950721624255025,
+        0.32039538906522297
+      ]
+    },
+    {
+      "id": "mesh02-island0028",
+      "label": "Headlight assembly \u00b7 region 028 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 28,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chrome_a01"
+      ],
+      "center": [
+        0.030851129442453384,
+        0.06823068112134933,
+        0.13811731338500977
+      ],
+      "bounds": [
+        [
+          -0.007103219628334045,
+          0.0524328276515007,
+          0.07673931121826172
+        ],
+        [
+          0.06880547851324081,
+          0.08402853459119797,
+          0.1994953155517578
+        ]
+      ],
+      "originalFaces": 3276,
+      "displayFaces": 3276,
+      "explode": [
+        0.07054796471552764,
+        -0.03265057496468608,
+        0.3158359362325594
+      ]
+    },
+    {
+      "id": "mesh02-island0029",
+      "label": "Headlight assembly \u00b7 region 029 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 29,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_yellow_a01"
+      ],
+      "center": [
+        0.044618017971515656,
+        0.10361554473638535,
+        -0.10168791003525257
+      ],
+      "bounds": [
+        [
+          0.0153888538479805,
+          0.08843063563108444,
+          -0.1758880615234375
+        ],
+        [
+          0.07384718209505081,
+          0.11880045384168625,
+          -0.027487758547067642
+        ]
+      ],
+      "originalFaces": 1982,
+      "displayFaces": 1982,
+      "explode": [
+        0.1283910092076548,
+        0.06073531023146057,
+        -0.29261302915737264
+      ]
+    },
+    {
+      "id": "mesh02-island0030",
+      "label": "Headlight assembly \u00b7 region 030 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 30,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__emissive_yellow_a01"
+      ],
+      "center": [
+        0.02882975898683071,
+        0.10641632974147797,
+        0.022166963666677475
+      ],
+      "bounds": [
+        [
+          -0.004776597023010254,
+          0.08812800794839859,
+          -0.053682804107666016
+        ],
+        [
+          0.06243611499667168,
+          0.12470465153455734,
+          0.09801673144102097
+        ]
+      ],
+      "originalFaces": 1204,
+      "displayFaces": 1204,
+      "explode": [
+        0.148953754765292,
+        0.12352114667495091,
+        0.11452931227783363
+      ]
+    },
+    {
+      "id": "mesh02-island0031",
+      "label": "Headlight assembly \u00b7 region 031 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 31,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.0694354884326458,
+        0.09629267081618309,
+        -0.0006685256958007812
+      ],
+      "bounds": [
+        [
+          -0.0564194992184639,
+          0.03153520077466965,
+          -0.2603015899658203
+        ],
+        [
+          0.1952904760837555,
+          0.16105014085769653,
+          0.25896453857421875
+        ]
+      ],
+      "originalFaces": 6810,
+      "displayFaces": 6810,
+      "explode": [
+        0.3190225448996094,
+        0.06332926176822581,
+        -0.0030715527984228027
+      ]
+    },
+    {
+      "id": "mesh02-island0032",
+      "label": "Headlight assembly \u00b7 region 032 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 32,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.05640591308474541,
+        0.09631192684173584,
+        0.0
+      ],
+      "bounds": [
+        [
+          -0.06734097748994827,
+          0.02916291356086731,
+          -0.26230812072753906
+        ],
+        [
+          0.1801528036594391,
+          0.16346094012260437,
+          0.26230812072753906
+        ]
+      ],
+      "originalFaces": 3576,
+      "displayFaces": 3576,
+      "explode": [
+        0.2914305509378513,
+        0.07131506502628326,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh02-island0033",
+      "label": "Headlight assembly \u00b7 region 033 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 33,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        -0.0403929129242897,
+        0.13960061967372894,
+        0.24535655230283737
+      ],
+      "bounds": [
+        [
+          -0.06156934052705765,
+          0.11698666214942932,
+          0.22986792027950287
+        ],
+        [
+          -0.01921648532152176,
+          0.16221457719802856,
+          0.2608451843261719
+        ]
+      ],
+      "originalFaces": 462,
+      "displayFaces": 462,
+      "explode": [
+        -0.05149659726369165,
+        0.07278562907713232,
+        0.31280307967958454
+      ]
+    },
+    {
+      "id": "mesh02-island0034",
+      "label": "Headlight assembly \u00b7 region 034 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 34,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.005446029826998711,
+        0.16136185824871063,
+        0.16535745561122894
+      ],
+      "bounds": [
+        [
+          -0.024991244077682495,
+          0.16021853685379028,
+          0.11774036288261414
+        ],
+        [
+          0.035883303731679916,
+          0.16250517964363098,
+          0.21297454833984375
+        ]
+      ],
+      "originalFaces": 326,
+      "displayFaces": 326,
+      "explode": [
+        0.00966507170634595,
+        0.13994018520395723,
+        0.29345995457799456
+      ]
+    },
+    {
+      "id": "mesh02-island0035",
+      "label": "Headlight assembly \u00b7 region 035 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 35,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.06873096898198128,
+        0.15742379426956177,
+        0.03191185090690851
+      ],
+      "bounds": [
+        [
+          0.042645812034606934,
+          0.153889000415802,
+          -0.02990245632827282
+        ],
+        [
+          0.09481612592935562,
+          0.16095858812332153,
+          0.09372615814208984
+        ]
+      ],
+      "originalFaces": 340,
+      "displayFaces": 340,
+      "explode": [
+        0.20979791681647963,
+        0.22867370699367312,
+        0.09740936205602871
+      ]
+    },
+    {
+      "id": "mesh02-island0036",
+      "label": "Headlight assembly \u00b7 region 036 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 36,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.11322372779250145,
+        0.14908772706985474,
+        -0.11107063107192516
+      ],
+      "bounds": [
+        [
+          0.09631822258234024,
+          0.14446574449539185,
+          -0.1660451889038086
+        ],
+        [
+          0.13012923300266266,
+          0.15370970964431763,
+          -0.05609607324004173
+        ]
+      ],
+      "originalFaces": 270,
+      "displayFaces": 270,
+      "explode": [
+        0.21409452318835878,
+        0.12589356262078175,
+        -0.21002323685326318
+      ]
+    },
+    {
+      "id": "mesh02-island0037",
+      "label": "Headlight assembly \u00b7 region 037 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 37,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.1467668116092682,
+        0.12595921382308006,
+        -0.22919368743896484
+      ],
+      "bounds": [
+        [
+          0.129176527261734,
+          0.10860567539930344,
+          -0.2616233825683594
+        ],
+        [
+          0.16435709595680237,
+          0.1433127522468567,
+          -0.1967639923095703
+        ]
+      ],
+      "originalFaces": 448,
+      "displayFaces": 448,
+      "explode": [
+        0.17321043521424526,
+        0.05127881742051283,
+        -0.2704885247173542
+      ]
+    },
+    {
+      "id": "mesh02-island0038",
+      "label": "Headlight assembly \u00b7 region 038 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 38,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.15098968893289566,
+        0.047709573060274124,
+        -0.02757930103689432
+      ],
+      "bounds": [
+        [
+          0.1375216245651245,
+          0.03248361498117447,
+          -0.08066224306821823
+        ],
+        [
+          0.1644577533006668,
+          0.06293553113937378,
+          0.02550364099442959
+        ]
+      ],
+      "originalFaces": 692,
+      "displayFaces": 692,
+      "explode": [
+        0.3120484636390682,
+        -0.0719195544461559,
+        -0.05699778956844552
+      ]
+    },
+    {
+      "id": "mesh02-island0039",
+      "label": "Headlight assembly \u00b7 region 039 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 39,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.11276697739958763,
+        0.03159394487738609,
+        0.10501027293503284
+      ],
+      "bounds": [
+        [
+          0.08974801748991013,
+          0.030112028121948242,
+          0.05387258902192116
+        ],
+        [
+          0.13578593730926514,
+          0.033075861632823944,
+          0.15614795684814453
+        ]
+      ],
+      "originalFaces": 340,
+      "displayFaces": 340,
+      "explode": [
+        0.2260171216984474,
+        -0.10204828548491783,
+        0.2104704780145263
+      ]
+    },
+    {
+      "id": "mesh02-island0040",
+      "label": "Headlight assembly \u00b7 region 040 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 40,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.03929882124066353,
+        0.06688433140516281,
+        0.21071647852659225
+      ],
+      "bounds": [
+        [
+          -0.006845131516456604,
+          0.030389122664928436,
+          0.17685936391353607
+        ],
+        [
+          0.08544277399778366,
+          0.10337954014539719,
+          0.24457359313964844
+        ]
+      ],
+      "originalFaces": 586,
+      "displayFaces": 586,
+      "explode": [
+        0.05947564236856665,
+        -0.02364671071966946,
+        0.31890264192055845
+      ]
+    },
+    {
+      "id": "mesh02-island0041",
+      "label": "Headlight assembly \u00b7 region 041 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 41,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.17346706241369247,
+        0.07836705073714256,
+        -0.16435446962714195
+      ],
+      "bounds": [
+        [
+          0.16238011419773102,
+          0.06315737962722778,
+          -0.21831828355789185
+        ],
+        [
+          0.18455401062965393,
+          0.09357672184705734,
+          -0.11039065569639206
+        ]
+      ],
+      "originalFaces": 384,
+      "displayFaces": 384,
+      "explode": [
+        0.23607768727465853,
+        -0.005636945672348046,
+        -0.22367602554020136
+      ]
+    },
+    {
+      "id": "mesh02-island0042",
+      "label": "Headlight assembly \u00b7 region 042 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 42,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        -0.022447481751441956,
+        0.10234098881483078,
+        0.24485205858945847
+      ],
+      "bounds": [
+        [
+          -0.04070104658603668,
+          0.08506899327039719,
+          0.23665998876094818
+        ],
+        [
+          -0.004193916916847229,
+          0.11961298435926437,
+          0.25304412841796875
+        ]
+      ],
+      "originalFaces": 430,
+      "displayFaces": 430,
+      "explode": [
+        -0.0295986381879134,
+        0.026149905877990095,
+        0.3228552570842211
+      ]
+    },
+    {
+      "id": "mesh02-island0043",
+      "label": "Headlight assembly \u00b7 region 043 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 43,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        -0.040225155651569366,
+        0.16201144456863403,
+        0.2153329700231552
+      ],
+      "bounds": [
+        [
+          -0.05885709077119827,
+          0.1591227650642395,
+          0.19897077977657318
+        ],
+        [
+          -0.02159322053194046,
+          0.16490012407302856,
+          0.23169516026973724
+        ]
+      ],
+      "originalFaces": 400,
+      "displayFaces": 400,
+      "explode": [
+        -0.05614399290427301,
+        0.1109649917359684,
+        0.3005495577383648
+      ]
+    },
+    {
+      "id": "mesh02-island0044",
+      "label": "Headlight assembly \u00b7 region 044 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 44,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.02764284610748291,
+        0.16037112474441528,
+        0.10058354958891869
+      ],
+      "bounds": [
+        [
+          0.00903308391571045,
+          0.15666800737380981,
+          0.0818481370806694
+        ],
+        [
+          0.04625260829925537,
+          0.16407424211502075,
+          0.11931896209716797
+        ]
+      ],
+      "originalFaces": 330,
+      "displayFaces": 330,
+      "explode": [
+        0.06907362175483052,
+        0.19456094248817687,
+        0.2513370016983337
+      ]
+    },
+    {
+      "id": "mesh02-island0045",
+      "label": "Headlight assembly \u00b7 region 045 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 45,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.08154047653079033,
+        0.15353327989578247,
+        -0.045153760351240635
+      ],
+      "bounds": [
+        [
+          0.06269348412752151,
+          0.14920073747634888,
+          -0.061070967465639114
+        ],
+        [
+          0.10038746893405914,
+          0.15786582231521606,
+          -0.029236553236842155
+        ]
+      ],
+      "originalFaces": 420,
+      "displayFaces": 420,
+      "explode": [
+        0.22632746966744616,
+        0.1971382035185722,
+        -0.12533083887984844
+      ]
+    },
+    {
+      "id": "mesh02-island0046",
+      "label": "Headlight assembly \u00b7 region 046 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 46,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.11386146768927574,
+        0.14385539293289185,
+        -0.18234097212553024
+      ],
+      "bounds": [
+        [
+          0.09428729861974716,
+          0.1392081379890442,
+          -0.19906336069107056
+        ],
+        [
+          0.13343563675880432,
+          0.1485026478767395,
+          -0.16561858355998993
+        ]
+      ],
+      "originalFaces": 412,
+      "displayFaces": 412,
+      "explode": [
+        0.16566442887235996,
+        0.08925682698057132,
+        -0.26529969813529836
+      ]
+    },
+    {
+      "id": "mesh02-island0047",
+      "label": "Headlight assembly \u00b7 region 047 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 47,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.1484180986881256,
+        0.10032301396131516,
+        -0.22690200805664062
+      ],
+      "bounds": [
+        [
+          0.12563934922218323,
+          0.0909760519862175,
+          -0.2371692657470703
+        ],
+        [
+          0.171196848154068,
+          0.10966997593641281,
+          -0.21663475036621094
+        ]
+      ],
+      "originalFaces": 388,
+      "displayFaces": 388,
+      "explode": [
+        0.17766605639665933,
+        0.021324512828188404,
+        -0.271616368328613
+      ]
+    },
+    {
+      "id": "mesh02-island0048",
+      "label": "Headlight assembly \u00b7 region 048 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 48,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.14611925184726715,
+        0.06085424870252609,
+        -0.09739556908607483
+      ],
+      "bounds": [
+        [
+          0.12544192373752594,
+          0.056903176009655,
+          -0.11415871977806091
+        ],
+        [
+          0.16679657995700836,
+          0.06480532139539719,
+          -0.08063241839408875
+        ]
+      ],
+      "originalFaces": 400,
+      "displayFaces": 400,
+      "explode": [
+        0.2686144795700409,
+        -0.03980846219319784,
+        -0.17904458017503366
+      ]
+    },
+    {
+      "id": "mesh02-island0049",
+      "label": "Headlight assembly \u00b7 region 049 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 49,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.12087357044219971,
+        0.03240495175123215,
+        0.037632144056260586
+      ],
+      "bounds": [
+        [
+          0.09997880458831787,
+          0.028945498168468475,
+          0.021014047786593437
+        ],
+        [
+          0.14176833629608154,
+          0.03586440533399582,
+          0.054250240325927734
+        ]
+      ],
+      "originalFaces": 412,
+      "displayFaces": 412,
+      "explode": [
+        0.2887652111473319,
+        -0.11969787277813004,
+        0.08990264773827704
+      ]
+    },
+    {
+      "id": "mesh02-island0050",
+      "label": "Headlight assembly \u00b7 region 050 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 50,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_b01"
+      ],
+      "center": [
+        0.07014130800962448,
+        0.03058629482984543,
+        0.1652269810438156
+      ],
+      "bounds": [
+        [
+          0.046359412372112274,
+          0.027432255446910858,
+          0.1534087061882019
+        ],
+        [
+          0.09392320364713669,
+          0.03374033421278,
+          0.17704525589942932
+        ]
+      ],
+      "originalFaces": 414,
+      "displayFaces": 414,
+      "explode": [
+        0.12209467922327316,
+        -0.09038165324794221,
+        0.2876099095101906
+      ]
+    },
+    {
+      "id": "mesh02-island0051",
+      "label": "Headlight assembly \u00b7 region 051 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 51,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__rough_black_a01"
+      ],
+      "center": [
+        -0.008311524987220764,
+        0.08140192925930023,
+        0.0005884170532226562
+      ],
+      "bounds": [
+        [
+          -0.1952904760837555,
+          0.00011789798736572266,
+          -0.2593421936035156
+        ],
+        [
+          0.17866742610931396,
+          0.16268596053123474,
+          0.26051902770996094
+        ]
+      ],
+      "originalFaces": 481636,
+      "displayFaces": 481636,
+      "explode": [
+        -0.04294287910064062,
+        -0.005719922482967377,
+        0.0030401547749837237
+      ]
+    },
+    {
+      "id": "mesh02-island0052",
+      "label": "Headlight assembly \u00b7 region 052 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 52,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chrome_a01"
+      ],
+      "center": [
+        0.11491617001593113,
+        0.09809141606092453,
+        -0.18452930450439453
+      ],
+      "bounds": [
+        [
+          0.059612054377794266,
+          0.08241968601942062,
+          -0.21985435485839844
+        ],
+        [
+          0.170220285654068,
+          0.11376314610242844,
+          -0.14920425415039062
+        ]
+      ],
+      "originalFaces": 108,
+      "displayFaces": 108,
+      "explode": [
+        0.17150215455311596,
+        0.023255352449690722,
+        -0.27539356120469677
+      ]
+    },
+    {
+      "id": "mesh02-island0053",
+      "label": "Headlight assembly \u00b7 region 053 (mesh02)",
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/body_01_mesh_00",
+      "sourceIsland": 53,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__chrome_a01"
+      ],
+      "center": [
+        0.07255578972399235,
+        0.09928541630506516,
+        -0.017848970368504524
+      ],
+      "bounds": [
+        [
+          0.048392657190561295,
+          0.0959055945277214,
+          -0.07414865493774414
+        ],
+        [
+          0.0967189222574234,
+          0.1026652380824089,
+          0.03845071420073509
+        ]
+      ],
+      "originalFaces": 114,
+      "displayFaces": 114,
+      "explode": [
+        0.30817299962700245,
+        0.07125599702217482,
+        -0.07581160317653636
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_trans__glass__clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/glass_01_obj_00/VisualMaterials/m_trans__glass__clean_a01",
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.02727273851633072,
+      "opacity": 0.05454540252685547,
+      "textures": {}
+    },
+    "m_opaque__plastic__emissive_white_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__emissive_white_a01",
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_plastic_emissive_a01_tile_orm.png"
+          ],
+          "image": "color/0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_plastic_emissive_a01_tile_orm.png"
+          ],
+          "image": "color/0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__emissive_yellow_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__emissive_yellow_a01",
+      "baseColor": [
+        0.5022087097167969,
+        0.47494590282440186,
+        0.006629537791013718
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_plastic_emissive_a01_tile_orm.png"
+          ],
+          "image": "color/0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_plastic_emissive_a01_tile_orm.png"
+          ],
+          "image": "color/0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__glossy_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__glossy_a01",
+      "baseColor": [
+        0.09530683606863022,
+        0.09530758112668991,
+        0.09530752152204514
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/6d9b0891ee9d4a8dca391cfe5f0f0800d40754465d0b0ca25b95352565457e8d.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_metal_glossy_a01_tile_orm.png"
+          ],
+          "image": "color/6d9b0891ee9d4a8dca391cfe5f0f0800d40754465d0b0ca25b95352565457e8d.webp",
+          "mapping": {
+            "scale": [
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__chrome_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__metal__chrome_a01",
+      "baseColor": [
+        0.1441275179386139,
+        0.14412865042686462,
+        0.14412856101989746
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_metal_chrome_a01_tile_orm.png"
+          ],
+          "image": "color/8929777eff60f6e624755f79c4a05bc69184664f911058bc150415af648ecbec.webp",
+          "mapping": {
+            "scale": [
+              8.0,
+              8.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_metal_chrome_a01_tile_orm.png"
+          ],
+          "image": "color/8929777eff60f6e624755f79c4a05bc69184664f911058bc150415af648ecbec.webp",
+          "mapping": {
+            "scale": [
+              8.0,
+              8.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__black_b01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__black_b01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_plastic_black_b01_tile_alb.png"
+          ],
+          "image": "color/74fab2d505c4856048435abc2b466292a96f866172aaa4cd1202dbeea53e8762.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_plastic_black_b01_tile_orm.png"
+          ],
+          "image": "color/0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_plastic_black_b01_tile_orm.png"
+          ],
+          "image": "color/0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__rough_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/body_01_obj_00/VisualMaterials/m_opaque__plastic__rough_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_plastic_rough_black_a01_tile_alb.png"
+          ],
+          "image": "color/f95b8ae369f4b0bf27f5e0ed027d9a7aa9455327f2b3d37cb53cc785b72fe89a.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_plastic_rough_black_a01_tile_orm.png"
+          ],
+          "image": "color/6277f473ed654861fe5ab49366bb431f3c2f4486dea3389d4111b4b4354b08f5.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_headLight_left_a01/simready_usd/Textures/t_plastic_rough_black_a01_tile_orm.png"
+          ],
+          "image": "color/6277f473ed654861fe5ab49366bb431f3c2f4486dea3389d4111b4b4354b08f5.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

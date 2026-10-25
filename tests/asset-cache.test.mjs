@@ -14,7 +14,7 @@ test('asset URLs use the hash of their actual contents',async()=>{
 });
 test('model, inventory and preview URLs share a content versioning policy',()=>{
  const ids=new Set(Object.keys(versions).filter(path=>path.endsWith('/model.glb')).map(path=>path.split('/')[2]));
- assert.equal(ids.size,83);
+ assert.equal(ids.size,122);
  for(const id of ids)for(const file of ['model.glb','inventory.json','preview.png'])assert.match(cachedAssetUrl(`/models/${id}/${file}`),/\?v=[a-f0-9]{64}$/);
 });
 test('GLTF external texture requests receive their own version and retain URL parameters',()=>{

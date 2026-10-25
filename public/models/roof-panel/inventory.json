@@ -1,0 +1,2502 @@
+{
+  "topologyCleanup": [],
+  "title": "Exterior roof panel",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_bodyPart_exterior_roof_panel_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/bodyPart_exterior_roof_panel_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 170714,
+  "displayFaces": 170714,
+  "islandCount": 68,
+  "bounds": [
+    [
+      -1.199964500963688,
+      -0.0011226284547178312,
+      -0.9640952907502651
+    ],
+    [
+      1.1999629959464073,
+      0.16339993476900921,
+      0.9640938676893711
+    ]
+  ],
+  "materials": [
+    "m_opaque__metal__aluminiumClean_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Exterior roof panel \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -7.525086402893066e-07,
+        0.08113865315714569,
+        -7.115304470062256e-07
+      ],
+      "bounds": [
+        [
+          -1.199964500963688,
+          -0.0011226284547178312,
+          -0.9640952907502651
+        ],
+        [
+          1.1999629959464073,
+          0.16339993476900921,
+          0.9640938676893711
+        ]
+      ],
+      "originalFaces": 45750,
+      "displayFaces": 45750,
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Exterior roof panel \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.9150104746222496,
+        0.1183889545503603,
+        -5.923211574554443e-07
+      ],
+      "bounds": [
+        [
+          0.7973975166678429,
+          0.10267237573895321,
+          -0.9086446724832058
+        ],
+        [
+          1.0326234325766563,
+          0.1341055333617674,
+          0.9086434878408909
+        ]
+      ],
+      "originalFaces": 6186,
+      "displayFaces": 6186,
+      "explode": [
+        1.4867235687246096,
+        0.06052483224390561,
+        1.9369298991203563e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Exterior roof panel \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.05333799868822098,
+        0.09084833599660264,
+        -0.8152911029756069
+      ],
+      "bounds": [
+        [
+          -0.8224004879593849,
+          0.05215277150306569,
+          -0.9014939032495022
+        ],
+        [
+          0.715724490582943,
+          0.12954390049013959,
+          -0.7290883027017117
+        ]
+      ],
+      "originalFaces": 5378,
+      "displayFaces": 5378,
+      "explode": [
+        -0.09712924635374644,
+        0.01768171857532844,
+        -1.4846762244511111
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Exterior roof panel \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.05333811789751053,
+        0.09084864147040711,
+        0.8152897395193577
+      ],
+      "bounds": [
+        [
+          -0.8224006071686745,
+          0.05215308442745076,
+          0.7290869988501072
+        ],
+        [
+          0.7157243713736534,
+          0.12954419851336346,
+          0.9014924801886082
+        ]
+      ],
+      "originalFaces": 5378,
+      "displayFaces": 5378,
+      "explode": [
+        -0.09712945501234117,
+        0.01768227332128563,
+        1.4846762041935697
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Exterior roof panel \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.05503070354461668,
+        0.11046853289041386,
+        -6.221234798431396e-07
+      ],
+      "bounds": [
+        [
+          -0.18716342002153394,
+          0.10198409855398999,
+          -0.7469029389321804
+        ],
+        [
+          0.07710201293230058,
+          0.11895296722683774,
+          0.7469016946852207
+        ]
+      ],
+      "originalFaces": 7322,
+      "displayFaces": 7322,
+      "explode": [
+        -0.28432141368587804,
+        0.15153771195521887,
+        4.6193599700927734e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Exterior roof panel \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.7598671242594719,
+        0.11082963645491467,
+        -5.923211574554443e-07
+      ],
+      "bounds": [
+        [
+          0.6930211409926414,
+          0.09878462553057538,
+          -0.8317000232636929
+        ],
+        [
+          0.8267131075263023,
+          0.12287464737925397,
+          0.831698838621378
+        ]
+      ],
+      "originalFaces": 7140,
+      "displayFaces": 7140,
+      "explode": [
+        1.486820466176446,
+        0.05809583873420887,
+        2.332547761017465e-07
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Exterior roof panel \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.9634018316864967,
+        0.05168087221715317,
+        -0.7848408184945583
+      ],
+      "bounds": [
+        [
+          -1.0366371646523476,
+          0.0372071228924738,
+          -0.8429993353784084
+        ],
+        [
+          -0.8901664987206459,
+          0.06615462154183255,
+          -0.7266823016107082
+        ]
+      ],
+      "originalFaces": 116,
+      "displayFaces": 116,
+      "explode": [
+        -1.1532807199017234,
+        -0.03526370433192131,
+        -0.9395266240927835
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Exterior roof panel \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.9634020403027534,
+        0.05168046616051064,
+        0.7848393656313419
+      ],
+      "bounds": [
+        [
+          -1.0366372838616371,
+          0.03720673546228276,
+          0.7266808785498142
+        ],
+        [
+          -0.8901667967438698,
+          0.06615419685873852,
+          0.8429978527128696
+        ]
+      ],
+      "originalFaces": 116,
+      "displayFaces": 116,
+      "explode": [
+        -1.153280828139754,
+        -0.035264186092966304,
+        0.9395264731469328
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Exterior roof panel \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.7590823695063591,
+        0.10594534873995648,
+        -0.854045893996954
+      ],
+      "bounds": [
+        [
+          0.6979387030005455,
+          0.09102629870209561,
+          -0.8927147947251797
+        ],
+        [
+          0.8202260360121727,
+          0.12086439877781735,
+          -0.8153769932687283
+        ]
+      ],
+      "originalFaces": 1734,
+      "displayFaces": 1734,
+      "explode": [
+        0.9882610778348031,
+        0.03229618865600864,
+        -1.1118935305839848
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Exterior roof panel \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.7590822502970695,
+        0.10594534873995648,
+        0.854044709354639
+      ],
+      "bounds": [
+        [
+          0.697938583791256,
+          0.09102629870209561,
+          0.8153758086264133
+        ],
+        [
+          0.8202259168028831,
+          0.12086439877781735,
+          0.8927136100828648
+        ]
+      ],
+      "originalFaces": 1734,
+      "displayFaces": 1734,
+      "explode": [
+        0.9882608370418996,
+        0.032296185858856616,
+        1.111893744684106
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Exterior roof panel \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -1.0196012631058693,
+        0.02638818137380944,
+        -0.926959928125143
+      ],
+      "bounds": [
+        [
+          -1.0252624526619911,
+          0.020674679428671464,
+          -0.928574975579977
+        ],
+        [
+          -1.0139400735497475,
+          0.032101683318947416,
+          -0.9253448806703091
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -1.1001028760966467,
+        -0.05907328492922804,
+        -1.000147106245369
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Exterior roof panel \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.845380611717701,
+        0.055009417236183744,
+        -0.9001007042825222
+      ],
+      "bounds": [
+        [
+          -0.8510078564286232,
+          0.049295797944401365,
+          -0.9018813334405422
+        ],
+        [
+          -0.8397533670067787,
+          0.06072303652796612,
+          -0.8983200751245022
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -1.0184303996721151,
+        -0.03147793017804965,
+        -1.08435182761631
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Exterior roof panel \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.8453809693455696,
+        0.055009003728960615,
+        0.9000992812216282
+      ],
+      "bounds": [
+        [
+          -0.8510082140564919,
+          0.04929538071188794,
+          0.8983186520636082
+        ],
+        [
+          -0.8397537246346474,
+          0.06072262674603329,
+          0.9018799103796482
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -1.0184306214599514,
+        -0.0314784218694467,
+        1.0843516050381148
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Exterior roof panel \u00b7 region 014 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        1.0269612297415733,
+        0.10789062455329762,
+        -0.28147907182574267
+      ],
+      "bounds": [
+        [
+          1.0229046568274498,
+          0.10357642918858395,
+          -0.287192340940237
+        ],
+        [
+          1.0310178026556969,
+          0.11220481991801129,
+          -0.27576580271124834
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        1.4345755657080825,
+        0.03737015114751402,
+        -0.39320051271072565
+      ]
+    },
+    {
+      "id": "mesh01-island0015",
+      "label": "Exterior roof panel \u00b7 region 015 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        1.0269612297415733,
+        0.10789061710271702,
+        0.28147769346833235
+      ],
+      "bounds": [
+        [
+          1.0229046568274498,
+          0.10357642918858395,
+          0.27576440945267683
+        ],
+        [
+          1.0310178026556969,
+          0.1122048050168501,
+          0.28719097748398786
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        1.4345755500501651,
+        0.037370140331825515,
+        0.39320057086590665
+      ]
+    },
+    {
+      "id": "mesh01-island0016",
+      "label": "Exterior roof panel \u00b7 region 016 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        1.0233497247099876,
+        0.10809659585389958,
+        -0.3544290475547313
+      ],
+      "bounds": [
+        [
+          1.0192932114005089,
+          0.10378240793976651,
+          -0.36014228686690325
+        ],
+        [
+          1.0274062380194664,
+          0.11241078376803265,
+          -0.3487158082425594
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        1.4055799966799416,
+        0.037026948098159984,
+        -0.4868101305100192
+      ]
+    },
+    {
+      "id": "mesh01-island0017",
+      "label": "Exterior roof panel \u00b7 region 017 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        1.0233497247099876,
+        0.10809658840331898,
+        0.3544276840984822
+      ],
+      "bounds": [
+        [
+          1.0192932114005089,
+          0.10378239303860531,
+          0.34871441498398786
+        ],
+        [
+          1.0274062380194664,
+          0.11241078376803265,
+          0.3601409532129765
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        1.4055799716189628,
+        0.037026937204551635,
+        0.48681020369782313
+      ]
+    },
+    {
+      "id": "mesh01-island0018",
+      "label": "Exterior roof panel \u00b7 region 018 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        1.0010318979620934,
+        0.10843753069672452,
+        -0.6449867449700832
+      ],
+      "bounds": [
+        [
+          0.997287891805172,
+          0.1038446873429762,
+          -0.6506820283830166
+        ],
+        [
+          1.0047759041190147,
+          0.11303037405047284,
+          -0.6392914615571499
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        1.2504738687955035,
+        0.034101318268329385,
+        -0.8057061677009785
+      ]
+    },
+    {
+      "id": "mesh01-island0019",
+      "label": "Exterior roof panel \u00b7 region 019 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        1.0010318979620934,
+        0.10843754559788571,
+        0.6449856497347355
+      ],
+      "bounds": [
+        [
+          0.997287891805172,
+          0.10384470969471798,
+          0.6392903961241245
+        ],
+        [
+          1.0047759041190147,
+          0.11303038150105343,
+          0.6506809033453465
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        1.2504736820820608,
+        0.03410133179080789,
+        0.8057064569119797
+      ]
+    },
+    {
+      "id": "mesh01-island0020",
+      "label": "Exterior roof panel \u00b7 region 020 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 20,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.9940914437174797,
+        0.10877219215068684,
+        -0.7177210114896297
+      ],
+      "bounds": [
+        [
+          0.9903473481535912,
+          0.10417935252222882,
+          -0.7234163247048855
+        ],
+        [
+          0.9978355392813683,
+          0.11336503177914486,
+          -0.712025698274374
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        1.2060834266978737,
+        0.03352642091713838,
+        -0.870774926180486
+      ]
+    },
+    {
+      "id": "mesh01-island0021",
+      "label": "Exterior roof panel \u00b7 region 021 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 21,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.9940913245081902,
+        0.10877219960126744,
+        0.7177202142775059
+      ],
+      "bounds": [
+        [
+          0.9903472289443016,
+          0.10417935997280942,
+          0.7120248712599277
+        ],
+        [
+          0.9978354200720787,
+          0.11336503922972546,
+          0.723415557295084
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        1.2060830167430676,
+        0.03352642258114663,
+        0.870775493931864
+      ]
+    },
+    {
+      "id": "mesh01-island0022",
+      "label": "Exterior roof panel \u00b7 region 022 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 22,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.8117400780320168,
+        0.07790773361954556,
+        -0.8498114608228207
+      ],
+      "bounds": [
+        [
+          -0.817435123026371,
+          0.0765307024124609,
+          -0.8555284701287746
+        ],
+        [
+          -0.8060450330376625,
+          0.07928476482663022,
+          -0.8440944515168667
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -1.0277614980467449,
+        -0.004090740216252808,
+        -1.0759645877521358
+      ]
+    },
+    {
+      "id": "mesh01-island0023",
+      "label": "Exterior roof panel \u00b7 region 023 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 23,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.8117402568459511,
+        0.07790773361954556,
+        0.8498100377619267
+      ],
+      "bounds": [
+        [
+          -0.8174353018403053,
+          0.0765307024124609,
+          0.8440930284559727
+        ],
+        [
+          -0.8060452118515968,
+          0.07928476482663022,
+          0.8555270470678806
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -1.0277616164325574,
+        -0.004090739786328779,
+        1.0759644746716162
+      ]
+    },
+    {
+      "id": "mesh01-island0024",
+      "label": "Exterior roof panel \u00b7 region 024 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 24,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.8107015118002892,
+        0.11435069516334401,
+        -0.8258143924176693
+      ],
+      "bounds": [
+        [
+          0.8049897775053978,
+          0.11315039545330868,
+          -0.8315314017236233
+        ],
+        [
+          0.8164132460951805,
+          0.11555099487337933,
+          -0.8200973831117153
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        1.0419542717479446,
+        0.04268574366364867,
+        -1.0613762047424662
+      ]
+    },
+    {
+      "id": "mesh01-island0025",
+      "label": "Exterior roof panel \u00b7 region 025 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 25,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.8107013925909996,
+        0.11435069516334401,
+        0.8258130885660648
+      ],
+      "bounds": [
+        [
+          0.8049896582961082,
+          0.11315039545330868,
+          0.8200960792601109
+        ],
+        [
+          0.816413126885891,
+          0.11555099487337933,
+          0.8315300978720188
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        1.0419541171338922,
+        0.04268574360627714,
+        1.0613763565295489
+      ]
+    },
+    {
+      "id": "mesh01-island0026",
+      "label": "Exterior roof panel \u00b7 region 026 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 26,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.7047073468565941,
+        0.1165165007117735,
+        -0.8259914182126522
+      ],
+      "bounds": [
+        [
+          0.6989956125617027,
+          0.11531620472702847,
+          -0.8317084275186062
+        ],
+        [
+          0.7104190811514854,
+          0.11771679669651852,
+          -0.8202744089066982
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.9652391570763535,
+        0.04845706156004671,
+        -1.1313600257879566
+      ]
+    },
+    {
+      "id": "mesh01-island0027",
+      "label": "Exterior roof panel \u00b7 region 027 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 27,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.7047072872519493,
+        0.1165164969864832,
+        0.8259902335703373
+      ],
+      "bounds": [
+        [
+          0.698995552957058,
+          0.11531619727644787,
+          0.8202732242643833
+        ],
+        [
+          0.7104190215468407,
+          0.11771679669651852,
+          0.8317072428762913
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.9652389488264299,
+        0.048457050101452584,
+        1.1313602039506883
+      ]
+    },
+    {
+      "id": "mesh01-island0028",
+      "label": "Exterior roof panel \u00b7 region 028 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 28,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.8099065646529198,
+        0.09944641962680684,
+        -0.8890783153474331
+      ],
+      "bounds": [
+        [
+          0.8042208775877953,
+          0.09373044222626553,
+          -0.8905243836343288
+        ],
+        [
+          0.8155922517180443,
+          0.10516239702734814,
+          -0.8876322470605373
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        1.0019113246406748,
+        0.022647972386661767,
+        -1.0998504407522738
+      ]
+    },
+    {
+      "id": "mesh01-island0029",
+      "label": "Exterior roof panel \u00b7 region 029 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 29,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.8099064752459526,
+        0.09944662451777325,
+        0.8890772201120853
+      ],
+      "bounds": [
+        [
+          0.8042208179831505,
+          0.09373063594136105,
+          0.8876310624182224
+        ],
+        [
+          0.8155921325087547,
+          0.10516261309418545,
+          0.8905233778059483
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        1.0019110597413003,
+        0.022648222363065233,
+        1.0998506769154108
+      ]
+    },
+    {
+      "id": "mesh01-island0030",
+      "label": "Exterior roof panel \u00b7 region 030 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 30,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.7063658758997917,
+        0.10575533658299313,
+        -0.8753043375909328
+      ],
+      "bounds": [
+        [
+          0.7006714567542076,
+          0.10003935545716153,
+          -0.8766782842576504
+        ],
+        [
+          0.7120602950453758,
+          0.11147131770882474,
+          -0.8739303909242153
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.9342256981267949,
+        0.03255750956255694,
+        -1.1576582305024294
+      ]
+    },
+    {
+      "id": "mesh01-island0031",
+      "label": "Exterior roof panel \u00b7 region 031 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 31,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.7063657566905022,
+        0.10575554519924985,
+        0.8753031827509403
+      ],
+      "bounds": [
+        [
+          0.7006713375449181,
+          0.10003956407341824,
+          0.8739292062819004
+        ],
+        [
+          0.7120601758360863,
+          0.11147152632508145,
+          0.8766771592199802
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.9342254255373705,
+        0.03255778146888137,
+        1.1576584428339705
+      ]
+    },
+    {
+      "id": "mesh01-island0032",
+      "label": "Exterior roof panel \u00b7 region 032 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 32,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.5586427971720695,
+        0.11299502104554043,
+        -0.8640208207070827
+      ],
+      "bounds": [
+        [
+          0.552937351167202,
+          0.10727903991970883,
+          -0.8652912937104702
+        ],
+        [
+          0.5643482431769371,
+          0.11871100217137204,
+          -0.8627503477036953
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.8075098849447534,
+        0.04604784568445836,
+        -1.2489265818068576
+      ]
+    },
+    {
+      "id": "mesh01-island0033",
+      "label": "Exterior roof panel \u00b7 region 033 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 33,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.5586427077651024,
+        0.11299522221121655,
+        0.8640202321112156
+      ],
+      "bounds": [
+        [
+          0.5529372319579124,
+          0.10727924108538495,
+          0.8627496995031834
+        ],
+        [
+          0.5643481835722923,
+          0.11871120333704815,
+          0.8652907647192478
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.8075092394402391,
+        0.04604810702594261,
+        1.2489269895303745
+      ]
+    },
+    {
+      "id": "mesh01-island0034",
+      "label": "Exterior roof panel \u00b7 region 034 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 34,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.4340968504548073,
+        0.11638999730381833,
+        -0.8566397689282894
+      ],
+      "bounds": [
+        [
+          0.4283902272582054,
+          0.11067401617798672,
+          -0.8578966222703457
+        ],
+        [
+          0.43980347365140915,
+          0.12210597842964993,
+          -0.8553829155862331
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.6721334196703951,
+        0.05458128846492645,
+        -1.326373919462803
+      ]
+    },
+    {
+      "id": "mesh01-island0035",
+      "label": "Exterior roof panel \u00b7 region 035 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 35,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.43409688025712967,
+        0.11639019846949444,
+        0.8566385246813297
+      ],
+      "bounds": [
+        [
+          0.4283902272582054,
+          0.11067421734366284,
+          0.8553817309439182
+        ],
+        [
+          0.4398035332560539,
+          0.12210617959532605,
+          0.8578953184187412
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.672133339754303,
+        0.054581589702134496,
+        1.3263739475637117
+      ]
+    },
+    {
+      "id": "mesh01-island0036",
+      "label": "Exterior roof panel \u00b7 region 036 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 36,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.30959533900022507,
+        0.1187902949753748,
+        -0.8509952090680599
+      ],
+      "bounds": [
+        [
+          0.30388157814741135,
+          0.1130743101242529,
+          -0.8521351777017117
+        ],
+        [
+          0.3153090998530388,
+          0.1245062798264967,
+          -0.8498552404344082
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.5082674862216672,
+        0.06181313609549207,
+        -1.397087514716017
+      ]
+    },
+    {
+      "id": "mesh01-island0037",
+      "label": "Exterior roof panel \u00b7 region 037 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 37,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.3095952793955803,
+        0.11879050359163151,
+        0.8509937562048435
+      ],
+      "bounds": [
+        [
+          0.30388151854276657,
+          0.11307451874050961,
+          0.8498537577688694
+        ],
+        [
+          0.315309040248394,
+          0.12450648844275342,
+          0.8521337546408176
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.5082674106179583,
+        0.061813481289163356,
+        1.3970875269481362
+      ]
+    },
+    {
+      "id": "mesh01-island0038",
+      "label": "Exterior roof panel \u00b7 region 038 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 38,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.1849927976727486,
+        0.11866764724287854,
+        -0.8475558124482632
+      ],
+      "bounds": [
+        [
+          0.17927796393632892,
+          0.11295166611704693,
+          -0.8486642204225063
+        ],
+        [
+          0.19070763140916827,
+          0.12438362836871014,
+          -0.84644740447402
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.31700512751491566,
+        0.06430972076588178,
+        -1.4523712452619322
+      ]
+    },
+    {
+      "id": "mesh01-island0039",
+      "label": "Exterior roof panel \u00b7 region 039 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 39,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.18499273061752322,
+        0.11866784468326436,
+        0.8475545682013035
+      ],
+      "bounds": [
+        [
+          0.17927790433168414,
+          0.11295186728272305,
+          0.8464461006224155
+        ],
+        [
+          0.1907075569033623,
+          0.12438382208380566,
+          0.8486630357801914
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.31700495098922626,
+        0.06431004659925751,
+        1.4523712693640527
+      ]
+    },
+    {
+      "id": "mesh01-island0040",
+      "label": "Exterior roof panel \u00b7 region 040 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 40,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.060378592461347594,
+        0.11646048352155552,
+        -0.846391674131155
+      ],
+      "bounds": [
+        [
+          0.05466261506080629,
+          0.11074450612101422,
+          -0.8474220000207424
+        ],
+        [
+          0.0660945698618889,
+          0.12217646092209683,
+          -0.8453613482415676
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.10578619232113826,
+        0.06188477105740999,
+        -1.4828991138121286
+      ]
+    },
+    {
+      "id": "mesh01-island0041",
+      "label": "Exterior roof panel \u00b7 region 041 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 41,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.06037852354347707,
+        0.11646069586310254,
+        0.8463903106749058
+      ],
+      "bounds": [
+        [
+          0.05466254428029062,
+          0.11074471473727093,
+          0.8453600443899632
+        ],
+        [
+          0.06609450280666353,
+          0.12217667698893414,
+          0.8474205769598484
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.10578606368635445,
+        0.061885138470345234,
+        1.4828991076555689
+      ]
+    },
+    {
+      "id": "mesh01-island0042",
+      "label": "Exterior roof panel \u00b7 region 042 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 42,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.06429249234497546,
+        0.1122869029644476,
+        -0.8482146225869656
+      ],
+      "bounds": [
+        [
+          -0.07000812143087386,
+          0.106570921838616,
+          -0.8492872677743435
+        ],
+        [
+          -0.05857686325907706,
+          0.1180028840902792,
+          -0.8471419773995876
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.11238404813080827,
+        0.05444815172906356,
+        -1.4827054493790905
+      ]
+    },
+    {
+      "id": "mesh01-island0043",
+      "label": "Exterior roof panel \u00b7 region 043 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 43,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.0642928797751665,
+        0.11228711158070431,
+        0.848213467746973
+      ],
+      "bounds": [
+        [
+          -0.0700085088610649,
+          0.10657113045487271,
+          0.8471408523619175
+        ],
+        [
+          -0.0585772506892681,
+          0.11800309270653592,
+          0.8492860831320286
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.11238468521222365,
+        0.054448496940624175,
+        1.4827053884133847
+      ]
+    },
+    {
+      "id": "mesh01-island0044",
+      "label": "Exterior roof panel \u00b7 region 044 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 44,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.18897219747304914,
+        0.10781984031233655,
+        -0.8508384190499783
+      ],
+      "bounds": [
+        [
+          -0.1946868523955345,
+          0.10210385918650494,
+          -0.8519529066979885
+        ],
+        [
+          -0.18325754255056378,
+          0.11353582143816815,
+          -0.849723931401968
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.3224631603212516,
+        0.045529100615207034,
+        -1.4518797596055366
+      ]
+    },
+    {
+      "id": "mesh01-island0045",
+      "label": "Exterior roof panel \u00b7 region 045 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 45,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.18897218257188794,
+        0.10782004147801266,
+        0.8508374430239201
+      ],
+      "bounds": [
+        [
+          -0.1946868374943733,
+          0.10210406035218106,
+          0.8497228659689426
+        ],
+        [
+          -0.1832575276494026,
+          0.11353602260384427,
+          0.8519520200788975
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.3224629725035541,
+        0.045529420958441945,
+        1.4518797912743298
+      ]
+    },
+    {
+      "id": "mesh01-island0046",
+      "label": "Exterior roof panel \u00b7 region 046 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 46,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.31361738592386246,
+        0.10367321968111859,
+        -0.8553731702268124
+      ],
+      "bounds": [
+        [
+          -0.3193279579281807,
+          0.09795723855528699,
+          -0.8565755449235439
+        ],
+        [
+          -0.3079068139195442,
+          0.1093892008069502,
+          -0.8541707955300808
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.5120501306292833,
+        0.036792779791744716,
+        -1.3965891236140857
+      ]
+    },
+    {
+      "id": "mesh01-island0047",
+      "label": "Exterior roof panel \u00b7 region 047 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 47,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.3136177584528923,
+        0.1036734282973753,
+        0.8553718067705631
+      ],
+      "bounds": [
+        [
+          -0.31932831555604935,
+          0.0979574471715437,
+          0.8541694320738316
+        ],
+        [
+          -0.30790720134973526,
+          0.10938940942320691,
+          0.8565741814672947
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.5120506325041256,
+        0.036793112762335226,
+        1.396588930832839
+      ]
+    },
+    {
+      "id": "mesh01-island0048",
+      "label": "Exterior roof panel \u00b7 region 048 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 48,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.43834858387708664,
+        0.09570797532830105,
+        -0.8623914681375027
+      ],
+      "bounds": [
+        [
+          -0.4440541937947273,
+          0.08999199420246945,
+          -0.8636606298387051
+        ],
+        [
+          -0.43264297395944595,
+          0.10142395645413266,
+          -0.8611223064363003
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.6741436446436274,
+        0.022406443571963995,
+        -1.3262874962814408
+      ]
+    },
+    {
+      "id": "mesh01-island0049",
+      "label": "Exterior roof panel \u00b7 region 049 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 49,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.4383489266037941,
+        0.09570818766984807,
+        0.8623902834951878
+      ],
+      "bounds": [
+        [
+          -0.4440545216202736,
+          0.08999221026930676,
+          0.8611210621893406
+        ],
+        [
+          -0.4326433315873146,
+          0.10142416507038937,
+          0.8636595048010349
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.6741439132308282,
+        0.022406761544335074,
+        1.326287354388313
+      ]
+    },
+    {
+      "id": "mesh01-island0050",
+      "label": "Exterior roof panel \u00b7 region 050 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 50,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.5630482211709023,
+        0.08772625029120312,
+        -0.8716768883168697
+      ],
+      "bounds": [
+        [
+          -0.568741001188755,
+          0.08201026916537152,
+          -0.8730647526681423
+        ],
+        [
+          -0.5573554411530495,
+          0.09344223141703473,
+          -0.8702890239655972
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.8073281879056388,
+        0.009445656277483637,
+        -1.2498568724897723
+      ]
+    },
+    {
+      "id": "mesh01-island0051",
+      "label": "Exterior roof panel \u00b7 region 051 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 51,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.5630484893918037,
+        0.08772645890745984,
+        0.8716751970350742
+      ],
+      "bounds": [
+        [
+          -0.5687412396073341,
+          0.08201047778162823,
+          0.8702872432768345
+        ],
+        [
+          -0.5573557391762733,
+          0.09344244003329144,
+          0.873063150793314
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.8073286335247852,
+        0.00944595611691709,
+        1.2498565823819425
+      ]
+    },
+    {
+      "id": "mesh01-island0052",
+      "label": "Exterior roof panel \u00b7 region 052 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 52,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.6878059580922127,
+        0.07889403775367604,
+        -0.8833911381661892
+      ],
+      "bounds": [
+        [
+          -0.6934916153550148,
+          0.07317806035313473,
+          -0.8848370276391506
+        ],
+        [
+          -0.6821203008294106,
+          0.08461001515421734,
+          -0.8819452486932278
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.9141134191079723,
+        -0.0029831601220685366,
+        -1.1740519506741802
+      ]
+    },
+    {
+      "id": "mesh01-island0053",
+      "label": "Exterior roof panel \u00b7 region 053 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 53,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.6878060773015022,
+        0.07889425009522305,
+        0.8833898641169071
+      ],
+      "bounds": [
+        [
+          -0.6934917345643044,
+          0.07317826896939145,
+          0.8819439448416233
+        ],
+        [
+          -0.6821204200387001,
+          0.08461023122105465,
+          0.8848357833921909
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.9141134220950808,
+        -0.0029828774066450402,
+        1.1740519490667467
+      ]
+    },
+    {
+      "id": "mesh01-island0054",
+      "label": "Exterior roof panel \u00b7 region 054 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 54,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.05095874890685083,
+        0.10603826865587102,
+        0.7240669466555119
+      ],
+      "bounds": [
+        [
+          0.042587254196405425,
+          0.10340064764056073,
+          0.715824369341135
+        ],
+        [
+          0.05933024361729623,
+          0.1086758896711813,
+          0.7323095239698887
+        ]
+      ],
+      "originalFaces": 504,
+      "displayFaces": 504,
+      "explode": [
+        0.10440168838116456,
+        0.05101231028368145,
+        1.4834110208509688
+      ]
+    },
+    {
+      "id": "mesh01-island0055",
+      "label": "Exterior roof panel \u00b7 region 055 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 55,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.16131592541933057,
+        0.1078216470781313,
+        0.7240669466555119
+      ],
+      "bounds": [
+        [
+          -0.16968729346990583,
+          0.10521031916174756,
+          0.715824369341135
+        ],
+        [
+          -0.1529445573687553,
+          0.11043297499451504,
+          0.7323095239698887
+        ]
+      ],
+      "originalFaces": 504,
+      "displayFaces": 504,
+      "explode": [
+        -0.32335967809021665,
+        0.053486626019673855,
+        1.4514089446265144
+      ]
+    },
+    {
+      "id": "mesh01-island0056",
+      "label": "Exterior roof panel \u00b7 region 056 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 56,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.031815234571695314,
+        0.1145594902339922,
+        0.45654923096299177
+      ],
+      "bounds": [
+        [
+          -0.04018623381853102,
+          0.11197895556721554,
+          0.44830665364861494
+        ],
+        [
+          -0.023444235324859605,
+          0.11714002490076886,
+          0.4647918082773686
+        ]
+      ],
+      "originalFaces": 504,
+      "displayFaces": 504,
+      "explode": [
+        -0.10316195201128621,
+        0.10837073455621044,
+        1.4804133276448161
+      ]
+    },
+    {
+      "id": "mesh01-island0057",
+      "label": "Exterior roof panel \u00b7 region 057 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 57,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.911630816757679,
+        0.07571236789259778,
+        -0.25420393422245974
+      ],
+      "bounds": [
+        [
+          -0.9269727244973183,
+          0.0717632025483595,
+          -0.2696786485612392
+        ],
+        [
+          -0.8962889090180397,
+          0.07966153323683606,
+          -0.23872921988368032
+        ]
+      ],
+      "originalFaces": 576,
+      "displayFaces": 576,
+      "explode": [
+        -1.433252724177661,
+        -0.008531133891448555,
+        -0.3996549430587212
+      ]
+    },
+    {
+      "id": "mesh01-island0058",
+      "label": "Exterior roof panel \u00b7 region 058 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 58,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.911630816757679,
+        0.07571236789259778,
+        0.2542025409638882
+      ],
+      "bounds": [
+        [
+          -0.9269727244973183,
+          0.0717632025483595,
+          0.23872779682278636
+        ],
+        [
+          -0.8962889090180397,
+          0.07966153323683606,
+          0.26967728510499006
+        ]
+      ],
+      "originalFaces": 576,
+      "displayFaces": 576,
+      "explode": [
+        -1.4332527120554284,
+        -0.008531133819293529,
+        0.39965498653331744
+      ]
+    },
+    {
+      "id": "mesh01-island0059",
+      "label": "Exterior roof panel \u00b7 region 059 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 59,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.9105153456330299,
+        0.06496796384487019,
+        -0.25420391187071795
+      ],
+      "bounds": [
+        [
+          -0.9209499731659889,
+          0.05330445617470608,
+          -0.26516043767333025
+        ],
+        [
+          -0.900080718100071,
+          0.0766314715150343,
+          -0.24324738606810567
+        ]
+      ],
+      "originalFaces": 5040,
+      "displayFaces": 5040,
+      "explode": [
+        -1.4329399212148506,
+        -0.025448934530098513,
+        -0.40005719471031886
+      ]
+    },
+    {
+      "id": "mesh01-island0060",
+      "label": "Exterior roof panel \u00b7 region 060 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 60,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.9105153456330299,
+        0.06496796384487019,
+        0.2542025335133076
+      ],
+      "bounds": [
+        [
+          -0.9209499731659889,
+          0.05330445617470608,
+          0.2432459928095341
+        ],
+        [
+          -0.900080718100071,
+          0.0766314715150343,
+          0.2651590742170811
+        ]
+      ],
+      "originalFaces": 5040,
+      "displayFaces": 5040,
+      "explode": [
+        -1.432939902998855,
+        -0.025448934206583427,
+        0.40005725997763214
+      ]
+    },
+    {
+      "id": "mesh01-island0061",
+      "label": "Exterior roof panel \u00b7 region 061 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 61,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.7081087157130241,
+        0.11287529766592846,
+        -0.8790295086801052
+      ],
+      "bounds": [
+        [
+          0.7023927196860313,
+          0.10715931654009686,
+          -0.8800575695931911
+        ],
+        [
+          0.7138247117400169,
+          0.11859127879176007,
+          -0.8780014477670193
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        0.9330717660027172,
+        0.04181919359612426,
+        -1.1582911808586691
+      ]
+    },
+    {
+      "id": "mesh01-island0062",
+      "label": "Exterior roof panel \u00b7 region 062 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 62,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.8127424493432045,
+        0.06016964092883931,
+        -0.8977888487279415
+      ],
+      "bounds": [
+        [
+          -0.818416990339756,
+          0.054453663528298,
+          -0.8993132673203945
+        ],
+        [
+          -0.807067908346653,
+          0.06588561832938061,
+          -0.8962644301354885
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.9984480525250641,
+        -0.02576029937219824,
+        -1.1029270685338135
+      ]
+    },
+    {
+      "id": "mesh01-island0063",
+      "label": "Exterior roof panel \u00b7 region 063 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 63,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.8127432242035866,
+        0.06016987003419266,
+        0.8977875150740147
+      ],
+      "bounds": [
+        [
+          -0.8184178248047829,
+          0.05445389077100621,
+          0.8962630070745945
+        ],
+        [
+          -0.8070686236023903,
+          0.06588584929737912,
+          0.8993120230734348
+        ]
+      ],
+      "originalFaces": 756,
+      "displayFaces": 756,
+      "explode": [
+        -0.9984485244594336,
+        -0.025760005534299812,
+        1.1029266481679922
+      ]
+    },
+    {
+      "id": "mesh01-island0064",
+      "label": "Exterior roof panel \u00b7 region 064 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 64,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        0.0509588122367859,
+        0.10603826865587102,
+        -0.7264933250844479
+      ],
+      "bounds": [
+        [
+          0.0425873175263405,
+          0.10340064764056073,
+          -0.7347359023988247
+        ],
+        [
+          0.05933030694723131,
+          0.1086758896711813,
+          -0.718250747770071
+        ]
+      ],
+      "originalFaces": 504,
+      "displayFaces": 504,
+      "explode": [
+        0.10405544991435008,
+        0.0508430695269377,
+        -1.4834411585039802
+      ]
+    },
+    {
+      "id": "mesh01-island0065",
+      "label": "Exterior roof panel \u00b7 region 065 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 65,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.1613158658146858,
+        0.1078216470781313,
+        -0.7264933250844479
+      ],
+      "bounds": [
+        [
+          -0.16968723386526105,
+          0.10521031916174756,
+          -0.7347359023988247
+        ],
+        [
+          -0.15294449776411054,
+          0.11043297499451504,
+          -0.718250747770071
+        ]
+      ],
+      "originalFaces": 504,
+      "displayFaces": 504,
+      "explode": [
+        -0.32233234384015197,
+        0.053316715309287104,
+        -1.45164369357724
+      ]
+    },
+    {
+      "id": "mesh01-island0066",
+      "label": "Exterior roof panel \u00b7 region 066 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 66,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.03181519545614718,
+        0.1145594902339922,
+        -0.46119732782244677
+      ],
+      "bounds": [
+        [
+          -0.04018619656562804,
+          0.11197895556721554,
+          -0.4694399200379848
+        ],
+        [
+          -0.023444194346666322,
+          0.11714002490076886,
+          -0.45295473560690874
+        ]
+      ],
+      "originalFaces": 504,
+      "displayFaces": 504,
+      "explode": [
+        -0.10213279682568148,
+        0.10728974788418391,
+        -1.4805634153696159
+      ]
+    },
+    {
+      "id": "mesh01-island0067",
+      "label": "Exterior roof panel \u00b7 region 067 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 67,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.9859653487801552,
+        0.051154607907270055,
+        -7.115304470062256e-07
+      ],
+      "bounds": [
+        [
+          -1.139218308031559,
+          0.013568457216356857,
+          -0.9317333064973354
+        ],
+        [
+          -0.8327123895287514,
+          0.08874075859818326,
+          0.9317318834364414
+        ]
+      ],
+      "originalFaces": 19432,
+      "displayFaces": 19432,
+      "explode": [
+        -1.487267478720686,
+        -0.04522910411719197,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0068",
+      "label": "Exterior roof panel \u00b7 region 068 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 68,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__aluminiumClean_a01"
+      ],
+      "center": [
+        -0.1015915647149086,
+        0.10401043109629021,
+        -6.51925802230835e-07
+      ],
+      "bounds": [
+        [
+          -0.9715397730469704,
+          0.05915012583169804,
+          -0.9013445936143398
+        ],
+        [
+          0.7683566436171532,
+          0.14887073636088238,
+          0.9013432897627354
+        ]
+      ],
+      "originalFaces": 21396,
+      "displayFaces": 21396,
+      "explode": [
+        -0.5248858630657195,
+        0.11817085268558002,
+        3.079573313395182e-07
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__metal__aluminiumClean_a01": {
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/VisualMaterials/m_opaque__metal__aluminiumClean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_exterior_roof_panel_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_alb.png"
+          ],
+          "image": "color/a7765e297e26ad38cda8d081db4e51ea44e0ccc1eb8d427487c1a717bd590a3d.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_exterior_roof_panel_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png"
+          ],
+          "image": "color/23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_exterior_roof_panel_a01/simready_usd/Textures/t_metal_aluminiumClean_a01_tile_orm.png"
+          ],
+          "image": "color/23dd8dee0f50b2ebea15af42ed1fb9bbc6394256d1575ae8a052234103aa6ff9.webp",
+          "mapping": {
+            "scale": [
+              2.0,
+              2.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

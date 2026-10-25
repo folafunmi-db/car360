@@ -1,0 +1,241 @@
+{
+  "topologyCleanup": [],
+  "title": "Interior roof panel / headlining",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_bodyPart_interior_roof_panel_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/bodyPart_interior_roof_panel_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 254832,
+  "displayFaces": 254832,
+  "islandCount": 1,
+  "bounds": [
+    [
+      -0.6896836161613464,
+      0.0008339136838912964,
+      -0.6798526644706726
+    ],
+    [
+      0.9575991630554199,
+      0.1915433704853058,
+      0.6798524260520935
+    ]
+  ],
+  "materials": [
+    "m_opaque__fabric__cotton_black_p01",
+    "m_opaque__fabric__cotton_black_c01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Interior roof panel / headlining",
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/roofPanel_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "source package",
+      "description": "This panel covers the cabin-facing roof area. The interior panel provides a finished cabin surface beneath the roof.",
+      "materials": [
+        "m_opaque__fabric__cotton_black_p01",
+        "m_opaque__fabric__cotton_black_c01"
+      ],
+      "center": [
+        0.13395777344703674,
+        0.09618864208459854,
+        -1.1920928955078125e-07
+      ],
+      "bounds": [
+        [
+          -0.6896836161613464,
+          0.0008339136838912964,
+          -0.6798526644706726
+        ],
+        [
+          0.9575991630554199,
+          0.1915433704853058,
+          0.6798524260520935
+        ]
+      ],
+      "originalFaces": 254832,
+      "displayFaces": 254832,
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__fabric__cotton_black_p01": {
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/VisualMaterials/m_opaque__fabric__cotton_black_p01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_interior_roof_panel_a01/simready_usd/Textures/t_fabric_black_p01_tile_alb.jpg"
+          ],
+          "image": "color/b9e1fc5f1ed4b0aa327158d8fc1eda99b77bd30a8fe48aaec92215f80dce73b7.webp",
+          "mapping": {
+            "scale": [
+              1.2999999523162842,
+              1.2999999523162842
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_interior_roof_panel_a01/simready_usd/Textures/t_fabric_p01_tile_orm.png"
+          ],
+          "image": "color/9a80c90cb856d5f8226dcd4be767fbd6897e4ad9e540e3067e914b36a7627864.webp",
+          "mapping": {
+            "scale": [
+              1.2999999523162842,
+              1.2999999523162842
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_interior_roof_panel_a01/simready_usd/Textures/t_fabric_p01_tile_orm.png"
+          ],
+          "image": "color/9a80c90cb856d5f8226dcd4be767fbd6897e4ad9e540e3067e914b36a7627864.webp",
+          "mapping": {
+            "scale": [
+              1.2999999523162842,
+              1.2999999523162842
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__fabric__cotton_black_c01": {
+      "sourcePrim": "/RootNode/Geometry/roofPanel_01_obj_00/VisualMaterials/m_opaque__fabric__cotton_black_c01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_interior_roof_panel_a01/simready_usd/Textures/t_fabric_black_c01_tile_alb.jpg"
+          ],
+          "image": "color/d78818b592e14014f2b6d68947a3ddcca7648a1dac0a952310168483e4dc9525.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_interior_roof_panel_a01/simready_usd/Textures/t_fabric_c01_tile_orm.png"
+          ],
+          "image": "color/156ca05fe4e087ccc0defc20c25297182d47c6347d083509d4c7df13bf0cf53a.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_interior_roof_panel_a01/simready_usd/Textures/t_fabric_c01_tile_orm.png"
+          ],
+          "image": "color/156ca05fe4e087ccc0defc20c25297182d47c6347d083509d4c7df13bf0cf53a.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

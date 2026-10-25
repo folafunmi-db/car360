@@ -79,7 +79,8 @@ def convert(asset):
  return key
 
 if __name__=='__main__':
- ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--phase',choices=['download','convert'],required=True);ap.add_argument('--workers',type=int,default=3);ap.add_argument('ids',nargs='*');args=ap.parse_args()
+ ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--phase',choices=['download','convert'],required=True);ap.add_argument('--workers',type=int,default=3);ap.add_argument('--catalog',type=Path);ap.add_argument('ids',nargs='*');args=ap.parse_args()
+ if args.catalog:ASSETS=json.loads(args.catalog.read_text())
  selected=[a for a in ASSETS if not args.ids or a['id'] in args.ids]
  failures=[]
  with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:

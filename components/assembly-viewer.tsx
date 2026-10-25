@@ -22,7 +22,7 @@ type SceneAPI = { update: (p: Props) => void; focus: () => void; resetPart: () =
 const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(props, ref) {
  const host = useRef<HTMLDivElement>(null), api = useRef<SceneAPI | null>(null), current = useRef(props);
  current.current = props;
- const [status, setStatus] = useState('Loading original geometry…'), [error, setError] = useState(false), [retry, setRetry] = useState(0);
+ const [status, setStatus] = useState('Loading 3D model…'), [error, setError] = useState(false), [retry, setRetry] = useState(0);
  useImperativeHandle(ref, () => ({focus: () => api.current?.focus(), resetPart: () => api.current?.resetPart(), resetAll: () => api.current?.resetAll(), frame: () => api.current?.frame(), getView: () => api.current?.getView()??null, setView: view => api.current?.setView(view)}), []);
  useEffect(() => { api.current?.update(props); }, [props]);
  useEffect(() => {
@@ -38,7 +38,7 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
   let car: ReturnType<typeof createCarSchematic> | undefined;
   let cameraMove:{start:number;from:THREE.Vector3;to:THREE.Vector3;targetFrom:THREE.Vector3;targetTo:THREE.Vector3}|null=null;
   let down: [number, number] | null = null, handleGesture = false, ready = false, frameCount = 0;
-  setError(false); setStatus('Loading original geometry…'); props.onReady(false);
+  setError(false); setStatus('Loading 3D model…'); props.onReady(false);
   const lo = new THREE.Vector3(...props.inventory.bounds[0]), hi = new THREE.Vector3(...props.inventory.bounds[1]);
   const center = lo.clone().add(hi).multiplyScalar(.5), span = Math.max(...hi.clone().sub(lo).toArray());
   function render() { raf = 0; if (disposed || !visible || document.hidden || !renderer || !scene || !camera) return;
@@ -113,7 +113,17 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
   function setView(view:CameraView){if(!controls||!camera)return;cameraMove=null;camera.position.set(...view.position);controls.target.set(...view.target);controls.update();invalidate();}
   function resetPart(){if(!last.selected)return;const o=objects.get(last.selected);if(!o)return;offsets.get(last.selected)!.set(0,0,0);o.quaternion.identity();o.scale.setScalar(1);position(records.get(last.selected)!);updateSection();invalidate();}
   function resetAll(){for(const p of parts){const o=objects.get(p.id)!; offsets.get(p.id)!.set(0,0,0);o.quaternion.identity();o.scale.setScalar(1);}last={...last,explosion:0,isolate:false,context:false,selected:null,selectedIds:[],cutaway:{...DEFAULT_CUTAWAY} as CutawaySettings};parts.forEach(position);updateSection();appearance();current.current.onCutawayChange({...DEFAULT_CUTAWAY} as CutawaySettings);current.current.onExplosion(0);current.current.onSelect(null);frame();}
-  function update(next: Props){const changedCar=last.showCar!==next.showCar;const changedSelect=last.selected!==next.selected || last.selectedIds!==next.selectedIds || last.isolate!==next.isolate || last.context!==next.context || last.mode!==next.mode;const changedTheme=last.dark!==next.dark;last=next;if(!ready)return;parts.forEach(position);updateSection();if(transform){transform.setMode(next.mode==='inspect'?'translate':next.mode);transform.setTranslationSnap(next.snap?.01:null);transform.setRotationSnap(next.snap?Math.PI/12:null);transform.setScaleSnap(next.snap?.1:null);}if(changedSelect)appearance();if(car){car.group.visible=next.showCar&&!next.isolate;car.setTheme(next.dark);const ground=car.group.visible?car.ground:new THREE.Vector3(center.x,lo.y-.025*span,center.z);grid.position.copy(ground);grid.position.y-=car.group.visible?.025:0;grid.scale.setScalar(car.group.visible?Math.max(1,6/(span*4)):1);}if(changedCar)frame();if(changedTheme){(grid.material as THREE.Material).dispose();grid.material=new THREE.LineBasicMaterial({color:next.dark?0x36373b:0xdcdde5,transparent:true,opacity:.4});}invalidate();}
+  function updateGridTheme(dark:boolean){
+   const material=grid.material as THREE.LineBasicMaterial;
+   material.color.set(dark?0x555a64:0xdcdde5);
+   material.vertexColors=false;
+   material.transparent=true;
+   material.opacity=dark?.55:.35;
+   material.depthWrite=false;
+   material.toneMapped=false;
+   material.needsUpdate=true;
+  }
+  function update(next: Props){const changedCar=last.showCar!==next.showCar;const changedSelect=last.selected!==next.selected || last.selectedIds!==next.selectedIds || last.isolate!==next.isolate || last.context!==next.context || last.mode!==next.mode;const changedTheme=last.dark!==next.dark;last=next;if(!ready)return;parts.forEach(position);updateSection();if(transform){transform.setMode(next.mode==='inspect'?'translate':next.mode);transform.setTranslationSnap(next.snap?.01:null);transform.setRotationSnap(next.snap?Math.PI/12:null);transform.setScaleSnap(next.snap?.1:null);}if(changedSelect)appearance();if(car){car.group.visible=next.showCar&&!next.isolate;car.setTheme(next.dark);const ground=car.group.visible?car.ground:new THREE.Vector3(center.x,lo.y-.025*span,center.z);grid.position.copy(ground);grid.position.y-=car.group.visible?.025:0;grid.scale.setScalar(car.group.visible?Math.max(1,6/(span*4)):1);}if(changedCar)frame();if(changedTheme)updateGridTheme(next.dark);invalidate();}
   function pointerDown(e: PointerEvent){cameraMove=null;down=[e.clientX,e.clientY];handleGesture=!!transform?.axis || !!transform?.dragging;}
   function pointerUp(e: PointerEvent){if(handleGesture){handleGesture=false;down=null;return;}if(!down || Math.hypot(e.clientX-down[0],e.clientY-down[1])>5)return;down=null;if(!renderer)return;const rect=renderer.domElement.getBoundingClientRect();const ray=new THREE.Raycaster();ray.setFromCamera(new THREE.Vector2((e.clientX-rect.left)/rect.width*2-1,-(e.clientY-rect.top)/rect.height*2+1),camera);const hit=ray.intersectObjects(hitMeshes,false).find(h=>{let o:THREE.Object3D|null=h.object;while(o){if(!o.visible)return false;o=o.parent;}return !last.cutaway.enabled || pointSurvivesSection(h.point.toArray(),{normal:section.normal.toArray(),constant:section.constant},span*1e-7);});current.current.onSelect(hit?hit.object.userData.partId:null);}
   function visibility(){invalidate();}
@@ -122,7 +132,7 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
    try {
     if(!document.createElement('canvas').getContext('webgl2'))throw new Error('3D needs WebGL 2. Enable hardware acceleration or use a compatible browser. You can still explore the lessons and component list.');
     renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});renderer.setPixelRatio(Math.min(window.devicePixelRatio,1.75));renderer.localClippingEnabled=true;renderer.toneMapping=THREE.NeutralToneMapping;renderer.toneMappingExposure=1;renderer.outputColorSpace=THREE.SRGBColorSpace;
-    renderer.domElement.setAttribute('aria-label','Interactive 3D assembly. Drag to orbit, scroll to zoom, click geometry to select.');renderer.domElement.setAttribute('tabindex','0');renderer.domElement.dataset.testid='assembly-canvas';el.appendChild(renderer.domElement);
+    renderer.domElement.setAttribute('aria-label','Interactive 3D assembly. Drag to orbit, scroll to zoom, click a piece to select.');renderer.domElement.setAttribute('tabindex','0');renderer.domElement.dataset.testid='assembly-canvas';el.appendChild(renderer.domElement);
     scene=new THREE.Scene();sectionFrame=new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-.5,-.5,0),new THREE.Vector3(.5,-.5,0),new THREE.Vector3(.5,.5,0),new THREE.Vector3(-.5,.5,0)]),new THREE.LineBasicMaterial({color:'#f46632',transparent:true,opacity:.4,depthWrite:false,toneMapped:false}));sectionFrame.visible=false;scene.add(sectionFrame);// The viewport CSS owns the background so OutputPass cannot tone-map it on selection.
     scene.background=null;renderer.setClearColor(0x000000,0);camera=new THREE.PerspectiveCamera(34,1,.001,span*100);
     controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=false;controls.minDistance=span*.05;controls.maxDistance=span*12;controls.addEventListener('change',invalidate);controls.addEventListener('start',()=>{cameraMove=null;});
@@ -131,9 +141,9 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
     transform.addEventListener('objectChange',()=>{const id=last.selected;if(!id)return;const p=records.get(id)!,o=objects.get(id)!;offsets.get(id)!.copy(o.position).sub(new THREE.Vector3(...p.center)).addScaledVector(new THREE.Vector3(...p.explode),-last.explosion);updateSection();invalidate();});
     const pmrem=new THREE.PMREMGenerator(renderer), room=new RoomEnvironment(); environment=pmrem.fromScene(room,.04);scene.environment=environment.texture;room.dispose();pmrem.dispose();
     scene.add(new THREE.HemisphereLight(0xffffff,0x888888,1));const keyLight=new THREE.DirectionalLight(0xffffff,2);keyLight.position.set(span*3,span*5,span*4);scene.add(keyLight);const rim=new THREE.DirectionalLight(0xffffff,1);rim.position.set(-span*4,span*2,-span*2);scene.add(rim);
-    grid=new THREE.GridHelper(span*4,28,last.dark?0x3a3c42:0xc9cbd3,last.dark?0x2a2c32:0xe0e1e7);grid.position.set(center.x,lo.y-.025*span,center.z);(grid.material as THREE.Material).transparent=true;(grid.material as THREE.Material).opacity=.35;scene.add(grid);
+    grid=new THREE.GridHelper(span*4,28);grid.position.set(center.x,lo.y-.025*span,center.z);updateGridTheme(last.dark);scene.add(grid);
     const loadingManager=new THREE.LoadingManager();loadingManager.setURLModifier(url=>versionAssetRequest(url,window.location.href));
-    const gltf=await new GLTFLoader(loadingManager).setMeshoptDecoder(MeshoptDecoder).loadAsync(modelAssetUrl(props.assetId,'model.glb'),e=>{if(e.total)setStatus(`Loading geometry · ${Math.round(e.loaded/e.total*100)}%`);});
+    const gltf=await new GLTFLoader(loadingManager).setMeshoptDecoder(MeshoptDecoder).loadAsync(modelAssetUrl(props.assetId,'model.glb'),e=>{if(e.total)setStatus(`Loading model · ${Math.round(e.loaded/e.total*100)}%`);});
     gltf.scene.traverse(o=>{if(o instanceof THREE.Mesh){for(const material of Array.isArray(o.material)?o.material:[o.material]){sourceMaterials.add(material);for(const value of Object.values(material))if(value instanceof THREE.Texture)sourceTextures.add(value);}}});
     if(disposed){for(const texture of sourceTextures)texture.dispose();gltf.scene.traverse(o=>{if(o instanceof THREE.Mesh){o.geometry.dispose();(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose());}});return;}
     root=gltf.scene;scene.add(root);

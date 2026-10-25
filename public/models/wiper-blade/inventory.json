@@ -1,0 +1,1305 @@
+{
+  "topologyCleanup": [],
+  "title": "Wiper blade",
+  "subtitle": "The original geometry, taken apart.",
+  "sourceFile": "sm_bodyPart_wiper_blades_a01_01.usd",
+  "sourceUrl": "https://huggingface.co/datasets/nvidia/simready-assets/tree/524747d9b5e1f21b5b18b56041788c01d745f1a1/bodyPart_wiper_blades_a01",
+  "author": "NVIDIA",
+  "license": "CC BY 4.0",
+  "revision": "524747d9b5e1f21b5b18b56041788c01d745f1a1",
+  "sourceUpAxis": "Z",
+  "sourceMetersPerUnit": 1.0,
+  "displayUpAxis": "Y",
+  "displayUnits": "metres",
+  "sourceMeshes": 1,
+  "originalFaces": 61094,
+  "displayFaces": 61094,
+  "islandCount": 28,
+  "bounds": [
+    [
+      -0.026020945981144905,
+      9.894650429487228e-05,
+      -0.27116212248802185
+    ],
+    [
+      0.026020947843790054,
+      0.016961053013801575,
+      0.27116212248802185
+    ]
+  ],
+  "materials": [
+    "m_opaque__rubber__lined_black_a01",
+    "m_opaque__plastic__black_a01",
+    "m_opaque__plastic__gray_a01",
+    "m_opaque__metal__steelStainless_clean_a01"
+  ],
+  "changes": "Source triangle geometry, authored corner normals, source material assignments, indexed UV seams, source base colors, source-derived color textures and roughness/metallic maps retained; UV transforms baked and UDIM tiles atlased. Texture resolution follows the supplied manifest. Normal maps, physics and rigs omitted; explosions remain illustrative. Source color textures are limited to 1024 pixels per tile for the browser and encoded losslessly after resizing. Source material normal maps and authored physics/rigs are omitted.",
+  "parts": [
+    {
+      "id": "mesh01-island0001",
+      "label": "Wiper blade \u00b7 region 001 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 1,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__rubber__lined_black_a01"
+      ],
+      "center": [
+        0.015431957319378853,
+        0.008530000457540154,
+        0.0
+      ],
+      "bounds": [
+        [
+          0.004842966794967651,
+          0.004534496460109949,
+          -0.27116212248802185
+        ],
+        [
+          0.026020947843790054,
+          0.01252550445497036,
+          0.27116212248802185
+        ]
+      ],
+      "originalFaces": 4330,
+      "displayFaces": 4330,
+      "explode": [
+        0.07973177467162411,
+        3.6088749766349797e-09,
+        0.0
+      ]
+    },
+    {
+      "id": "mesh01-island0002",
+      "label": "Wiper blade \u00b7 region 002 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 2,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.013737217523157597,
+        0.008530000923201442,
+        0.0035982877016067505
+      ],
+      "bounds": [
+        [
+          -0.026020945981144905,
+          0.0016280575655400753,
+          -0.15930774807929993
+        ],
+        [
+          -0.001453489065170288,
+          0.015431944280862808,
+          0.16650432348251343
+        ]
+      ],
+      "originalFaces": 7632,
+      "displayFaces": 7632,
+      "explode": [
+        -0.07097562868148088,
+        6.014791627724966e-09,
+        0.018591153124968212
+      ]
+    },
+    {
+      "id": "mesh01-island0003",
+      "label": "Wiper blade \u00b7 region 003 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 3,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.016879684757441282,
+        0.0008672464173287153,
+        0.0035982903791591525
+      ],
+      "bounds": [
+        [
+          -0.02016562595963478,
+          9.894650429487228e-05,
+          0.00031234859488904476
+        ],
+        [
+          -0.013593743555247784,
+          0.0016355463303625584,
+          0.00688423216342926
+        ]
+      ],
+      "originalFaces": 684,
+      "displayFaces": 684,
+      "explode": [
+        -0.0872117093919466,
+        -0.03959089226555079,
+        0.018591166958988957
+      ]
+    },
+    {
+      "id": "mesh01-island0004",
+      "label": "Wiper blade \u00b7 region 004 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 4,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.006127815693616867,
+        0.016018384136259556,
+        -0.14800295233726501
+      ],
+      "bounds": [
+        [
+          -0.00864819809794426,
+          0.015431882813572884,
+          -0.1505233347415924
+        ],
+        [
+          -0.0036074332892894745,
+          0.016604885458946228,
+          -0.14548256993293762
+        ]
+      ],
+      "originalFaces": 684,
+      "displayFaces": 684,
+      "explode": [
+        -0.013891845242365204,
+        0.016976271199139092,
+        -0.33552474480300853
+      ]
+    },
+    {
+      "id": "mesh01-island0005",
+      "label": "Wiper blade \u00b7 region 005 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 5,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.006127816624939442,
+        0.0010416130535304546,
+        -0.14800295233726501
+      ],
+      "bounds": [
+        [
+          -0.008648199960589409,
+          0.00045511219650506973,
+          -0.1505233347415924
+        ],
+        [
+          -0.0036074332892894745,
+          0.0016281139105558395,
+          -0.14548256993293762
+        ]
+      ],
+      "originalFaces": 684,
+      "displayFaces": 684,
+      "explode": [
+        -0.013891847339072286,
+        -0.01697627645958317,
+        -0.3355247444500394
+      ]
+    },
+    {
+      "id": "mesh01-island0006",
+      "label": "Wiper blade \u00b7 region 006 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 6,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.006127830594778061,
+        0.0010416130535304546,
+        0.15519952774047852
+      ],
+      "bounds": [
+        [
+          -0.008648212999105453,
+          0.00045511219650506973,
+          0.15267914533615112
+        ],
+        [
+          -0.0036074481904506683,
+          0.0016281139105558395,
+          0.1577199101448059
+        ]
+      ],
+      "originalFaces": 684,
+      "displayFaces": 684,
+      "explode": [
+        -0.013250269494451523,
+        -0.016192211144211686,
+        0.3355894428908249
+      ]
+    },
+    {
+      "id": "mesh01-island0007",
+      "label": "Wiper blade \u00b7 region 007 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 7,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.016879682429134846,
+        0.016192753799259663,
+        0.0035982903791591525
+      ],
+      "bounds": [
+        [
+          -0.02016562409698963,
+          0.01542445458471775,
+          0.00031234859488904476
+        ],
+        [
+          -0.01359374076128006,
+          0.016961053013801575,
+          0.00688423216342926
+        ]
+      ],
+      "originalFaces": 684,
+      "displayFaces": 684,
+      "explode": [
+        -0.08721169736236335,
+        0.03959089587442577,
+        0.018591166958988957
+      ]
+    },
+    {
+      "id": "mesh01-island0008",
+      "label": "Wiper blade \u00b7 region 008 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 8,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        -0.006127827800810337,
+        0.016018384136259556,
+        0.15519952774047852
+      ],
+      "bounds": [
+        [
+          -0.008648211136460304,
+          0.015431882813572884,
+          0.15267914533615112
+        ],
+        [
+          -0.00360744446516037,
+          0.016604885458946228,
+          0.1577199101448059
+        ]
+      ],
+      "originalFaces": 684,
+      "displayFaces": 684,
+      "explode": [
+        -0.013250263471963897,
+        0.016192206132832287,
+        0.3355894433704134
+      ]
+    },
+    {
+      "id": "mesh01-island0009",
+      "label": "Wiper blade \u00b7 region 009 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 9,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.0007572676986455917,
+        0.008529990678653121,
+        -0.16690168529748917
+      ],
+      "bounds": [
+        [
+          -0.010246943682432175,
+          0.0029423884116113186,
+          -0.2554224729537964
+        ],
+        [
+          0.011761479079723358,
+          0.014117592945694923,
+          -0.07838089764118195
+        ]
+      ],
+      "originalFaces": 7090,
+      "displayFaces": 7090,
+      "explode": [
+        0.0015255779950377065,
+        -1.8293224465130305e-08,
+        -0.33623757097470414
+      ]
+    },
+    {
+      "id": "mesh01-island0010",
+      "label": "Wiper blade \u00b7 region 010 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 10,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.0017318297177553177,
+        0.014606306329369545,
+        -0.0888918787240982
+      ],
+      "bounds": [
+        [
+          -0.0007874835282564163,
+          0.014019162394106388,
+          -0.09141118824481964
+        ],
+        [
+          0.004251142963767052,
+          0.015193450264632702,
+          -0.08637256920337677
+        ]
+      ],
+      "originalFaces": 684,
+      "displayFaces": 684,
+      "explode": [
+        0.006534303242274357,
+        0.022926301973122645,
+        -0.3353948703873744
+      ]
+    },
+    {
+      "id": "mesh01-island0011",
+      "label": "Wiper blade \u00b7 region 011 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 11,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.0017318259924650192,
+        0.002453673630952835,
+        -0.0888918787240982
+      ],
+      "bounds": [
+        [
+          -0.0007874872535467148,
+          0.0018665296956896782,
+          -0.09141118824481964
+        ],
+        [
+          0.004251139238476753,
+          0.003040817566215992,
+          -0.08637256920337677
+        ]
+      ],
+      "originalFaces": 684,
+      "displayFaces": 684,
+      "explode": [
+        0.006534289094039774,
+        -0.02292637544143778,
+        -0.33539486564099674
+      ]
+    },
+    {
+      "id": "mesh01-island0012",
+      "label": "Wiper blade \u00b7 region 012 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 12,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.007063764147460461,
+        0.008529996732249856,
+        -0.08922110311686993
+      ],
+      "bounds": [
+        [
+          -0.0041325893253088,
+          0.0033178911544382572,
+          -0.1511784791946411
+        ],
+        [
+          0.01826011762022972,
+          0.013742102310061455,
+          -0.02726372703909874
+        ]
+      ],
+      "originalFaces": 7504,
+      "displayFaces": 7504,
+      "explode": [
+        0.02653764608603739,
+        -1.1371290541989042e-08,
+        -0.3351921611007641
+      ]
+    },
+    {
+      "id": "mesh01-island0013",
+      "label": "Wiper blade \u00b7 region 013 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 13,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.0007573328912258148,
+        0.008529994636774063,
+        0.17409828677773476
+      ],
+      "bounds": [
+        [
+          -0.010246887803077698,
+          0.0029423926025629044,
+          0.08557749539613724
+        ],
+        [
+          0.011761553585529327,
+          0.014117596670985222,
+          0.2626190781593323
+        ]
+      ],
+      "originalFaces": 7090,
+      "displayFaces": 7090,
+      "explode": [
+        0.001462643172005808,
+        -9.892701909458983e-09,
+        0.33623785063276235
+      ]
+    },
+    {
+      "id": "mesh01-island0014",
+      "label": "Wiper blade \u00b7 region 014 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 14,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.0017318744212388992,
+        0.014606310054659843,
+        0.0960884802043438
+      ],
+      "bounds": [
+        [
+          -0.0007874388247728348,
+          0.014019166119396687,
+          0.09356916695833206
+        ],
+        [
+          0.004251187667250633,
+          0.015193453989923,
+          0.09860779345035553
+        ]
+      ],
+      "originalFaces": 684,
+      "displayFaces": 684,
+      "explode": [
+        0.006047260662152169,
+        0.02121692631455297,
+        0.3355164738122933
+      ]
+    },
+    {
+      "id": "mesh01-island0015",
+      "label": "Wiper blade \u00b7 region 015 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 15,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.0017318744212388992,
+        0.0024536773562431335,
+        0.0960884802043438
+      ],
+      "bounds": [
+        [
+          -0.0007874388247728348,
+          0.0018665334209799767,
+          0.09356916695833206
+        ],
+        [
+          0.004251187667250633,
+          0.0030408212915062904,
+          0.09860779345035553
+        ]
+      ],
+      "originalFaces": 684,
+      "displayFaces": 684,
+      "explode": [
+        0.006047260614175932,
+        -0.02121696842145983,
+        0.3355164711504571
+      ]
+    },
+    {
+      "id": "mesh01-island0016",
+      "label": "Wiper blade \u00b7 region 016 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 16,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__black_a01"
+      ],
+      "center": [
+        0.007063759490847588,
+        0.008529993239790201,
+        0.09640408307313919
+      ],
+      "bounds": [
+        [
+          -0.004132606089115143,
+          0.003317887894809246,
+          0.034446701407432556
+        ],
+        [
+          0.018260125070810318,
+          0.013742098584771156,
+          0.15836146473884583
+        ]
+      ],
+      "originalFaces": 7504,
+      "displayFaces": 7504,
+      "explode": [
+        0.024571315970889535,
+        -2.2677268399256594e-08,
+        0.3353420372614306
+      ]
+    },
+    {
+      "id": "mesh01-island0017",
+      "label": "Wiper blade \u00b7 region 017 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 17,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__gray_a01"
+      ],
+      "center": [
+        -0.016080789268016815,
+        0.008530000923201442,
+        0.0022908374667167664
+      ],
+      "bounds": [
+        [
+          -0.024304993450641632,
+          0.0031281043775379658,
+          -0.02256007492542267
+        ],
+        [
+          -0.007856585085391998,
+          0.013931897468864918,
+          0.0271417498588562
+        ]
+      ],
+      "originalFaces": 7788,
+      "displayFaces": 7788,
+      "explode": [
+        -0.08308408269658685,
+        6.014791627724966e-09,
+        0.011835993578036627
+      ]
+    },
+    {
+      "id": "mesh01-island0018",
+      "label": "Wiper blade \u00b7 region 018 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 18,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__gray_a01"
+      ],
+      "center": [
+        -0.00809821579605341,
+        0.008529996732249856,
+        0.16386739164590836
+      ],
+      "bounds": [
+        [
+          -0.012318810448050499,
+          0.0016538207419216633,
+          0.16023695468902588
+        ],
+        [
+          -0.00387762114405632,
+          0.015406172722578049,
+          0.16749782860279083
+        ]
+      ],
+      "originalFaces": 556,
+      "displayFaces": 556,
+      "explode": [
+        -0.016596552288851953,
+        -6.2031455893509656e-09,
+        0.3358311867223053
+      ]
+    },
+    {
+      "id": "mesh01-island0019",
+      "label": "Wiper blade \u00b7 region 019 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 19,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__gray_a01"
+      ],
+      "center": [
+        -0.008098114281892776,
+        0.008530003251507878,
+        -0.15668443590402603
+      ],
+      "bounds": [
+        [
+          -0.012318708002567291,
+          0.0016538281925022602,
+          -0.1603148728609085
+        ],
+        [
+          -0.0038775205612182617,
+          0.015406178310513496,
+          -0.15305399894714355
+        ]
+      ],
+      "originalFaces": 556,
+      "displayFaces": 556,
+      "explode": [
+        -0.017355195861673618,
+        7.48474425867307e-09,
+        -0.3357928359864031
+      ]
+    },
+    {
+      "id": "mesh01-island0020",
+      "label": "Wiper blade \u00b7 region 020 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 20,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__gray_a01"
+      ],
+      "center": [
+        -0.0009585060179233551,
+        0.008529994636774063,
+        -0.08061345666646957
+      ],
+      "bounds": [
+        [
+          -0.005629414692521095,
+          0.0031589139252901077,
+          -0.08378766477108002
+        ],
+        [
+          0.003712402656674385,
+          0.013901075348258018,
+          -0.07743924856185913
+        ]
+      ],
+      "originalFaces": 612,
+      "displayFaces": 612,
+      "explode": [
+        -0.0039976773041060665,
+        -2.1363641831173245e-08,
+        -0.3362172662124304
+      ]
+    },
+    {
+      "id": "mesh01-island0021",
+      "label": "Wiper blade \u00b7 region 021 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 21,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__plastic__gray_a01"
+      ],
+      "center": [
+        -0.0009585535153746605,
+        0.008529993938282132,
+        0.08779638633131981
+      ],
+      "bounds": [
+        [
+          -0.005629461258649826,
+          0.003158914390951395,
+          0.08462217450141907
+        ],
+        [
+          0.003712354227900505,
+          0.01390107348561287,
+          0.09097059816122055
+        ]
+      ],
+      "originalFaces": 612,
+      "displayFaces": 612,
+      "explode": [
+        -0.0036708359180069937,
+        -2.22909374757527e-08,
+        0.3362209935248706
+      ]
+    },
+    {
+      "id": "mesh01-island0022",
+      "label": "Wiper blade \u00b7 region 022 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 22,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.0017318017780780792,
+        0.008526472374796867,
+        -0.08889205753803253
+      ],
+      "bounds": [
+        [
+          -0.00021576881408691406,
+          0.0042709847912192345,
+          -0.09083962440490723
+        ],
+        [
+          0.0036793723702430725,
+          0.0127819599583745,
+          -0.08694449067115784
+        ]
+      ],
+      "originalFaces": 504,
+      "displayFaces": 504,
+      "explode": [
+        0.006549426845756652,
+        -1.3340070340312418e-05,
+        -0.3361772394931327
+      ]
+    },
+    {
+      "id": "mesh01-island0023",
+      "label": "Wiper blade \u00b7 region 023 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 23,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.011107996106147766,
+        0.006512757390737534,
+        -0.000667184591293335
+      ],
+      "bounds": [
+        [
+          0.006577271968126297,
+          0.005108155310153961,
+          -0.2703399062156677
+        ],
+        [
+          0.015638720244169235,
+          0.007917359471321106,
+          0.26900553703308105
+        ]
+      ],
+      "originalFaces": 230,
+      "displayFaces": 230,
+      "explode": [
+        0.057391308403263494,
+        -0.010422418902938565,
+        -0.0034471203883488974
+      ]
+    },
+    {
+      "id": "mesh01-island0024",
+      "label": "Wiper blade \u00b7 region 024 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 24,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.011107996106147766,
+        0.010547265410423279,
+        -0.000667184591293335
+      ],
+      "bounds": [
+        [
+          0.006577271968126297,
+          0.009142663329839706,
+          -0.2703399062156677
+        ],
+        [
+          0.015638720244169235,
+          0.011951867491006851,
+          0.26900553703308105
+        ]
+      ],
+      "originalFaces": 230,
+      "displayFaces": 230,
+      "explode": [
+        0.057391308403263494,
+        0.010422539198771119,
+        -0.0034471203883488974
+      ]
+    },
+    {
+      "id": "mesh01-island0025",
+      "label": "Wiper blade \u00b7 region 025 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 25,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.016879682429134846,
+        0.008530000457540154,
+        0.0035982877016067505
+      ],
+      "bounds": [
+        [
+          -0.019652364775538445,
+          0.0031281043775379658,
+          0.0008256062865257263
+        ],
+        [
+          -0.014107000082731247,
+          0.013931896537542343,
+          0.006370969116687775
+        ]
+      ],
+      "originalFaces": 504,
+      "displayFaces": 504,
+      "explode": [
+        -0.08721169736236335,
+        3.6088749766349797e-09,
+        0.018591153124968212
+      ]
+    },
+    {
+      "id": "mesh01-island0026",
+      "label": "Wiper blade \u00b7 region 026 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 26,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.006127769127488136,
+        0.008529993938282132,
+        -0.14800289273262024
+      ],
+      "bounds": [
+        [
+          -0.008076351135969162,
+          0.0031281043775379658,
+          -0.14995147287845612
+        ],
+        [
+          -0.004179187119007111,
+          0.013931883499026299,
+          -0.14605431258678436
+        ]
+      ],
+      "originalFaces": 504,
+      "displayFaces": 504,
+      "explode": [
+        -0.013909484937672767,
+        -1.3212613641873092e-08,
+        -0.33595320768219644
+      ]
+    },
+    {
+      "id": "mesh01-island0027",
+      "label": "Wiper blade \u00b7 region 027 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 27,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        -0.006127815693616867,
+        0.008529995800927281,
+        0.15519951283931732
+      ],
+      "bounds": [
+        [
+          -0.008076397702097893,
+          0.003128106240183115,
+          0.15325093269348145
+        ],
+        [
+          -0.004179233685135841,
+          0.013931885361671448,
+          0.1571480929851532
+        ]
+      ],
+      "originalFaces": 504,
+      "displayFaces": 504,
+      "explode": [
+        -0.0132656293787863,
+        -8.568625444962519e-09,
+        0.33597924727633566
+      ]
+    },
+    {
+      "id": "mesh01-island0028",
+      "label": "Wiper blade \u00b7 region 028 (mesh01)",
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/wiperBlade_01_mesh_00",
+      "sourceIsland": 28,
+      "confidence": "geometric",
+      "description": "The mechanical role of this individual region has not been identified.",
+      "materials": [
+        "m_opaque__metal__steelStainless_clean_a01"
+      ],
+      "center": [
+        0.0017318464815616608,
+        0.008526467718183994,
+        0.09608866274356842
+      ],
+      "bounds": [
+        [
+          -0.00021572411060333252,
+          0.004270980134606361,
+          0.09414109587669373
+        ],
+        [
+          0.003679417073726654,
+          0.012781955301761627,
+          0.09803622961044312
+        ]
+      ],
+      "originalFaces": 504,
+      "displayFaces": 504,
+      "explode": [
+        0.006059226550774439,
+        -1.2357589151066822e-05,
+        0.33618643212373234
+      ]
+    }
+  ],
+  "materialSourceMode": "authored USD Preview Surface",
+  "sourceMaterials": {
+    "m_opaque__rubber__lined_black_a01": {
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/VisualMaterials/m_opaque__rubber__lined_black_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_wiper_blades_a01/simready_usd/Textures/t_rubber_lined_black_a01_tile_alb.png"
+          ],
+          "image": "color/796b7c545e5aae391c375ef258cced5cea51b42a6036e3f05616974655d2d451.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 90.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_wiper_blades_a01/simready_usd/Textures/t_rubber_lined_black_a01_tile_orm.png"
+          ],
+          "image": "color/3cd39ada20b24e29df851d07d9f95599a7e65cdacedfe649c92d1bd605c448af.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 90.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_wiper_blades_a01/simready_usd/Textures/t_rubber_lined_black_a01_tile_orm.png"
+          ],
+          "image": "color/3cd39ada20b24e29df851d07d9f95599a7e65cdacedfe649c92d1bd605c448af.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 90.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__black_a01": {
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/VisualMaterials/m_opaque__plastic__black_a01",
+      "baseColor": [
+        0.0012000000569969416,
+        0.0012000000569969416,
+        0.0012000000569969416
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "bodyPart_wiper_blades_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_wiper_blades_a01/simready_usd/Textures/t_plastic_black_a01_tile_orm.png"
+          ],
+          "image": "color/c840f18380e08ec52d43ebe660d0f1290122fec5ae7c43cf8a987b0163661da9.webp",
+          "mapping": {
+            "scale": [
+              6.0,
+              6.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__plastic__gray_a01": {
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/VisualMaterials/m_opaque__plastic__gray_a01",
+      "baseColor": [
+        0.02500000037252903,
+        0.02500000037252903,
+        0.02500000037252903
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "metallic": {
+          "sources": [
+            "bodyPart_wiper_blades_a01/simready_usd/Textures/t_plastic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/8f2fecd0faff1f28426d6402944290f96b0302969582ff6fc4fc312b6de20b11.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_wiper_blades_a01/simready_usd/Textures/t_plastic_gray_a01_tile_orm.png"
+          ],
+          "image": "color/8f2fecd0faff1f28426d6402944290f96b0302969582ff6fc4fc312b6de20b11.webp",
+          "mapping": {
+            "scale": [
+              5.0,
+              5.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    },
+    "m_opaque__metal__steelStainless_clean_a01": {
+      "sourcePrim": "/RootNode/Geometry/wiperBlade_01_obj_00/VisualMaterials/m_opaque__metal__steelStainless_clean_a01",
+      "baseColor": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "opacity": 1.0,
+      "textures": {
+        "baseColor": {
+          "sources": [
+            "bodyPart_wiper_blades_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_alb.png"
+          ],
+          "image": "color/52a7df4cd76a31c6f00b4bde562ec880ed4d4446793d9e2d91aecd6df94b2e92.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "sRGB"
+        },
+        "metallic": {
+          "sources": [
+            "bodyPart_wiper_blades_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        },
+        "roughness": {
+          "sources": [
+            "bodyPart_wiper_blades_a01/simready_usd/Textures/t_metal_steelStainless_clean_a01_tile_orm.png"
+          ],
+          "image": "color/394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc.webp",
+          "mapping": {
+            "scale": [
+              3.0,
+              3.0
+            ],
+            "translation": [
+              0.0,
+              0.0
+            ],
+            "rotation": 0.0,
+            "varname": "st"
+          },
+          "atlas": {
+            "columns": 1,
+            "rows": 1
+          },
+          "colorSpace": "raw"
+        }
+      }
+    }
+  },
+  "catalogImportVersion": 1
+}

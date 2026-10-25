@@ -52,7 +52,7 @@ test('offline worker serves exact versioned models and offline navigation while 
  online=false;assert.equal(await (await request('/_next/static/app.js')).text(),'network');
 });
 test('generated download manifests include every external GLB dependency with the correct byte size',async()=>{
- const data=JSON.parse(await readFile(new URL('../public/offline-manifest.json',import.meta.url),'utf8'));assert.equal(Object.keys(data.assets).length,83);
+ const data=JSON.parse(await readFile(new URL('../public/offline-manifest.json',import.meta.url),'utf8'));assert.equal(Object.keys(data.assets).length,122);
  for(const [id,entry] of Object.entries(data.assets)){
   const glb=await readFile(new URL(`../public/models/${id}/model.glb`,import.meta.url));const json=JSON.parse(glb.subarray(20,20+glb.readUInt32LE(12)).toString());
   assert.ok(entry.files.some(f=>f.url.startsWith(`/models/${id}/inventory.json?v=`)));
