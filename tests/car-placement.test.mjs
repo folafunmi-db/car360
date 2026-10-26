@@ -14,7 +14,7 @@ test('outward wheel faces, hub studs and axle point across the car',()=>{
 test('belt ends face forward, spark plug tip downward and lamps outward',()=>{
  for(const id of ['engine','v12'])direction(id,[-1,0,0],[1,0,0]);
  direction('v8',[1,0,0],[1,0,0]);direction('alternator',[0,1,0],[1,0,0]);
- direction('spark-plug',[1,0,0],[0,-1,0]);direction('headlight',[0,1,0],[1,0,0]);
+ direction('spark-plug',[1,0,0],[0,-1,0]);direction('headlight',[1,0,0],[1,0,0]);direction('headlight',[0,1,0],[0,1,0]);
  direction('tail-light',[1,0,0],[-1,0,0]);direction('side-mirror',[1,0,0],[-1,0,0]);
 });
 test('body exteriors face out and upright source struts stay upright',()=>{

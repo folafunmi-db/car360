@@ -12,7 +12,7 @@ Examples:
 - Alternator: source +Y pulley end toward the front. V6 and V12 drive belts are at source -X, while the V8 belt is at +X.
 - Flat sprockets, flywheel and belt layouts rotate into a vertical plane perpendicular to the longitudinal crankshaft.
 - Doors retain up +Y while their exterior source +X side faces outer +Z. Fender source +Y panels rotate upright.
-- Headlight source +Y lens faces forward, tail-light source +X lens faces rearward, and side-mirror source +X glass faces back toward the driver.
+- Headlight retains the upright Part detail frame, with source +X facing forward, tail-light source +X lens faces rearward, and side-mirror source +X glass faces back toward the driver.
 - Windscreen and wiper incline with the front cabin; the steering wheel faces rearward and slightly upward.
 
 The wrapper transforms around the source assembly centre only in **In the car** mode. The schematic stays upright. **Part detail** restores the wrapper to identity. Child part transforms, handles, explosion offsets, source IDs, shared cached buffers and textures remain untouched. Selection, framing, section planes and raycasts operate in world space.
