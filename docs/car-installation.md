@@ -10,6 +10,7 @@ Examples:
 - Standalone brake rotor: source +Y face toward outer +Z.
 - Wheel hub: studs extend along source -Y, which faces outer +Z.
 - Alternator: source +Y pulley end toward the front. V6 and V12 drive belts are at source -X, while the V8 belt is at +X.
+- Oil pan: source +Y sump points downward, source +Z length aligns with the engine, and the anchor is under the engine.
 - Flat sprockets, flywheel and belt layouts rotate into a vertical plane perpendicular to the longitudinal crankshaft.
 - Doors retain up +Y while their exterior source +X side faces outer +Z. Fender source +Y panels rotate upright.
 - Headlight retains the upright Part detail frame, with source +X facing forward, tail-light source +X lens faces rearward, and side-mirror source +X glass faces back toward the driver.

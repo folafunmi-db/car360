@@ -45,3 +45,9 @@ for(const id of await readdir(new URL('../public/models/',import.meta.url))){
   }
  });
 }
+
+test('oil pan sump faces downward, with its long axis along the engine',()=>{
+ direction('oil-pan',[0,1,0],[0,-1,0]);direction('oil-pan',[0,0,1],[1,0,0]);
+ assert.ok(carLocations['oil-pan'].point[1]<carLocations.engine.point[1]);
+ assert.equal(carLocations['oil-pan'].point[2],0);
+});
