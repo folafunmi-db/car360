@@ -1,0 +1,1904 @@
+{
+  "Choose language": {
+    "es": "Elegir idioma",
+    "fr": "Choisir la langue",
+    "de": "Sprache wählen",
+    "pt": "Escolher idioma"
+  },
+  "Parts library": {
+    "es": "Biblioteca de piezas",
+    "fr": "Bibliothèque de pièces",
+    "de": "Teilebibliothek",
+    "pt": "Biblioteca de peças"
+  },
+  "Part detail": {
+    "es": "Detalle de la pieza",
+    "fr": "Détail de la pièce",
+    "de": "Teiledetail",
+    "pt": "Detalhe da peça"
+  },
+  "In the car": {
+    "es": "En el coche",
+    "fr": "Dans la voiture",
+    "de": "Im Auto",
+    "pt": "No automóvel"
+  },
+  "All systems": {
+    "es": "Todos los sistemas",
+    "fr": "Tous les systèmes",
+    "de": "Alle Systeme",
+    "pt": "Todos os sistemas"
+  },
+  "Powertrain": {
+    "es": "Grupo motopropulsor",
+    "fr": "Groupe motopropulseur",
+    "de": "Antriebsstrang",
+    "pt": "Grupo motopropulsor"
+  },
+  "Braking": {
+    "es": "Frenos",
+    "fr": "Freinage",
+    "de": "Bremsanlage",
+    "pt": "Travagem"
+  },
+  "Suspension": {
+    "es": "Suspensión",
+    "fr": "Suspension",
+    "de": "Fahrwerk",
+    "pt": "Suspensão"
+  },
+  "Electrical": {
+    "es": "Sistema eléctrico",
+    "fr": "Électricité",
+    "de": "Elektrik",
+    "pt": "Sistema elétrico"
+  },
+  "Engine internals": {
+    "es": "Interior del motor",
+    "fr": "Pièces internes du moteur",
+    "de": "Motorinnenteile",
+    "pt": "Componentes internos do motor"
+  },
+  "Engine accessories": {
+    "es": "Accesorios del motor",
+    "fr": "Accessoires moteur",
+    "de": "Motoranbauteile",
+    "pt": "Acessórios do motor"
+  },
+  "Forced induction": {
+    "es": "Sobrealimentación",
+    "fr": "Suralimentation",
+    "de": "Aufladung",
+    "pt": "Sobrealimentação"
+  },
+  "Drivetrain": {
+    "es": "Transmisión",
+    "fr": "Transmission",
+    "de": "Kraftübertragung",
+    "pt": "Transmissão"
+  },
+  "Cooling": {
+    "es": "Refrigeración",
+    "fr": "Refroidissement",
+    "de": "Kühlung",
+    "pt": "Refrigeração"
+  },
+  "Fuel & intake": {
+    "es": "Combustible y admisión",
+    "fr": "Carburant et admission",
+    "de": "Kraftstoff und Ansaugung",
+    "pt": "Combustível e admissão"
+  },
+  "Exhaust": {
+    "es": "Escape",
+    "fr": "Échappement",
+    "de": "Abgasanlage",
+    "pt": "Escape"
+  },
+  "Steering": {
+    "es": "Dirección",
+    "fr": "Direction",
+    "de": "Lenkung",
+    "pt": "Direção"
+  },
+  "Wheels": {
+    "es": "Ruedas",
+    "fr": "Roues",
+    "de": "Räder",
+    "pt": "Rodas"
+  },
+  "Electric drive": {
+    "es": "Propulsión eléctrica",
+    "fr": "Propulsion électrique",
+    "de": "Elektroantrieb",
+    "pt": "Propulsão elétrica"
+  },
+  "Body & structure": {
+    "es": "Carrocería y estructura",
+    "fr": "Carrosserie et structure",
+    "de": "Karosserie und Struktur",
+    "pt": "Carroçaria e estrutura"
+  },
+  "Find a part…": {
+    "es": "Buscar una pieza…",
+    "fr": "Rechercher une pièce…",
+    "de": "Teil suchen…",
+    "pt": "Procurar uma peça…"
+  },
+  "Find a part by name…": {
+    "es": "Buscar una pieza por nombre…",
+    "fr": "Rechercher une pièce par son nom…",
+    "de": "Teil nach Namen suchen…",
+    "pt": "Procurar uma peça pelo nome…"
+  },
+  "Search the parts library": {
+    "es": "Buscar en la biblioteca de piezas",
+    "fr": "Rechercher dans la bibliothèque",
+    "de": "Teilebibliothek durchsuchen",
+    "pt": "Pesquisar na biblioteca de peças"
+  },
+  "Search car parts": {
+    "es": "Buscar piezas de coche",
+    "fr": "Rechercher des pièces auto",
+    "de": "Autoteile suchen",
+    "pt": "Pesquisar peças de automóvel"
+  },
+  "Clear part search": {
+    "es": "Borrar búsqueda",
+    "fr": "Effacer la recherche",
+    "de": "Suche löschen",
+    "pt": "Limpar pesquisa"
+  },
+  "Search by part name, common name or local workshop name.": {
+    "es": "Busca por nombre de pieza, nombre común o término del taller.",
+    "fr": "Recherchez le nom d’une pièce, un nom courant ou un terme d’atelier.",
+    "de": "Suche nach Teilenamen, gebräuchlichen Namen oder Werkstattbegriffen.",
+    "pt": "Pesquise pelo nome da peça, nome comum ou termo usado na oficina."
+  },
+  "No parts found": {
+    "es": "No se encontraron piezas",
+    "fr": "Aucune pièce trouvée",
+    "de": "Keine Teile gefunden",
+    "pt": "Nenhuma peça encontrada"
+  },
+  "Try another name or check the spelling.": {
+    "es": "Prueba otro nombre o revisa la ortografía.",
+    "fr": "Essayez un autre nom ou vérifiez l’orthographe.",
+    "de": "Versuche einen anderen Namen oder prüfe die Schreibweise.",
+    "pt": "Experimente outro nome ou verifique a ortografia."
+  },
+  "Show all parts": {
+    "es": "Mostrar todas las piezas",
+    "fr": "Afficher toutes les pièces",
+    "de": "Alle Teile anzeigen",
+    "pt": "Mostrar todas as peças"
+  },
+  "part": {
+    "es": "pieza",
+    "fr": "pièce",
+    "de": "Teil",
+    "pt": "peça"
+  },
+  "parts": {
+    "es": "piezas",
+    "fr": "pièces",
+    "de": "Teile",
+    "pt": "peças"
+  },
+  "found": {
+    "es": "encontradas",
+    "fr": "trouvées",
+    "de": "gefunden",
+    "pt": "encontradas"
+  },
+  "to explore": {
+    "es": "para explorar",
+    "fr": "à explorer",
+    "de": "zum Erkunden",
+    "pt": "para explorar"
+  },
+  "Filter by car system": {
+    "es": "Filtrar por sistema",
+    "fr": "Filtrer par système",
+    "de": "Nach Fahrzeugsystem filtern",
+    "pt": "Filtrar por sistema"
+  },
+  "Car systems": {
+    "es": "Sistemas del coche",
+    "fr": "Systèmes du véhicule",
+    "de": "Fahrzeugsysteme",
+    "pt": "Sistemas do automóvel"
+  },
+  "Car part systems": {
+    "es": "Sistemas del coche",
+    "fr": "Systèmes des pièces auto",
+    "de": "Fahrzeugsysteme",
+    "pt": "Sistemas das peças"
+  },
+  "BROWSE BY SYSTEM": {
+    "es": "EXPLORAR POR SISTEMA",
+    "fr": "PARCOURIR PAR SYSTÈME",
+    "de": "NACH SYSTEM DURCHSUCHEN",
+    "pt": "EXPLORAR POR SISTEMA"
+  },
+  "THE INTERACTIVE GARAGE": {
+    "es": "EL GARAJE INTERACTIVO",
+    "fr": "LE GARAGE INTERACTIF",
+    "de": "DIE INTERAKTIVE WERKSTATT",
+    "pt": "A GARAGEM INTERATIVA"
+  },
+  "Understand what moves you": {
+    "es": "Entiende lo que te mueve",
+    "fr": "Comprenez ce qui vous fait avancer",
+    "de": "Verstehe, was dich bewegt",
+    "pt": "Compreenda o que o move"
+  },
+  "Real parts. A fresh perspective. Take the mechanics into your own hands.": {
+    "es": "Piezas reales. Una nueva perspectiva. Descubre la mecánica con tus propias manos.",
+    "fr": "De vraies pièces. Un regard neuf. Explorez la mécanique par vous-même.",
+    "de": "Echte Teile. Neue Perspektiven. Entdecke die Mechanik selbst.",
+    "pt": "Peças reais. Uma nova perspetiva. Descubra a mecânica pelas suas mãos."
+  },
+  "YOUR CURIOSITY, IN 3D": {
+    "es": "TU CURIOSIDAD, EN 3D",
+    "fr": "VOTRE CURIOSITÉ, EN 3D",
+    "de": "DEINE NEUGIER, IN 3D",
+    "pt": "A SUA CURIOSIDADE, EM 3D"
+  },
+  "Overview": {
+    "es": "Resumen",
+    "fr": "Vue d’ensemble",
+    "de": "Übersicht",
+    "pt": "Visão geral"
+  },
+  "Components": {
+    "es": "Componentes",
+    "fr": "Composants",
+    "de": "Komponenten",
+    "pt": "Componentes"
+  },
+  "System": {
+    "es": "Sistema",
+    "fr": "Système",
+    "de": "System",
+    "pt": "Sistema"
+  },
+  "How it works": {
+    "es": "Cómo funciona",
+    "fr": "Fonctionnement",
+    "de": "Funktionsweise",
+    "pt": "Como funciona"
+  },
+  "HOW IT WORKS": {
+    "es": "CÓMO FUNCIONA",
+    "fr": "FONCTIONNEMENT",
+    "de": "FUNKTIONSWEISE",
+    "pt": "COMO FUNCIONA"
+  },
+  "How it connects": {
+    "es": "Cómo se conecta",
+    "fr": "Comment la pièce se raccorde",
+    "de": "Verbindungen",
+    "pt": "Como se liga"
+  },
+  "What it does": {
+    "es": "Qué hace",
+    "fr": "Son rôle",
+    "de": "Aufgabe",
+    "pt": "O que faz"
+  },
+  "Where it connects": {
+    "es": "Dónde se conecta",
+    "fr": "Ses raccordements",
+    "de": "Anschlüsse",
+    "pt": "Onde se liga"
+  },
+  "Explode assembly": {
+    "es": "Desmontar visualmente",
+    "fr": "Vue éclatée",
+    "de": "Explosionsansicht",
+    "pt": "Vista explodida"
+  },
+  "Assembled": {
+    "es": "Montado",
+    "fr": "Assemblé",
+    "de": "Zusammengebaut",
+    "pt": "Montado"
+  },
+  "Fully exploded": {
+    "es": "Totalmente separado",
+    "fr": "Entièrement éclaté",
+    "de": "Vollständig aufgefächert",
+    "pt": "Totalmente separado"
+  },
+  "ASSEMBLED VIEW": {
+    "es": "VISTA MONTADA",
+    "fr": "VUE ASSEMBLÉE",
+    "de": "ZUSAMMENGEBAUTE ANSICHT",
+    "pt": "VISTA MONTADA"
+  },
+  "SEPARATED": {
+    "es": "SEPARADO",
+    "fr": "ÉCLATÉ",
+    "de": "AUFGEFÄCHERT",
+    "pt": "SEPARADO"
+  },
+  "PREPARING MODEL": {
+    "es": "PREPARANDO MODELO",
+    "fr": "PRÉPARATION DU MODÈLE",
+    "de": "MODELL WIRD VORBEREITET",
+    "pt": "A PREPARAR O MODELO"
+  },
+  "Guided breakdown": {
+    "es": "Desglose guiado",
+    "fr": "Exploration guidée",
+    "de": "Geführte Teileerkundung",
+    "pt": "Exploração guiada"
+  },
+  "Explore one piece at a time": {
+    "es": "Explora una pieza a la vez",
+    "fr": "Explorez une pièce à la fois",
+    "de": "Entdecke ein Teil nach dem anderen",
+    "pt": "Explore uma peça de cada vez"
+  },
+  "Part names not yet confirmed": {
+    "es": "Nombres de piezas aún sin confirmar",
+    "fr": "Noms des pièces encore à confirmer",
+    "de": "Teilenamen noch nicht bestätigt",
+    "pt": "Nomes das peças ainda por confirmar"
+  },
+  "Component": {
+    "es": "Componente",
+    "fr": "Composant",
+    "de": "Komponente",
+    "pt": "Componente"
+  },
+  "SHAPE & POSITION": {
+    "es": "FORMA Y POSICIÓN",
+    "fr": "FORME ET POSITION",
+    "de": "FORM UND POSITION",
+    "pt": "FORMA E POSIÇÃO"
+  },
+  "Next step": {
+    "es": "Siguiente paso",
+    "fr": "Étape suivante",
+    "de": "Nächster Schritt",
+    "pt": "Passo seguinte"
+  },
+  "Previous": {
+    "es": "Anterior",
+    "fr": "Précédent",
+    "de": "Zurück",
+    "pt": "Anterior"
+  },
+  "Finish": {
+    "es": "Finalizar",
+    "fr": "Terminer",
+    "de": "Beenden",
+    "pt": "Terminar"
+  },
+  "Jump to a step": {
+    "es": "Ir a un paso",
+    "fr": "Aller à une étape",
+    "de": "Zu einem Schritt springen",
+    "pt": "Ir para um passo"
+  },
+  "GUIDED BREAKDOWN": {
+    "es": "DESGLOSE GUIADO",
+    "fr": "EXPLORATION GUIDÉE",
+    "de": "GEFÜHRTE TEILEERKUNDUNG",
+    "pt": "EXPLORAÇÃO GUIADA"
+  },
+  "Illustrative inspection, not a removal sequence.": {
+    "es": "Exploración ilustrativa, no una secuencia de desmontaje.",
+    "fr": "Exploration illustrative, pas une procédure de démontage.",
+    "de": "Anschauliche Erkundung, keine Ausbauanleitung.",
+    "pt": "Exploração ilustrativa, não uma sequência de desmontagem."
+  },
+  "Isolate": {
+    "es": "Aislar",
+    "fr": "Isoler",
+    "de": "Isolieren",
+    "pt": "Isolar"
+  },
+  "Show all": {
+    "es": "Mostrar todo",
+    "fr": "Tout afficher",
+    "de": "Alle anzeigen",
+    "pt": "Mostrar tudo"
+  },
+  "Focus": {
+    "es": "Enfocar",
+    "fr": "Centrer",
+    "de": "Fokussieren",
+    "pt": "Focar"
+  },
+  "Fade": {
+    "es": "Atenuar",
+    "fr": "Estomper",
+    "de": "Abblenden",
+    "pt": "Atenuar"
+  },
+  "Fade surrounding pieces": {
+    "es": "Atenuar piezas cercanas",
+    "fr": "Estomper les pièces autour",
+    "de": "Umgebende Teile abblenden",
+    "pt": "Atenuar peças em redor"
+  },
+  "Reset assembly": {
+    "es": "Restablecer conjunto",
+    "fr": "Réinitialiser l’ensemble",
+    "de": "Baugruppe zurücksetzen",
+    "pt": "Repor conjunto"
+  },
+  "Frame entire model": {
+    "es": "Encuadrar todo el modelo",
+    "fr": "Cadrer le modèle entier",
+    "de": "Gesamtes Modell einpassen",
+    "pt": "Enquadrar o modelo completo"
+  },
+  "Fit entire model in view": {
+    "es": "Ajustar todo el modelo a la vista",
+    "fr": "Ajuster le modèle à la vue",
+    "de": "Gesamtes Modell einpassen",
+    "pt": "Ajustar o modelo à vista"
+  },
+  "Enter full screen": {
+    "es": "Entrar en pantalla completa",
+    "fr": "Passer en plein écran",
+    "de": "Vollbild öffnen",
+    "pt": "Entrar em ecrã inteiro"
+  },
+  "Exit full screen": {
+    "es": "Salir de pantalla completa",
+    "fr": "Quitter le plein écran",
+    "de": "Vollbild verlassen",
+    "pt": "Sair do ecrã inteiro"
+  },
+  "Use light theme": {
+    "es": "Usar tema claro",
+    "fr": "Utiliser le thème clair",
+    "de": "Helles Design verwenden",
+    "pt": "Usar tema claro"
+  },
+  "Use dark theme": {
+    "es": "Usar tema oscuro",
+    "fr": "Utiliser le thème sombre",
+    "de": "Dunkles Design verwenden",
+    "pt": "Usar tema escuro"
+  },
+  "Named groups": {
+    "es": "Grupos de piezas",
+    "fr": "Groupes de pièces",
+    "de": "Benannte Gruppen",
+    "pt": "Grupos de peças"
+  },
+  "Named component groups": {
+    "es": "Grupos de componentes",
+    "fr": "Groupes de composants",
+    "de": "Benannte Komponentengruppen",
+    "pt": "Grupos de componentes"
+  },
+  "Component reference": {
+    "es": "Referencia de componentes",
+    "fr": "Référence des composants",
+    "de": "Komponentenübersicht",
+    "pt": "Referência dos componentes"
+  },
+  "Some part names aren’t confirmed yet. You can still select pieces below.": {
+    "es": "Algunos nombres aún no están confirmados. Puedes seleccionar las piezas de abajo.",
+    "fr": "Certains noms restent à confirmer. Vous pouvez sélectionner les pièces ci-dessous.",
+    "de": "Einige Teilenamen sind noch offen. Du kannst die Teile unten trotzdem auswählen.",
+    "pt": "Alguns nomes ainda não estão confirmados. Pode selecionar as peças abaixo."
+  },
+  "A group may include several pieces of the model.": {
+    "es": "Un grupo puede incluir varias piezas del modelo.",
+    "fr": "Un groupe peut inclure plusieurs pièces du modèle.",
+    "de": "Eine Gruppe kann mehrere Modellteile enthalten.",
+    "pt": "Um grupo pode incluir várias peças do modelo."
+  },
+  "Typical construction. Only named groups above are matched to this model.": {
+    "es": "Construcción habitual. Solo los grupos anteriores corresponden a este modelo.",
+    "fr": "Construction courante. Seuls les groupes nommés ci-dessus correspondent à ce modèle.",
+    "de": "Typischer Aufbau. Nur die benannten Gruppen oben sind diesem Modell zugeordnet.",
+    "pt": "Construção habitual. Apenas os grupos acima correspondem a este modelo."
+  },
+  "LOOK CLOSER": {
+    "es": "MIRA MÁS DE CERCA",
+    "fr": "REGARDEZ DE PLUS PRÈS",
+    "de": "GENAUER HINSEHEN",
+    "pt": "VEJA MAIS DE PERTO"
+  },
+  "Every detail, in view.": {
+    "es": "Cada detalle, a la vista.",
+    "fr": "Chaque détail, en vue.",
+    "de": "Jedes Detail im Blick.",
+    "pt": "Cada detalhe à vista."
+  },
+  "Select a piece of the model or browse the pieces below. Named components include an explanation of their role.": {
+    "es": "Selecciona una pieza del modelo o explora la lista. Las piezas identificadas explican su función.",
+    "fr": "Sélectionnez une pièce du modèle ou parcourez la liste. Les composants nommés expliquent leur rôle.",
+    "de": "Wähle ein Modellteil oder durchsuche die Liste. Benannte Komponenten erklären ihre Aufgabe.",
+    "pt": "Selecione uma peça do modelo ou consulte a lista. Os componentes identificados explicam a sua função."
+  },
+  "MODEL PIECES": {
+    "es": "PIEZAS DEL MODELO",
+    "fr": "PIÈCES DU MODÈLE",
+    "de": "MODELLTEILE",
+    "pt": "PEÇAS DO MODELO"
+  },
+  "Search piece or material…": {
+    "es": "Buscar pieza o material…",
+    "fr": "Rechercher une pièce ou un matériau…",
+    "de": "Teil oder Material suchen…",
+    "pt": "Procurar peça ou material…"
+  },
+  "MATERIAL & FINISH": {
+    "es": "MATERIAL Y ACABADO",
+    "fr": "MATÉRIAU ET FINITION",
+    "de": "MATERIAL UND OBERFLÄCHE",
+    "pt": "MATERIAL E ACABAMENTO"
+  },
+  "Model details & size": {
+    "es": "Detalles y tamaño del modelo",
+    "fr": "Détails et dimensions du modèle",
+    "de": "Modelldetails und Größe",
+    "pt": "Detalhes e tamanho do modelo"
+  },
+  "Related by function": {
+    "es": "Relacionadas por función",
+    "fr": "Liées par fonction",
+    "de": "Funktional verwandt",
+    "pt": "Relacionadas pela função"
+  },
+  "Related parts": {
+    "es": "Piezas relacionadas",
+    "fr": "Pièces liées",
+    "de": "Verwandte Teile",
+    "pt": "Peças relacionadas"
+  },
+  "Technical references": {
+    "es": "Referencias técnicas",
+    "fr": "Références techniques",
+    "de": "Technische Quellen",
+    "pt": "Referências técnicas"
+  },
+  "Reference": {
+    "es": "Referencia",
+    "fr": "Référence",
+    "de": "Quelle",
+    "pt": "Referência"
+  },
+  "Common symptoms & causes": {
+    "es": "Síntomas y causas comunes",
+    "fr": "Symptômes et causes courants",
+    "de": "Häufige Symptome und Ursachen",
+    "pt": "Sintomas e causas comuns"
+  },
+  "Common symptoms and causes": {
+    "es": "Síntomas y causas comunes",
+    "fr": "Symptômes et causes courants",
+    "de": "Häufige Symptome und Ursachen",
+    "pt": "Sintomas e causas comuns"
+  },
+  "POSSIBLE CAUSES": {
+    "es": "POSIBLES CAUSAS",
+    "fr": "CAUSES POSSIBLES",
+    "de": "MÖGLICHE URSACHEN",
+    "pt": "CAUSAS POSSÍVEIS"
+  },
+  "Symptoms can overlap. These examples explain possible relationships, rather than diagnose this model or a vehicle.": {
+    "es": "Los síntomas pueden coincidir. Estos ejemplos explican relaciones posibles, sin diagnosticar un vehículo.",
+    "fr": "Les symptômes peuvent se recouper. Ces exemples expliquent des liens possibles, sans diagnostiquer un véhicule.",
+    "de": "Symptome können sich überschneiden. Diese Beispiele zeigen mögliche Zusammenhänge und stellen keine Fahrzeugdiagnose dar.",
+    "pt": "Os sintomas podem sobrepor-se. Estes exemplos explicam relações possíveis, sem diagnosticar um veículo."
+  },
+  "Glossary": {
+    "es": "Glosario",
+    "fr": "Glossaire",
+    "de": "Glossar",
+    "pt": "Glossário"
+  },
+  "Mechanical glossary": {
+    "es": "Glosario de mecánica",
+    "fr": "Glossaire mécanique",
+    "de": "Mechanikglossar",
+    "pt": "Glossário de mecânica"
+  },
+  "Open glossary": {
+    "es": "Abrir glosario",
+    "fr": "Ouvrir le glossaire",
+    "de": "Glossar öffnen",
+    "pt": "Abrir glossário"
+  },
+  "Close glossary": {
+    "es": "Cerrar glosario",
+    "fr": "Fermer le glossaire",
+    "de": "Glossar schließen",
+    "pt": "Fechar glossário"
+  },
+  "Search glossary": {
+    "es": "Buscar en el glosario",
+    "fr": "Rechercher dans le glossaire",
+    "de": "Glossar durchsuchen",
+    "pt": "Pesquisar no glossário"
+  },
+  "Search a term or explanation…": {
+    "es": "Buscar un término…",
+    "fr": "Rechercher un terme…",
+    "de": "Begriff suchen…",
+    "pt": "Procurar um termo…"
+  },
+  "Clear glossary search": {
+    "es": "Borrar búsqueda del glosario",
+    "fr": "Effacer la recherche du glossaire",
+    "de": "Glossarsuche löschen",
+    "pt": "Limpar pesquisa do glossário"
+  },
+  "Understand the language of the parts.": {
+    "es": "Entiende el lenguaje de las piezas.",
+    "fr": "Comprenez le vocabulaire des pièces.",
+    "de": "Verstehe die Sprache der Teile.",
+    "pt": "Compreenda a linguagem das peças."
+  },
+  "No matching terms. Try a shorter search.": {
+    "es": "Sin resultados. Prueba una búsqueda más corta.",
+    "fr": "Aucun terme trouvé. Essayez une recherche plus courte.",
+    "de": "Keine passenden Begriffe. Versuche eine kürzere Suche.",
+    "pt": "Sem resultados. Experimente uma pesquisa mais curta."
+  },
+  "TERM": {
+    "es": "TÉRMINO",
+    "fr": "TERME",
+    "de": "BEGRIFF",
+    "pt": "TERMO"
+  },
+  "TERMS": {
+    "es": "TÉRMINOS",
+    "fr": "TERMES",
+    "de": "BEGRIFFE",
+    "pt": "TERMOS"
+  },
+  "Settings": {
+    "es": "Ajustes",
+    "fr": "Paramètres",
+    "de": "Einstellungen",
+    "pt": "Definições"
+  },
+  "Accessibility settings": {
+    "es": "Ajustes de accesibilidad",
+    "fr": "Paramètres d’accessibilité",
+    "de": "Barrierefreiheit",
+    "pt": "Definições de acessibilidade"
+  },
+  "Close settings": {
+    "es": "Cerrar ajustes",
+    "fr": "Fermer les paramètres",
+    "de": "Einstellungen schließen",
+    "pt": "Fechar definições"
+  },
+  "MAKE YOURSELF COMFORTABLE": {
+    "es": "A TU MEDIDA",
+    "fr": "À VOTRE CONVENANCE",
+    "de": "MACH ES DIR BEQUEM",
+    "pt": "À SUA MEDIDA"
+  },
+  "Adjust Car360 to suit the way you read and explore.": {
+    "es": "Ajusta Car360 a tu forma de leer y explorar.",
+    "fr": "Adaptez Car360 à votre façon de lire et d’explorer.",
+    "de": "Passe Car360 an deine Art zu lesen und zu entdecken an.",
+    "pt": "Ajuste o Car360 à sua forma de ler e explorar."
+  },
+  "Text size": {
+    "es": "Tamaño del texto",
+    "fr": "Taille du texte",
+    "de": "Textgröße",
+    "pt": "Tamanho do texto"
+  },
+  "Default": {
+    "es": "Predeterminado",
+    "fr": "Par défaut",
+    "de": "Standard",
+    "pt": "Predefinido"
+  },
+  "Larger": {
+    "es": "Más grande",
+    "fr": "Plus grand",
+    "de": "Größer",
+    "pt": "Maior"
+  },
+  "Largest": {
+    "es": "El más grande",
+    "fr": "Très grand",
+    "de": "Am größten",
+    "pt": "Muito maior"
+  },
+  "A closer look at what moves you.": {
+    "es": "Descubre lo que te mueve.",
+    "fr": "Regardez de plus près ce qui vous fait avancer.",
+    "de": "Ein genauerer Blick auf das, was dich bewegt.",
+    "pt": "Um olhar mais atento ao que o move."
+  },
+  "Higher contrast": {
+    "es": "Mayor contraste",
+    "fr": "Contraste renforcé",
+    "de": "Höherer Kontrast",
+    "pt": "Maior contraste"
+  },
+  "Make text and borders easier to see.": {
+    "es": "Mejora la visibilidad del texto y los bordes.",
+    "fr": "Rendez le texte et les bordures plus visibles.",
+    "de": "Macht Text und Ränder besser sichtbar.",
+    "pt": "Torne o texto e os contornos mais visíveis."
+  },
+  "Reduce motion": {
+    "es": "Reducir movimiento",
+    "fr": "Réduire les animations",
+    "de": "Bewegung reduzieren",
+    "pt": "Reduzir movimento"
+  },
+  "Limit animations and camera movement. Your device preference is always respected.": {
+    "es": "Limita las animaciones y el movimiento de cámara. Se respeta la preferencia del dispositivo.",
+    "fr": "Limitez les animations et les mouvements de caméra. Le réglage de votre appareil reste prioritaire.",
+    "de": "Begrenzt Animationen und Kamerabewegungen. Deine Geräteeinstellung wird immer beachtet.",
+    "pt": "Limite as animações e os movimentos da câmara. A preferência do dispositivo é sempre respeitada."
+  },
+  "More reading space": {
+    "es": "Más espacio de lectura",
+    "fr": "Plus d’espace de lecture",
+    "de": "Mehr Leseabstand",
+    "pt": "Mais espaço de leitura"
+  },
+  "Add space between lines in explanations.": {
+    "es": "Aumenta el espacio entre líneas.",
+    "fr": "Augmentez l’espace entre les lignes.",
+    "de": "Vergrößert den Zeilenabstand in Erklärungen.",
+    "pt": "Aumente o espaço entre linhas nas explicações."
+  },
+  "Underline links": {
+    "es": "Subrayar enlaces",
+    "fr": "Souligner les liens",
+    "de": "Links unterstreichen",
+    "pt": "Sublinhar ligações"
+  },
+  "Make links easier to recognise.": {
+    "es": "Facilita reconocer los enlaces.",
+    "fr": "Rendez les liens plus faciles à repérer.",
+    "de": "Macht Links leichter erkennbar.",
+    "pt": "Torne as ligações mais fáceis de reconhecer."
+  },
+  "Usage analytics": {
+    "es": "Estadísticas de uso",
+    "fr": "Statistiques d’utilisation",
+    "de": "Nutzungsstatistik",
+    "pt": "Estatísticas de utilização"
+  },
+  "Disabled by your browser privacy preference.": {
+    "es": "Desactivado por la privacidad de tu navegador.",
+    "fr": "Désactivé par les réglages de confidentialité du navigateur.",
+    "de": "Durch die Datenschutzeinstellung deines Browsers deaktiviert.",
+    "pt": "Desativado pela preferência de privacidade do navegador."
+  },
+  "Help improve search, learning and model loading. Search text and recordings aren’t collected.": {
+    "es": "Ayuda a mejorar las búsquedas, el aprendizaje y la carga. No se recopilan búsquedas ni grabaciones.",
+    "fr": "Aidez à améliorer la recherche, l’apprentissage et le chargement. Les textes recherchés et les enregistrements ne sont pas collectés.",
+    "de": "Hilft, Suche, Lernen und Laden zu verbessern. Suchtexte und Aufzeichnungen werden nicht erfasst.",
+    "pt": "Ajude a melhorar a pesquisa, a aprendizagem e o carregamento. Os textos de pesquisa e as gravações não são recolhidos."
+  },
+  "Saved in this browser automatically.": {
+    "es": "Guardado automáticamente en este navegador.",
+    "fr": "Enregistré automatiquement dans ce navigateur.",
+    "de": "Wird automatisch in diesem Browser gespeichert.",
+    "pt": "Guardado automaticamente neste navegador."
+  },
+  "Reset settings": {
+    "es": "Restablecer ajustes",
+    "fr": "Réinitialiser les paramètres",
+    "de": "Einstellungen zurücksetzen",
+    "pt": "Repor definições"
+  },
+  "Preparing your workbench…": {
+    "es": "Preparando tu espacio…",
+    "fr": "Préparation de votre atelier…",
+    "de": "Deine Werkstatt wird vorbereitet…",
+    "pt": "A preparar o seu espaço…"
+  },
+  "Preparing the walkthrough…": {
+    "es": "Preparando el recorrido…",
+    "fr": "Préparation du parcours…",
+    "de": "Rundgang wird vorbereitet…",
+    "pt": "A preparar o percurso…"
+  },
+  "Estimating time…": {
+    "es": "Calculando el tiempo…",
+    "fr": "Estimation du temps…",
+    "de": "Zeit wird geschätzt…",
+    "pt": "A estimar o tempo…"
+  },
+  "Finishing up…": {
+    "es": "Finalizando…",
+    "fr": "Finalisation…",
+    "de": "Wird abgeschlossen…",
+    "pt": "A terminar…"
+  },
+  "Almost ready": {
+    "es": "Casi listo",
+    "fr": "Presque prêt",
+    "de": "Fast fertig",
+    "pt": "Quase pronto"
+  },
+  "Retry": {
+    "es": "Reintentar",
+    "fr": "Réessayer",
+    "de": "Erneut versuchen",
+    "pt": "Tentar novamente"
+  },
+  "Close dialog": {
+    "es": "Cerrar ventana",
+    "fr": "Fermer la fenêtre",
+    "de": "Dialog schließen",
+    "pt": "Fechar janela"
+  },
+  "Close": {
+    "es": "Cerrar",
+    "fr": "Fermer",
+    "de": "Schließen",
+    "pt": "Fechar"
+  },
+  "Share current view": {
+    "es": "Compartir vista actual",
+    "fr": "Partager la vue actuelle",
+    "de": "Aktuelle Ansicht teilen",
+    "pt": "Partilhar vista atual"
+  },
+  "Share view": {
+    "es": "Compartir vista",
+    "fr": "Partager la vue",
+    "de": "Ansicht teilen",
+    "pt": "Partilhar vista"
+  },
+  "Copy link": {
+    "es": "Copiar enlace",
+    "fr": "Copier le lien",
+    "de": "Link kopieren",
+    "pt": "Copiar ligação"
+  },
+  "Copied": {
+    "es": "Copiado",
+    "fr": "Copié",
+    "de": "Kopiert",
+    "pt": "Copiado"
+  },
+  "Cross-section": {
+    "es": "Sección transversal",
+    "fr": "Coupe",
+    "de": "Schnittansicht",
+    "pt": "Corte transversal"
+  },
+  "Cross-section controls": {
+    "es": "Controles de sección",
+    "fr": "Commandes de coupe",
+    "de": "Schnittsteuerung",
+    "pt": "Controlos de corte"
+  },
+  "Cross-section view": {
+    "es": "Vista en sección",
+    "fr": "Vue en coupe",
+    "de": "Schnittansicht",
+    "pt": "Vista em corte"
+  },
+  "Close cross-section": {
+    "es": "Cerrar sección",
+    "fr": "Fermer la coupe",
+    "de": "Schnittansicht schließen",
+    "pt": "Fechar corte"
+  },
+  "See inside the model. Cut edges are left open.": {
+    "es": "Mira dentro del modelo. Los bordes cortados quedan abiertos.",
+    "fr": "Regardez à l’intérieur du modèle. Les bords coupés restent ouverts.",
+    "de": "Sieh ins Modell. Schnittkanten bleiben offen.",
+    "pt": "Veja o interior do modelo. As arestas cortadas ficam abertas."
+  },
+  "Cutting axis": {
+    "es": "Eje de corte",
+    "fr": "Axe de coupe",
+    "de": "Schnittachse",
+    "pt": "Eixo de corte"
+  },
+  "Slice position": {
+    "es": "Posición del corte",
+    "fr": "Position de coupe",
+    "de": "Schnittposition",
+    "pt": "Posição do corte"
+  },
+  "Flip side": {
+    "es": "Invertir lado",
+    "fr": "Inverser le côté",
+    "de": "Seite wechseln",
+    "pt": "Inverter lado"
+  },
+  "Offline downloads": {
+    "es": "Descargas sin conexión",
+    "fr": "Téléchargements hors ligne",
+    "de": "Offline-Downloads",
+    "pt": "Transferências offline"
+  },
+  "Offline garage": {
+    "es": "Garaje sin conexión",
+    "fr": "Garage hors ligne",
+    "de": "Offline-Werkstatt",
+    "pt": "Garagem offline"
+  },
+  "Close offline downloads": {
+    "es": "Cerrar descargas",
+    "fr": "Fermer les téléchargements",
+    "de": "Downloads schließen",
+    "pt": "Fechar transferências"
+  },
+  "TAKE IT WITH YOU": {
+    "es": "LLÉVATELO CONTIGO",
+    "fr": "EMPORTEZ-LE",
+    "de": "NIMM ES MIT",
+    "pt": "LEVE CONSIGO"
+  },
+  "Save selected models, their textures and this workbench on this browser. The first download also saves the app files.": {
+    "es": "Guarda modelos, texturas y este espacio en el navegador. La primera descarga también guarda la aplicación.",
+    "fr": "Enregistrez des modèles, leurs textures et l’atelier dans ce navigateur. Le premier téléchargement enregistre aussi l’application.",
+    "de": "Speichere Modelle, Texturen und Werkstatt in diesem Browser. Der erste Download speichert auch die App-Dateien.",
+    "pt": "Guarde modelos, texturas e este espaço no navegador. A primeira transferência também guarda a aplicação."
+  },
+  "About & references": {
+    "es": "Acerca de y referencias",
+    "fr": "À propos et références",
+    "de": "Über uns und Quellen",
+    "pt": "Sobre e referências"
+  },
+  "Browse all car parts": {
+    "es": "Ver todas las piezas",
+    "fr": "Parcourir toutes les pièces",
+    "de": "Alle Autoteile ansehen",
+    "pt": "Ver todas as peças"
+  },
+  "Car parts library": {
+    "es": "Biblioteca de piezas de coche",
+    "fr": "Bibliothèque de pièces auto",
+    "de": "Autoteilebibliothek",
+    "pt": "Biblioteca de peças de automóvel"
+  },
+  "Browse the car parts library": {
+    "es": "Explorar la biblioteca de piezas",
+    "fr": "Parcourir la bibliothèque de pièces",
+    "de": "Teilebibliothek durchsuchen",
+    "pt": "Explorar a biblioteca de peças"
+  },
+  "Car360 home": {
+    "es": "Inicio de Car360",
+    "fr": "Accueil Car360",
+    "de": "Car360-Startseite",
+    "pt": "Página inicial do Car360"
+  },
+  "Car parts workbench": {
+    "es": "Espacio de piezas de coche",
+    "fr": "Atelier de pièces auto",
+    "de": "Autoteilewerkstatt",
+    "pt": "Espaço de peças de automóvel"
+  },
+  "Interactive garage": {
+    "es": "Garaje interactivo",
+    "fr": "Garage interactif",
+    "de": "Interaktive Werkstatt",
+    "pt": "Garagem interativa"
+  },
+  "Learning panels": {
+    "es": "Paneles de aprendizaje",
+    "fr": "Panneaux d’apprentissage",
+    "de": "Lernbereiche",
+    "pt": "Painéis de aprendizagem"
+  },
+  "Vehicle context": {
+    "es": "Ubicación en el coche",
+    "fr": "Contexte dans le véhicule",
+    "de": "Einbauort im Fahrzeug",
+    "pt": "Contexto no automóvel"
+  },
+  "PART REFERENCE": {
+    "es": "REFERENCIA DE PIEZA",
+    "fr": "FICHE DE PIÈCE",
+    "de": "TEILEREFERENZ",
+    "pt": "REFERÊNCIA DA PEÇA"
+  },
+  "EXPLORE BY SYSTEM": {
+    "es": "EXPLORAR POR SISTEMA",
+    "fr": "EXPLORER PAR SYSTÈME",
+    "de": "NACH SYSTEM ERKUNDEN",
+    "pt": "EXPLORAR POR SISTEMA"
+  },
+  "A LITTLE CURIOSITY GOES A LONG WAY.": {
+    "es": "UN POCO DE CURIOSIDAD TE LLEVA LEJOS.",
+    "fr": "UN PEU DE CURIOSITÉ MÈNE LOIN.",
+    "de": "EIN WENIG NEUGIER BRINGT DICH WEITER.",
+    "pt": "UM POUCO DE CURIOSIDADE LEVA-O LONGE."
+  },
+  "Made by Folafunmi": {
+    "es": "Creado por Folafunmi",
+    "fr": "Créé par Folafunmi",
+    "de": "Erstellt von Folafunmi",
+    "pt": "Criado por Folafunmi"
+  },
+  "Estimating time remaining…": {
+    "es": "Calculando el tiempo restante…",
+    "fr": "Estimation du temps restant…",
+    "de": "Verbleibende Zeit wird geschätzt…",
+    "pt": "A estimar o tempo restante…"
+  },
+  "Loading 3D model": {
+    "es": "Cargando modelo 3D",
+    "fr": "Chargement du modèle 3D",
+    "de": "3D-Modell wird geladen",
+    "pt": "A carregar o modelo 3D"
+  },
+  "Preparing model": {
+    "es": "Preparando modelo",
+    "fr": "Préparation du modèle",
+    "de": "Modell wird vorbereitet",
+    "pt": "A preparar o modelo"
+  },
+  "Retry model": {
+    "es": "Reintentar modelo",
+    "fr": "Recharger le modèle",
+    "de": "Modell erneut laden",
+    "pt": "Tentar carregar o modelo"
+  },
+  "Reset": {
+    "es": "Restablecer",
+    "fr": "Réinitialiser",
+    "de": "Zurücksetzen",
+    "pt": "Repor"
+  },
+  "Next": {
+    "es": "Siguiente",
+    "fr": "Suivant",
+    "de": "Weiter",
+    "pt": "Seguinte"
+  },
+  "Cancel": {
+    "es": "Cancelar",
+    "fr": "Annuler",
+    "de": "Abbrechen",
+    "pt": "Cancelar"
+  },
+  "Show more pieces": {
+    "es": "Mostrar más piezas",
+    "fr": "Afficher plus de pièces",
+    "de": "Weitere Teile anzeigen",
+    "pt": "Mostrar mais peças"
+  },
+  "No matching pieces.": {
+    "es": "No hay piezas coincidentes.",
+    "fr": "Aucune pièce correspondante.",
+    "de": "Keine passenden Teile.",
+    "pt": "Nenhuma peça correspondente."
+  },
+  "No parts found. Try a different search or system.": {
+    "es": "No se encontraron piezas. Prueba otra búsqueda o sistema.",
+    "fr": "Aucune pièce trouvée. Essayez une autre recherche ou un autre système.",
+    "de": "Keine Teile gefunden. Versuche eine andere Suche oder ein anderes System.",
+    "pt": "Nenhuma peça encontrada. Experimente outra pesquisa ou sistema."
+  },
+  "Search model pieces": {
+    "es": "Buscar piezas del modelo",
+    "fr": "Rechercher des pièces du modèle",
+    "de": "Modellteile durchsuchen",
+    "pt": "Pesquisar peças do modelo"
+  },
+  "Selected component actions": {
+    "es": "Acciones del componente seleccionado",
+    "fr": "Actions sur le composant sélectionné",
+    "de": "Aktionen für die gewählte Komponente",
+    "pt": "Ações do componente selecionado"
+  },
+  "Clear component selection": {
+    "es": "Quitar selección del componente",
+    "fr": "Effacer la sélection du composant",
+    "de": "Komponentenauswahl aufheben",
+    "pt": "Limpar seleção do componente"
+  },
+  "Clear group selection": {
+    "es": "Quitar selección del grupo",
+    "fr": "Effacer la sélection du groupe",
+    "de": "Gruppenauswahl aufheben",
+    "pt": "Limpar seleção do grupo"
+  },
+  "Clear selection": {
+    "es": "Quitar selección",
+    "fr": "Effacer la sélection",
+    "de": "Auswahl aufheben",
+    "pt": "Limpar seleção"
+  },
+  "Previous lesson": {
+    "es": "Lección anterior",
+    "fr": "Leçon précédente",
+    "de": "Vorherige Lektion",
+    "pt": "Lição anterior"
+  },
+  "Explore components": {
+    "es": "Explorar componentes",
+    "fr": "Explorer les composants",
+    "de": "Komponenten erkunden",
+    "pt": "Explorar componentes"
+  },
+  "Close guided breakdown": {
+    "es": "Cerrar desglose guiado",
+    "fr": "Fermer l’exploration guidée",
+    "de": "Geführte Erkundung schließen",
+    "pt": "Fechar exploração guiada"
+  },
+  "Only one identified component": {
+    "es": "Solo un componente identificado",
+    "fr": "Un seul composant identifié",
+    "de": "Nur eine identifizierte Komponente",
+    "pt": "Apenas um componente identificado"
+  },
+  "A piece of the whole": {
+    "es": "Una pieza del conjunto",
+    "fr": "Une pièce de l’ensemble",
+    "de": "Ein Teil des Ganzen",
+    "pt": "Uma peça do conjunto"
+  },
+  "Every detail, in view": {
+    "es": "Cada detalle, a la vista.",
+    "fr": "Chaque détail, en vue.",
+    "de": "Jedes Detail im Blick.",
+    "pt": "Cada detalhe à vista."
+  },
+  "NAME NOT YET CONFIRMED": {
+    "es": "NOMBRE AÚN SIN CONFIRMAR",
+    "fr": "NOM ENCORE À CONFIRMER",
+    "de": "NAME NOCH NICHT BESTÄTIGT",
+    "pt": "NOME AINDA POR CONFIRMAR"
+  },
+  "Select a piece in the 3D model or browse the list below to learn more.": {
+    "es": "Selecciona una pieza del modelo 3D o consulta la lista para saber más.",
+    "fr": "Sélectionnez une pièce du modèle 3D ou parcourez la liste pour en savoir plus.",
+    "de": "Wähle ein Teil im 3D-Modell oder durchsuche die Liste, um mehr zu erfahren.",
+    "pt": "Selecione uma peça no modelo 3D ou consulte a lista para saber mais."
+  },
+  "region": {
+    "es": "sección",
+    "fr": "section",
+    "de": "Bereich",
+    "pt": "secção"
+  },
+  "regions": {
+    "es": "secciones",
+    "fr": "sections",
+    "de": "Bereiche",
+    "pt": "secções"
+  },
+  "highlighted": {
+    "es": "resaltadas",
+    "fr": "en surbrillance",
+    "de": "hervorgehoben",
+    "pt": "destacadas"
+  },
+  "components": {
+    "es": "componentes",
+    "fr": "composants",
+    "de": "Komponenten",
+    "pt": "componentes"
+  },
+  "Front engine bay": {
+    "es": "Compartimento delantero del motor",
+    "fr": "Compartiment moteur avant",
+    "de": "Vorderer Motorraum",
+    "pt": "Compartimento dianteiro do motor"
+  },
+  "Inside the engine": {
+    "es": "Dentro del motor",
+    "fr": "Dans le moteur",
+    "de": "Im Motor",
+    "pt": "Dentro do motor"
+  },
+  "Engine accessory drive": {
+    "es": "Accionamiento de accesorios",
+    "fr": "Entraînement des accessoires",
+    "de": "Nebenaggregatetrieb",
+    "pt": "Acionamento de acessórios"
+  },
+  "Front wheel · disc brake": {
+    "es": "Rueda delantera · freno de disco",
+    "fr": "Roue avant · frein à disque",
+    "de": "Vorderrad · Scheibenbremse",
+    "pt": "Roda dianteira · travão de disco"
+  },
+  "Front wheel · suspension tower": {
+    "es": "Rueda delantera · torre de suspensión",
+    "fr": "Roue avant · tourelle de suspension",
+    "de": "Vorderrad · Federbeindom",
+    "pt": "Roda dianteira · torre de suspensão"
+  },
+  "Front wheel suspension": {
+    "es": "Suspensión delantera",
+    "fr": "Suspension avant",
+    "de": "Vorderradaufhängung",
+    "pt": "Suspensão dianteira"
+  },
+  "Where it goes": {
+    "es": "Dónde va",
+    "fr": "Son emplacement",
+    "de": "Einbauort",
+    "pt": "Onde se encontra"
+  },
+  "FOLLOW THE CONNECTIONS": {
+    "es": "SIGUE LAS CONEXIONES",
+    "fr": "SUIVEZ LES LIAISONS",
+    "de": "VERFOLGE DIE VERBINDUNGEN",
+    "pt": "SIGA AS LIGAÇÕES"
+  },
+  "Share this view": {
+    "es": "Compartir esta vista",
+    "fr": "Partager cette vue",
+    "de": "Diese Ansicht teilen",
+    "pt": "Partilhar esta vista"
+  },
+  "Close share link": {
+    "es": "Cerrar enlace compartido",
+    "fr": "Fermer le partage",
+    "de": "Freigabelink schließen",
+    "pt": "Fechar partilha"
+  },
+  "Shareable view link": {
+    "es": "Enlace para compartir la vista",
+    "fr": "Lien de partage de la vue",
+    "de": "Teilbarer Ansichtslink",
+    "pt": "Ligação para partilhar a vista"
+  },
+  "Link copied": {
+    "es": "Enlace copiado",
+    "fr": "Lien copié",
+    "de": "Link kopiert",
+    "pt": "Ligação copiada"
+  },
+  "Select and copy the link.": {
+    "es": "Selecciona y copia el enlace.",
+    "fr": "Sélectionnez et copiez le lien.",
+    "de": "Link auswählen und kopieren.",
+    "pt": "Selecione e copie a ligação."
+  },
+  "Includes this part, selection, camera, explosion and cross-section.": {
+    "es": "Incluye la pieza, selección, cámara, separación y sección.",
+    "fr": "Inclut la pièce, la sélection, la caméra, l’éclatement et la coupe.",
+    "de": "Enthält Teil, Auswahl, Kamera, Explosionsansicht und Schnitt.",
+    "pt": "Inclui a peça, seleção, câmara, separação e corte."
+  },
+  "Ready to paste.": {
+    "es": "Listo para pegar.",
+    "fr": "Prêt à coller.",
+    "de": "Bereit zum Einfügen.",
+    "pt": "Pronto a colar."
+  },
+  "Show plane": {
+    "es": "Mostrar plano",
+    "fr": "Afficher le plan",
+    "de": "Ebene anzeigen",
+    "pt": "Mostrar plano"
+  },
+  "Hide plane": {
+    "es": "Ocultar plano",
+    "fr": "Masquer le plan",
+    "de": "Ebene ausblenden",
+    "pt": "Ocultar plano"
+  },
+  "Saved models": {
+    "es": "Modelos guardados",
+    "fr": "Modèles enregistrés",
+    "de": "Gespeicherte Modelle",
+    "pt": "Modelos guardados"
+  },
+  "Saved offline": {
+    "es": "Guardado sin conexión",
+    "fr": "Enregistré hors ligne",
+    "de": "Offline gespeichert",
+    "pt": "Guardado offline"
+  },
+  "Download model": {
+    "es": "Descargar modelo",
+    "fr": "Télécharger le modèle",
+    "de": "Modell herunterladen",
+    "pt": "Transferir modelo"
+  },
+  "Update download": {
+    "es": "Actualizar descarga",
+    "fr": "Actualiser le téléchargement",
+    "de": "Download aktualisieren",
+    "pt": "Atualizar transferência"
+  },
+  "No models saved yet.": {
+    "es": "Aún no hay modelos guardados.",
+    "fr": "Aucun modèle enregistré.",
+    "de": "Noch keine Modelle gespeichert.",
+    "pt": "Ainda não há modelos guardados."
+  },
+  "Reading download size…": {
+    "es": "Consultando tamaño de descarga…",
+    "fr": "Calcul de la taille du téléchargement…",
+    "de": "Downloadgröße wird ermittelt…",
+    "pt": "A consultar o tamanho da transferência…"
+  },
+  "Model download progress": {
+    "es": "Progreso de descarga del modelo",
+    "fr": "Progression du téléchargement",
+    "de": "Fortschritt des Modelldownloads",
+    "pt": "Progresso da transferência do modelo"
+  },
+  "Wait for the model to load before saving its viewer.": {
+    "es": "Espera a que cargue el modelo antes de guardarlo.",
+    "fr": "Attendez le chargement du modèle avant de l’enregistrer.",
+    "de": "Warte, bis das Modell geladen ist, bevor du es speicherst.",
+    "pt": "Aguarde que o modelo carregue antes de o guardar."
+  },
+  "Could not remove this download. Please retry.": {
+    "es": "No se pudo eliminar la descarga. Inténtalo de nuevo.",
+    "fr": "Impossible de supprimer ce téléchargement. Réessayez.",
+    "de": "Download konnte nicht entfernt werden. Bitte erneut versuchen.",
+    "pt": "Não foi possível remover a transferência. Tente novamente."
+  },
+  "Offline downloads need a browser with service workers and secure storage.": {
+    "es": "Las descargas sin conexión requieren un navegador con almacenamiento seguro y soporte sin conexión.",
+    "fr": "Les téléchargements hors ligne nécessitent un navigateur avec prise en charge hors ligne et stockage sécurisé.",
+    "de": "Offline-Downloads benötigen einen Browser mit Service Workern und sicherem Speicher.",
+    "pt": "As transferências offline precisam de um navegador com suporte offline e armazenamento seguro."
+  },
+  "Downloads stay on this device. The browser may clear them when storage is low. Open a saved model from this list when offline.": {
+    "es": "Las descargas se guardan en este dispositivo. El navegador puede borrarlas si falta espacio. Abre un modelo guardado desde esta lista sin conexión.",
+    "fr": "Les téléchargements restent sur cet appareil. Le navigateur peut les effacer si l’espace manque. Ouvrez un modèle enregistré depuis cette liste hors ligne.",
+    "de": "Downloads bleiben auf diesem Gerät. Bei wenig Speicher kann der Browser sie löschen. Öffne offline ein gespeichertes Modell aus dieser Liste.",
+    "pt": "As transferências ficam neste dispositivo. O navegador pode apagá-las se faltar espaço. Abra um modelo guardado nesta lista quando estiver offline."
+  },
+  "Also called:": {
+    "es": "También llamado:",
+    "fr": "Aussi appelé :",
+    "de": "Auch bekannt als:",
+    "pt": "Também chamado:"
+  },
+  "Car parts": {
+    "es": "Piezas de coche",
+    "fr": "Pièces auto",
+    "de": "Autoteile",
+    "pt": "Peças de automóvel"
+  },
+  "Home": {
+    "es": "Inicio",
+    "fr": "Accueil",
+    "de": "Startseite",
+    "pt": "Início"
+  },
+  "Mechanism": {
+    "es": "Mecanismo",
+    "fr": "Mécanisme",
+    "de": "Mechanismus",
+    "pt": "Mecanismo"
+  },
+  "Friction": {
+    "es": "Fricción",
+    "fr": "Frottement",
+    "de": "Reibung",
+    "pt": "Atrito"
+  },
+  "Energy flow": {
+    "es": "Flujo de energía",
+    "fr": "Flux d’énergie",
+    "de": "Energiefluss",
+    "pt": "Fluxo de energia"
+  },
+  "Motion → heat": {
+    "es": "Movimiento → calor",
+    "fr": "Mouvement → chaleur",
+    "de": "Bewegung → Wärme",
+    "pt": "Movimento → calor"
+  },
+  "Actuation": {
+    "es": "Accionamiento",
+    "fr": "Actionnement",
+    "de": "Betätigung",
+    "pt": "Acionamento"
+  },
+  "Hydraulic": {
+    "es": "Hidráulico",
+    "fr": "Hydraulique",
+    "de": "Hydraulisch",
+    "pt": "Hidráulico"
+  },
+  "Configuration": {
+    "es": "Configuración",
+    "fr": "Configuration",
+    "de": "Bauart",
+    "pt": "Configuração"
+  },
+  "Fuel → rotation": {
+    "es": "Combustible → giro",
+    "fr": "Carburant → rotation",
+    "de": "Kraftstoff → Drehung",
+    "pt": "Combustível → rotação"
+  },
+  "Cylinders per bank": {
+    "es": "Cilindros por bancada",
+    "fr": "Cylindres par rangée",
+    "de": "Zylinder pro Bank",
+    "pt": "Cilindros por bancada"
+  },
+  "Input": {
+    "es": "Entrada",
+    "fr": "Entrée",
+    "de": "Eingang",
+    "pt": "Entrada"
+  },
+  "Output": {
+    "es": "Salida",
+    "fr": "Sortie",
+    "de": "Ausgang",
+    "pt": "Saída"
+  },
+  "Mechanical rotation": {
+    "es": "Giro mecánico",
+    "fr": "Rotation mécanique",
+    "de": "Mechanische Drehung",
+    "pt": "Rotação mecânica"
+  },
+  "Electrical energy": {
+    "es": "Energía eléctrica",
+    "fr": "Énergie électrique",
+    "de": "Elektrische Energie",
+    "pt": "Energia elétrica"
+  },
+  "Spring role": {
+    "es": "Función del muelle",
+    "fr": "Rôle du ressort",
+    "de": "Aufgabe der Feder",
+    "pt": "Função da mola"
+  },
+  "Damper role": {
+    "es": "Función del amortiguador",
+    "fr": "Rôle de l’amortisseur",
+    "de": "Aufgabe des Dämpfers",
+    "pt": "Função do amortecedor"
+  },
+  "Store energy": {
+    "es": "Almacenar energía",
+    "fr": "Stocker de l’énergie",
+    "de": "Energie speichern",
+    "pt": "Armazenar energia"
+  },
+  "Control motion": {
+    "es": "Controlar movimiento",
+    "fr": "Contrôler le mouvement",
+    "de": "Bewegung regeln",
+    "pt": "Controlar o movimento"
+  },
+  "Slow down. Understand more.": {
+    "es": "Frena. Entiende más.",
+    "fr": "Ralentissez. Comprenez mieux.",
+    "de": "Brems ab. Verstehe mehr.",
+    "pt": "Abrande. Compreenda mais."
+  },
+  "Control through friction": {
+    "es": "Control mediante fricción",
+    "fr": "Contrôle par friction",
+    "de": "Kontrolle durch Reibung",
+    "pt": "Controlo pelo atrito"
+  },
+  "From combustion to motion": {
+    "es": "De la combustión al movimiento",
+    "fr": "De la combustion au mouvement",
+    "de": "Von der Verbrennung zur Bewegung",
+    "pt": "Da combustão ao movimento"
+  },
+  "The heart of the car": {
+    "es": "El corazón del coche",
+    "fr": "Le cœur de la voiture",
+    "de": "Das Herz des Autos",
+    "pt": "O coração do automóvel"
+  },
+  "Two banks. Eight cylinders.": {
+    "es": "Dos bancadas. Ocho cilindros.",
+    "fr": "Deux rangées. Huit cylindres.",
+    "de": "Zwei Bänke. Acht Zylinder.",
+    "pt": "Duas bancadas. Oito cilindros."
+  },
+  "Eight cylinders, one purpose": {
+    "es": "Ocho cilindros, un propósito",
+    "fr": "Huit cylindres, un objectif",
+    "de": "Acht Zylinder, ein Ziel",
+    "pt": "Oito cilindros, um objetivo"
+  },
+  "Two banks. Twelve cylinders.": {
+    "es": "Dos bancadas. Doce cilindros.",
+    "fr": "Deux rangées. Douze cylindres.",
+    "de": "Zwei Bänke. Zwölf Zylinder.",
+    "pt": "Duas bancadas. Doze cilindros."
+  },
+  "Twelve cylinders in concert": {
+    "es": "Doce cilindros al unísono",
+    "fr": "Douze cylindres à l’unisson",
+    "de": "Zwölf Zylinder im Einklang",
+    "pt": "Doze cilindros em harmonia"
+  },
+  "A smoother way to move": {
+    "es": "Una forma más suave de moverse",
+    "fr": "Une conduite plus douce",
+    "de": "Sanfter unterwegs",
+    "pt": "Uma forma mais suave de se mover"
+  },
+  "Keep contact with the road": {
+    "es": "Mantén el contacto con la carretera",
+    "fr": "Gardez le contact avec la route",
+    "de": "Halte Kontakt zur Straße",
+    "pt": "Mantenha o contacto com a estrada"
+  },
+  "Motion becomes electricity": {
+    "es": "El movimiento se convierte en electricidad",
+    "fr": "Le mouvement devient électricité",
+    "de": "Bewegung wird zu Strom",
+    "pt": "O movimento torna-se eletricidade"
+  },
+  "Power while you drive": {
+    "es": "Energía mientras conduces",
+    "fr": "De l’énergie en roulant",
+    "de": "Strom während der Fahrt",
+    "pt": "Energia enquanto conduz"
+  },
+  "Torque": {
+    "es": "Par motor",
+    "fr": "Couple",
+    "de": "Drehmoment",
+    "pt": "Binário"
+  },
+  "Hydraulic pressure": {
+    "es": "Presión hidráulica",
+    "fr": "Pression hydraulique",
+    "de": "Hydraulikdruck",
+    "pt": "Pressão hidráulica"
+  },
+  "Damping": {
+    "es": "Amortiguación",
+    "fr": "Amortissement",
+    "de": "Dämpfung",
+    "pt": "Amortecimento"
+  },
+  "Damper": {
+    "es": "Amortiguador",
+    "fr": "Amortisseur",
+    "de": "Dämpfer",
+    "pt": "Amortecedor"
+  },
+  "Journal": {
+    "es": "Muñón",
+    "fr": "Tourillon",
+    "de": "Lagerzapfen",
+    "pt": "Moente"
+  },
+  "Crankpin": {
+    "es": "Muñequilla de biela",
+    "fr": "Maneton",
+    "de": "Hubzapfen",
+    "pt": "Moente de biela"
+  },
+  "Bearing": {
+    "es": "Rodamiento",
+    "fr": "Palier",
+    "de": "Lager",
+    "pt": "Rolamento"
+  },
+  "Bushing": {
+    "es": "Casquillo",
+    "fr": "Bague",
+    "de": "Buchse",
+    "pt": "Casquilho"
+  },
+  "Rotor": {
+    "es": "Rotor",
+    "fr": "Rotor",
+    "de": "Rotor",
+    "pt": "Rotor"
+  },
+  "Stator": {
+    "es": "Estátor",
+    "fr": "Stator",
+    "de": "Stator",
+    "pt": "Estator"
+  },
+  "Rectifier": {
+    "es": "Rectificador",
+    "fr": "Redresseur",
+    "de": "Gleichrichter",
+    "pt": "Retificador"
+  },
+  "Combustion": {
+    "es": "Combustión",
+    "fr": "Combustion",
+    "de": "Verbrennung",
+    "pt": "Combustão"
+  },
+  "Compression": {
+    "es": "Compresión",
+    "fr": "Compression",
+    "de": "Verdichtung",
+    "pt": "Compressão"
+  },
+  "Cylinder": {
+    "es": "Cilindro",
+    "fr": "Cylindre",
+    "de": "Zylinder",
+    "pt": "Cilindro"
+  },
+  "Valve": {
+    "es": "Válvula",
+    "fr": "Soupape",
+    "de": "Ventil",
+    "pt": "Válvula"
+  },
+  "Connecting rod": {
+    "es": "Biela",
+    "fr": "Bielle",
+    "de": "Pleuelstange",
+    "pt": "Biela"
+  },
+  "Piston pin": {
+    "es": "Bulón del pistón",
+    "fr": "Axe de piston",
+    "de": "Kolbenbolzen",
+    "pt": "Cavilha do pistão"
+  },
+  "Plenum": {
+    "es": "Cámara de admisión",
+    "fr": "Plénum",
+    "de": "Ansaugsammelraum",
+    "pt": "Câmara de admissão"
+  },
+  "Manifold": {
+    "es": "Colector",
+    "fr": "Collecteur",
+    "de": "Krümmer",
+    "pt": "Coletor"
+  },
+  "Impeller": {
+    "es": "Impulsor",
+    "fr": "Roue de pompe",
+    "de": "Laufrad",
+    "pt": "Impulsor"
+  },
+  "Pulley": {
+    "es": "Polea",
+    "fr": "Poulie",
+    "de": "Riemenscheibe",
+    "pt": "Polia"
+  },
+  "Sprocket": {
+    "es": "Piñón",
+    "fr": "Pignon",
+    "de": "Kettenrad",
+    "pt": "Roda dentada"
+  },
+  "Spline": {
+    "es": "Estriado",
+    "fr": "Cannelure",
+    "de": "Keilprofil",
+    "pt": "Estriado"
+  },
+  "Clutch": {
+    "es": "Embrague",
+    "fr": "Embrayage",
+    "de": "Kupplung",
+    "pt": "Embraiagem"
+  },
+  "Spring rate": {
+    "es": "Rigidez del muelle",
+    "fr": "Raideur du ressort",
+    "de": "Federrate",
+    "pt": "Rigidez da mola"
+  },
+  "Preload": {
+    "es": "Precarga",
+    "fr": "Précharge",
+    "de": "Vorspannung",
+    "pt": "Pré-carga"
+  },
+  "Gasket": {
+    "es": "Junta",
+    "fr": "Joint",
+    "de": "Dichtung",
+    "pt": "Junta"
+  },
+  "Clearance": {
+    "es": "Holgura",
+    "fr": "Jeu",
+    "de": "Spiel",
+    "pt": "Folga"
+  },
+  "Coil spring": {
+    "es": "Muelle helicoidal",
+    "fr": "Ressort hélicoïdal",
+    "de": "Schraubenfeder",
+    "pt": "Mola helicoidal"
+  },
+  "Caliper": {
+    "es": "Pinza de freno",
+    "fr": "Étrier de frein",
+    "de": "Bremssattel",
+    "pt": "Pinça de travão"
+  },
+  "GUIDED BREAKDOWN ·": {
+    "es": "DESGLOSE GUIADO ·",
+    "fr": "EXPLORATION GUIDÉE ·",
+    "de": "GEFÜHRTE TEILEERKUNDUNG ·",
+    "pt": "EXPLORAÇÃO GUIADA ·"
+  },
+  "A CLOSER LOOK AT WHAT MOVES YOU": {
+    "es": "DESCUBRE LO QUE TE MUEVE",
+    "fr": "REGARDEZ DE PLUS PRÈS CE QUI VOUS FAIT AVANCER",
+    "de": "EIN GENAUERER BLICK AUF DAS, WAS DICH BEWEGT",
+    "pt": "UM OLHAR MAIS ATENTO AO QUE O MOVE"
+  },
+  "Apply pressure": {
+    "es": "Aplica presión",
+    "fr": "Appliquer la pression",
+    "de": "Druck aufbauen",
+    "pt": "Aplicar pressão"
+  },
+  "Clamp the rotor": {
+    "es": "Aprieta el disco",
+    "fr": "Serrer le disque",
+    "de": "Bremsscheibe klemmen",
+    "pt": "Apertar o disco"
+  },
+  "Dissipate heat": {
+    "es": "Disipa el calor",
+    "fr": "Dissiper la chaleur",
+    "de": "Wärme abgeben",
+    "pt": "Dissipar calor"
+  },
+  "Release & roll": {
+    "es": "Suelta y rueda",
+    "fr": "Relâcher et rouler",
+    "de": "Lösen und rollen",
+    "pt": "Libertar e rolar"
+  },
+  "Breathe in": {
+    "es": "Admite aire",
+    "fr": "Admettre l’air",
+    "de": "Luft ansaugen",
+    "pt": "Admitir ar"
+  },
+  "Compress & ignite": {
+    "es": "Comprime y enciende",
+    "fr": "Comprimer et allumer",
+    "de": "Verdichten und zünden",
+    "pt": "Comprimir e inflamar"
+  },
+  "Make power": {
+    "es": "Genera potencia",
+    "fr": "Produire la puissance",
+    "de": "Arbeit leisten",
+    "pt": "Produzir potência"
+  },
+  "Clear the cylinder": {
+    "es": "Vacía el cilindro",
+    "fr": "Évacuer les gaz",
+    "de": "Zylinder entleeren",
+    "pt": "Esvaziar o cilindro"
+  },
+  "Two banks of four": {
+    "es": "Dos bancadas de cuatro",
+    "fr": "Deux rangées de quatre",
+    "de": "Zwei Bänke mit je vier",
+    "pt": "Duas bancadas de quatro"
+  },
+  "Follow the four strokes": {
+    "es": "Sigue los cuatro tiempos",
+    "fr": "Suivre les quatre temps",
+    "de": "Die vier Takte verfolgen",
+    "pt": "Seguir os quatro tempos"
+  },
+  "Share a crankshaft": {
+    "es": "Comparte un cigüeñal",
+    "fr": "Partager un vilebrequin",
+    "de": "Eine Kurbelwelle teilen",
+    "pt": "Partilhar uma cambota"
+  },
+  "Deliver usable torque": {
+    "es": "Entrega par útil",
+    "fr": "Fournir un couple utile",
+    "de": "Nutzbares Drehmoment liefern",
+    "pt": "Fornecer binário útil"
+  },
+  "Two banks of six": {
+    "es": "Dos bancadas de seis",
+    "fr": "Deux rangées de six",
+    "de": "Zwei Bänke mit je sechs",
+    "pt": "Duas bancadas de seis"
+  },
+  "Repeat the four strokes": {
+    "es": "Repite los cuatro tiempos",
+    "fr": "Répéter les quatre temps",
+    "de": "Die vier Takte wiederholen",
+    "pt": "Repetir os quatro tempos"
+  },
+  "Space the power strokes": {
+    "es": "Espacia los impulsos",
+    "fr": "Espacer les détentes",
+    "de": "Arbeitstakte verteilen",
+    "pt": "Espaçar os impulsos"
+  },
+  "Support the extra cylinders": {
+    "es": "Atiende los cilindros adicionales",
+    "fr": "Alimenter les cylindres supplémentaires",
+    "de": "Zusätzliche Zylinder versorgen",
+    "pt": "Apoiar os cilindros adicionais"
+  },
+  "Meet a bump": {
+    "es": "Encuentra un bache",
+    "fr": "Rencontrer une bosse",
+    "de": "Eine Bodenwelle überfahren",
+    "pt": "Encontrar uma irregularidade"
+  },
+  "Store the load": {
+    "es": "Almacena la carga",
+    "fr": "Stocker l’énergie",
+    "de": "Last aufnehmen",
+    "pt": "Armazenar a carga"
+  },
+  "Control the rebound": {
+    "es": "Controla el rebote",
+    "fr": "Contrôler le rebond",
+    "de": "Ausfedern dämpfen",
+    "pt": "Controlar a extensão"
+  },
+  "Stay connected": {
+    "es": "Mantén la unión",
+    "fr": "Maintenir les liaisons",
+    "de": "Verbunden bleiben",
+    "pt": "Manter a ligação"
+  },
+  "Drive the pulley": {
+    "es": "Acciona la polea",
+    "fr": "Entraîner la poulie",
+    "de": "Riemenscheibe antreiben",
+    "pt": "Acionar a polia"
+  },
+  "Induce current": {
+    "es": "Induce corriente",
+    "fr": "Induire le courant",
+    "de": "Strom induzieren",
+    "pt": "Induzir corrente"
+  },
+  "Rectify & regulate": {
+    "es": "Rectifica y regula",
+    "fr": "Redresser et réguler",
+    "de": "Gleichrichten und regeln",
+    "pt": "Retificar e regular"
+  },
+  "Supply the car": {
+    "es": "Alimenta el coche",
+    "fr": "Alimenter la voiture",
+    "de": "Das Auto versorgen",
+    "pt": "Alimentar o automóvel"
+  },
+  "Interactive 3D assembly. Drag to orbit, scroll to zoom, click a piece to select.": {
+    "es": "Conjunto 3D interactivo. Arrastra para girar, desplaza para acercar y selecciona una pieza.",
+    "fr": "Ensemble 3D interactif. Faites glisser pour tourner, défiler pour zoomer et cliquez sur une pièce.",
+    "de": "Interaktive 3D-Baugruppe. Ziehen zum Drehen, Scrollen zum Zoomen, Teil anklicken zum Auswählen.",
+    "pt": "Conjunto 3D interativo. Arraste para rodar, desloque para ampliar e selecione uma peça."
+  },
+  "X-ray car walkthrough. Drag to orbit and pause the tour.": {
+    "es": "Recorrido del coche en rayos X. Arrastra para girar y pausar.",
+    "fr": "Parcours de la voiture en transparence. Faites glisser pour tourner et mettre en pause.",
+    "de": "Fahrzeugrundgang mit transparenter Karosserie. Ziehen zum Drehen und Pausieren.",
+    "pt": "Percurso do automóvel em raio X. Arraste para rodar e pausar."
+  },
+  "The 3D view needs WebGL. You can still follow every chapter below.": {
+    "es": "La vista 3D necesita WebGL. Puedes leer todos los capítulos abajo.",
+    "fr": "La vue 3D nécessite WebGL. Vous pouvez lire tous les chapitres ci-dessous.",
+    "de": "Die 3D-Ansicht benötigt WebGL. Du kannst alle Kapitel unten lesen.",
+    "pt": "A vista 3D precisa de WebGL. Pode ler todos os capítulos abaixo."
+  }
+}

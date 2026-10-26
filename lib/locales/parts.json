@@ -1,0 +1,734 @@
+{
+  "Disc brake assembly": {
+    "es": "Conjunto de freno de disco",
+    "fr": "Ensemble de frein à disque",
+    "de": "Scheibenbremsanlage",
+    "pt": "Conjunto de travão de disco"
+  },
+  "V6 engine": {
+    "es": "Motor V6",
+    "fr": "Moteur V6",
+    "de": "V6-Motor",
+    "pt": "Motor V6"
+  },
+  "V8 engine": {
+    "es": "Motor V8",
+    "fr": "Moteur V8",
+    "de": "V8-Motor",
+    "pt": "Motor V8"
+  },
+  "V12 engine": {
+    "es": "Motor V12",
+    "fr": "Moteur V12",
+    "de": "V12-Motor",
+    "pt": "Motor V12"
+  },
+  "Suspension strut": {
+    "es": "Puntal de suspensión",
+    "fr": "Jambe de suspension",
+    "de": "Federbein",
+    "pt": "Coluna de suspensão"
+  },
+  "Alternator": {
+    "es": "Alternador",
+    "fr": "Alternateur",
+    "de": "Lichtmaschine",
+    "pt": "Alternador"
+  },
+  "Piston": {
+    "es": "Pistón",
+    "fr": "Piston",
+    "de": "Kolben",
+    "pt": "Pistão"
+  },
+  "Crankshaft": {
+    "es": "Cigüeñal",
+    "fr": "Vilebrequin",
+    "de": "Kurbelwelle",
+    "pt": "Cambota"
+  },
+  "Camshaft": {
+    "es": "Árbol de levas",
+    "fr": "Arbre à cames",
+    "de": "Nockenwelle",
+    "pt": "Árvore de cames"
+  },
+  "Cylinder head": {
+    "es": "Culata",
+    "fr": "Culasse",
+    "de": "Zylinderkopf",
+    "pt": "Cabeça do motor"
+  },
+  "Flywheel": {
+    "es": "Volante motor",
+    "fr": "Volant moteur",
+    "de": "Schwungrad",
+    "pt": "Volante do motor"
+  },
+  "Valve rocker arm": {
+    "es": "Balancín de válvula",
+    "fr": "Culbuteur de soupape",
+    "de": "Kipphebel",
+    "pt": "Balanceiro de válvula"
+  },
+  "Valve lifter": {
+    "es": "Taqué de válvula",
+    "fr": "Poussoir de soupape",
+    "de": "Ventilstößel",
+    "pt": "Tucho de válvula"
+  },
+  "Cylinder head gasket": {
+    "es": "Junta de culata",
+    "fr": "Joint de culasse",
+    "de": "Zylinderkopfdichtung",
+    "pt": "Junta da cabeça do motor"
+  },
+  "Oil pump": {
+    "es": "Bomba de aceite",
+    "fr": "Pompe à huile",
+    "de": "Ölpumpe",
+    "pt": "Bomba de óleo"
+  },
+  "Oil filter": {
+    "es": "Filtro de aceite",
+    "fr": "Filtre à huile",
+    "de": "Ölfilter",
+    "pt": "Filtro de óleo"
+  },
+  "Engine oil pan": {
+    "es": "Cárter de aceite",
+    "fr": "Carter d’huile",
+    "de": "Ölwanne",
+    "pt": "Cárter de óleo"
+  },
+  "Spark plug": {
+    "es": "Bujía",
+    "fr": "Bougie d’allumage",
+    "de": "Zündkerze",
+    "pt": "Vela de ignição"
+  },
+  "Timing chain": {
+    "es": "Cadena de distribución",
+    "fr": "Chaîne de distribution",
+    "de": "Steuerkette",
+    "pt": "Corrente de distribuição"
+  },
+  "Camshaft timing sprocket": {
+    "es": "Piñón del árbol de levas",
+    "fr": "Pignon d’arbre à cames",
+    "de": "Nockenwellenrad",
+    "pt": "Roda dentada da árvore de cames"
+  },
+  "Crankshaft timing sprocket": {
+    "es": "Piñón del cigüeñal",
+    "fr": "Pignon de vilebrequin",
+    "de": "Kurbelwellenrad",
+    "pt": "Roda dentada da cambota"
+  },
+  "Intermediate timing sprocket": {
+    "es": "Piñón intermedio de distribución",
+    "fr": "Pignon intermédiaire de distribution",
+    "de": "Zwischenrad des Steuertriebs",
+    "pt": "Roda dentada intermédia da distribuição"
+  },
+  "Belt tensioner": {
+    "es": "Tensor de correa",
+    "fr": "Tendeur de courroie",
+    "de": "Riemenspanner",
+    "pt": "Tensor de correia"
+  },
+  "Idler pulley": {
+    "es": "Polea guía",
+    "fr": "Galet de renvoi",
+    "de": "Umlenkrolle",
+    "pt": "Polia guia"
+  },
+  "Engine mount": {
+    "es": "Soporte del motor",
+    "fr": "Support moteur",
+    "de": "Motorlager",
+    "pt": "Apoio do motor"
+  },
+  "Turbocharger": {
+    "es": "Turbocompresor",
+    "fr": "Turbocompresseur",
+    "de": "Turbolader",
+    "pt": "Turbocompressor"
+  },
+  "Supercharger": {
+    "es": "Compresor volumétrico",
+    "fr": "Compresseur mécanique",
+    "de": "Kompressor",
+    "pt": "Compressor volumétrico"
+  },
+  "Manual transmission": {
+    "es": "Caja de cambios manual",
+    "fr": "Boîte de vitesses manuelle",
+    "de": "Schaltgetriebe",
+    "pt": "Caixa de velocidades manual"
+  },
+  "Automatic transmission": {
+    "es": "Caja de cambios automática",
+    "fr": "Boîte de vitesses automatique",
+    "de": "Automatikgetriebe",
+    "pt": "Caixa de velocidades automática"
+  },
+  "Clutch plate": {
+    "es": "Disco de embrague",
+    "fr": "Disque d’embrayage",
+    "de": "Kupplungsscheibe",
+    "pt": "Disco de embraiagem"
+  },
+  "Differential": {
+    "es": "Diferencial",
+    "fr": "Différentiel",
+    "de": "Differenzial",
+    "pt": "Diferencial"
+  },
+  "Front axle differential": {
+    "es": "Diferencial delantero",
+    "fr": "Différentiel avant",
+    "de": "Vorderachsdifferenzial",
+    "pt": "Diferencial dianteiro"
+  },
+  "Drive shaft": {
+    "es": "Árbol de transmisión",
+    "fr": "Arbre de transmission",
+    "de": "Kardanwelle",
+    "pt": "Veio de transmissão"
+  },
+  "Axle shaft": {
+    "es": "Semieje",
+    "fr": "Demi-arbre de roue",
+    "de": "Antriebswelle",
+    "pt": "Semieixo"
+  },
+  "Transfer case": {
+    "es": "Caja de transferencia",
+    "fr": "Boîte de transfert",
+    "de": "Verteilergetriebe",
+    "pt": "Caixa de transferência"
+  },
+  "Radiator": {
+    "es": "Radiador",
+    "fr": "Radiateur",
+    "de": "Kühler",
+    "pt": "Radiador"
+  },
+  "Water pump": {
+    "es": "Bomba de agua",
+    "fr": "Pompe à eau",
+    "de": "Wasserpumpe",
+    "pt": "Bomba de água"
+  },
+  "Thermostat": {
+    "es": "Termostato",
+    "fr": "Thermostat",
+    "de": "Thermostat",
+    "pt": "Termóstato"
+  },
+  "Coolant reservoir": {
+    "es": "Depósito de refrigerante",
+    "fr": "Vase d’expansion",
+    "de": "Kühlmittelausgleichsbehälter",
+    "pt": "Depósito de líquido de refrigeração"
+  },
+  "Fan shroud": {
+    "es": "Carcasa del ventilador",
+    "fr": "Carter de ventilateur",
+    "de": "Lüfterzarge",
+    "pt": "Carenagem da ventoinha"
+  },
+  "Coolant hose": {
+    "es": "Manguito de refrigerante",
+    "fr": "Durite de refroidissement",
+    "de": "Kühlmittelschlauch",
+    "pt": "Mangueira de refrigeração"
+  },
+  "Fuel injector": {
+    "es": "Inyector de combustible",
+    "fr": "Injecteur de carburant",
+    "de": "Einspritzventil",
+    "pt": "Injetor de combustível"
+  },
+  "Fuel pump assembly": {
+    "es": "Conjunto de bomba de combustible",
+    "fr": "Ensemble de pompe à carburant",
+    "de": "Kraftstoffpumpeneinheit",
+    "pt": "Conjunto da bomba de combustível"
+  },
+  "Fuel tank": {
+    "es": "Depósito de combustible",
+    "fr": "Réservoir de carburant",
+    "de": "Kraftstofftank",
+    "pt": "Depósito de combustível"
+  },
+  "Carburetor": {
+    "es": "Carburador",
+    "fr": "Carburateur",
+    "de": "Vergaser",
+    "pt": "Carburador"
+  },
+  "Intake manifold": {
+    "es": "Colector de admisión",
+    "fr": "Collecteur d’admission",
+    "de": "Ansaugkrümmer",
+    "pt": "Coletor de admissão"
+  },
+  "Engine air filter": {
+    "es": "Filtro de aire del motor",
+    "fr": "Filtre à air moteur",
+    "de": "Motorluftfilter",
+    "pt": "Filtro de ar do motor"
+  },
+  "Fuel filter": {
+    "es": "Filtro de combustible",
+    "fr": "Filtre à carburant",
+    "de": "Kraftstofffilter",
+    "pt": "Filtro de combustível"
+  },
+  "Exhaust assembly": {
+    "es": "Conjunto de escape",
+    "fr": "Ensemble d’échappement",
+    "de": "Abgasanlage",
+    "pt": "Conjunto de escape"
+  },
+  "Exhaust manifold": {
+    "es": "Colector de escape",
+    "fr": "Collecteur d’échappement",
+    "de": "Abgaskrümmer",
+    "pt": "Coletor de escape"
+  },
+  "Catalytic converter": {
+    "es": "Catalizador",
+    "fr": "Catalyseur",
+    "de": "Katalysator",
+    "pt": "Catalisador"
+  },
+  "Muffler": {
+    "es": "Silenciador",
+    "fr": "Silencieux",
+    "de": "Schalldämpfer",
+    "pt": "Silenciador"
+  },
+  "Exhaust resonator": {
+    "es": "Resonador de escape",
+    "fr": "Résonateur d’échappement",
+    "de": "Abgasresonator",
+    "pt": "Ressonador de escape"
+  },
+  "Brake booster": {
+    "es": "Servofreno",
+    "fr": "Servofrein",
+    "de": "Bremskraftverstärker",
+    "pt": "Servofreio"
+  },
+  "Brake master cylinder": {
+    "es": "Cilindro maestro de freno",
+    "fr": "Maître-cylindre de frein",
+    "de": "Hauptbremszylinder",
+    "pt": "Cilindro mestre do travão"
+  },
+  "Brake caliper": {
+    "es": "Pinza de freno",
+    "fr": "Étrier de frein",
+    "de": "Bremssattel",
+    "pt": "Pinça de travão"
+  },
+  "Brake pad": {
+    "es": "Pastilla de freno",
+    "fr": "Plaquette de frein",
+    "de": "Bremsbelag",
+    "pt": "Pastilha de travão"
+  },
+  "Brake rotor": {
+    "es": "Disco de freno",
+    "fr": "Disque de frein",
+    "de": "Bremsscheibe",
+    "pt": "Disco de travão"
+  },
+  "Braided brake hose": {
+    "es": "Latiguillo de freno trenzado",
+    "fr": "Flexible de frein tressé",
+    "de": "Stahlflex-Bremsschlauch",
+    "pt": "Tubo de travão entrançado"
+  },
+  "Steering gearbox": {
+    "es": "Caja de dirección",
+    "fr": "Boîtier de direction",
+    "de": "Lenkgetriebe",
+    "pt": "Caixa de direção"
+  },
+  "Power steering pump": {
+    "es": "Bomba de dirección asistida",
+    "fr": "Pompe de direction assistée",
+    "de": "Servolenkungspumpe",
+    "pt": "Bomba de direção assistida"
+  },
+  "Steering wheel": {
+    "es": "Volante",
+    "fr": "Volant",
+    "de": "Lenkrad",
+    "pt": "Volante"
+  },
+  "Inner tie rod": {
+    "es": "Rótula axial de dirección",
+    "fr": "Rotule axiale de direction",
+    "de": "Axialgelenk",
+    "pt": "Rótula axial de direção"
+  },
+  "Outer tie rod": {
+    "es": "Terminal de dirección",
+    "fr": "Rotule de direction",
+    "de": "Spurstangenkopf",
+    "pt": "Terminal de direção"
+  },
+  "Steering rack boot": {
+    "es": "Fuelle de cremallera",
+    "fr": "Soufflet de crémaillère",
+    "de": "Lenkmanschette",
+    "pt": "Fole da caixa de direção"
+  },
+  "Upper control arm": {
+    "es": "Brazo de suspensión superior",
+    "fr": "Bras de suspension supérieur",
+    "de": "Oberer Querlenker",
+    "pt": "Braço de suspensão superior"
+  },
+  "Lower control arm": {
+    "es": "Brazo de suspensión inferior",
+    "fr": "Bras de suspension inférieur",
+    "de": "Unterer Querlenker",
+    "pt": "Braço de suspensão inferior"
+  },
+  "Suspension control link": {
+    "es": "Tirante de suspensión",
+    "fr": "Biellette de suspension",
+    "de": "Fahrwerkslenker",
+    "pt": "Tirante de suspensão"
+  },
+  "Shock absorber": {
+    "es": "Amortiguador",
+    "fr": "Amortisseur",
+    "de": "Stoßdämpfer",
+    "pt": "Amortecedor"
+  },
+  "Front coilover": {
+    "es": "Amortiguador roscado delantero",
+    "fr": "Combiné fileté avant",
+    "de": "Vorderes Gewindefederbein",
+    "pt": "Amortecedor roscado dianteiro"
+  },
+  "Rear coilover": {
+    "es": "Amortiguador roscado trasero",
+    "fr": "Combiné fileté arrière",
+    "de": "Hinteres Gewindefederbein",
+    "pt": "Amortecedor roscado traseiro"
+  },
+  "Front stabilizer link": {
+    "es": "Bieleta estabilizadora delantera",
+    "fr": "Biellette de barre stabilisatrice avant",
+    "de": "Vordere Koppelstange",
+    "pt": "Bieleta estabilizadora dianteira"
+  },
+  "Adjustable end link": {
+    "es": "Bieleta ajustable",
+    "fr": "Biellette réglable",
+    "de": "Einstellbare Koppelstange",
+    "pt": "Bieleta ajustável"
+  },
+  "Wheel hub / ABS assembly": {
+    "es": "Conjunto de buje y ABS",
+    "fr": "Ensemble moyeu et ABS",
+    "de": "Radnaben-/ABS-Einheit",
+    "pt": "Conjunto do cubo e ABS"
+  },
+  "Tire": {
+    "es": "Neumático",
+    "fr": "Pneu",
+    "de": "Reifen",
+    "pt": "Pneu"
+  },
+  "Wheel rim": {
+    "es": "Llanta",
+    "fr": "Jante",
+    "de": "Felge",
+    "pt": "Jante"
+  },
+  "Starter motor": {
+    "es": "Motor de arranque",
+    "fr": "Démarreur",
+    "de": "Anlasser",
+    "pt": "Motor de arranque"
+  },
+  "Battery": {
+    "es": "Batería",
+    "fr": "Batterie",
+    "de": "Batterie",
+    "pt": "Bateria"
+  },
+  "Engine control module": {
+    "es": "Módulo de control del motor",
+    "fr": "Calculateur moteur",
+    "de": "Motorsteuergerät",
+    "pt": "Módulo de controlo do motor"
+  },
+  "Electric motor assembly": {
+    "es": "Conjunto de motor eléctrico",
+    "fr": "Ensemble de moteur électrique",
+    "de": "Elektromotoreinheit",
+    "pt": "Conjunto de motor elétrico"
+  },
+  "Car frame": {
+    "es": "Bastidor del coche",
+    "fr": "Châssis de voiture",
+    "de": "Fahrzeugrahmen",
+    "pt": "Chassis do automóvel"
+  },
+  "Side mirror": {
+    "es": "Retrovisor exterior",
+    "fr": "Rétroviseur extérieur",
+    "de": "Außenspiegel",
+    "pt": "Retrovisor exterior"
+  },
+  "Rear-view mirror": {
+    "es": "Retrovisor interior",
+    "fr": "Rétroviseur intérieur",
+    "de": "Innenspiegel",
+    "pt": "Retrovisor interior"
+  },
+  "Serpentine belt": {
+    "es": "Correa de accesorios",
+    "fr": "Courroie d’accessoires",
+    "de": "Keilrippenriemen",
+    "pt": "Correia de acessórios"
+  },
+  "Timing belt": {
+    "es": "Correa de distribución",
+    "fr": "Courroie de distribution",
+    "de": "Zahnriemen",
+    "pt": "Correia de distribuição"
+  },
+  "Timing chain guide": {
+    "es": "Guía de cadena de distribución",
+    "fr": "Guide de chaîne de distribution",
+    "de": "Steuerkettenführung",
+    "pt": "Guia da corrente de distribuição"
+  },
+  "Timing chain tensioner": {
+    "es": "Tensor de cadena de distribución",
+    "fr": "Tendeur de chaîne de distribution",
+    "de": "Steuerkettenspanner",
+    "pt": "Tensor da corrente de distribuição"
+  },
+  "Timing drive retaining clip": {
+    "es": "Clip de retención de distribución",
+    "fr": "Agrafe de retenue de distribution",
+    "de": "Halteklammer des Steuertriebs",
+    "pt": "Grampo de retenção da distribuição"
+  },
+  "Intake manifold gasket": {
+    "es": "Junta del colector de admisión",
+    "fr": "Joint de collecteur d’admission",
+    "de": "Ansaugkrümmerdichtung",
+    "pt": "Junta do coletor de admissão"
+  },
+  "Strut top mount / camber plate": {
+    "es": "Copela de suspensión / placa de caída",
+    "fr": "Coupelle de suspension / platine de carrossage",
+    "de": "Domlager / Sturzplatte",
+    "pt": "Apoio superior da suspensão / placa de camber"
+  },
+  "Cabin air filter": {
+    "es": "Filtro de habitáculo",
+    "fr": "Filtre d’habitacle",
+    "de": "Innenraumfilter",
+    "pt": "Filtro de habitáculo"
+  },
+  "Air filter housing": {
+    "es": "Caja del filtro de aire",
+    "fr": "Boîtier de filtre à air",
+    "de": "Luftfiltergehäuse",
+    "pt": "Caixa do filtro de ar"
+  },
+  "Ball bearing": {
+    "es": "Rodamiento de bolas",
+    "fr": "Roulement à billes",
+    "de": "Kugellager",
+    "pt": "Rolamento de esferas"
+  },
+  "Oil seal": {
+    "es": "Retén de aceite",
+    "fr": "Joint d’étanchéité d’huile",
+    "de": "Wellendichtring",
+    "pt": "Retentor de óleo"
+  },
+  "Fuel hose": {
+    "es": "Manguera de combustible",
+    "fr": "Durite de carburant",
+    "de": "Kraftstoffschlauch",
+    "pt": "Mangueira de combustível"
+  },
+  "Windscreen washer reservoir": {
+    "es": "Depósito del lavaparabrisas",
+    "fr": "Réservoir de lave-glace",
+    "de": "Scheibenwaschbehälter",
+    "pt": "Depósito do limpa-vidros"
+  },
+  "Automotive relay": {
+    "es": "Relé de automóvil",
+    "fr": "Relais automobile",
+    "de": "Kfz-Relais",
+    "pt": "Relé automóvel"
+  },
+  "Cartridge fuse": {
+    "es": "Fusible de cartucho",
+    "fr": "Fusible cartouche",
+    "de": "Patronensicherung",
+    "pt": "Fusível de cartucho"
+  },
+  "H1 headlight bulb": {
+    "es": "Bombilla de faro H1",
+    "fr": "Ampoule de phare H1",
+    "de": "H1-Scheinwerferlampe",
+    "pt": "Lâmpada de farol H1"
+  },
+  "H7 headlight bulb": {
+    "es": "Bombilla de faro H7",
+    "fr": "Ampoule de phare H7",
+    "de": "H7-Scheinwerferlampe",
+    "pt": "Lâmpada de farol H7"
+  },
+  "H11 automotive bulb": {
+    "es": "Bombilla H11",
+    "fr": "Ampoule automobile H11",
+    "de": "H11-Autolampe",
+    "pt": "Lâmpada automóvel H11"
+  },
+  "P21W bulb": {
+    "es": "Bombilla P21W",
+    "fr": "Ampoule P21W",
+    "de": "P21W-Lampe",
+    "pt": "Lâmpada P21W"
+  },
+  "PY21W amber bulb": {
+    "es": "Bombilla ámbar PY21W",
+    "fr": "Ampoule orange PY21W",
+    "de": "PY21W-Blinkerlampe",
+    "pt": "Lâmpada âmbar PY21W"
+  },
+  "W5W bulb": {
+    "es": "Bombilla W5W",
+    "fr": "Ampoule W5W",
+    "de": "W5W-Lampe",
+    "pt": "Lâmpada W5W"
+  },
+  "C5W festoon bulb": {
+    "es": "Bombilla tubular C5W",
+    "fr": "Ampoule navette C5W",
+    "de": "C5W-Soffittenlampe",
+    "pt": "Lâmpada tubular C5W"
+  },
+  "Headlight assembly": {
+    "es": "Conjunto de faro delantero",
+    "fr": "Bloc optique avant",
+    "de": "Scheinwerfereinheit",
+    "pt": "Conjunto de farol dianteiro"
+  },
+  "Tail light assembly": {
+    "es": "Conjunto de piloto trasero",
+    "fr": "Bloc optique arrière",
+    "de": "Rückleuchteneinheit",
+    "pt": "Conjunto de farolim traseiro"
+  },
+  "Wiper blade": {
+    "es": "Escobilla limpiaparabrisas",
+    "fr": "Balai d’essuie-glace",
+    "de": "Scheibenwischerblatt",
+    "pt": "Escova limpa-vidros"
+  },
+  "Windscreen": {
+    "es": "Parabrisas",
+    "fr": "Pare-brise",
+    "de": "Windschutzscheibe",
+    "pt": "Para-brisas"
+  },
+  "Bonnet / hood": {
+    "es": "Capó",
+    "fr": "Capot",
+    "de": "Motorhaube",
+    "pt": "Capô"
+  },
+  "Front door": {
+    "es": "Puerta delantera",
+    "fr": "Porte avant",
+    "de": "Vordertür",
+    "pt": "Porta dianteira"
+  },
+  "Rear door": {
+    "es": "Puerta trasera",
+    "fr": "Porte arrière",
+    "de": "Hintertür",
+    "pt": "Porta traseira"
+  },
+  "Front bumper cover": {
+    "es": "Cubierta del parachoques delantero",
+    "fr": "Habillage de pare-chocs avant",
+    "de": "Vordere Stoßfängerverkleidung",
+    "pt": "Revestimento do para-choques dianteiro"
+  },
+  "Rear bumper cover": {
+    "es": "Cubierta del parachoques trasero",
+    "fr": "Habillage de pare-chocs arrière",
+    "de": "Hintere Stoßfängerverkleidung",
+    "pt": "Revestimento do para-choques traseiro"
+  },
+  "Front wing / fender": {
+    "es": "Aleta delantera",
+    "fr": "Aile avant",
+    "de": "Vorderer Kotflügel",
+    "pt": "Guarda-lamas dianteiro"
+  },
+  "Rear wing / fender": {
+    "es": "Aleta trasera",
+    "fr": "Aile arrière",
+    "de": "Hinterer Kotflügel",
+    "pt": "Guarda-lamas traseiro"
+  },
+  "Grille": {
+    "es": "Rejilla",
+    "fr": "Calandre",
+    "de": "Kühlergrill",
+    "pt": "Grelha"
+  },
+  "Boot lid / trunk lid": {
+    "es": "Tapa del maletero",
+    "fr": "Couvercle de coffre",
+    "de": "Kofferraumdeckel",
+    "pt": "Tampa da bagageira"
+  },
+  "Exterior roof panel": {
+    "es": "Panel exterior del techo",
+    "fr": "Panneau de toit extérieur",
+    "de": "Äußeres Dachblech",
+    "pt": "Painel exterior do tejadilho"
+  },
+  "Interior roof panel / headlining": {
+    "es": "Revestimiento interior del techo",
+    "fr": "Garniture de pavillon",
+    "de": "Dachhimmel",
+    "pt": "Forro do tejadilho"
+  },
+  "Side skirt": {
+    "es": "Faldón lateral",
+    "fr": "Jupe latérale",
+    "de": "Seitenschweller",
+    "pt": "Saia lateral"
+  },
+  "Rear spoiler": {
+    "es": "Alerón trasero",
+    "fr": "Becquet arrière",
+    "de": "Heckspoiler",
+    "pt": "Spoiler traseiro"
+  }
+}

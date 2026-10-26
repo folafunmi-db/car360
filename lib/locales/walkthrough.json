@@ -1,0 +1,554 @@
+{
+  "From ignition to motion": {
+    "es": "Del encendido al movimiento",
+    "fr": "Du démarrage au mouvement",
+    "de": "Vom Start zur Fahrt",
+    "pt": "Da ignição ao movimento"
+  },
+  "A journey through the parts that turn a start request into movement.": {
+    "es": "Un recorrido por las piezas que convierten una orden de arranque en movimiento.",
+    "fr": "Un parcours à travers les pièces qui transforment une demande de démarrage en mouvement.",
+    "de": "Eine Reise durch die Teile, die aus einem Startsignal Bewegung machen.",
+    "pt": "Um percurso pelas peças que transformam um pedido de arranque em movimento."
+  },
+  "THE CAR, IN MOTION": {
+    "es": "EL COCHE EN MOVIMIENTO",
+    "fr": "LA VOITURE EN MOUVEMENT",
+    "de": "DAS AUTO IN BEWEGUNG",
+    "pt": "O AUTOMÓVEL EM MOVIMENTO"
+  },
+  "X-RAY WALKTHROUGH": {
+    "es": "RECORRIDO EN RAYOS X",
+    "fr": "PARCOURS EN TRANSPARENCE",
+    "de": "RÖNTGEN-RUNDGANG",
+    "pt": "PERCURSO EM RAIO X"
+  },
+  "Car walkthrough": {
+    "es": "Recorrido del coche",
+    "fr": "Parcours de la voiture",
+    "de": "Fahrzeugrundgang",
+    "pt": "Percurso do automóvel"
+  },
+  "Walkthrough": {
+    "es": "Recorrido",
+    "fr": "Parcours",
+    "de": "Rundgang",
+    "pt": "Percurso"
+  },
+  "Ignition to motion walkthrough": {
+    "es": "Recorrido del encendido al movimiento",
+    "fr": "Parcours du démarrage au mouvement",
+    "de": "Rundgang vom Start zur Fahrt",
+    "pt": "Percurso da ignição ao movimento"
+  },
+  "VIEW UNAVAILABLE": {
+    "es": "VISTA NO DISPONIBLE",
+    "fr": "VUE INDISPONIBLE",
+    "de": "ANSICHT NICHT VERFÜGBAR",
+    "pt": "VISTA INDISPONÍVEL"
+  },
+  "PREPARING VIEW": {
+    "es": "PREPARANDO VISTA",
+    "fr": "PRÉPARATION DE LA VUE",
+    "de": "ANSICHT WIRD VORBEREITET",
+    "pt": "A PREPARAR A VISTA"
+  },
+  "PLAYING": {
+    "es": "EN REPRODUCCIÓN",
+    "fr": "EN LECTURE",
+    "de": "LÄUFT",
+    "pt": "EM REPRODUÇÃO"
+  },
+  "PAUSED": {
+    "es": "EN PAUSA",
+    "fr": "EN PAUSE",
+    "de": "PAUSIERT",
+    "pt": "EM PAUSA"
+  },
+  "COMPLETE": {
+    "es": "COMPLETADO",
+    "fr": "TERMINÉ",
+    "de": "ABGESCHLOSSEN",
+    "pt": "CONCLUÍDO"
+  },
+  "X-ray body": {
+    "es": "Carrocería transparente",
+    "fr": "Carrosserie transparente",
+    "de": "Transparente Karosserie",
+    "pt": "Carroçaria transparente"
+  },
+  "Retry view": {
+    "es": "Reintentar vista",
+    "fr": "Réessayer la vue",
+    "de": "Ansicht erneut laden",
+    "pt": "Tentar carregar a vista"
+  },
+  "Preparing this chapter": {
+    "es": "Preparando este capítulo",
+    "fr": "Préparation de ce chapitre",
+    "de": "Kapitel wird vorbereitet",
+    "pt": "A preparar este capítulo"
+  },
+  "ENERGY PATH": {
+    "es": "RECORRIDO DE LA ENERGÍA",
+    "fr": "PARCOURS DE L’ÉNERGIE",
+    "de": "ENERGIEFLUSS",
+    "pt": "PERCURSO DA ENERGIA"
+  },
+  "Refocus this chapter": {
+    "es": "Centrar este capítulo",
+    "fr": "Recentrer ce chapitre",
+    "de": "Kapitel neu fokussieren",
+    "pt": "Centrar este capítulo"
+  },
+  "CHAPTER": {
+    "es": "CAPÍTULO",
+    "fr": "CHAPITRE",
+    "de": "KAPITEL",
+    "pt": "CAPÍTULO"
+  },
+  "Current chapter": {
+    "es": "Capítulo actual",
+    "fr": "Chapitre actuel",
+    "de": "Aktuelles Kapitel",
+    "pt": "Capítulo atual"
+  },
+  "Current chapter progress": {
+    "es": "Progreso del capítulo actual",
+    "fr": "Progression du chapitre actuel",
+    "de": "Fortschritt des aktuellen Kapitels",
+    "pt": "Progresso do capítulo atual"
+  },
+  "IN THIS VIEW": {
+    "es": "EN ESTA VISTA",
+    "fr": "DANS CETTE VUE",
+    "de": "IN DIESER ANSICHT",
+    "pt": "NESTA VISTA"
+  },
+  "The complete car schematic": {
+    "es": "El esquema completo del coche",
+    "fr": "Le schéma complet de la voiture",
+    "de": "Das vollständige Fahrzeugschema",
+    "pt": "O esquema completo do automóvel"
+  },
+  "Faded preview": {
+    "es": "Vista previa atenuada",
+    "fr": "Aperçu estompé",
+    "de": "Abgeblendete Vorschau",
+    "pt": "Pré-visualização atenuada"
+  },
+  "Final chapter": {
+    "es": "Capítulo final",
+    "fr": "Dernier chapitre",
+    "de": "Letztes Kapitel",
+    "pt": "Capítulo final"
+  },
+  "Previous chapter": {
+    "es": "Capítulo anterior",
+    "fr": "Chapitre précédent",
+    "de": "Vorheriges Kapitel",
+    "pt": "Capítulo anterior"
+  },
+  "Next chapter": {
+    "es": "Siguiente capítulo",
+    "fr": "Chapitre suivant",
+    "de": "Nächstes Kapitel",
+    "pt": "Capítulo seguinte"
+  },
+  "Play": {
+    "es": "Reproducir",
+    "fr": "Lire",
+    "de": "Abspielen",
+    "pt": "Reproduzir"
+  },
+  "Pause": {
+    "es": "Pausar",
+    "fr": "Pause",
+    "de": "Pausieren",
+    "pt": "Pausar"
+  },
+  "Replay": {
+    "es": "Repetir",
+    "fr": "Revoir",
+    "de": "Erneut abspielen",
+    "pt": "Repetir"
+  },
+  "Start walkthrough": {
+    "es": "Iniciar recorrido",
+    "fr": "Démarrer le parcours",
+    "de": "Rundgang starten",
+    "pt": "Iniciar percurso"
+  },
+  "Walkthrough chapters": {
+    "es": "Capítulos del recorrido",
+    "fr": "Chapitres du parcours",
+    "de": "Kapitel des Rundgangs",
+    "pt": "Capítulos do percurso"
+  },
+  "The whole car": {
+    "es": "Todo el coche",
+    "fr": "La voiture entière",
+    "de": "Das ganze Auto",
+    "pt": "O automóvel completo"
+  },
+  "Engine controls": {
+    "es": "Control del motor",
+    "fr": "Commandes moteur",
+    "de": "Motorsteuerung",
+    "pt": "Controlo do motor"
+  },
+  "Starter": {
+    "es": "Motor de arranque",
+    "fr": "Démarreur",
+    "de": "Anlasser",
+    "pt": "Motor de arranque"
+  },
+  "Fuel & air": {
+    "es": "Combustible y aire",
+    "fr": "Carburant et air",
+    "de": "Kraftstoff und Luft",
+    "pt": "Combustível e ar"
+  },
+  "Spark": {
+    "es": "Chispa",
+    "fr": "Étincelle",
+    "de": "Zündfunke",
+    "pt": "Faísca"
+  },
+  "Pistons & crank": {
+    "es": "Pistones y cigüeñal",
+    "fr": "Pistons et vilebrequin",
+    "de": "Kolben und Kurbelwelle",
+    "pt": "Pistões e cambota"
+  },
+  "Running engine": {
+    "es": "Motor en marcha",
+    "fr": "Moteur en marche",
+    "de": "Laufender Motor",
+    "pt": "Motor em funcionamento"
+  },
+  "Clutch & gears": {
+    "es": "Embrague y marchas",
+    "fr": "Embrayage et rapports",
+    "de": "Kupplung und Gänge",
+    "pt": "Embraiagem e mudanças"
+  },
+  "On the road": {
+    "es": "En la carretera",
+    "fr": "Sur la route",
+    "de": "Auf der Straße",
+    "pt": "Na estrada"
+  },
+  "Petrol engine · manual transmission · rear-wheel drive. Steps separate processes that overlap in a real car. Motion is slowed for learning.": {
+    "es": "Motor de gasolina · caja manual · tracción trasera. Los pasos separan procesos que coinciden en un coche real. El movimiento se ralentiza para aprender.",
+    "fr": "Moteur essence · boîte manuelle · propulsion arrière. Les étapes séparent des processus simultanés dans une vraie voiture. Le mouvement est ralenti pour apprendre.",
+    "de": "Benzinmotor · Schaltgetriebe · Hinterradantrieb. Die Schritte trennen Vorgänge, die im echten Auto gleichzeitig ablaufen. Die Bewegung ist zum Lernen verlangsamt.",
+    "pt": "Motor a gasolina · caixa manual · tração traseira. Os passos separam processos que se sobrepõem num automóvel real. O movimento é abrandado para facilitar a aprendizagem."
+  },
+  "Drag to orbit and pause": {
+    "es": "Arrastra para girar y pausar",
+    "fr": "Faites glisser pour tourner et mettre en pause",
+    "de": "Ziehen zum Drehen und Pausieren",
+    "pt": "Arraste para rodar e pausar"
+  },
+  "Read the full walkthrough": {
+    "es": "Leer el recorrido completo",
+    "fr": "Lire le parcours complet",
+    "de": "Vollständigen Rundgang lesen",
+    "pt": "Ler o percurso completo"
+  },
+  "3D model credits": {
+    "es": "Créditos de modelos 3D",
+    "fr": "Crédits des modèles 3D",
+    "de": "Quellen der 3D-Modelle",
+    "pt": "Créditos dos modelos 3D"
+  },
+  "THE WHOLE PICTURE": {
+    "es": "LA VISIÓN COMPLETA",
+    "fr": "LA VUE D’ENSEMBLE",
+    "de": "DAS GESAMTBILD",
+    "pt": "A VISÃO COMPLETA"
+  },
+  "ELECTRICAL SUPPLY": {
+    "es": "SUMINISTRO ELÉCTRICO",
+    "fr": "ALIMENTATION ÉLECTRIQUE",
+    "de": "STROMVERSORGUNG",
+    "pt": "ALIMENTAÇÃO ELÉTRICA"
+  },
+  "ENGINE MANAGEMENT": {
+    "es": "GESTIÓN DEL MOTOR",
+    "fr": "GESTION MOTEUR",
+    "de": "MOTORSTEUERUNG",
+    "pt": "GESTÃO DO MOTOR"
+  },
+  "CRANKING": {
+    "es": "GIRO DE ARRANQUE",
+    "fr": "ENTRAÎNEMENT AU DÉMARRAGE",
+    "de": "ANLASSVORGANG",
+    "pt": "ROTAÇÃO DE ARRANQUE"
+  },
+  "MIXTURE PREPARATION": {
+    "es": "PREPARACIÓN DE LA MEZCLA",
+    "fr": "PRÉPARATION DU MÉLANGE",
+    "de": "GEMISCHAUFBEREITUNG",
+    "pt": "PREPARAÇÃO DA MISTURA"
+  },
+  "IGNITION": {
+    "es": "ENCENDIDO",
+    "fr": "ALLUMAGE",
+    "de": "ZÜNDUNG",
+    "pt": "IGNIÇÃO"
+  },
+  "INSIDE THE ENGINE": {
+    "es": "DENTRO DEL MOTOR",
+    "fr": "DANS LE MOTEUR",
+    "de": "IM MOTOR",
+    "pt": "DENTRO DO MOTOR"
+  },
+  "SELF-SUSTAINING OPERATION": {
+    "es": "FUNCIONAMIENTO AUTÓNOMO",
+    "fr": "FONCTIONNEMENT AUTONOME",
+    "de": "SELBSTSTÄNDIGER MOTORLAUF",
+    "pt": "FUNCIONAMENTO AUTÓNOMO"
+  },
+  "CLUTCH & TRANSMISSION": {
+    "es": "EMBRAGUE Y CAJA DE CAMBIOS",
+    "fr": "EMBRAYAGE ET BOÎTE DE VITESSES",
+    "de": "KUPPLUNG UND GETRIEBE",
+    "pt": "EMBRAIAGEM E CAIXA DE VELOCIDADES"
+  },
+  "PROPELLER SHAFT": {
+    "es": "ÁRBOL DE TRANSMISIÓN",
+    "fr": "ARBRE DE TRANSMISSION",
+    "de": "KARDANWELLE",
+    "pt": "VEIO DE TRANSMISSÃO"
+  },
+  "DIFFERENTIAL & HALF-SHAFTS": {
+    "es": "DIFERENCIAL Y SEMIEJES",
+    "fr": "DIFFÉRENTIEL ET DEMI-ARBRES",
+    "de": "DIFFERENZIAL UND ANTRIEBSWELLEN",
+    "pt": "DIFERENCIAL E SEMIEIXOS"
+  },
+  "TRACTION & MOTION": {
+    "es": "TRACCIÓN Y MOVIMIENTO",
+    "fr": "ADHÉRENCE ET MOUVEMENT",
+    "de": "HAFTUNG UND BEWEGUNG",
+    "pt": "ADERÊNCIA E MOVIMENTO"
+  },
+  "One car. A chain of events.": {
+    "es": "Un coche. Una cadena de acontecimientos.",
+    "fr": "Une voiture. Une chaîne d’événements.",
+    "de": "Ein Auto. Eine Kette von Vorgängen.",
+    "pt": "Um automóvel. Uma sequência de acontecimentos."
+  },
+  "Follow the energy from a start request to the tyres meeting the road. We’ll move inside the car and reveal each part as it comes into the story.": {
+    "es": "Sigue la energía desde la orden de arranque hasta los neumáticos en la carretera. Entraremos en el coche y mostraremos cada pieza cuando llegue su momento.",
+    "fr": "Suivez l’énergie depuis la demande de démarrage jusqu’aux pneus sur la route. Nous entrerons dans la voiture pour révéler chaque pièce au fil du parcours.",
+    "de": "Verfolge die Energie vom Startsignal bis zu den Reifen auf der Straße. Wir gehen ins Auto hinein und zeigen jedes Teil, sobald es an der Reihe ist.",
+    "pt": "Siga a energia desde o pedido de arranque até aos pneus na estrada. Entraremos no automóvel e revelaremos cada peça quando chegar a sua vez."
+  },
+  "Ready to start": {
+    "es": "Listo para arrancar",
+    "fr": "Prêt à démarrer",
+    "de": "Bereit zum Start",
+    "pt": "Pronto para arrancar"
+  },
+  "It begins with stored energy.": {
+    "es": "Todo empieza con energía almacenada.",
+    "fr": "Tout commence par l’énergie stockée.",
+    "de": "Es beginnt mit gespeicherter Energie.",
+    "pt": "Tudo começa com energia armazenada."
+  },
+  "The battery supplies electrical energy for the starter and the car’s controls. Turning the key or pressing Start requests the starting sequence.": {
+    "es": "La batería suministra energía eléctrica al motor de arranque y a los controles del coche. Girar la llave o pulsar el botón de arranque solicita la secuencia de puesta en marcha.",
+    "fr": "La batterie fournit l’énergie électrique au démarreur et aux commandes du véhicule. Tourner la clé ou appuyer sur le bouton de démarrage lance la demande de mise en route.",
+    "de": "Die Batterie liefert elektrische Energie für den Anlasser und die Steuergeräte. Das Drehen des Schlüssels oder Drücken der Starttaste fordert den Startvorgang an.",
+    "pt": "A bateria fornece energia elétrica ao motor de arranque e aos controlos do automóvel. Rodar a chave ou premir o botão de arranque inicia o pedido da sequência de arranque."
+  },
+  "Stored chemical energy → electricity": {
+    "es": "Energía química almacenada → electricidad",
+    "fr": "Énergie chimique stockée → électricité",
+    "de": "Gespeicherte chemische Energie → Strom",
+    "pt": "Energia química armazenada → eletricidade"
+  },
+  "The engine’s controls wake up.": {
+    "es": "Se activa el control del motor.",
+    "fr": "Les commandes du moteur s’activent.",
+    "de": "Die Motorsteuerung wird aktiv.",
+    "pt": "O controlo do motor é ativado."
+  },
+  "The engine control module coordinates fuel delivery and ignition using sensor inputs. Starting also depends on the vehicle’s safety and authorisation checks.": {
+    "es": "El módulo de control del motor coordina el combustible y el encendido con datos de los sensores. El arranque también depende de las comprobaciones de seguridad y autorización del vehículo.",
+    "fr": "Le calculateur moteur coordonne l’alimentation en carburant et l’allumage à partir des capteurs. Le démarrage dépend aussi des contrôles de sécurité et d’autorisation du véhicule.",
+    "de": "Das Motorsteuergerät koordiniert Kraftstoffzufuhr und Zündung anhand von Sensorsignalen. Der Start hängt auch von den Sicherheits- und Freigabeprüfungen des Fahrzeugs ab.",
+    "pt": "O módulo de controlo do motor coordena a alimentação de combustível e a ignição com dados dos sensores. O arranque também depende das verificações de segurança e autorização do veículo."
+  },
+  "Start request → coordinated control": {
+    "es": "Orden de arranque → control coordinado",
+    "fr": "Demande de démarrage → commande coordonnée",
+    "de": "Startsignal → koordinierte Steuerung",
+    "pt": "Pedido de arranque → controlo coordenado"
+  },
+  "Electricity turns the engine.": {
+    "es": "La electricidad hace girar el motor.",
+    "fr": "L’électricité entraîne le moteur.",
+    "de": "Strom dreht den Motor.",
+    "pt": "A eletricidade faz girar o motor."
+  },
+  "The starter’s pinion engages the flywheel ring gear. The starter turns the crankshaft so the engine can begin drawing in air and completing its first cycles.": {
+    "es": "El piñón del motor de arranque engrana con la corona del volante motor. Hace girar el cigüeñal para que el motor aspire aire y complete sus primeros ciclos.",
+    "fr": "Le pignon du démarreur s’engrène sur la couronne du volant moteur. Le démarreur entraîne le vilebrequin pour que le moteur aspire de l’air et effectue ses premiers cycles.",
+    "de": "Das Anlasserritzel greift in den Zahnkranz des Schwungrads. Der Anlasser dreht die Kurbelwelle, damit der Motor Luft ansaugen und seine ersten Arbeitsspiele durchlaufen kann.",
+    "pt": "O pinhão do motor de arranque engrena na cremalheira do volante do motor. Faz girar a cambota para o motor começar a admitir ar e completar os primeiros ciclos."
+  },
+  "Electricity → initial rotation": {
+    "es": "Electricidad → giro inicial",
+    "fr": "Électricité → rotation initiale",
+    "de": "Strom → erste Drehung",
+    "pt": "Eletricidade → rotação inicial"
+  },
+  "Fuel and air reach the engine.": {
+    "es": "El combustible y el aire llegan al motor.",
+    "fr": "Le carburant et l’air arrivent au moteur.",
+    "de": "Kraftstoff und Luft erreichen den Motor.",
+    "pt": "O combustível e o ar chegam ao motor."
+  },
+  "The fuel pump supplies fuel from the tank. Injectors meter it into the engine’s intake or cylinders, where it mixes with air. This overlaps with cranking in a real start.": {
+    "es": "La bomba lleva combustible desde el depósito. Los inyectores lo dosifican en la admisión o en los cilindros, donde se mezcla con aire. En un arranque real esto coincide con el giro del motor.",
+    "fr": "La pompe apporte le carburant du réservoir. Les injecteurs le dosent dans l’admission ou les cylindres, où il se mélange à l’air. Au démarrage réel, cela se produit pendant l’entraînement du moteur.",
+    "de": "Die Kraftstoffpumpe fördert Kraftstoff aus dem Tank. Einspritzventile dosieren ihn in den Ansaugtrakt oder die Zylinder, wo er sich mit Luft mischt. Beim echten Start geschieht dies während des Anlassens.",
+    "pt": "A bomba fornece combustível a partir do depósito. Os injetores doseiam-no na admissão ou nos cilindros, onde se mistura com ar. Num arranque real, isto acontece durante a rotação de arranque."
+  },
+  "Fuel supply → metered mixture": {
+    "es": "Suministro de combustible → mezcla dosificada",
+    "fr": "Alimentation en carburant → mélange dosé",
+    "de": "Kraftstoffzufuhr → dosiertes Gemisch",
+    "pt": "Alimentação de combustível → mistura doseada"
+  },
+  "A spark starts combustion.": {
+    "es": "Una chispa inicia la combustión.",
+    "fr": "Une étincelle déclenche la combustion.",
+    "de": "Ein Funke startet die Verbrennung.",
+    "pt": "Uma faísca inicia a combustão."
+  },
+  "An ignition coil raises the voltage supplied to the spark plug. At the right moment, the spark ignites the compressed air–fuel mixture. Diesel engines start combustion differently.": {
+    "es": "La bobina eleva la tensión que llega a la bujía. En el momento adecuado, la chispa enciende la mezcla comprimida de aire y combustible. Los motores diésel inician la combustión de otra forma.",
+    "fr": "Une bobine élève la tension fournie à la bougie. Au bon moment, l’étincelle enflamme le mélange air-carburant comprimé. Les moteurs diesel déclenchent la combustion autrement.",
+    "de": "Eine Zündspule erhöht die Spannung an der Zündkerze. Im richtigen Moment entzündet der Funke das verdichtete Luft-Kraftstoff-Gemisch. Dieselmotoren leiten die Verbrennung anders ein.",
+    "pt": "Uma bobina aumenta a tensão fornecida à vela. No momento certo, a faísca inflama a mistura comprimida de ar e combustível. Os motores diesel iniciam a combustão de outra forma."
+  },
+  "Electrical spark → combustion": {
+    "es": "Chispa eléctrica → combustión",
+    "fr": "Étincelle électrique → combustion",
+    "de": "Zündfunke → Verbrennung",
+    "pt": "Faísca elétrica → combustão"
+  },
+  "Pressure becomes rotation.": {
+    "es": "La presión se convierte en giro.",
+    "fr": "La pression devient rotation.",
+    "de": "Druck wird zu Drehung.",
+    "pt": "A pressão transforma-se em rotação."
+  },
+  "Combustion pressure pushes a piston down. Its connecting rod acts on the crankshaft, turning that force into rotation. The other strokes prepare the cylinder for the next power stroke.": {
+    "es": "La presión de combustión empuja el pistón hacia abajo. La biela actúa sobre el cigüeñal y convierte la fuerza en giro. Los demás tiempos preparan el cilindro para el siguiente tiempo de expansión.",
+    "fr": "La pression de combustion pousse le piston vers le bas. La bielle agit sur le vilebrequin et transforme cette force en rotation. Les autres temps préparent le cylindre à la prochaine détente.",
+    "de": "Der Verbrennungsdruck drückt einen Kolben nach unten. Seine Pleuelstange wirkt auf die Kurbelwelle und wandelt die Kraft in Drehung um. Die anderen Takte bereiten den Zylinder auf den nächsten Arbeitstakt vor.",
+    "pt": "A pressão da combustão empurra o pistão para baixo. A biela atua na cambota e transforma essa força em rotação. Os restantes tempos preparam o cilindro para o próximo tempo de expansão."
+  },
+  "Combustion pressure → crankshaft torque": {
+    "es": "Presión de combustión → par del cigüeñal",
+    "fr": "Pression de combustion → couple au vilebrequin",
+    "de": "Verbrennungsdruck → Kurbelwellendrehmoment",
+    "pt": "Pressão de combustão → binário na cambota"
+  },
+  "The engine takes over.": {
+    "es": "El motor continúa por sí solo.",
+    "fr": "Le moteur prend le relais.",
+    "de": "Der Motor übernimmt.",
+    "pt": "O motor assume o funcionamento."
+  },
+  "With repeated combustion cycles, the engine keeps running and the starter disengages. A belt drives the alternator, which supplies electrical loads and replenishes the battery.": {
+    "es": "Los ciclos de combustión mantienen el motor en marcha y el arranque se desacopla. Una correa acciona el alternador, que alimenta los equipos eléctricos y recarga la batería.",
+    "fr": "Les cycles de combustion maintiennent le moteur en marche et le démarreur se désengage. Une courroie entraîne l’alternateur, qui alimente les équipements et recharge la batterie.",
+    "de": "Durch wiederholte Verbrennungszyklen läuft der Motor weiter, und der Anlasser spurt aus. Ein Riemen treibt die Lichtmaschine an, die elektrische Verbraucher versorgt und die Batterie nachlädt.",
+    "pt": "Os ciclos de combustão mantêm o motor em funcionamento e o motor de arranque desengata. Uma correia aciona o alternador, que alimenta os equipamentos elétricos e recarrega a bateria."
+  },
+  "Fuel → rotation + electrical supply": {
+    "es": "Combustible → giro y suministro eléctrico",
+    "fr": "Carburant → rotation et alimentation électrique",
+    "de": "Kraftstoff → Drehung und Stromversorgung",
+    "pt": "Combustível → rotação e alimentação elétrica"
+  },
+  "Connect the engine to a gear.": {
+    "es": "Conecta el motor a una marcha.",
+    "fr": "Reliez le moteur à un rapport.",
+    "de": "Verbinde den Motor mit einem Gang.",
+    "pt": "Ligue o motor a uma mudança."
+  },
+  "The driver selects a gear and progressively engages the clutch. The clutch connects the engine to the gearbox; its selected ratio trades rotational speed against torque. An automatic uses a different coupling arrangement.": {
+    "es": "El conductor selecciona una marcha y acopla el embrague gradualmente. El embrague conecta el motor a la caja; la relación elegida intercambia velocidad de giro por par. Una caja automática usa otro sistema de acoplamiento.",
+    "fr": "Le conducteur choisit un rapport et embraye progressivement. L’embrayage relie le moteur à la boîte ; le rapport choisi échange vitesse de rotation contre couple. Une boîte automatique utilise un autre couplage.",
+    "de": "Der Fahrer wählt einen Gang und kuppelt allmählich ein. Die Kupplung verbindet Motor und Getriebe; die gewählte Übersetzung tauscht Drehzahl gegen Drehmoment. Eine Automatik nutzt eine andere Kopplung.",
+    "pt": "O condutor seleciona uma mudança e acopla a embraiagem progressivamente. A embraiagem liga o motor à caixa; a relação escolhida troca velocidade de rotação por binário. Uma caixa automática usa outro acoplamento."
+  },
+  "Engine torque → selected gear ratio": {
+    "es": "Par del motor → relación de cambio elegida",
+    "fr": "Couple moteur → rapport sélectionné",
+    "de": "Motordrehmoment → gewählte Übersetzung",
+    "pt": "Binário do motor → relação de transmissão selecionada"
+  },
+  "Carry the rotation rearward.": {
+    "es": "Lleva el giro hacia atrás.",
+    "fr": "Transmettez la rotation vers l’arrière.",
+    "de": "Leite die Drehung nach hinten.",
+    "pt": "Leve a rotação para trás."
+  },
+  "In this rear-wheel-drive layout, the propeller shaft carries rotation from the gearbox along the car to the rear differential. Front-wheel-drive cars arrange this path differently.": {
+    "es": "En esta disposición de tracción trasera, el árbol de transmisión lleva el giro desde la caja al diferencial trasero. Los coches de tracción delantera organizan este recorrido de otra forma.",
+    "fr": "Dans cette architecture à propulsion arrière, l’arbre de transmission transmet la rotation de la boîte au différentiel arrière. Les voitures à traction avant suivent un autre parcours.",
+    "de": "Bei diesem Hinterradantrieb überträgt die Kardanwelle die Drehung vom Getriebe längs durch das Auto zum hinteren Differenzial. Bei Frontantrieb ist dieser Weg anders aufgebaut.",
+    "pt": "Nesta configuração de tração traseira, o veio de transmissão leva a rotação da caixa ao diferencial traseiro. Os automóveis de tração dianteira organizam este percurso de outra forma."
+  },
+  "Gearbox output → rear axle": {
+    "es": "Salida de la caja → eje trasero",
+    "fr": "Sortie de boîte → essieu arrière",
+    "de": "Getriebeausgang → Hinterachse",
+    "pt": "Saída da caixa → eixo traseiro"
+  },
+  "Share torque between the wheels.": {
+    "es": "Reparte el par entre las ruedas.",
+    "fr": "Répartissez le couple entre les roues.",
+    "de": "Verteile das Drehmoment auf die Räder.",
+    "pt": "Distribua o binário pelas rodas."
+  },
+  "The rear differential turns the drive toward the wheels. It lets the left and right wheels rotate at different speeds in a turn. Half-shafts carry torque from it to each driven wheel.": {
+    "es": "El diferencial trasero dirige la transmisión hacia las ruedas. Permite que giren a distintas velocidades en las curvas. Los semiejes llevan el par a cada rueda motriz.",
+    "fr": "Le différentiel arrière dirige la transmission vers les roues. Il permet aux roues gauche et droite de tourner à des vitesses différentes en virage. Les demi-arbres transmettent le couple à chaque roue motrice.",
+    "de": "Das hintere Differenzial lenkt den Antrieb zu den Rädern um. Es erlaubt unterschiedliche Drehzahlen links und rechts in einer Kurve. Antriebswellen übertragen das Drehmoment auf jedes angetriebene Rad.",
+    "pt": "O diferencial traseiro direciona a transmissão para as rodas. Permite que as rodas esquerda e direita rodem a velocidades diferentes numa curva. Os semieixos levam o binário a cada roda motriz."
+  },
+  "One input → two driven wheel paths": {
+    "es": "Una entrada → dos ruedas motrices",
+    "fr": "Une entrée → deux roues motrices",
+    "de": "Ein Eingang → zwei Antriebswege",
+    "pt": "Uma entrada → duas rodas motrizes"
+  },
+  "The road moves the car forward.": {
+    "es": "La carretera impulsa el coche hacia delante.",
+    "fr": "La route fait avancer la voiture.",
+    "de": "Die Straße bewegt das Auto vorwärts.",
+    "pt": "A estrada faz o automóvel avançar."
+  },
+  "Drive torque turns the rear tyres. With grip, they push backward on the road, and the road pushes the car forward. The front wheels roll with the car. This is the final link from stored fuel to motion.": {
+    "es": "El par hace girar los neumáticos traseros. Con adherencia, empujan la carretera hacia atrás y esta impulsa el coche hacia delante. Las ruedas delanteras ruedan con él. Es el último eslabón entre el combustible almacenado y el movimiento.",
+    "fr": "Le couple fait tourner les pneus arrière. Avec de l’adhérence, ils poussent la route vers l’arrière, et celle-ci pousse la voiture vers l’avant. Les roues avant roulent avec la voiture. C’est le dernier lien entre le carburant stocké et le mouvement.",
+    "de": "Das Antriebsmoment dreht die Hinterreifen. Mit Haftung drücken sie die Straße nach hinten, und die Straße schiebt das Auto nach vorn. Die Vorderräder rollen mit. Das ist das letzte Glied zwischen gespeichertem Kraftstoff und Bewegung.",
+    "pt": "O binário faz girar os pneus traseiros. Com aderência, empurram a estrada para trás e a estrada empurra o automóvel para a frente. As rodas dianteiras rolam com ele. É o último elo entre o combustível armazenado e o movimento."
+  },
+  "Wheel torque + grip → forward motion": {
+    "es": "Par en las ruedas y adherencia → avance",
+    "fr": "Couple aux roues et adhérence → mouvement",
+    "de": "Raddrehmoment und Haftung → Vorwärtsbewegung",
+    "pt": "Binário nas rodas e aderência → avanço"
+  }
+}

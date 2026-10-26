@@ -1,0 +1,998 @@
+{
+  "A piston transfers pressure from combustion to the connecting rod.": {
+    "es": "Un pistón transmite la presión de combustión a la biela.",
+    "fr": "Un piston transmet la pression de combustion à la bielle.",
+    "de": "Ein Kolben überträgt den Verbrennungsdruck auf die Pleuelstange.",
+    "pt": "Um pistão transmite a pressão da combustão à biela."
+  },
+  "The crankshaft converts the pistons’ reciprocating motion into rotation.": {
+    "es": "El cigüeñal convierte el movimiento alternativo de los pistones en giro.",
+    "fr": "Le vilebrequin transforme le mouvement alternatif des pistons en rotation.",
+    "de": "Die Kurbelwelle wandelt die Hubbewegung der Kolben in Drehung um.",
+    "pt": "A cambota converte o movimento alternado dos pistões em rotação."
+  },
+  "A camshaft controls when the engine valves open.": {
+    "es": "El árbol de levas controla cuándo se abren las válvulas del motor.",
+    "fr": "L’arbre à cames commande l’ouverture des soupapes du moteur.",
+    "de": "Eine Nockenwelle steuert, wann die Motorventile öffnen.",
+    "pt": "A árvore de cames controla quando as válvulas do motor abrem."
+  },
+  "The cylinder head closes the top of the cylinders and carries intake and exhaust passages.": {
+    "es": "La culata cierra los cilindros por arriba y contiene conductos de admisión y escape.",
+    "fr": "La culasse ferme le haut des cylindres et contient les conduits d’admission et d’échappement.",
+    "de": "Der Zylinderkopf verschließt die Zylinder oben und enthält Einlass- und Auslasskanäle.",
+    "pt": "A cabeça do motor fecha o topo dos cilindros e contém condutas de admissão e escape."
+  },
+  "A flywheel stores rotational energy to smooth changes in engine speed.": {
+    "es": "El volante motor almacena energía de giro para suavizar los cambios de velocidad del motor.",
+    "fr": "Le volant moteur stocke de l’énergie de rotation pour atténuer les variations de régime.",
+    "de": "Ein Schwungrad speichert Rotationsenergie und glättet Änderungen der Motordrehzahl.",
+    "pt": "O volante do motor armazena energia de rotação para suavizar as variações de velocidade do motor."
+  },
+  "A rocker arm transfers valve-train movement to a valve.": {
+    "es": "El balancín transmite el movimiento de la distribución a una válvula.",
+    "fr": "Le culbuteur transmet le mouvement de la distribution à une soupape.",
+    "de": "Ein Kipphebel überträgt die Bewegung des Ventiltriebs auf ein Ventil.",
+    "pt": "O balanceiro transmite o movimento da distribuição a uma válvula."
+  },
+  "A valve lifter follows the camshaft profile and transfers its movement through the valve train.": {
+    "es": "El taqué sigue el perfil de la leva y transmite su movimiento al mecanismo de válvulas.",
+    "fr": "Le poussoir suit le profil de la came et transmet son mouvement à la distribution.",
+    "de": "Ein Ventilstößel folgt dem Nockenprofil und überträgt die Bewegung im Ventiltrieb.",
+    "pt": "O tucho segue o perfil da came e transmite o movimento pelo mecanismo das válvulas."
+  },
+  "A head gasket seals the joint between the engine block and cylinder head.": {
+    "es": "La junta de culata sella la unión entre el bloque y la culata.",
+    "fr": "Le joint de culasse assure l’étanchéité entre le bloc moteur et la culasse.",
+    "de": "Die Zylinderkopfdichtung dichtet die Verbindung zwischen Motorblock und Zylinderkopf ab.",
+    "pt": "A junta da cabeça do motor veda a união entre o bloco e a cabeça."
+  },
+  "An oil pump circulates lubricating oil through the engine.": {
+    "es": "La bomba de aceite hace circular lubricante por el motor.",
+    "fr": "La pompe à huile fait circuler le lubrifiant dans le moteur.",
+    "de": "Eine Ölpumpe lässt Schmieröl durch den Motor zirkulieren.",
+    "pt": "A bomba de óleo faz circular lubrificante pelo motor."
+  },
+  "An oil filter removes suspended particles from circulating engine oil.": {
+    "es": "El filtro de aceite retiene partículas del aceite que circula por el motor.",
+    "fr": "Le filtre à huile retient les particules dans l’huile en circulation.",
+    "de": "Ein Ölfilter entfernt Schwebstoffe aus dem zirkulierenden Motoröl.",
+    "pt": "O filtro de óleo remove partículas do óleo que circula no motor."
+  },
+  "The oil pan encloses the bottom of the engine and collects returning oil.": {
+    "es": "El cárter cierra la parte inferior del motor y recoge el aceite que retorna.",
+    "fr": "Le carter d’huile ferme le bas du moteur et recueille l’huile de retour.",
+    "de": "Die Ölwanne schließt den Motor unten ab und sammelt zurückfließendes Öl.",
+    "pt": "O cárter fecha a parte inferior do motor e recolhe o óleo de retorno."
+  },
+  "A spark plug initiates combustion in a spark-ignition engine.": {
+    "es": "La bujía inicia la combustión en un motor de encendido por chispa.",
+    "fr": "La bougie déclenche la combustion dans un moteur à allumage commandé.",
+    "de": "Eine Zündkerze leitet die Verbrennung in einem Ottomotor ein.",
+    "pt": "A vela inicia a combustão num motor de ignição por faísca."
+  },
+  "A timing chain synchronizes the crankshaft and camshaft.": {
+    "es": "La cadena de distribución sincroniza el cigüeñal y el árbol de levas.",
+    "fr": "La chaîne de distribution synchronise le vilebrequin et l’arbre à cames.",
+    "de": "Eine Steuerkette synchronisiert Kurbelwelle und Nockenwelle.",
+    "pt": "A corrente de distribuição sincroniza a cambota e a árvore de cames."
+  },
+  "The camshaft sprocket receives rotation from the timing chain.": {
+    "es": "El piñón del árbol de levas recibe el giro de la cadena de distribución.",
+    "fr": "Le pignon d’arbre à cames reçoit la rotation de la chaîne de distribution.",
+    "de": "Das Nockenwellenrad wird von der Steuerkette angetrieben.",
+    "pt": "A roda dentada da árvore de cames recebe a rotação da corrente de distribuição."
+  },
+  "The crankshaft sprocket drives the engine timing chain.": {
+    "es": "El piñón del cigüeñal acciona la cadena de distribución.",
+    "fr": "Le pignon de vilebrequin entraîne la chaîne de distribution.",
+    "de": "Das Kurbelwellenrad treibt die Steuerkette an.",
+    "pt": "A roda dentada da cambota aciona a corrente de distribuição."
+  },
+  "An intermediate timing sprocket redirects or transfers motion within a timing drive.": {
+    "es": "El piñón intermedio redirige o transmite movimiento en la distribución.",
+    "fr": "Le pignon intermédiaire dévie ou transmet le mouvement dans la distribution.",
+    "de": "Ein Zwischenrad lenkt Bewegung im Steuertrieb um oder überträgt sie.",
+    "pt": "Uma roda dentada intermédia redireciona ou transmite movimento na distribuição."
+  },
+  "A belt tensioner maintains tension in an accessory drive belt.": {
+    "es": "El tensor mantiene la tensión de la correa de accesorios.",
+    "fr": "Le tendeur maintient la tension de la courroie d’accessoires.",
+    "de": "Ein Riemenspanner hält die Spannung des Nebenaggregateriemens.",
+    "pt": "O tensor mantém a tensão da correia de acessórios."
+  },
+  "An idler pulley guides a drive belt along its intended path.": {
+    "es": "La polea guía dirige la correa por su recorrido previsto.",
+    "fr": "Le galet de renvoi guide la courroie sur son parcours.",
+    "de": "Eine Umlenkrolle führt den Riemen auf seinem vorgesehenen Weg.",
+    "pt": "A polia guia orienta a correia pelo percurso previsto."
+  },
+  "An engine mount supports the engine and helps limit vibration transmitted to the body.": {
+    "es": "El soporte sostiene el motor y limita las vibraciones que llegan a la carrocería.",
+    "fr": "Le support soutient le moteur et limite les vibrations transmises à la carrosserie.",
+    "de": "Ein Motorlager trägt den Motor und begrenzt Vibrationen an der Karosserie.",
+    "pt": "O apoio sustenta o motor e limita as vibrações transmitidas à carroçaria."
+  },
+  "A turbocharger uses exhaust energy to increase the pressure of incoming air.": {
+    "es": "El turbocompresor aprovecha la energía del escape para aumentar la presión del aire de admisión.",
+    "fr": "Le turbocompresseur utilise l’énergie des gaz d’échappement pour augmenter la pression d’admission.",
+    "de": "Ein Turbolader nutzt Abgasenergie, um den Druck der Ansaugluft zu erhöhen.",
+    "pt": "O turbocompressor usa energia do escape para aumentar a pressão do ar admitido."
+  },
+  "A supercharger compresses intake air using mechanical drive from the engine.": {
+    "es": "El compresor volumétrico comprime aire de admisión mediante un accionamiento mecánico del motor.",
+    "fr": "Le compresseur mécanique comprime l’air d’admission grâce à un entraînement par le moteur.",
+    "de": "Ein Kompressor verdichtet Ansaugluft durch mechanischen Antrieb vom Motor.",
+    "pt": "O compressor volumétrico comprime o ar de admissão por acionamento mecânico do motor."
+  },
+  "A manual transmission provides selectable ratios between engine and drivetrain.": {
+    "es": "La caja manual ofrece relaciones seleccionables entre el motor y la transmisión.",
+    "fr": "La boîte manuelle propose des rapports sélectionnables entre le moteur et les roues.",
+    "de": "Ein Schaltgetriebe bietet wählbare Übersetzungen zwischen Motor und Antrieb.",
+    "pt": "A caixa manual oferece relações selecionáveis entre o motor e a transmissão."
+  },
+  "An automatic transmission changes drive ratios without manual gear selection at every shift.": {
+    "es": "La caja automática cambia las relaciones sin elegir manualmente cada marcha.",
+    "fr": "La boîte automatique change les rapports sans sélection manuelle à chaque passage.",
+    "de": "Ein Automatikgetriebe wechselt Übersetzungen ohne manuelle Gangwahl bei jedem Schaltvorgang.",
+    "pt": "A caixa automática muda as relações sem seleção manual a cada mudança."
+  },
+  "A clutch plate helps connect or disconnect engine rotation from a manual transmission.": {
+    "es": "El disco de embrague ayuda a conectar o desconectar el motor de una caja manual.",
+    "fr": "Le disque d’embrayage relie ou sépare la rotation du moteur et de la boîte manuelle.",
+    "de": "Eine Kupplungsscheibe verbindet oder trennt die Motordrehung vom Schaltgetriebe.",
+    "pt": "O disco de embraiagem ajuda a ligar ou desligar o motor de uma caixa manual."
+  },
+  "A differential lets driven wheels rotate at different speeds while receiving torque.": {
+    "es": "El diferencial permite que las ruedas motrices giren a distintas velocidades mientras reciben par.",
+    "fr": "Le différentiel permet aux roues motrices de tourner à des vitesses différentes en recevant du couple.",
+    "de": "Ein Differenzial erlaubt unterschiedliche Drehzahlen der angetriebenen Räder bei der Drehmomentübertragung.",
+    "pt": "O diferencial permite que as rodas motrizes rodem a velocidades diferentes enquanto recebem binário."
+  },
+  "A front axle differential distributes drive to the front wheels while allowing different wheel speeds.": {
+    "es": "El diferencial delantero reparte la fuerza entre las ruedas delanteras y permite distintas velocidades.",
+    "fr": "Le différentiel avant répartit l’entraînement entre les roues avant en permettant des vitesses différentes.",
+    "de": "Ein Vorderachsdifferenzial verteilt den Antrieb auf die Vorderräder und erlaubt unterschiedliche Drehzahlen.",
+    "pt": "O diferencial dianteiro distribui a tração pelas rodas dianteiras, permitindo velocidades diferentes."
+  },
+  "A drive shaft carries rotation between separated drivetrain units.": {
+    "es": "El árbol de transmisión lleva el giro entre unidades separadas de la transmisión.",
+    "fr": "L’arbre de transmission transmet la rotation entre des éléments éloignés de la chaîne cinématique.",
+    "de": "Eine Kardanwelle überträgt Drehung zwischen getrennten Antriebseinheiten.",
+    "pt": "O veio de transmissão leva a rotação entre unidades separadas da transmissão."
+  },
+  "An axle shaft carries drive torque toward a wheel.": {
+    "es": "El semieje transmite el par hacia una rueda.",
+    "fr": "Le demi-arbre transmet le couple vers une roue.",
+    "de": "Eine Antriebswelle überträgt Drehmoment zu einem Rad.",
+    "pt": "O semieixo transmite binário a uma roda."
+  },
+  "A transfer case routes drivetrain power to additional driven axles.": {
+    "es": "La caja de transferencia dirige la potencia hacia otros ejes motrices.",
+    "fr": "La boîte de transfert dirige la puissance vers d’autres essieux moteurs.",
+    "de": "Ein Verteilergetriebe leitet Antriebsleistung zu weiteren angetriebenen Achsen.",
+    "pt": "A caixa de transferência dirige potência para outros eixos motrizes."
+  },
+  "A radiator transfers heat from engine coolant to the surrounding air.": {
+    "es": "El radiador transfiere calor del refrigerante del motor al aire exterior.",
+    "fr": "Le radiateur transfère la chaleur du liquide de refroidissement vers l’air ambiant.",
+    "de": "Ein Kühler überträgt Wärme vom Motorkühlmittel an die Umgebungsluft.",
+    "pt": "O radiador transfere calor do líquido de refrigeração para o ar exterior."
+  },
+  "A water pump circulates coolant through the engine cooling circuit.": {
+    "es": "La bomba de agua hace circular refrigerante por el circuito del motor.",
+    "fr": "La pompe à eau fait circuler le liquide dans le circuit de refroidissement du moteur.",
+    "de": "Eine Wasserpumpe lässt Kühlmittel im Motorkühlkreislauf zirkulieren.",
+    "pt": "A bomba de água faz circular líquido pelo circuito de refrigeração do motor."
+  },
+  "A thermostat regulates coolant routing as the engine warms up.": {
+    "es": "El termostato regula el recorrido del refrigerante mientras se calienta el motor.",
+    "fr": "Le thermostat régule le parcours du liquide pendant la montée en température du moteur.",
+    "de": "Ein Thermostat regelt den Kühlmittelweg beim Aufwärmen des Motors.",
+    "pt": "O termóstato regula o percurso do líquido de refrigeração enquanto o motor aquece."
+  },
+  "A coolant reservoir accommodates changes in coolant volume and provides a service fill point in many systems.": {
+    "es": "El depósito compensa los cambios de volumen del refrigerante y permite rellenarlo en muchos sistemas.",
+    "fr": "Le vase d’expansion absorbe les variations de volume du liquide et permet le remplissage dans de nombreux systèmes.",
+    "de": "Ein Ausgleichsbehälter nimmt Volumenänderungen des Kühlmittels auf und dient in vielen Systemen zum Nachfüllen.",
+    "pt": "O depósito compensa as variações de volume do líquido e permite o abastecimento em muitos sistemas."
+  },
+  "A fan shroud helps direct fan airflow through the radiator.": {
+    "es": "La carcasa dirige el aire del ventilador a través del radiador.",
+    "fr": "Le carter dirige l’air du ventilateur à travers le radiateur.",
+    "de": "Eine Lüfterzarge lenkt den Luftstrom des Lüfters durch den Kühler.",
+    "pt": "A carenagem dirige o ar da ventoinha através do radiador."
+  },
+  "A coolant hose carries liquid between cooling-system components.": {
+    "es": "El manguito transporta líquido entre componentes del sistema de refrigeración.",
+    "fr": "La durite transporte le liquide entre les composants de refroidissement.",
+    "de": "Ein Kühlmittelschlauch transportiert Flüssigkeit zwischen Kühlkomponenten.",
+    "pt": "A mangueira transporta líquido entre componentes do sistema de refrigeração."
+  },
+  "A fuel injector meters fuel into an engine’s intake or combustion chamber.": {
+    "es": "El inyector dosifica combustible en la admisión o en la cámara de combustión.",
+    "fr": "L’injecteur dose le carburant dans l’admission ou la chambre de combustion.",
+    "de": "Ein Einspritzventil dosiert Kraftstoff in den Ansaugtrakt oder Brennraum.",
+    "pt": "O injetor doseia combustível na admissão ou na câmara de combustão."
+  },
+  "A fuel pump assembly supplies fuel from the tank toward the engine.": {
+    "es": "La bomba suministra combustible del depósito hacia el motor.",
+    "fr": "La pompe alimente le moteur en carburant depuis le réservoir.",
+    "de": "Eine Kraftstoffpumpeneinheit fördert Kraftstoff vom Tank zum Motor.",
+    "pt": "A bomba fornece combustível do depósito para o motor."
+  },
+  "A fuel tank stores the vehicle’s fuel supply.": {
+    "es": "El depósito almacena el combustible del vehículo.",
+    "fr": "Le réservoir stocke le carburant du véhicule.",
+    "de": "Ein Kraftstofftank speichert den Kraftstoffvorrat des Fahrzeugs.",
+    "pt": "O depósito armazena o combustível do veículo."
+  },
+  "A carburetor meters fuel into intake air in a carbureted engine.": {
+    "es": "El carburador dosifica combustible en el aire de admisión de un motor carburado.",
+    "fr": "Le carburateur dose le carburant dans l’air d’admission d’un moteur à carburateur.",
+    "de": "Ein Vergaser dosiert Kraftstoff in die Ansaugluft eines Vergasermotors.",
+    "pt": "O carburador doseia combustível no ar de admissão de um motor carburado."
+  },
+  "An intake manifold distributes incoming air or mixture to the cylinders.": {
+    "es": "El colector de admisión distribuye el aire o la mezcla entre los cilindros.",
+    "fr": "Le collecteur d’admission distribue l’air ou le mélange aux cylindres.",
+    "de": "Ein Ansaugkrümmer verteilt Luft oder Gemisch auf die Zylinder.",
+    "pt": "O coletor de admissão distribui ar ou mistura pelos cilindros."
+  },
+  "An engine air filter removes airborne particles before air enters the engine.": {
+    "es": "El filtro de aire retiene partículas antes de que el aire entre en el motor.",
+    "fr": "Le filtre à air retient les particules avant l’entrée de l’air dans le moteur.",
+    "de": "Ein Motorluftfilter entfernt Partikel aus der Luft vor dem Motoreinlass.",
+    "pt": "O filtro de ar remove partículas antes de o ar entrar no motor."
+  },
+  "A fuel filter removes contaminants from fuel before they reach sensitive components.": {
+    "es": "El filtro retiene impurezas del combustible antes de llegar a componentes sensibles.",
+    "fr": "Le filtre retient les impuretés du carburant avant qu’elles atteignent les composants sensibles.",
+    "de": "Ein Kraftstofffilter entfernt Verunreinigungen, bevor sie empfindliche Bauteile erreichen.",
+    "pt": "O filtro remove impurezas do combustível antes de chegarem a componentes sensíveis."
+  },
+  "An exhaust assembly carries combustion gases away from the engine and manages noise and emissions.": {
+    "es": "El escape conduce los gases de combustión fuera del motor y controla ruido y emisiones.",
+    "fr": "L’échappement évacue les gaz du moteur et maîtrise le bruit et les émissions.",
+    "de": "Eine Abgasanlage führt Verbrennungsgase vom Motor weg und mindert Geräusche und Emissionen.",
+    "pt": "O escape conduz os gases para fora do motor e controla ruído e emissões."
+  },
+  "An exhaust manifold collects exhaust gas from multiple cylinder ports.": {
+    "es": "El colector de escape recoge los gases de varias salidas de los cilindros.",
+    "fr": "Le collecteur d’échappement rassemble les gaz de plusieurs sorties de cylindres.",
+    "de": "Ein Abgaskrümmer sammelt Abgas aus mehreren Zylinderauslässen.",
+    "pt": "O coletor de escape reúne os gases das saídas de vários cilindros."
+  },
+  "A catalytic converter promotes chemical reactions that reduce selected exhaust pollutants.": {
+    "es": "El catalizador favorece reacciones químicas que reducen ciertos contaminantes del escape.",
+    "fr": "Le catalyseur favorise des réactions chimiques qui réduisent certains polluants d’échappement.",
+    "de": "Ein Katalysator fördert chemische Reaktionen, die bestimmte Abgasschadstoffe verringern.",
+    "pt": "O catalisador promove reações químicas que reduzem determinados poluentes do escape."
+  },
+  "A muffler reduces sound emitted by the exhaust system.": {
+    "es": "El silenciador reduce el sonido del sistema de escape.",
+    "fr": "Le silencieux réduit le bruit émis par l’échappement.",
+    "de": "Ein Schalldämpfer verringert die Geräusche der Abgasanlage.",
+    "pt": "O silenciador reduz o ruído emitido pelo escape."
+  },
+  "A resonator modifies selected sound frequencies in an exhaust system.": {
+    "es": "El resonador modifica ciertas frecuencias de sonido del escape.",
+    "fr": "Le résonateur modifie certaines fréquences sonores de l’échappement.",
+    "de": "Ein Resonator beeinflusst bestimmte Schallfrequenzen in der Abgasanlage.",
+    "pt": "O ressonador modifica determinadas frequências sonoras do escape."
+  },
+  "A brake booster reduces the pedal effort needed to apply the brakes.": {
+    "es": "El servofreno reduce el esfuerzo de pedal necesario para frenar.",
+    "fr": "Le servofrein réduit l’effort nécessaire sur la pédale de frein.",
+    "de": "Ein Bremskraftverstärker verringert die nötige Pedalkraft beim Bremsen.",
+    "pt": "O servofreio reduz o esforço necessário no pedal para travar."
+  },
+  "A brake master cylinder converts pedal input into hydraulic pressure.": {
+    "es": "El cilindro maestro convierte la acción del pedal en presión hidráulica.",
+    "fr": "Le maître-cylindre transforme l’action sur la pédale en pression hydraulique.",
+    "de": "Ein Hauptbremszylinder wandelt die Pedalbetätigung in Hydraulikdruck um.",
+    "pt": "O cilindro mestre converte a ação do pedal em pressão hidráulica."
+  },
+  "A brake caliper applies brake pads against a rotating disc.": {
+    "es": "La pinza presiona las pastillas contra el disco giratorio.",
+    "fr": "L’étrier applique les plaquettes contre le disque en rotation.",
+    "de": "Ein Bremssattel drückt Bremsbeläge an eine rotierende Scheibe.",
+    "pt": "A pinça aplica as pastilhas contra um disco em rotação."
+  },
+  "A brake pad provides the friction surface that presses against the rotor.": {
+    "es": "La pastilla aporta la superficie de fricción que presiona el disco.",
+    "fr": "La plaquette fournit la surface de friction appliquée sur le disque.",
+    "de": "Ein Bremsbelag bildet die Reibfläche, die gegen die Bremsscheibe drückt.",
+    "pt": "A pastilha fornece a superfície de atrito que pressiona o disco."
+  },
+  "A brake rotor provides the rotating friction surface for a disc brake.": {
+    "es": "El disco aporta la superficie giratoria de fricción del freno.",
+    "fr": "Le disque fournit la surface de friction tournante du frein à disque.",
+    "de": "Eine Bremsscheibe bildet die rotierende Reibfläche der Scheibenbremse.",
+    "pt": "O disco fornece a superfície de atrito rotativa do travão de disco."
+  },
+  "A flexible brake hose carries hydraulic pressure to a moving wheel assembly.": {
+    "es": "El latiguillo flexible lleva presión hidráulica al conjunto móvil de la rueda.",
+    "fr": "Le flexible transmet la pression hydraulique à l’ensemble mobile de la roue.",
+    "de": "Ein flexibler Bremsschlauch überträgt Hydraulikdruck zur beweglichen Radbaugruppe.",
+    "pt": "O tubo flexível leva pressão hidráulica ao conjunto móvel da roda."
+  },
+  "A steering gearbox converts steering input into movement of the steering linkage.": {
+    "es": "La caja de dirección transforma la acción del volante en movimiento de los tirantes.",
+    "fr": "Le boîtier de direction transforme l’action du volant en mouvement de la timonerie.",
+    "de": "Ein Lenkgetriebe wandelt Lenkeingaben in Bewegung des Lenkgestänges um.",
+    "pt": "A caixa de direção converte a ação do volante em movimento dos tirantes."
+  },
+  "A hydraulic power steering pump supplies flow for steering assistance.": {
+    "es": "La bomba hidráulica proporciona caudal para asistir la dirección.",
+    "fr": "La pompe hydraulique fournit le débit nécessaire à l’assistance de direction.",
+    "de": "Eine Servolenkungspumpe liefert den Volumenstrom für die Lenkunterstützung.",
+    "pt": "A bomba hidráulica fornece caudal para a assistência da direção."
+  },
+  "The steering wheel gives the driver a rotating control for the steering system.": {
+    "es": "El volante permite al conductor controlar la dirección mediante un giro.",
+    "fr": "Le volant permet au conducteur de commander la direction par rotation.",
+    "de": "Das Lenkrad dient dem Fahrer als drehbares Bedienelement der Lenkung.",
+    "pt": "O volante permite ao condutor controlar a direção através de rotação."
+  },
+  "An inner tie rod transmits steering movement toward the outer tie rod.": {
+    "es": "La rótula axial transmite el movimiento hacia el terminal exterior de dirección.",
+    "fr": "La rotule axiale transmet le mouvement vers la rotule extérieure de direction.",
+    "de": "Ein Axialgelenk überträgt die Lenkbewegung zum äußeren Spurstangenkopf.",
+    "pt": "A rótula axial transmite o movimento ao terminal exterior de direção."
+  },
+  "An outer tie rod transfers steering movement to the wheel’s steering knuckle.": {
+    "es": "El terminal exterior transmite el movimiento a la mangueta de la rueda.",
+    "fr": "La rotule extérieure transmet le mouvement au porte-fusée de la roue.",
+    "de": "Ein Spurstangenkopf überträgt die Lenkbewegung auf den Achsschenkel.",
+    "pt": "O terminal exterior transmite o movimento à manga de eixo da roda."
+  },
+  "A steering rack boot helps keep dirt and moisture away from the rack-end joint area.": {
+    "es": "El fuelle protege la zona de la articulación de la cremallera contra suciedad y humedad.",
+    "fr": "Le soufflet protège l’articulation en bout de crémaillère contre la saleté et l’humidité.",
+    "de": "Eine Lenkmanschette schützt den Gelenkbereich am Lenkgetriebe vor Schmutz und Feuchtigkeit.",
+    "pt": "O fole protege a articulação da direção contra sujidade e humidade."
+  },
+  "An upper control arm helps constrain wheel movement and alignment.": {
+    "es": "El brazo superior ayuda a guiar el movimiento y la alineación de la rueda.",
+    "fr": "Le bras supérieur guide le mouvement et l’alignement de la roue.",
+    "de": "Ein oberer Querlenker führt die Radbewegung und unterstützt die Radstellung.",
+    "pt": "O braço superior ajuda a guiar o movimento e o alinhamento da roda."
+  },
+  "A lower control arm locates the wheel assembly and transfers suspension loads.": {
+    "es": "El brazo inferior posiciona la rueda y transmite las cargas de suspensión.",
+    "fr": "Le bras inférieur positionne la roue et transmet les charges de suspension.",
+    "de": "Ein unterer Querlenker positioniert die Radbaugruppe und überträgt Fahrwerkskräfte.",
+    "pt": "O braço inferior posiciona a roda e transmite cargas da suspensão."
+  },
+  "A suspension control link helps locate the wheel carrier relative to the body.": {
+    "es": "El tirante de suspensión posiciona el portarrueda respecto a la carrocería.",
+    "fr": "La biellette positionne le porte-roue par rapport à la carrosserie.",
+    "de": "Ein Fahrwerkslenker positioniert den Radträger gegenüber der Karosserie.",
+    "pt": "O tirante posiciona o suporte da roda em relação à carroçaria."
+  },
+  "A shock absorber damps suspension motion and reduces repeated bouncing.": {
+    "es": "El amortiguador frena el movimiento de suspensión y reduce los rebotes repetidos.",
+    "fr": "L’amortisseur freine les mouvements de suspension et réduit les rebonds répétés.",
+    "de": "Ein Stoßdämpfer dämpft Fahrwerksbewegungen und verringert wiederholtes Nachschwingen.",
+    "pt": "O amortecedor amortece o movimento da suspensão e reduz oscilações repetidas."
+  },
+  "A front coilover combines a spring and damper in one suspension unit.": {
+    "es": "El conjunto delantero combina muelle y amortiguador en una unidad.",
+    "fr": "Le combiné avant réunit un ressort et un amortisseur dans une seule unité.",
+    "de": "Ein vorderes Gewindefederbein vereint Feder und Dämpfer in einer Einheit.",
+    "pt": "O conjunto dianteiro combina mola e amortecedor numa unidade."
+  },
+  "A rear coilover combines spring support and damping at the rear suspension.": {
+    "es": "El conjunto trasero combina el apoyo del muelle y la amortiguación.",
+    "fr": "Le combiné arrière associe support par ressort et amortissement.",
+    "de": "Ein hinteres Gewindefederbein vereint Federunterstützung und Dämpfung an der Hinterachse.",
+    "pt": "O conjunto traseiro combina apoio por mola e amortecimento na suspensão traseira."
+  },
+  "A stabilizer link transfers suspension movement to an anti-roll bar.": {
+    "es": "La bieleta transmite el movimiento de la suspensión a la barra estabilizadora.",
+    "fr": "La biellette transmet le mouvement de suspension à la barre antiroulis.",
+    "de": "Eine Koppelstange überträgt Fahrwerksbewegungen auf den Stabilisator.",
+    "pt": "A bieleta transmite o movimento da suspensão à barra estabilizadora."
+  },
+  "An adjustable end link connects an anti-roll bar to a suspension member.": {
+    "es": "La bieleta ajustable conecta la barra estabilizadora con un elemento de suspensión.",
+    "fr": "La biellette réglable relie la barre antiroulis à un élément de suspension.",
+    "de": "Eine einstellbare Koppelstange verbindet den Stabilisator mit einem Fahrwerkselement.",
+    "pt": "A bieleta ajustável liga a barra estabilizadora a um elemento da suspensão."
+  },
+  "A wheel hub assembly supports wheel rotation and may provide a wheel-speed sensing interface.": {
+    "es": "El buje permite el giro de la rueda y puede incluir una interfaz de detección de velocidad.",
+    "fr": "Le moyeu supporte la rotation de la roue et peut intégrer une interface de mesure de vitesse.",
+    "de": "Eine Radnabeneinheit trägt die Raddrehung und kann eine Schnittstelle zur Drehzahlerfassung bieten.",
+    "pt": "O cubo suporta a rotação da roda e pode incluir uma interface de medição de velocidade."
+  },
+  "A tire provides the vehicle’s contact surface with the road.": {
+    "es": "El neumático forma la superficie de contacto del vehículo con la carretera.",
+    "fr": "Le pneu constitue la surface de contact du véhicule avec la route.",
+    "de": "Ein Reifen bildet die Kontaktfläche des Fahrzeugs zur Straße.",
+    "pt": "O pneu fornece a superfície de contacto do veículo com a estrada."
+  },
+  "A wheel rim supports the tire and connects the wheel assembly to the hub.": {
+    "es": "La llanta sostiene el neumático y conecta la rueda al buje.",
+    "fr": "La jante soutient le pneu et relie la roue au moyeu.",
+    "de": "Eine Felge trägt den Reifen und verbindet die Radbaugruppe mit der Nabe.",
+    "pt": "A jante suporta o pneu e liga o conjunto da roda ao cubo."
+  },
+  "A starter motor turns the engine during starting.": {
+    "es": "El motor de arranque hace girar el motor durante la puesta en marcha.",
+    "fr": "Le démarreur entraîne le moteur pendant le démarrage.",
+    "de": "Ein Anlasser dreht den Motor beim Starten.",
+    "pt": "O motor de arranque faz girar o motor durante o arranque."
+  },
+  "A vehicle battery stores electrical energy for starting and other electrical loads.": {
+    "es": "La batería almacena energía eléctrica para el arranque y otros equipos.",
+    "fr": "La batterie stocke l’énergie électrique pour le démarrage et les autres équipements.",
+    "de": "Eine Fahrzeugbatterie speichert elektrische Energie zum Starten und für andere Verbraucher.",
+    "pt": "A bateria armazena energia elétrica para o arranque e outros equipamentos."
+  },
+  "An engine control module coordinates engine operation using sensor inputs.": {
+    "es": "El módulo de control coordina el motor a partir de señales de los sensores.",
+    "fr": "Le calculateur coordonne le fonctionnement du moteur à partir des capteurs.",
+    "de": "Ein Motorsteuergerät koordiniert den Motorbetrieb anhand von Sensorsignalen.",
+    "pt": "O módulo de controlo coordena o motor com dados dos sensores."
+  },
+  "An electric traction motor converts electrical energy into mechanical rotation.": {
+    "es": "El motor de tracción convierte energía eléctrica en giro mecánico.",
+    "fr": "Le moteur de traction transforme l’énergie électrique en rotation mécanique.",
+    "de": "Ein elektrischer Traktionsmotor wandelt elektrische Energie in mechanische Drehung um.",
+    "pt": "O motor de tração converte energia elétrica em rotação mecânica."
+  },
+  "A vehicle frame provides structural support and mounting locations for other systems.": {
+    "es": "El bastidor aporta soporte estructural y puntos de montaje para otros sistemas.",
+    "fr": "Le châssis fournit le support structurel et les points de fixation des autres systèmes.",
+    "de": "Ein Fahrzeugrahmen bietet strukturellen Halt und Befestigungspunkte für andere Systeme.",
+    "pt": "O chassis fornece suporte estrutural e pontos de fixação para outros sistemas."
+  },
+  "A side mirror gives the driver a view along the side and behind the vehicle.": {
+    "es": "El retrovisor exterior permite ver el lateral y la zona posterior del vehículo.",
+    "fr": "Le rétroviseur extérieur montre le côté et l’arrière du véhicule.",
+    "de": "Ein Außenspiegel zeigt dem Fahrer den Bereich seitlich und hinter dem Fahrzeug.",
+    "pt": "O retrovisor exterior permite ver o lado e a traseira do veículo."
+  },
+  "An interior rear-view mirror helps the driver observe the scene behind the car.": {
+    "es": "El retrovisor interior ayuda al conductor a observar lo que hay detrás.",
+    "fr": "Le rétroviseur intérieur permet au conducteur d’observer l’arrière de la voiture.",
+    "de": "Ein Innenspiegel hilft dem Fahrer, den Bereich hinter dem Auto zu beobachten.",
+    "pt": "O retrovisor interior ajuda o condutor a observar o que está atrás do automóvel."
+  },
+  "An accessory belt carries engine rotation to belt-driven equipment.": {
+    "es": "La correa de accesorios transmite el giro del motor a equipos accionados por correa.",
+    "fr": "La courroie d’accessoires transmet la rotation du moteur aux équipements entraînés par courroie.",
+    "de": "Ein Nebenaggregateriemen überträgt die Motordrehung auf riemengetriebene Geräte.",
+    "pt": "A correia de acessórios transmite a rotação do motor aos equipamentos acionados por correia."
+  },
+  "A timing belt synchronizes crankshaft and camshaft rotation.": {
+    "es": "La correa de distribución sincroniza el giro del cigüeñal y del árbol de levas.",
+    "fr": "La courroie de distribution synchronise le vilebrequin et l’arbre à cames.",
+    "de": "Ein Zahnriemen synchronisiert die Drehung von Kurbelwelle und Nockenwelle.",
+    "pt": "A correia de distribuição sincroniza a rotação da cambota e da árvore de cames."
+  },
+  "A timing chain guide supports and directs the chain along its intended path.": {
+    "es": "La guía sostiene y dirige la cadena por su recorrido previsto.",
+    "fr": "Le guide soutient et dirige la chaîne sur son parcours prévu.",
+    "de": "Eine Steuerkettenführung stützt und führt die Kette auf ihrem vorgesehenen Weg.",
+    "pt": "A guia apoia e orienta a corrente pelo percurso previsto."
+  },
+  "A timing chain tensioner takes up slack in the timing drive.": {
+    "es": "El tensor elimina la holgura de la cadena de distribución.",
+    "fr": "Le tendeur rattrape le jeu de la chaîne de distribution.",
+    "de": "Ein Steuerkettenspanner gleicht das Spiel im Steuertrieb aus.",
+    "pt": "O tensor elimina a folga da corrente de distribuição."
+  },
+  "This retaining clip belongs to the engine timing-drive hardware.": {
+    "es": "Este clip forma parte de las fijaciones de la distribución del motor.",
+    "fr": "Cette agrafe fait partie des fixations de la distribution du moteur.",
+    "de": "Diese Halteklammer gehört zu den Befestigungen des Motorsteuertriebs.",
+    "pt": "Este grampo faz parte das fixações da distribuição do motor."
+  },
+  "An intake manifold gasket seals the manifold joint against unwanted leakage.": {
+    "es": "La junta sella la unión del colector para evitar fugas.",
+    "fr": "Le joint assure l’étanchéité du raccord du collecteur contre les fuites.",
+    "de": "Eine Ansaugkrümmerdichtung dichtet die Verbindung gegen unerwünschte Leckagen ab.",
+    "pt": "A junta veda a união do coletor para evitar fugas."
+  },
+  "An upper strut mount connects a suspension strut to the vehicle body.": {
+    "es": "El apoyo superior conecta el puntal de suspensión a la carrocería.",
+    "fr": "La coupelle supérieure relie la jambe de suspension à la carrosserie.",
+    "de": "Ein Domlager verbindet das Federbein mit der Karosserie.",
+    "pt": "O apoio superior liga a coluna de suspensão à carroçaria."
+  },
+  "A cabin filter cleans air entering the passenger ventilation system.": {
+    "es": "El filtro de habitáculo limpia el aire que entra en la ventilación de pasajeros.",
+    "fr": "Le filtre d’habitacle nettoie l’air entrant dans la ventilation des passagers.",
+    "de": "Ein Innenraumfilter reinigt die Luft für die Fahrgastraumbelüftung.",
+    "pt": "O filtro de habitáculo limpa o ar que entra na ventilação dos passageiros."
+  },
+  "An air filter housing supports the engine air filter and directs intake airflow.": {
+    "es": "La caja sostiene el filtro de aire y dirige el flujo de admisión.",
+    "fr": "Le boîtier soutient le filtre à air et dirige le flux d’admission.",
+    "de": "Ein Luftfiltergehäuse trägt den Motorluftfilter und führt die Ansaugluft.",
+    "pt": "A caixa suporta o filtro de ar e orienta o fluxo de admissão."
+  },
+  "A ball bearing supports relative rotation between its inner and outer rings.": {
+    "es": "El rodamiento permite el giro relativo entre sus anillos interior y exterior.",
+    "fr": "Le roulement permet la rotation relative de ses bagues intérieure et extérieure.",
+    "de": "Ein Kugellager ermöglicht relative Drehung zwischen Innen- und Außenring.",
+    "pt": "O rolamento permite rotação relativa entre os anéis interior e exterior."
+  },
+  "A shaft oil seal helps retain lubricant and exclude contamination at a rotating interface.": {
+    "es": "El retén conserva el lubricante y evita la entrada de suciedad junto a un eje giratorio.",
+    "fr": "Le joint retient le lubrifiant et empêche les impuretés d’entrer autour d’un arbre tournant.",
+    "de": "Ein Wellendichtring hält Schmierstoff zurück und schützt eine rotierende Verbindung vor Schmutz.",
+    "pt": "O retentor mantém o lubrificante e impede a entrada de sujidade junto de um veio rotativo."
+  },
+  "A fuel hose carries fuel between supply-system connections.": {
+    "es": "La manguera transporta combustible entre conexiones de alimentación.",
+    "fr": "La durite transporte le carburant entre les raccords du circuit d’alimentation.",
+    "de": "Ein Kraftstoffschlauch transportiert Kraftstoff zwischen den Anschlüssen des Versorgungssystems.",
+    "pt": "A mangueira transporta combustível entre ligações do sistema de alimentação."
+  },
+  "A washer reservoir stores fluid for cleaning the vehicle glass.": {
+    "es": "El depósito almacena líquido para limpiar los cristales del vehículo.",
+    "fr": "Le réservoir stocke le liquide de nettoyage des vitres.",
+    "de": "Ein Waschbehälter speichert Flüssigkeit zur Reinigung der Fahrzeugscheiben.",
+    "pt": "O depósito armazena líquido para limpar os vidros do veículo."
+  },
+  "A relay lets a control circuit switch a separate electrical load.": {
+    "es": "El relé permite controlar una carga eléctrica desde otro circuito.",
+    "fr": "Le relais permet à un circuit de commande de commuter une charge électrique séparée.",
+    "de": "Ein Relais lässt einen Steuerkreis eine getrennte elektrische Last schalten.",
+    "pt": "O relé permite a um circuito de controlo comutar uma carga elétrica separada."
+  },
+  "A fuse protects an electrical circuit by opening under specified overcurrent conditions.": {
+    "es": "El fusible protege el circuito al abrirse en condiciones de sobrecorriente definidas.",
+    "fr": "Le fusible protège le circuit en s’ouvrant dans des conditions de surintensité définies.",
+    "de": "Eine Sicherung schützt den Stromkreis, indem sie bei festgelegten Überströmen unterbricht.",
+    "pt": "O fusível protege o circuito ao interrompê-lo em condições de sobrecorrente definidas."
+  },
+  "An automotive bulb converts electrical energy into visible light.": {
+    "es": "Una bombilla convierte energía eléctrica en luz visible.",
+    "fr": "Une ampoule automobile transforme l’énergie électrique en lumière visible.",
+    "de": "Eine Autolampe wandelt elektrische Energie in sichtbares Licht um.",
+    "pt": "Uma lâmpada automóvel converte energia elétrica em luz visível."
+  },
+  "A headlight illuminates the road ahead and helps make the vehicle visible.": {
+    "es": "El faro ilumina la carretera y ayuda a hacer visible el vehículo.",
+    "fr": "Le phare éclaire la route et rend le véhicule visible.",
+    "de": "Ein Scheinwerfer beleuchtet die Straße und macht das Fahrzeug sichtbar.",
+    "pt": "O farol ilumina a estrada e ajuda a tornar o veículo visível."
+  },
+  "A rear lamp assembly provides rearward lighting and signaling functions.": {
+    "es": "El conjunto trasero proporciona iluminación y señalización hacia atrás.",
+    "fr": "Le bloc arrière assure l’éclairage et la signalisation vers l’arrière.",
+    "de": "Eine Rückleuchteneinheit übernimmt Beleuchtung und Signalisierung nach hinten.",
+    "pt": "O conjunto traseiro fornece iluminação e sinalização para trás."
+  },
+  "A wiper blade clears water and washer fluid from vehicle glass.": {
+    "es": "La escobilla limpia agua y líquido lavaparabrisas de los cristales.",
+    "fr": "Le balai essuie l’eau et le liquide lave-glace sur les vitres.",
+    "de": "Ein Wischerblatt entfernt Wasser und Waschflüssigkeit von den Scheiben.",
+    "pt": "A escova remove água e líquido de lavagem dos vidros."
+  },
+  "The windscreen provides forward visibility while enclosing the front of the cabin.": {
+    "es": "El parabrisas permite ver hacia delante y cierra la parte frontal del habitáculo.",
+    "fr": "Le pare-brise offre la visibilité vers l’avant et ferme l’avant de l’habitacle.",
+    "de": "Die Windschutzscheibe ermöglicht Sicht nach vorn und schließt den Innenraum vorne ab.",
+    "pt": "O para-brisas permite ver para a frente e fecha a parte frontal do habitáculo."
+  },
+  "This panel covers the engine compartment.": {
+    "es": "Este panel cubre el compartimento del motor.",
+    "fr": "Ce panneau couvre le compartiment moteur.",
+    "de": "Dieses Blech deckt den Motorraum ab.",
+    "pt": "Este painel cobre o compartimento do motor."
+  },
+  "This panel provides access to the front seating area.": {
+    "es": "Este panel permite acceder a los asientos delanteros.",
+    "fr": "Ce panneau donne accès aux places avant.",
+    "de": "Dieses Teil ermöglicht den Zugang zu den Vordersitzen.",
+    "pt": "Este painel permite aceder aos bancos dianteiros."
+  },
+  "This panel provides access to the rear seating area.": {
+    "es": "Este panel permite acceder a los asientos traseros.",
+    "fr": "Ce panneau donne accès aux places arrière.",
+    "de": "Dieses Teil ermöglicht den Zugang zu den Rücksitzen.",
+    "pt": "Este painel permite aceder aos bancos traseiros."
+  },
+  "This panel forms the outer front bumper surface.": {
+    "es": "Este panel forma la superficie exterior del parachoques delantero.",
+    "fr": "Ce panneau forme la surface extérieure du pare-chocs avant.",
+    "de": "Dieses Teil bildet die äußere Oberfläche des vorderen Stoßfängers.",
+    "pt": "Este painel forma a superfície exterior do para-choques dianteiro."
+  },
+  "This panel forms the outer rear bumper surface.": {
+    "es": "Este panel forma la superficie exterior del parachoques trasero.",
+    "fr": "Ce panneau forme la surface extérieure du pare-chocs arrière.",
+    "de": "Dieses Teil bildet die äußere Oberfläche des hinteren Stoßfängers.",
+    "pt": "Este painel forma a superfície exterior do para-choques traseiro."
+  },
+  "This panel encloses the body area beside the front wheel.": {
+    "es": "Este panel cubre la carrocería junto a la rueda delantera.",
+    "fr": "Ce panneau couvre la carrosserie à côté de la roue avant.",
+    "de": "Dieses Blech verkleidet den Karosseriebereich neben dem Vorderrad.",
+    "pt": "Este painel cobre a zona da carroçaria junto à roda dianteira."
+  },
+  "This panel encloses the body area beside the rear wheel.": {
+    "es": "Este panel cubre la carrocería junto a la rueda trasera.",
+    "fr": "Ce panneau couvre la carrosserie à côté de la roue arrière.",
+    "de": "Dieses Blech verkleidet den Karosseriebereich neben dem Hinterrad.",
+    "pt": "Este painel cobre a zona da carroçaria junto à roda traseira."
+  },
+  "This panel forms an exterior opening at the front of the vehicle.": {
+    "es": "Este panel forma una abertura exterior en el frontal del vehículo.",
+    "fr": "Ce panneau forme une ouverture extérieure à l’avant du véhicule.",
+    "de": "Dieses Teil bildet eine äußere Öffnung an der Fahrzeugfront.",
+    "pt": "Este painel forma uma abertura exterior na frente do veículo."
+  },
+  "This panel closes the rear luggage compartment.": {
+    "es": "Este panel cierra el compartimento trasero de equipaje.",
+    "fr": "Ce panneau ferme le coffre à bagages arrière.",
+    "de": "Dieses Teil verschließt den hinteren Gepäckraum.",
+    "pt": "Este painel fecha o compartimento traseiro de bagagem."
+  },
+  "This panel forms the outer roof surface above the cabin.": {
+    "es": "Este panel forma la superficie exterior del techo.",
+    "fr": "Ce panneau forme la surface extérieure du toit.",
+    "de": "Dieses Blech bildet die äußere Dachfläche über dem Innenraum.",
+    "pt": "Este painel forma a superfície exterior do tejadilho."
+  },
+  "This panel covers the cabin-facing roof area.": {
+    "es": "Este panel reviste la cara interior del techo.",
+    "fr": "Ce panneau habille la face intérieure du toit.",
+    "de": "Dieses Teil verkleidet die zum Innenraum gerichtete Dachfläche.",
+    "pt": "Este painel reveste a face interior do tejadilho."
+  },
+  "This panel covers or trims the lower body side.": {
+    "es": "Este panel cubre o remata la zona baja del lateral de la carrocería.",
+    "fr": "Ce panneau couvre ou habille le bas du côté de la carrosserie.",
+    "de": "Dieses Teil verkleidet den unteren seitlichen Karosseriebereich.",
+    "pt": "Este painel cobre ou remata a parte inferior lateral da carroçaria."
+  },
+  "This panel modifies airflow around the rear body.": {
+    "es": "Este panel modifica el flujo de aire en la parte trasera.",
+    "fr": "Ce panneau modifie l’écoulement d’air autour de l’arrière.",
+    "de": "Dieses Teil beeinflusst die Luftströmung am Heck.",
+    "pt": "Este painel modifica o fluxo de ar na traseira."
+  },
+  "A disc brake slows a wheel by pressing friction pads against a rotating disc, or rotor. Friction converts the vehicle’s kinetic energy into heat.": {
+    "es": "Un freno de disco reduce la velocidad de una rueda al presionar pastillas contra un disco giratorio. La fricción convierte la energía de movimiento del vehículo en calor.",
+    "fr": "Un frein à disque ralentit une roue en pressant des plaquettes contre un disque tournant. Le frottement transforme l’énergie cinétique du véhicule en chaleur.",
+    "de": "Eine Scheibenbremse verlangsamt ein Rad, indem Beläge gegen eine rotierende Scheibe drücken. Reibung wandelt die Bewegungsenergie des Fahrzeugs in Wärme um.",
+    "pt": "Um travão de disco abranda uma roda ao pressionar pastilhas contra um disco em rotação. O atrito converte a energia cinética do veículo em calor."
+  },
+  "An engine converts the chemical energy in fuel into mechanical rotation. In a four-stroke engine, pistons drive connecting rods, which turn a crankshaft. That rotation travels through the transmission to the wheels.": {
+    "es": "El motor convierte la energía química del combustible en giro mecánico. En un motor de cuatro tiempos, los pistones mueven bielas que hacen girar el cigüeñal. Ese giro llega a las ruedas a través de la transmisión.",
+    "fr": "Le moteur transforme l’énergie chimique du carburant en rotation mécanique. Dans un moteur à quatre temps, les pistons entraînent des bielles qui font tourner le vilebrequin. La transmission transmet cette rotation aux roues.",
+    "de": "Ein Motor wandelt die chemische Energie des Kraftstoffs in mechanische Drehung um. Im Viertaktmotor treiben Kolben Pleuelstangen an, die eine Kurbelwelle drehen. Diese Drehung gelangt über das Getriebe zu den Rädern.",
+    "pt": "O motor converte a energia química do combustível em rotação mecânica. Num motor de quatro tempos, os pistões acionam bielas que fazem girar a cambota. Essa rotação chega às rodas através da transmissão."
+  },
+  "A V8 engine uses eight cylinders arranged in two banks of four. Combustion pushes the pistons, and connecting rods transfer their force to a shared crankshaft. The transmission carries that rotation toward the wheels.": {
+    "es": "Un motor V8 tiene ocho cilindros en dos bancadas de cuatro. La combustión empuja los pistones y las bielas transmiten su fuerza a un cigüeñal común. La transmisión lleva ese giro a las ruedas.",
+    "fr": "Un moteur V8 compte huit cylindres en deux rangées de quatre. La combustion pousse les pistons et les bielles transmettent leur force à un vilebrequin commun. La transmission transmet cette rotation aux roues.",
+    "de": "Ein V8-Motor hat acht Zylinder in zwei Bänken mit je vier Zylindern. Die Verbrennung drückt die Kolben, und Pleuel übertragen ihre Kraft auf eine gemeinsame Kurbelwelle. Die Drehung gelangt über das Getriebe zu den Rädern.",
+    "pt": "Um motor V8 tem oito cilindros em duas bancadas de quatro. A combustão empurra os pistões e as bielas transmitem a força a uma cambota comum. A transmissão leva essa rotação às rodas."
+  },
+  "A V12 engine has twelve cylinders arranged in two banks of six. Their connecting rods drive a shared crankshaft. In a conventional evenly fired four-stroke design, the frequent power strokes help deliver smooth torque.": {
+    "es": "Un motor V12 tiene doce cilindros en dos bancadas de seis. Las bielas accionan un cigüeñal común. En un diseño convencional de cuatro tiempos y encendido uniforme, los impulsos frecuentes ayudan a producir un par suave.",
+    "fr": "Un moteur V12 possède douze cylindres en deux rangées de six. Leurs bielles entraînent un vilebrequin commun. Dans une conception classique à quatre temps et allumages réguliers, les détentes fréquentes favorisent un couple régulier.",
+    "de": "Ein V12-Motor hat zwölf Zylinder in zwei Bänken mit je sechs Zylindern. Ihre Pleuel treiben eine gemeinsame Kurbelwelle an. Bei einer üblichen Viertaktbauart mit gleichmäßigen Zündabständen sorgen häufige Arbeitstakte für gleichmäßiges Drehmoment.",
+    "pt": "Um motor V12 tem doze cilindros em duas bancadas de seis. As bielas acionam uma cambota comum. Num desenho convencional de quatro tempos com ignições regulares, os impulsos frequentes ajudam a fornecer binário suave."
+  },
+  "A suspension strut combines a structural suspension member with a damper. In many designs, a coil spring surrounds it. Together they support the vehicle and control wheel and body movement.": {
+    "es": "El puntal combina un elemento estructural de suspensión con un amortiguador. En muchos diseños lo rodea un muelle helicoidal. Juntos sostienen el vehículo y controlan el movimiento de la rueda y la carrocería.",
+    "fr": "La jambe de suspension associe un élément porteur à un amortisseur. Dans de nombreuses conceptions, un ressort hélicoïdal l’entoure. Ensemble, ils soutiennent le véhicule et contrôlent les mouvements de roue et de caisse.",
+    "de": "Ein Federbein verbindet ein tragendes Fahrwerkselement mit einem Dämpfer. In vielen Bauarten umgibt es eine Schraubenfeder. Zusammen tragen sie das Fahrzeug und regeln Rad- und Karosseriebewegungen.",
+    "pt": "A coluna de suspensão combina um elemento estrutural com um amortecedor. Em muitos desenhos, uma mola helicoidal envolve-o. Juntos suportam o veículo e controlam os movimentos da roda e da carroçaria."
+  },
+  "An alternator converts mechanical energy from the engine into electrical energy. It supplies electrical loads and recharges the battery while the engine is running.": {
+    "es": "El alternador convierte energía mecánica del motor en energía eléctrica. Alimenta los equipos eléctricos y recarga la batería mientras el motor está en marcha.",
+    "fr": "L’alternateur transforme l’énergie mécanique du moteur en énergie électrique. Il alimente les équipements électriques et recharge la batterie lorsque le moteur tourne.",
+    "de": "Eine Lichtmaschine wandelt mechanische Motorenergie in elektrische Energie um. Sie versorgt elektrische Verbraucher und lädt die Batterie bei laufendem Motor.",
+    "pt": "O alternador converte energia mecânica do motor em energia elétrica. Alimenta os equipamentos elétricos e recarrega a bateria enquanto o motor funciona."
+  },
+  "A turning effect produced by force acting at a distance from an axis.": {
+    "es": "Efecto de giro de una fuerza que actúa a cierta distancia de un eje.",
+    "fr": "Effet de rotation d’une force appliquée à distance d’un axe.",
+    "de": "Drehwirkung einer Kraft, die mit Abstand zu einer Achse angreift.",
+    "pt": "Efeito de rotação de uma força aplicada a uma distância de um eixo."
+  },
+  "Force per unit area carried by a liquid.": {
+    "es": "Fuerza por unidad de superficie transmitida por un líquido.",
+    "fr": "Force par unité de surface transmise par un liquide.",
+    "de": "Kraft pro Fläche, die durch eine Flüssigkeit übertragen wird.",
+    "pt": "Força por unidade de área transmitida por um líquido."
+  },
+  "Resistance to motion that dissipates energy, usually as heat.": {
+    "es": "Resistencia al movimiento que disipa energía, normalmente en forma de calor.",
+    "fr": "Résistance au mouvement qui dissipe de l’énergie, généralement en chaleur.",
+    "de": "Widerstand gegen Bewegung, der Energie meist als Wärme abgibt.",
+    "pt": "Resistência ao movimento que dissipa energia, geralmente sob a forma de calor."
+  },
+  "A device that resists motion and reduces repeated oscillation.": {
+    "es": "Dispositivo que resiste el movimiento y reduce las oscilaciones repetidas.",
+    "fr": "Dispositif qui résiste au mouvement et réduit les oscillations répétées.",
+    "de": "Ein Bauteil, das Bewegung entgegenwirkt und Nachschwingen verringert.",
+    "pt": "Dispositivo que resiste ao movimento e reduz oscilações repetidas."
+  },
+  "A shaft surface supported by a bearing.": {
+    "es": "Superficie de un eje apoyada en un cojinete.",
+    "fr": "Surface d’un arbre soutenue par un palier.",
+    "de": "Eine Wellenfläche, die von einem Lager getragen wird.",
+    "pt": "Superfície de um veio apoiada num rolamento ou mancal."
+  },
+  "An offset crankshaft bearing surface connected to a connecting rod.": {
+    "es": "Superficie de apoyo descentrada del cigüeñal unida a una biela.",
+    "fr": "Surface de palier décalée du vilebrequin, reliée à une bielle.",
+    "de": "Ein versetzter Lagerzapfen der Kurbelwelle, der mit einem Pleuel verbunden ist.",
+    "pt": "Superfície de apoio descentrada da cambota, ligada a uma biela."
+  },
+  "A support that allows relative movement while carrying load.": {
+    "es": "Apoyo que permite movimiento relativo mientras soporta una carga.",
+    "fr": "Support qui permet un mouvement relatif tout en portant une charge.",
+    "de": "Eine Stütze, die Relativbewegung unter Last ermöglicht.",
+    "pt": "Apoio que permite movimento relativo enquanto suporta carga."
+  },
+  "A sleeve or compliant insert used at a supported connection.": {
+    "es": "Manguito o pieza elástica utilizada en una unión apoyada.",
+    "fr": "Manchon ou insert souple utilisé dans une liaison supportée.",
+    "de": "Eine Hülse oder elastische Einlage an einer gelagerten Verbindung.",
+    "pt": "Manga ou inserto flexível utilizado numa ligação apoiada."
+  },
+  "A force that opposes relative sliding between contacting surfaces.": {
+    "es": "Fuerza que se opone al deslizamiento entre superficies en contacto.",
+    "fr": "Force qui s’oppose au glissement relatif entre surfaces en contact.",
+    "de": "Eine Kraft, die dem Gleiten zwischen sich berührenden Flächen entgegenwirkt.",
+    "pt": "Força que se opõe ao deslizamento entre superfícies em contacto."
+  },
+  "The rotating member of a machine, or the rotating disc in a disc brake.": {
+    "es": "Parte giratoria de una máquina o disco giratorio de un freno.",
+    "fr": "Élément tournant d’une machine ou disque tournant d’un frein.",
+    "de": "Der rotierende Teil einer Maschine oder die rotierende Scheibe einer Bremse.",
+    "pt": "Elemento rotativo de uma máquina ou disco rotativo de um travão."
+  },
+  "The stationary electromagnetic part of a motor or generator.": {
+    "es": "Parte electromagnética fija de un motor o generador.",
+    "fr": "Partie électromagnétique fixe d’un moteur ou d’un générateur.",
+    "de": "Der feststehende elektromagnetische Teil eines Motors oder Generators.",
+    "pt": "Parte eletromagnética fixa de um motor ou gerador."
+  },
+  "An electrical device that converts alternating current to direct current.": {
+    "es": "Dispositivo que convierte corriente alterna en continua.",
+    "fr": "Dispositif qui transforme le courant alternatif en courant continu.",
+    "de": "Ein elektrisches Bauteil, das Wechselstrom in Gleichstrom umwandelt.",
+    "pt": "Dispositivo que converte corrente alternada em corrente contínua."
+  },
+  "A chemical reaction that releases heat as fuel reacts with oxygen.": {
+    "es": "Reacción química que libera calor cuando el combustible reacciona con oxígeno.",
+    "fr": "Réaction chimique libérant de la chaleur lorsque le carburant réagit avec l’oxygène.",
+    "de": "Eine chemische Reaktion, die Wärme freisetzt, wenn Kraftstoff mit Sauerstoff reagiert.",
+    "pt": "Reação química que liberta calor quando o combustível reage com oxigénio."
+  },
+  "A reduction in volume under load or pressure.": {
+    "es": "Reducción del volumen por carga o presión.",
+    "fr": "Réduction de volume sous l’effet d’une charge ou d’une pression.",
+    "de": "Eine Volumenverringerung durch Last oder Druck.",
+    "pt": "Redução do volume sob carga ou pressão."
+  },
+  "The bore in which a piston moves.": {
+    "es": "Conducto cilíndrico en el que se mueve un pistón.",
+    "fr": "Alésage dans lequel se déplace un piston.",
+    "de": "Die Bohrung, in der sich ein Kolben bewegt.",
+    "pt": "Alojamento cilíndrico no qual se move um pistão."
+  },
+  "A shaft with shaped lobes that coordinate valve-train movement.": {
+    "es": "Eje con levas que coordinan el movimiento de las válvulas.",
+    "fr": "Arbre à lobes profilés qui coordonne le mouvement de la distribution.",
+    "de": "Eine Welle mit geformten Nocken, die den Ventiltrieb steuert.",
+    "pt": "Veio com ressaltos que coordenam o movimento das válvulas."
+  },
+  "A shaft with offset crankpins that converts piston forces into torque.": {
+    "es": "Eje con muñequillas descentradas que convierte la fuerza de los pistones en par.",
+    "fr": "Arbre à manetons décalés qui transforme les forces des pistons en couple.",
+    "de": "Eine Welle mit versetzten Hubzapfen, die Kolbenkräfte in Drehmoment umwandelt.",
+    "pt": "Veio com moentes descentrados que converte as forças dos pistões em binário."
+  },
+  "A component that opens, closes or regulates a flow path.": {
+    "es": "Componente que abre, cierra o regula el paso de un fluido.",
+    "fr": "Composant qui ouvre, ferme ou régule un passage de fluide.",
+    "de": "Ein Bauteil, das einen Strömungsweg öffnet, schließt oder regelt.",
+    "pt": "Componente que abre, fecha ou regula uma passagem de fluido."
+  },
+  "A link that transfers force between a piston and crankshaft.": {
+    "es": "Pieza que transmite fuerza entre el pistón y el cigüeñal.",
+    "fr": "Pièce qui transmet la force entre un piston et le vilebrequin.",
+    "de": "Ein Verbindungsteil, das Kraft zwischen Kolben und Kurbelwelle überträgt.",
+    "pt": "Peça que transmite força entre um pistão e a cambota."
+  },
+  "The pivot connecting a piston to the connecting rod small end.": {
+    "es": "Articulación entre el pistón y el extremo pequeño de la biela.",
+    "fr": "Pivot reliant le piston au pied de bielle.",
+    "de": "Der Gelenkbolzen zwischen Kolben und kleinem Pleuelauge.",
+    "pt": "Articulação que liga o pistão à extremidade menor da biela."
+  },
+  "A shared chamber that distributes a gas flow.": {
+    "es": "Cámara compartida que distribuye un flujo de gas.",
+    "fr": "Chambre commune qui distribue un flux gazeux.",
+    "de": "Ein gemeinsamer Raum, der einen Gasstrom verteilt.",
+    "pt": "Câmara comum que distribui um fluxo de gás."
+  },
+  "A passage assembly that distributes or collects flow.": {
+    "es": "Conjunto de conductos que distribuye o recoge un flujo.",
+    "fr": "Ensemble de conduits qui distribue ou rassemble un écoulement.",
+    "de": "Eine Kanalanordnung, die einen Strom verteilt oder sammelt.",
+    "pt": "Conjunto de condutas que distribui ou recolhe um fluxo."
+  },
+  "A rotating part that transfers energy to a fluid.": {
+    "es": "Pieza giratoria que transmite energía a un fluido.",
+    "fr": "Pièce tournante qui transmet de l’énergie à un fluide.",
+    "de": "Ein rotierendes Bauteil, das Energie auf ein Fluid überträgt.",
+    "pt": "Peça rotativa que transfere energia para um fluido."
+  },
+  "A wheel that guides a belt or transfers force between a belt and shaft.": {
+    "es": "Rueda que guía una correa o transmite fuerza entre una correa y un eje.",
+    "fr": "Roue qui guide une courroie ou transmet une force entre une courroie et un arbre.",
+    "de": "Ein Rad, das einen Riemen führt oder Kraft zwischen Riemen und Welle überträgt.",
+    "pt": "Roda que guia uma correia ou transmite força entre uma correia e um veio."
+  },
+  "A toothed wheel designed to engage a chain.": {
+    "es": "Rueda dentada diseñada para engranar con una cadena.",
+    "fr": "Roue dentée conçue pour s’engrener avec une chaîne.",
+    "de": "Ein Zahnrad, das für den Eingriff in eine Kette ausgelegt ist.",
+    "pt": "Roda dentada concebida para engrenar numa corrente."
+  },
+  "A set of matching ridges and grooves that transmits torque between parts.": {
+    "es": "Conjunto de ranuras y salientes que transmite par entre piezas.",
+    "fr": "Ensemble de rainures et de reliefs qui transmet le couple entre des pièces.",
+    "de": "Passende Rippen und Nuten, die Drehmoment zwischen Teilen übertragen.",
+    "pt": "Conjunto de ressaltos e ranhuras que transmite binário entre peças."
+  },
+  "A mechanism that connects or disconnects a rotating drive.": {
+    "es": "Mecanismo que conecta o desconecta un accionamiento giratorio.",
+    "fr": "Mécanisme qui relie ou sépare un entraînement tournant.",
+    "de": "Ein Mechanismus, der einen rotierenden Antrieb verbindet oder trennt.",
+    "pt": "Mecanismo que liga ou desliga um acionamento rotativo."
+  },
+  "A mechanism that allows driven wheels to turn at different speeds.": {
+    "es": "Mecanismo que permite que las ruedas motrices giren a distintas velocidades.",
+    "fr": "Mécanisme permettant aux roues motrices de tourner à des vitesses différentes.",
+    "de": "Ein Mechanismus, der unterschiedliche Drehzahlen der angetriebenen Räder erlaubt.",
+    "pt": "Mecanismo que permite que as rodas motrizes rodem a velocidades diferentes."
+  },
+  "The change in spring force for a given change in deflection.": {
+    "es": "Variación de fuerza del muelle para una variación dada de deformación.",
+    "fr": "Variation de force du ressort pour une variation donnée de déformation.",
+    "de": "Änderung der Federkraft bei einer bestimmten Änderung des Federwegs.",
+    "pt": "Variação da força da mola para uma dada variação de deformação."
+  },
+  "Load applied before additional operating movement occurs.": {
+    "es": "Carga aplicada antes del movimiento adicional de funcionamiento.",
+    "fr": "Charge appliquée avant un mouvement de fonctionnement supplémentaire.",
+    "de": "Last, die bereits vor einer zusätzlichen Betriebsbewegung anliegt.",
+    "pt": "Carga aplicada antes do movimento adicional de funcionamento."
+  },
+  "A seal placed between mating surfaces.": {
+    "es": "Sello situado entre superficies que se unen.",
+    "fr": "Joint placé entre deux surfaces assemblées.",
+    "de": "Eine Dichtung zwischen aufeinanderliegenden Flächen.",
+    "pt": "Vedante colocado entre superfícies de união."
+  },
+  "A designed gap between parts.": {
+    "es": "Separación prevista entre piezas.",
+    "fr": "Espace prévu entre des pièces.",
+    "de": "Ein vorgesehener Abstand zwischen Bauteilen.",
+    "pt": "Espaço previsto entre peças."
+  },
+  "A helical spring that stores energy when deflected.": {
+    "es": "Muelle helicoidal que almacena energía al deformarse.",
+    "fr": "Ressort hélicoïdal qui stocke de l’énergie lorsqu’il se déforme.",
+    "de": "Eine Schraubenfeder, die bei Verformung Energie speichert.",
+    "pt": "Mola helicoidal que armazena energia quando se deforma."
+  },
+  "The brake assembly that supports the pads and applies their clamping force.": {
+    "es": "Conjunto de freno que sujeta las pastillas y aplica su fuerza de apriete.",
+    "fr": "Ensemble de frein qui porte les plaquettes et applique leur force de serrage.",
+    "de": "Die Bremsbaugruppe, die die Beläge hält und ihre Klemmkraft aufbringt.",
+    "pt": "Conjunto do travão que suporta as pastilhas e aplica a força de aperto."
+  },
+  "Pressing the brake pedal creates hydraulic pressure at the master cylinder. The fluid transmits that pressure through the brake lines.": {
+    "es": "Pisar el pedal crea presión hidráulica en el cilindro maestro. El líquido transmite esa presión por las tuberías de freno.",
+    "fr": "L’appui sur la pédale crée une pression hydraulique au maître-cylindre. Le liquide transmet cette pression dans les conduites de frein.",
+    "de": "Das Bremspedal erzeugt Hydraulikdruck im Hauptbremszylinder. Die Flüssigkeit überträgt diesen Druck durch die Bremsleitungen.",
+    "pt": "Premir o pedal cria pressão hidráulica no cilindro mestre. O líquido transmite essa pressão pelas tubagens do travão."
+  },
+  "Caliper pistons move the pads against the rotor. In a floating caliper, the caliper body slides to apply the opposite pad.": {
+    "es": "Los pistones de la pinza presionan las pastillas contra el disco. En una pinza flotante, el cuerpo se desliza para aplicar la pastilla opuesta.",
+    "fr": "Les pistons de l’étrier appliquent les plaquettes sur le disque. Sur un étrier flottant, le corps coulisse pour appliquer la plaquette opposée.",
+    "de": "Die Sattelkolben drücken die Beläge an die Scheibe. Bei einem Schwimmsattel verschiebt sich der Sattel, um den gegenüberliegenden Belag anzulegen.",
+    "pt": "Os pistões da pinça pressionam as pastilhas contra o disco. Numa pinça flutuante, o corpo desliza para aplicar a pastilha oposta."
+  },
+  "The rotor absorbs and releases heat. Ventilated rotors use internal air passages to help cooling; the exact construction varies by brake design.": {
+    "es": "El disco absorbe y libera calor. Los discos ventilados usan conductos internos de aire para enfriarse; la construcción depende del diseño del freno.",
+    "fr": "Le disque absorbe et libère la chaleur. Les disques ventilés utilisent des passages d’air internes pour le refroidissement ; leur construction varie selon le frein.",
+    "de": "Die Scheibe nimmt Wärme auf und gibt sie ab. Innenbelüftete Scheiben nutzen Luftkanäle zur Kühlung; der genaue Aufbau hängt von der Bremsbauart ab.",
+    "pt": "O disco absorve e liberta calor. Os discos ventilados usam passagens internas de ar para arrefecer; a construção depende do desenho do travão."
+  },
+  "When pressure falls, seal elasticity and running clearance allow the rotor to turn with very little pad drag.": {
+    "es": "Al bajar la presión, la elasticidad de las juntas y la holgura permiten que el disco gire con muy poco roce de pastillas.",
+    "fr": "Lorsque la pression baisse, l’élasticité des joints et le jeu permettent au disque de tourner avec très peu de frottement résiduel.",
+    "de": "Sinkt der Druck, ermöglichen Dichtungselastizität und Lüftspiel eine Drehung der Scheibe mit sehr geringem Belagschleifen.",
+    "pt": "Quando a pressão desce, a elasticidade dos vedantes e a folga permitem que o disco rode com muito pouco atrito residual."
+  },
+  "During the intake stroke, the piston moves down as an intake valve opens. Air enters the cylinder; fuel delivery depends on the injection system.": {
+    "es": "En la admisión, el pistón baja mientras se abre una válvula de entrada. Entra aire en el cilindro; el suministro de combustible depende de la inyección.",
+    "fr": "À l’admission, le piston descend pendant qu’une soupape s’ouvre. L’air entre dans le cylindre ; l’apport de carburant dépend de l’injection.",
+    "de": "Im Ansaugtakt bewegt sich der Kolben bei geöffnetem Einlassventil nach unten. Luft strömt ein; die Kraftstoffzufuhr hängt vom Einspritzsystem ab.",
+    "pt": "Na admissão, o pistão desce enquanto uma válvula de entrada abre. O ar entra no cilindro; o fornecimento de combustível depende da injeção."
+  },
+  "With the valves closed, the piston compresses the charge. In a spark-ignition engine, a spark initiates combustion near the end of compression.": {
+    "es": "Con las válvulas cerradas, el pistón comprime la carga. En un motor de encendido por chispa, una chispa inicia la combustión cerca del final de la compresión.",
+    "fr": "Soupapes fermées, le piston comprime la charge. Dans un moteur à allumage commandé, une étincelle déclenche la combustion vers la fin de la compression.",
+    "de": "Bei geschlossenen Ventilen verdichtet der Kolben die Ladung. Im Ottomotor leitet ein Funke gegen Ende der Verdichtung die Verbrennung ein.",
+    "pt": "Com as válvulas fechadas, o pistão comprime a carga. Num motor de ignição por faísca, uma faísca inicia a combustão perto do fim da compressão."
+  },
+  "Expanding combustion gases push the piston down. The connecting rod transfers that force to the crankshaft, creating torque.": {
+    "es": "Los gases de combustión se expanden y empujan el pistón hacia abajo. La biela transmite esa fuerza al cigüeñal y genera par.",
+    "fr": "Les gaz en expansion poussent le piston vers le bas. La bielle transmet cette force au vilebrequin et produit du couple.",
+    "de": "Expandierende Verbrennungsgase drücken den Kolben nach unten. Das Pleuel überträgt die Kraft auf die Kurbelwelle und erzeugt Drehmoment.",
+    "pt": "Os gases em expansão empurram o pistão para baixo. A biela transmite essa força à cambota, criando binário."
+  },
+  "The exhaust valve opens and the piston rises to push out spent gases. The four-stroke cycle then repeats.": {
+    "es": "La válvula de escape abre y el pistón sube para expulsar los gases usados. Después se repite el ciclo de cuatro tiempos.",
+    "fr": "La soupape d’échappement s’ouvre et le piston remonte pour expulser les gaz brûlés. Le cycle à quatre temps recommence.",
+    "de": "Das Auslassventil öffnet, und der Kolben drückt beim Aufsteigen die Abgase hinaus. Danach wiederholt sich der Viertaktzyklus.",
+    "pt": "A válvula de escape abre e o pistão sobe para expulsar os gases queimados. O ciclo de quatro tempos repete-se."
+  },
+  "As a wheel rises over a bump, the spring compresses. The suspension lets the wheel move relative to the body.": {
+    "es": "Cuando la rueda sube sobre un bache, el muelle se comprime. La suspensión permite que la rueda se mueva respecto a la carrocería.",
+    "fr": "Quand la roue monte sur une bosse, le ressort se comprime. La suspension permet à la roue de bouger par rapport à la caisse.",
+    "de": "Steigt ein Rad über eine Bodenwelle, wird die Feder zusammengedrückt. Die Federung erlaubt Radbewegung gegenüber der Karosserie.",
+    "pt": "Quando a roda sobe numa irregularidade, a mola comprime-se. A suspensão permite que a roda se mova em relação à carroçaria."
+  },
+  "The spring carries load and stores elastic energy. Spring rate relates a change in force to a change in deflection.": {
+    "es": "El muelle soporta carga y almacena energía elástica. Su rigidez relaciona la variación de fuerza con la deformación.",
+    "fr": "Le ressort porte la charge et stocke de l’énergie élastique. Sa raideur relie la variation de force à la déformation.",
+    "de": "Die Feder trägt Last und speichert elastische Energie. Die Federrate beschreibt die Kraftänderung bei einer Änderung des Federwegs.",
+    "pt": "A mola suporta carga e armazena energia elástica. A rigidez relaciona a variação de força com a deformação."
+  },
+  "Oil flowing through restrictions inside a damper resists motion. Compression and rebound damping help control how quickly the suspension moves.": {
+    "es": "El aceite que atraviesa pasos restringidos en el amortiguador resiste el movimiento. La amortiguación en compresión y extensión controla su velocidad.",
+    "fr": "L’huile traversant des passages étroits dans l’amortisseur résiste au mouvement. L’amortissement en compression et en détente contrôle sa vitesse.",
+    "de": "Öl strömt im Dämpfer durch Engstellen und bremst die Bewegung. Druck- und Zugstufendämpfung regeln die Geschwindigkeit der Federung.",
+    "pt": "O óleo que passa por restrições no amortecedor resiste ao movimento. O amortecimento em compressão e extensão controla a sua velocidade."
+  },
+  "The mounts and suspension links transfer loads while allowing the intended wheel travel. The shape and alignment of these parts determine the wheel’s movement.": {
+    "es": "Los apoyos y brazos transmiten cargas y permiten el recorrido previsto de la rueda. Su forma y alineación determinan el movimiento.",
+    "fr": "Les fixations et les bras transmettent les charges en permettant le débattement prévu. Leur forme et leur alignement déterminent le mouvement de la roue.",
+    "de": "Lager und Lenker übertragen Kräfte und erlauben den vorgesehenen Radweg. Form und Ausrichtung dieser Teile bestimmen die Radbewegung.",
+    "pt": "Os apoios e braços transmitem cargas e permitem o curso previsto da roda. A sua forma e alinhamento determinam o movimento."
+  },
+  "The engine turns the alternator through a belt drive. Pulley sizes determine the relationship between engine and alternator speed.": {
+    "es": "El motor acciona el alternador mediante una correa. El tamaño de las poleas determina la relación de velocidades.",
+    "fr": "Le moteur entraîne l’alternateur par une courroie. La taille des poulies détermine le rapport entre leurs vitesses.",
+    "de": "Der Motor treibt die Lichtmaschine über einen Riemen an. Die Riemenscheibengrößen bestimmen das Verhältnis der Drehzahlen.",
+    "pt": "O motor aciona o alternador através de uma correia. O tamanho das polias determina a relação entre as velocidades."
+  },
+  "The rotor’s magnetic field rotates past the stator windings, inducing alternating electrical current.": {
+    "es": "El campo magnético del rotor gira frente a las bobinas del estátor e induce corriente alterna.",
+    "fr": "Le champ magnétique du rotor tourne devant les bobinages du stator et induit un courant alternatif.",
+    "de": "Das Magnetfeld des Rotors dreht sich an den Statorwicklungen vorbei und induziert Wechselstrom.",
+    "pt": "O campo magnético do rotor passa pelas bobinas do estator e induz corrente alternada."
+  },
+  "Rectifier diodes convert alternating current to direct current. The regulator adjusts field current to control output voltage.": {
+    "es": "Los diodos rectificadores convierten corriente alterna en continua. El regulador ajusta la corriente de campo para controlar la tensión de salida.",
+    "fr": "Les diodes redressent le courant alternatif en courant continu. Le régulateur ajuste le courant d’excitation pour contrôler la tension de sortie.",
+    "de": "Gleichrichterdioden wandeln Wechselstrom in Gleichstrom um. Der Regler passt den Erregerstrom an und regelt die Ausgangsspannung.",
+    "pt": "Os díodos retificadores convertem corrente alternada em contínua. O regulador ajusta a corrente de excitação para controlar a tensão de saída."
+  },
+  "The alternator supports electrical loads and restores battery charge. At low speed or high load, the battery may also supply current.": {
+    "es": "El alternador alimenta los equipos y recarga la batería. A baja velocidad o con mucha demanda, la batería también puede aportar corriente.",
+    "fr": "L’alternateur alimente les équipements et recharge la batterie. À faible régime ou forte charge, la batterie peut aussi fournir du courant.",
+    "de": "Die Lichtmaschine versorgt Verbraucher und lädt die Batterie. Bei niedriger Drehzahl oder hoher Last kann auch die Batterie Strom liefern.",
+    "pt": "O alternador alimenta os equipamentos e recarrega a bateria. A baixa velocidade ou com muita carga, a bateria também pode fornecer corrente."
+  }
+}

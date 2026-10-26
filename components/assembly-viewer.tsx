@@ -1,4 +1,7 @@
 'use client';
+
+import {Text,useI18n} from '@/components/i18n';
+
 import {capture,analyticsId} from '@/lib/analytics';
 import {createModelLoadingProgress,loadingTimeLabel} from '@/lib/model-loading-progress.mjs';
 import loadingSizes from '@/lib/model-loading-sizes.json';
@@ -36,6 +39,7 @@ function cachedLoadingProgress(assetId:string,key?:string){
  return (key?recentModels.progress(key):recentModels.progress(url+'|ktx2')??recentModels.progress(url+'|webp'))??{percent:0,seconds:null,preparing:false};
 }
 const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(props, ref) {
+ const {t}=useI18n();
  const host = useRef<HTMLDivElement>(null), api = useRef<SceneAPI | null>(null), current = useRef(props);
  current.current = props;
  const [progress,setProgress]=useState<{percent:number;seconds:number|null;preparing:boolean}>(()=>cachedLoadingProgress(props.assetId));
@@ -226,12 +230,13 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
   return ()=>{if(!firstFrameTracked&&!loadFailed)capture(modelCacheKey?'model_view_left_while_loading':'model_load_cancelled',{model_id:props.assetId,load_id:loadId,duration_ms:Math.round(performance.now()-loadStarted)});disposed=true;window.clearInterval(progressTimer);stopWatchingPolicy();// Once cached, the shared download owns its lifetime; leaving only disposes this viewer.
    if(!modelCacheKey)loadingAbort.abort();api.current=null;cancelAnimationFrame(raf);observer?.disconnect();intersection?.disconnect();document.removeEventListener('visibilitychange',visibility);document.removeEventListener('keydown',key);if(renderer){renderer.domElement.removeEventListener('pointerdown',pointerDown);renderer.domElement.removeEventListener('pointerup',pointerUp);}controls?.dispose();transform?.dispose();selectionComposer?.passes.forEach(pass=>pass.dispose());selectionComposer?.dispose();scene?.traverse(o=>{if(o instanceof THREE.Mesh || o instanceof THREE.Line){if(!sharedGeometries.has(o.geometry))o.geometry.dispose();(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose());}});releaseModel?.();environment?.dispose();renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();};
  }, [props.assetId,props.inventory,retry]);
+ useEffect(()=>{host.current?.querySelector('canvas')?.setAttribute('aria-label',t('Interactive 3D assembly. Drag to orbit, scroll to zoom, click a piece to select.'));},[t,status]);
  return <div className="scene-wrap"><div ref={host} className="three-host" />{status?<div className={'scene-status '+(error?'error':'')} role={error?'alert':undefined}>
-  {error?<svg className="model-loading-error" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v6m0 3v1"/></svg>:<div className="model-loading-ring" role="progressbar" aria-label="Loading 3D model" aria-valuemin={0} aria-valuemax={100} aria-valuenow={progress.percent} aria-valuetext={`${progress.percent} percent. ${progress.preparing?'Preparing model':status}`}>
+  {error?<svg className="model-loading-error" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v6m0 3v1"/></svg>:<div className="model-loading-ring" role="progressbar" aria-label={t("Loading 3D model")} aria-valuemin={0} aria-valuemax={100} aria-valuenow={progress.percent} aria-valuetext={`${progress.percent}%. ${t(progress.preparing?'Preparing model':loadingTimeLabel(progress.seconds))}`}>
    <svg viewBox="0 0 80 80" aria-hidden="true"><circle className="model-loading-track" cx="40" cy="40" r="35"/><circle className="model-loading-fill" cx="40" cy="40" r="35" pathLength="100" strokeDasharray="100" strokeDashoffset={100-progress.percent}/></svg><span>{progress.percent}<small>%</small></span>
   </div>}
-  {error?<p>{status}</p>:null}
-  {!error?<span className="model-loading-time" role="status">{progress.preparing?'Almost ready':loadingTimeLabel(progress.seconds)}</span>:<button onClick={()=>{capture('model_retry',{model_id:props.assetId,attempt:retry+2});setRetry(v=>v+1);}}>Retry model</button>}
+  {error?<p>{t(status)}</p>:null}
+  {!error?<span className="model-loading-time" role="status"><Text value={progress.preparing?'Almost ready':loadingTimeLabel(progress.seconds)}/></span>:<button onClick={()=>{capture('model_retry',{model_id:props.assetId,attempt:retry+2});setRetry(v=>v+1);}}><Text value={"Retry model"}/></button>}
  </div>:null}</div>;
 });
 export default AssemblyViewer;

@@ -19,8 +19,8 @@ export function capture(event:string,properties:Fields={}){
  const item={event,properties:clean,time:new Date()};
  if(sdk)sdk.capture(event,clean,{timestamp:item.time});else{if(queue.length>=150)queue.shift();queue.push(item);if(!scheduled)scheduleAnalytics();}
 }
-export function setAnalyticsPage(page_type:'home'|'catalog'|'part',model_id?:string){
- context={...context,model_id,page_type,page_path:page_type==='part'&&model_id?`/parts/${model_id}`:page_type==='catalog'?'/parts':'/'};
+export function setAnalyticsPage(page_type:'home'|'catalog'|'part'|'walkthrough',model_id?:string){
+ context={...context,model_id,page_type,page_path:page_type==='part'&&model_id?`/parts/${model_id}`:page_type==='catalog'?'/parts':page_type==='walkthrough'?'/walkthrough':'/'};
  capture('$pageview');
 }
 export function setAnalyticsModel(model_id:string){context={...context,model_id};}
