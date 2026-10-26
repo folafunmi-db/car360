@@ -353,3 +353,15 @@ body,.workspace,.viewer-surface,.library,.learning-panel,.info-dialog .dialog-in
 .part-breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:16px;font-size:calc(11px * var(--text-scale,1));color:var(--muted)}
 .part-breadcrumb a:hover{color:var(--accent)}
 .page-intro p.part-aliases{margin-top:10px;max-width:650px;font-size:calc(11px * var(--text-scale,1));line-height:1.7}
+
+/* Model loading: real download progress, followed by final preparation. */
+.model-loading-ring{position:relative;width:80px;height:80px;margin-bottom:10px;flex:none}
+.model-loading-ring svg{width:100%;height:100%;transform:rotate(-90deg);fill:none;stroke-width:3;stroke-linecap:round}
+.model-loading-track{stroke:var(--line)}
+.model-loading-fill{stroke:var(--accent);transition:stroke-dashoffset .3s ease-out}
+.model-loading-ring>span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:2px;font:calc(22px * var(--text-scale,1)) 'IBM Plex Mono',monospace;color:var(--ink);font-variant-numeric:tabular-nums}
+.model-loading-ring small{font-size:calc(11px * var(--text-scale,1));color:var(--muted)}
+.scene-status .model-loading-time{font:calc(11px * var(--text-scale,1)) 'IBM Plex Mono',monospace;letter-spacing:0;line-height:1.6}
+.model-loading-error{color:var(--accent)}
+@media(prefers-reduced-motion:reduce){.model-loading-fill{transition:none}}
+[data-reduce-motion=true] .model-loading-fill{transition:none}

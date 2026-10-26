@@ -5,7 +5,7 @@ import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url)),publicRoot=path.join(root,'public');
 export async function offlineManifest(versions){
  const url=p=>versions[p]?`${p}?v=${versions[p]}`:p;
- const assets={};
+ const assets={},loadingSizes={models:{},resources:{}};
  for(const id of (await readdir(path.join(publicRoot,'models'))).sort()){
   const model=`/models/${id}/model.glb`,inventory=`/models/${id}/inventory.json`;
   const file=await open(path.join(publicRoot,model),'r');let document;
@@ -19,8 +19,26 @@ export async function offlineManifest(versions){
   }
   if((document.extensionsUsed??[]).includes('KHR_texture_basisu'))for(const file of ['basis_transcoder.js','basis_transcoder.wasm'])paths.add('/textures/basis/'+file);
   const files=await Promise.all([...paths].map(async p=>({url:url(p),bytes:(await stat(path.join(publicRoot,p))).size})));
+  const sizes=Object.fromEntries(files.map(f=>[new URL(f.url,'https://car360.local').pathname,f.bytes]));
+  const modes={};
+  for(const mode of ['webp','ktx2']){
+   const resources=new Set([model]);
+   for(const texture of document.textures??[]){
+    const index=(mode==='ktx2'?texture.extensions?.KHR_texture_basisu?.source:undefined)??texture.extensions?.EXT_texture_webp?.source??texture.source;
+    const uri=document.images?.[index]?.uri;
+    if(uri&&!uri.startsWith('data:'))resources.add(new URL(uri,`https://car360.local${model}`).pathname);
+   }
+   for(const buffer of document.buffers??[])if(buffer.uri&&!buffer.uri.startsWith('data:'))resources.add(new URL(buffer.uri,`https://car360.local${model}`).pathname);
+   if(mode==='ktx2'&&(document.extensionsUsed??[]).includes('KHR_texture_basisu'))for(const name of ['basis_transcoder.js','basis_transcoder.wasm'])resources.add('/textures/basis/'+name);
+   modes[mode]=[...resources].reduce((sum,p)=>sum+sizes[p],0);
+   for(const p of resources)if(p!==model)loadingSizes.resources[p]=sizes[p];
+  }
+  loadingSizes.models[id]={model:sizes[model],...modes};
   assets[id]={files,bytes:files.reduce((n,f)=>n+f.bytes,0),version:createHash('sha256').update(JSON.stringify(files)).digest('hex')};
  }
+ const sizesPath=path.join(root,'lib/model-loading-sizes.json'),sizesJson=JSON.stringify(loadingSizes);
+ let previousSizes;try{previousSizes=await readFile(sizesPath,'utf8');}catch{}
+ if(previousSizes!==sizesJson)await writeFile(sizesPath,sizesJson);
  const hash=createHash('sha256');
  async function sources(dir){for(const e of (await readdir(path.join(root,dir),{withFileTypes:true})).sort((a,b)=>a.name.localeCompare(b.name))){const p=path.join(dir,e.name);if(e.isDirectory())await sources(p);else if(/\.(tsx?|mjs|css|json)$/.test(e.name))hash.update(await readFile(path.join(root,p)));}}
  for(const dir of ['app','components','lib'])await sources(dir);
