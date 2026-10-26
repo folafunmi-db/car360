@@ -1,3 +1,4 @@
+import {AnalyticsBootstrap} from '@/components/analytics';
 import type { Metadata } from 'next';
 import {SITE_URL,SITE_TITLE,SITE_DESCRIPTION} from '@/lib/seo.mjs';
 import './globals.css';
@@ -10,4 +11,4 @@ export const metadata: Metadata = {
  openGraph:{type:'website',siteName:'Car360',locale:'en_US',url:SITE_URL,title:SITE_TITLE,description:SITE_DESCRIPTION,images:[{url:'/opengraph-image',width:1200,height:630,alt:'Car360 — Explore car parts and mechanics in 3D'}]},
  twitter:{card:'summary_large_image',title:SITE_TITLE,description:SITE_DESCRIPTION,images:[{url:'/opengraph-image',alt:'Car360 — Explore car parts and mechanics in 3D'}]},
 };
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) { return <html lang="en" suppressHydrationWarning><body>{children}</body></html>; }
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) { return <html lang="en" suppressHydrationWarning><body>{children}<AnalyticsBootstrap/></body></html>; }

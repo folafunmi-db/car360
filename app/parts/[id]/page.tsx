@@ -1,3 +1,4 @@
+import {AnalyticsPage} from '@/components/analytics';
 import type {Metadata} from 'next';
 import {notFound} from 'next/navigation';
 import Workbench from '@/components/workbench';
@@ -13,5 +14,5 @@ export async function generateMetadata({params}:Props):Promise<Metadata>{
 }
 export default async function PartPage({params}:Props){
  const {id}=await params,asset=assemblies.find(asset=>asset.id===id);if(!asset)notFound();
- return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:structuredData([partSchema(asset),breadcrumbSchema(asset)])}}/><Workbench key={id} initialAssetId={id} partPage/></>;
+ return <><AnalyticsPage page="part" modelId={id}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:structuredData([partSchema(asset),breadcrumbSchema(asset)])}}/><Workbench key={id} initialAssetId={id} partPage/></>;
 }
