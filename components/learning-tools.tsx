@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useRef } from 'react';
-import { ChevronDown, ChevronLeft, ChevronRight, Layers3, Play, X } from 'lucide-react';
+import { ArrowUpRight, ChevronDown, ChevronLeft, ChevronRight, Layers3, Play, X } from 'lucide-react';
 import { assemblies, type Assembly } from '@/lib/catalog';
 import { relatedIds, systemFor } from '@/lib/learning-map.mjs';
 import type { ComponentGroup, TechnicalReference } from '@/lib/types';
@@ -18,12 +18,12 @@ export function ComponentRelationships({label,groups,selectedId,onChoose}:{label
 }
 export function TechnicalReferences({sources=[]}:{sources?:TechnicalReference[]}){
  if(!sources.length)return null;
- return <ul className="technical-references" aria-label="Technical references">{sources.map(source=><li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.title}<span aria-hidden="true"> ↗</span></a></li>)}</ul>;
+ return <ul className="technical-references" aria-label="Technical references">{sources.map(source=><li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.title}<ArrowUpRight size={12} aria-hidden="true"/></a></li>)}</ul>;
 }
 export function ComponentReference({assetId}:{assetId:string}){
  const entries=(componentReferences as Record<string,{label:string;description:string;source:keyof typeof technicalSources}[]>)[assetId]??[];
  if(!entries.length)return null;
- return <section className="component-reference" aria-label="Component reference"><h4>Component reference</h4><p className="tool-note">Typical construction. Only named groups above are matched to this model.</p><dl>{entries.map(entry=><div key={entry.label}><dt>{entry.label}</dt><dd><GlossaryText text={entry.description}/> <a href={technicalSources[entry.source].url} target="_blank" rel="noreferrer" aria-label={`Reference for ${entry.label}`}>Reference ↗</a></dd></div>)}</dl></section>;
+ return <section className="component-reference" aria-label="Component reference"><h4>Component reference</h4><p className="tool-note">Typical construction. Only named groups above are matched to this model.</p><dl>{entries.map(entry=><div key={entry.label}><dt>{entry.label}</dt><dd><GlossaryText text={entry.description}/> <a href={technicalSources[entry.source].url} target="_blank" rel="noreferrer" aria-label={`Reference for ${entry.label}`}>Reference <ArrowUpRight size={12} aria-hidden="true"/></a></dd></div>)}</dl></section>;
 }
 export function RelatedParts({asset,onChoose}:{asset:Assembly;onChoose:(id:string)=>void}){
  const ids=relatedIds(asset,assemblies);

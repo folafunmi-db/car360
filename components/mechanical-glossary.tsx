@@ -22,7 +22,7 @@ function GlossaryTerm({entry,text}:{entry:GlossaryEntry;text:string}){
 export function GlossaryText({text}:{text:string}){
  return <>{glossarySegments(text).map((segment,index)=>segment.entry?<GlossaryTerm key={index} entry={segment.entry} text={segment.text}/>:segment.text)}</>;
 }
-export function GlossaryButton(){const {open}=useContext(GlossaryContext);return <button className="glossary-launch" onClick={()=>open()}><BookOpen size={13}/>Glossary</button>;}
+export function GlossaryButton(){const {open}=useContext(GlossaryContext);return <button className="glossary-launch" aria-label="Open glossary" title="Glossary" onClick={()=>open()}><BookOpen size={13}/><span>Glossary</span></button>;}
 export default function MechanicalGlossary({children}:{children:ReactNode}){
  const [opened,setOpened]=useState(false),[query,setQuery]=useState('');
  const [tooltip,setTooltip]=useState<TooltipEntry|null>(null),tooltipId=useId();

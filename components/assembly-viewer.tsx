@@ -1,4 +1,5 @@
 'use client';
+import {prefersReducedMotion} from '@/lib/accessibility.mjs';
 import { modelAssetUrl } from '@/lib/model-assets';
 import { versionAssetRequest } from '@/lib/asset-cache.mjs';
 import { rememberSourceSurface, setSurfaceFaded } from '@/lib/material-surface.mjs';
@@ -42,7 +43,7 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
   const lo = new THREE.Vector3(...props.inventory.bounds[0]), hi = new THREE.Vector3(...props.inventory.bounds[1]);
   const center = lo.clone().add(hi).multiplyScalar(.5), span = Math.max(...hi.clone().sub(lo).toArray());
   function render() { raf = 0; if (disposed || !visible || document.hidden || !renderer || !scene || !camera) return;
-   if(cameraMove&&controls){const progress=Math.min(1,(performance.now()-cameraMove.start)/480),eased=1-Math.pow(1-progress,3);camera.position.lerpVectors(cameraMove.from,cameraMove.to,eased);controls.target.lerpVectors(cameraMove.targetFrom,cameraMove.targetTo,eased);if(progress===1)cameraMove=null;controls.update();if(cameraMove)invalidate();}
+   if(cameraMove&&controls){const progress=prefersReducedMotion()?1:Math.min(1,(performance.now()-cameraMove.start)/480),eased=1-Math.pow(1-progress,3);camera.position.lerpVectors(cameraMove.from,cameraMove.to,eased);controls.target.lerpVectors(cameraMove.targetFrom,cameraMove.targetTo,eased);if(progress===1)cameraMove=null;controls.update();if(cameraMove)invalidate();}
    if(!last.cutaway.enabled && selectionComposer && selectionOutline?.selectedObjects.length)selectionComposer.render();else renderer.render(scene,camera); frameCount++; if(process.env.NODE_ENV==='development')renderer.domElement.dataset.renders=String(frameCount); }
   function invalidate() { if (!disposed && !raf) raf = requestAnimationFrame(render); }
   function position(p: Part) { objects.get(p.id)?.position.set(...p.center).addScaledVector(new THREE.Vector3(...p.explode),last.explosion).add(offsets.get(p.id)!); }
@@ -104,7 +105,7 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
    if(box.isEmpty() || !controls)return; const c=box.getCenter(new THREE.Vector3()), size=box.getSize(new THREE.Vector3());
    const radius=Math.max(size.length()*.5,span*.08), fit=radius/Math.sin(THREE.MathUtils.degToRad(camera.fov*.5))/Math.min(camera.aspect,1);
    const direction=new THREE.Vector3(1.4,.95,1.65).normalize(),destination=c.clone().addScaledVector(direction,fit*1.13);
-   if(ready&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){cameraMove={start:performance.now(),from:camera.position.clone(),to:destination,targetFrom:controls.target.clone(),targetTo:c};invalidate();}
+   if(ready&&!prefersReducedMotion()){cameraMove={start:performance.now(),from:camera.position.clone(),to:destination,targetFrom:controls.target.clone(),targetTo:c};invalidate();}
    else{cameraMove=null;camera.position.copy(destination);controls.target.copy(c);controls.update();invalidate();}
   }
   function frame(){ if(!root)return;root.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(root);if(car?.group.visible)box.union(car.bounds);fit(box); }
