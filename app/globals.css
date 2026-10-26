@@ -365,3 +365,15 @@ body,.workspace,.viewer-surface,.library,.learning-panel,.info-dialog .dialog-in
 .model-loading-error{color:var(--accent)}
 @media(prefers-reduced-motion:reduce){.model-loading-fill{transition:none}}
 [data-reduce-motion=true] .model-loading-fill{transition:none}
+
+.directory-search{max-width:620px;margin-bottom:24px}
+.directory-search .search-input{min-height:48px;gap:10px;padding:5px 12px}
+.directory-search .search-input input{font-size:calc(14px * var(--text-scale,1))}
+.directory-search .icon-btn{flex:none;width:32px;height:32px;border:0;background:transparent}
+.directory-search p{font-size:calc(12px * var(--text-scale,1));line-height:1.6;color:var(--muted);margin:9px 0 0}
+.directory-search .directory-result-count{font-size:calc(12px * var(--text-scale,1));color:var(--ink);margin-top:14px}
+.directory-empty{padding:28px;border:1px solid var(--line);border-radius:13px;background:var(--panel)}
+.directory-empty h2{font-size:calc(20px * var(--text-scale,1));font-weight:500;margin:0 0 10px}
+.directory-empty p{color:var(--muted);font-size:calc(14px * var(--text-scale,1))}
+.directory-empty button{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:var(--surface);font-size:calc(13px * var(--text-scale,1))}
+.directory-empty button:hover{border-color:var(--accent);color:var(--accent)}
