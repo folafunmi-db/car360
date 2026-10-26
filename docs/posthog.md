@@ -32,10 +32,12 @@ Common fields: `model_id` where applicable, `page_type`, `page_path`, `entry_cha
 | `glossary_opened`, `glossary_term_viewed` | Toolbar/inline source; canonical terms only. Tooltip exposures require 350 ms. |
 | `glossary_search` | Only user-edited searches, not prefilled inline term opens; length bucket, count and a canonical term if exactly one matches |
 | `model_load_started`, `model_loaded` | `load_id`; loaded event fires after the first rendered model frame. `duration_ms` measures viewer initialization to that frame; `selection_to_frame_ms` includes inventory loading. |
-| `model_load_failed`, `model_retry`, `model_load_cancelled` | Error category/attempt/duration, without raw exception text. Abandoned loads are separate from failures. |
+| `model_load_failed`, `model_retry`, `model_load_cancelled` | Error category/attempt/duration, without raw exception text. Cancelled initialization is separate from failures. |
 | `texture_fallback` | KTX2 failure followed by an original-texture retry |
 | `inventory_load_failed` | Failure before the 3D viewer can start |
 | `symptom_part_selected`, `share_created` | Related component navigation or sharing, without capturing the resulting URL |
+
+`model_view_left_while_loading` records leaving an unfinished model view while its download continues. It is not a cancelled transfer.
 
 `model_loaded.cache_status` is hit (already decoded), pending (shared in-flight load), or miss. `texture_mode` is the actual cached model's ktx2/webp mode, including fallback.
 

@@ -25,15 +25,20 @@ import { OutlinePass } from 'three/examples/jsm/postprocessing/OutlinePass.js';
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import {DEFAULT_CUTAWAY,sectionPlane,applySectionMaterial,pointSurvivesSection} from '@/lib/cutaway.mjs';
+import {createCarPlacement} from '@/lib/car-placement.mjs';
 import { createCarSchematic } from '@/lib/car-schematic.mjs';
 import type { CameraView, CutawaySettings, Inventory, Part, ViewerHandle, ViewerMode } from '@/lib/types';
 
 type Props = { requestedAt?:number; assetId: string; inventory: Inventory; selected: string | null; selectedIds: string[]; onSelect: (id: string | null) => void; explosion: number; onExplosion: (amount: number) => void; mode: ViewerMode; isolate: boolean; context: boolean; snap: boolean; dark: boolean; showCar: boolean; cutaway: CutawaySettings; onCutawayChange: (value:CutawaySettings) => void; onReady: (ready: boolean) => void; };
 type SceneAPI = { update: (p: Props) => void; focus: () => void; resetPart: () => void; resetAll: () => void; frame: () => void; getView: () => CameraView | null; setView: (view: CameraView) => void; };
+function cachedLoadingProgress(assetId:string,key?:string){
+ const url=modelAssetUrl(assetId,'model.glb');
+ return (key?recentModels.progress(key):recentModels.progress(url+'|ktx2')??recentModels.progress(url+'|webp'))??{percent:0,seconds:null,preparing:false};
+}
 const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(props, ref) {
  const host = useRef<HTMLDivElement>(null), api = useRef<SceneAPI | null>(null), current = useRef(props);
  current.current = props;
- const [progress,setProgress]=useState<{percent:number;seconds:number|null;preparing:boolean}>({percent:0,seconds:null,preparing:false});
+ const [progress,setProgress]=useState<{percent:number;seconds:number|null;preparing:boolean}>(()=>cachedLoadingProgress(props.assetId));
  const [status, setStatus] = useState('Loading 3D model…'), [error, setError] = useState(false), [retry, setRetry] = useState(0);
  useImperativeHandle(ref, () => ({focus: () => api.current?.focus(), resetPart: () => api.current?.resetPart(), resetAll: () => api.current?.resetAll(), frame: () => api.current?.frame(), getView: () => api.current?.getView()??null, setView: view => api.current?.setView(view)}), []);
  useEffect(() => { api.current?.update(props); }, [props]);
@@ -42,8 +47,8 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
   let observer: ResizeObserver | undefined, intersection: IntersectionObserver | undefined, environment: THREE.WebGLRenderTarget | undefined;
   let controls: OrbitControls | undefined, transform: TransformControls | undefined, raf = 0, visible = true;
   const loadId=analyticsId(),loadStarted=performance.now();let firstFrameTracked=false,loadFailed=false,cacheStatus='miss',textureMode='webp';
-  const progressTracker=createModelLoadingProgress();
-  const progressTimer=window.setInterval(()=>{if(!disposed&&!firstFrameTracked&&!loadFailed&&!document.hidden)setProgress(progressTracker.snapshot());},300);
+  let modelCacheKey:string|undefined;
+  const progressTimer=window.setInterval(()=>{if(!disposed&&!firstFrameTracked&&!loadFailed&&!document.hidden)setProgress(cachedLoadingProgress(props.assetId,modelCacheKey));},300);
   capture('model_load_started',{model_id:props.assetId,load_id:loadId,attempt:retry+1});
   const parts = props.inventory.parts, records = new Map(parts.map(p => [p.id,p])), objects = new Map<string,THREE.Group>(), offsets = new Map<string,THREE.Vector3>(), hitMeshes: THREE.Mesh[] = [];
   let scene: THREE.Scene, camera: THREE.PerspectiveCamera, grid: THREE.GridHelper, last = props;
@@ -52,14 +57,14 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
   let sectionFrame:THREE.LineLoop|undefined;
   let releaseModel:(()=>void)|undefined;
   const texturePriority=nextTexturePriority(),loadingAbort=new AbortController();
-  let modelCacheKey:string|undefined;
   let loadingPolicy=readDeviceLoadingPolicy();
   const stopWatchingPolicy=watchDeviceLoadingPolicy((policy:ReturnType<typeof readDeviceLoadingPolicy>)=>{loadingPolicy=policy;recentModels.setLimits(policy);textureLoads.setLimit(policy.textureConcurrency);});
   const sharedGeometries=new Set<THREE.BufferGeometry>();
   let car: ReturnType<typeof createCarSchematic> | undefined;
+  let placement: ReturnType<typeof createCarPlacement> | undefined;
   let cameraMove:{start:number;from:THREE.Vector3;to:THREE.Vector3;targetFrom:THREE.Vector3;targetTo:THREE.Vector3}|null=null;
   let down: [number, number] | null = null, handleGesture = false, ready = false, frameCount = 0;
-  setError(false);setProgress({percent:0,seconds:null,preparing:false}); setStatus('Loading 3D model…'); props.onReady(false);
+  setError(false);setProgress(cachedLoadingProgress(props.assetId)); setStatus('Loading 3D model…'); props.onReady(false);
   const lo = new THREE.Vector3(...props.inventory.bounds[0]), hi = new THREE.Vector3(...props.inventory.bounds[1]);
   const center = lo.clone().add(hi).multiplyScalar(.5), span = Math.max(...hi.clone().sub(lo).toArray());
   function render() { raf = 0; if (disposed || !visible || document.hidden || !renderer || !scene || !camera) return;
@@ -144,7 +149,7 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
    material.toneMapped=false;
    material.needsUpdate=true;
   }
-  function update(next: Props){const changedCar=last.showCar!==next.showCar;const changedSelect=last.selected!==next.selected || last.selectedIds!==next.selectedIds || last.isolate!==next.isolate || last.context!==next.context || last.mode!==next.mode;const changedTheme=last.dark!==next.dark;last=next;if(!ready)return;parts.forEach(position);updateSection();if(transform){transform.setMode(next.mode==='inspect'?'translate':next.mode);transform.setTranslationSnap(next.snap?.01:null);transform.setRotationSnap(next.snap?Math.PI/12:null);transform.setScaleSnap(next.snap?.1:null);}if(changedSelect)appearance();if(car){car.group.visible=next.showCar&&!next.isolate;car.setTheme(next.dark);const ground=car.group.visible?car.ground:new THREE.Vector3(center.x,lo.y-.025*span,center.z);grid.position.copy(ground);grid.position.y-=car.group.visible?.025:0;grid.scale.setScalar(car.group.visible?Math.max(1,6/(span*4)):1);}if(changedCar)frame();if(changedTheme)updateGridTheme(next.dark);invalidate();}
+  function update(next: Props){const changedCar=last.showCar!==next.showCar;const changedSelect=last.selected!==next.selected || last.selectedIds!==next.selectedIds || last.isolate!==next.isolate || last.context!==next.context || last.mode!==next.mode;const changedTheme=last.dark!==next.dark;last=next;if(!ready)return;placement?.setEnabled(next.showCar);parts.forEach(position);updateSection();if(transform){transform.setMode(next.mode==='inspect'?'translate':next.mode);transform.setTranslationSnap(next.snap?.01:null);transform.setRotationSnap(next.snap?Math.PI/12:null);transform.setScaleSnap(next.snap?.1:null);}if(changedSelect)appearance();if(car){car.group.visible=next.showCar&&!next.isolate;car.setTheme(next.dark);const ground=car.group.visible?car.ground:new THREE.Vector3(center.x,lo.y-.025*span,center.z);grid.position.copy(ground);grid.position.y-=car.group.visible?.025:0;grid.scale.setScalar(car.group.visible?Math.max(1,6/(span*4)):1);}if(changedCar)frame();if(changedTheme)updateGridTheme(next.dark);invalidate();}
   function pointerDown(e: PointerEvent){cameraMove=null;down=[e.clientX,e.clientY];handleGesture=!!transform?.axis || !!transform?.dragging;}
   function pointerUp(e: PointerEvent){if(handleGesture){handleGesture=false;down=null;return;}if(!down || Math.hypot(e.clientX-down[0],e.clientY-down[1])>5)return;down=null;if(!renderer)return;const rect=renderer.domElement.getBoundingClientRect();const ray=new THREE.Raycaster();ray.setFromCamera(new THREE.Vector2((e.clientX-rect.left)/rect.width*2-1,-(e.clientY-rect.top)/rect.height*2+1),camera);const hit=ray.intersectObjects(hitMeshes,false).find(h=>{let o:THREE.Object3D|null=h.object;while(o){if(!o.visible)return false;o=o.parent;}return !last.cutaway.enabled || pointSurvivesSection(h.point.toArray(),{normal:section.normal.toArray(),constant:section.constant},span*1e-7);});current.current.onSelect(hit?hit.object.userData.partId:null);}
   function visibility(){invalidate();}
@@ -171,12 +176,12 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
     let lease;
     try{
      modelCacheKey=modelAssetUrl(props.assetId,'model.glb')+(ktx2?'|ktx2':'|webp');
-     lease=await recentModels.acquire(modelCacheKey,()=>loadWithTextureFallback(async(compressed:boolean)=>{
+     lease=await recentModels.acquire(modelCacheKey,(progressTracker:ReturnType<typeof createModelLoadingProgress>)=>loadWithTextureFallback(async(compressed:boolean)=>{
       loadingAbort.signal.throwIfAborted();
       const modelPath=`/models/${props.assetId}/model.glb`;
       const sizes=(loadingSizes.models as Record<string,{model:number;webp:number;ktx2:number}>)[props.assetId];
       progressTracker.begin({...loadingSizes.resources,[modelPath]:sizes?.model??0},modelPath,sizes?.[compressed?'ktx2':'webp']??0);
-      loadingManager.onProgress=url=>{if(!disposed)progressTracker.resource(new URL(url,window.location.href).pathname);};
+      loadingManager.onProgress=url=>progressTracker.resource(new URL(url,window.location.href).pathname);
       const failedTextures:string[]=[];loadingManager.onError=url=>{failedTextures.push(url);};
       const loader=new GLTFLoader(loadingManager).setMeshoptDecoder(MeshoptDecoder).register(parser=>{
        parser.textureLoader=queuedTextureLoader(parser.textureLoader,textureLoads,texturePriority,(url:string)=>failedTextures.push(url),loadingAbort.signal);
@@ -184,7 +189,7 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
       });
       if(compressed&&ktx2)loader.setKTX2Loader(queuedTextureLoader(ktx2,textureLoads,texturePriority,(url:string)=>failedTextures.push(url),loadingAbort.signal));
       const modelUrl=modelAssetUrl(props.assetId,'model.glb');
-      const bytes=await fetchModelBuffer(modelUrl,{signal:loadingAbort.signal,onProgress:(e:{loaded:number;total:number})=>{if(!disposed)progressTracker.model(e.loaded);}});
+      const bytes=await fetchModelBuffer(modelUrl,{signal:loadingAbort.signal,onProgress:(e:{loaded:number;total:number})=>{progressTracker.model(e.loaded);}});
       loadingAbort.signal.throwIfAborted();
       if(!disposed)setStatus('Loading textures…');
       const gltf=await loader.parseAsync(bytes,new URL('.',new URL(modelUrl,window.location.href)).href);
@@ -205,9 +210,9 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
     modelResources(source).geometries.forEach((geometry:THREE.BufferGeometry)=>sharedGeometries.add(geometry));
     root=source.clone(true);
     root.traverse(object=>{if(object instanceof THREE.Mesh)object.material=Array.isArray(object.material)?object.material.map(material=>rememberSourceSurface(material.clone())):rememberSourceSurface(object.material.clone());else if(object instanceof THREE.Line)object.material=Array.isArray(object.material)?object.material.map(material=>material.clone()):object.material.clone();});
-    scene.add(root);
+    placement=createCarPlacement(props.assetId,center);placement.group.add(root);scene.add(placement.group);
     for(const p of parts){const obj=root.getObjectByName(p.id);if(!obj)throw new Error(`Model and inventory do not agree for ${p.id}.`);const pivot=new THREE.Group();pivot.name=p.id+'-pivot';pivot.position.set(...p.center);obj.parent!.add(pivot);pivot.add(obj);obj.position.set(...p.center).negate();objects.set(p.id,pivot);offsets.set(p.id,new THREE.Vector3());obj.traverse(o=>{if(o instanceof THREE.Mesh){o.userData.partId=p.id;hitMeshes.push(o);}});}
-    car=createCarSchematic(props.assetId,center);scene.add(car.group);controls.maxDistance=Math.max(span*12,car.bounds.getSize(new THREE.Vector3()).length()*4);camera.far=Math.max(span*100,60);camera.updateProjectionMatrix();
+    car=createCarSchematic(props.assetId,center,props.inventory.bounds);scene.add(car.group);controls.maxDistance=Math.max(span*12,car.bounds.getSize(new THREE.Vector3()).length()*4);camera.far=Math.max(span*100,60);camera.updateProjectionMatrix();
     ready=true;update(current.current);appearance();
     const resize=()=>{if(!renderer || disposed)return;const b=el.getBoundingClientRect();renderer.setSize(b.width,b.height);selectionComposer?.setSize(b.width,b.height);camera.aspect=b.width/Math.max(b.height,1);camera.updateProjectionMatrix();if(!frameCount)frame();invalidate();};
     observer=new ResizeObserver(resize);observer.observe(el);resize();frame();
@@ -218,14 +223,15 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
    }catch(err){if(!disposed){loadFailed=true;window.clearInterval(progressTimer);const message=err instanceof Error?err.message.toLowerCase():'';capture('model_load_failed',{model_id:props.assetId,load_id:loadId,duration_ms:Math.round(performance.now()-loadStarted),error_code:message.includes('webgl')?'webgl_unavailable':message.includes('texture')?'texture_failed':message.includes('download')?'download_failed':'model_unavailable'});setError(true);setStatus(err instanceof Error?err.message:'The model could not load. Please retry.');current.current.onReady(false);}}
   }
   void init();
-  return ()=>{if(!firstFrameTracked&&!loadFailed)capture('model_load_cancelled',{model_id:props.assetId,load_id:loadId,duration_ms:Math.round(performance.now()-loadStarted)});disposed=true;window.clearInterval(progressTimer);stopWatchingPolicy();if(!modelCacheKey||recentModels.forgetPending(modelCacheKey))loadingAbort.abort();api.current=null;cancelAnimationFrame(raf);observer?.disconnect();intersection?.disconnect();document.removeEventListener('visibilitychange',visibility);document.removeEventListener('keydown',key);if(renderer){renderer.domElement.removeEventListener('pointerdown',pointerDown);renderer.domElement.removeEventListener('pointerup',pointerUp);}controls?.dispose();transform?.dispose();selectionComposer?.passes.forEach(pass=>pass.dispose());selectionComposer?.dispose();scene?.traverse(o=>{if(o instanceof THREE.Mesh || o instanceof THREE.Line){if(!sharedGeometries.has(o.geometry))o.geometry.dispose();(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose());}});releaseModel?.();environment?.dispose();renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();};
+  return ()=>{if(!firstFrameTracked&&!loadFailed)capture(modelCacheKey?'model_view_left_while_loading':'model_load_cancelled',{model_id:props.assetId,load_id:loadId,duration_ms:Math.round(performance.now()-loadStarted)});disposed=true;window.clearInterval(progressTimer);stopWatchingPolicy();// Once cached, the shared download owns its lifetime; leaving only disposes this viewer.
+   if(!modelCacheKey)loadingAbort.abort();api.current=null;cancelAnimationFrame(raf);observer?.disconnect();intersection?.disconnect();document.removeEventListener('visibilitychange',visibility);document.removeEventListener('keydown',key);if(renderer){renderer.domElement.removeEventListener('pointerdown',pointerDown);renderer.domElement.removeEventListener('pointerup',pointerUp);}controls?.dispose();transform?.dispose();selectionComposer?.passes.forEach(pass=>pass.dispose());selectionComposer?.dispose();scene?.traverse(o=>{if(o instanceof THREE.Mesh || o instanceof THREE.Line){if(!sharedGeometries.has(o.geometry))o.geometry.dispose();(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose());}});releaseModel?.();environment?.dispose();renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();};
  }, [props.assetId,props.inventory,retry]);
  return <div className="scene-wrap"><div ref={host} className="three-host" />{status?<div className={'scene-status '+(error?'error':'')} role={error?'alert':undefined}>
   {error?<svg className="model-loading-error" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v6m0 3v1"/></svg>:<div className="model-loading-ring" role="progressbar" aria-label="Loading 3D model" aria-valuemin={0} aria-valuemax={100} aria-valuenow={progress.percent} aria-valuetext={`${progress.percent} percent. ${progress.preparing?'Preparing model':status}`}>
    <svg viewBox="0 0 80 80" aria-hidden="true"><circle className="model-loading-track" cx="40" cy="40" r="35"/><circle className="model-loading-fill" cx="40" cy="40" r="35" pathLength="100" strokeDasharray="100" strokeDashoffset={100-progress.percent}/></svg><span>{progress.percent}<small>%</small></span>
   </div>}
-  <p role={error?undefined:'status'}>{!error&&progress.preparing?'Preparing model…':status}</p>
-  {!error?<span className="model-loading-time">{progress.preparing?'Almost ready':loadingTimeLabel(progress.seconds)}</span>:<button onClick={()=>{capture('model_retry',{model_id:props.assetId,attempt:retry+2});setRetry(v=>v+1);}}>Retry model</button>}
+  {error?<p>{status}</p>:null}
+  {!error?<span className="model-loading-time" role="status">{progress.preparing?'Almost ready':loadingTimeLabel(progress.seconds)}</span>:<button onClick={()=>{capture('model_retry',{model_id:props.assetId,attempt:retry+2});setRetry(v=>v+1);}}>Retry model</button>}
  </div>:null}</div>;
 });
 export default AssemblyViewer;

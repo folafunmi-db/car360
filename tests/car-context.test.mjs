@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { Vector3, Box3, Mesh, Line } from 'three';
 import { createCarSchematic } from '../lib/car-schematic.mjs';
+import {installedRotation} from '../lib/car-placement.mjs';
 import { carLocations } from '../lib/car-locations.mjs';
 
 for (const assetId of await readdir(new URL('../public/models/',import.meta.url))) {
@@ -19,7 +20,7 @@ for (const assetId of await readdir(new URL('../public/models/',import.meta.url)
   });
   assert.ok(vertices<2500,'schematic remains lightweight');
   const before=new Box3().setFromObject(car.group);car.setTheme(true);car.setTheme(false);const after=new Box3().setFromObject(car.group);assert.ok(before.min.distanceTo(after.min)<1e-12);assert.ok(before.max.distanceTo(after.max)<1e-12,'theme changes never move the locator');
-  if(assetId==='brakes'){const wheelAxle=new Vector3(0,0,1).applyQuaternion(car.group.quaternion);assert.ok(Math.abs(wheelAxle.dot(new Vector3(1,0,0)))>.999,'wheel axle aligns with the source disc normal');}
+  if(assetId==='brakes'){const discNormal=new Vector3(1,0,0).applyQuaternion(installedRotation(assetId));assert.ok(discNormal.dot(new Vector3(0,0,1))>.999,'disc face points toward the outer wheel');}
   car.group.traverse(o=>{if(o instanceof Mesh||o instanceof Line)o.geometry.dispose();});
  });
 }

@@ -2,6 +2,8 @@ import {AnalyticsPage} from '@/components/analytics';
 import type {Metadata} from 'next';
 import {notFound} from 'next/navigation';
 import Workbench from '@/components/workbench';
+import PartAnswers from '@/components/part-answers';
+import {partAnswers,answerResourceSchema} from '@/lib/answer-content.mjs';
 import {assemblies} from '@/lib/catalog';
 import {SITE_URL,partPath,partDescription,partSchema,breadcrumbSchema,structuredData} from '@/lib/seo.mjs';
 type Props={params:Promise<{id:string}>};
@@ -14,5 +16,6 @@ export async function generateMetadata({params}:Props):Promise<Metadata>{
 }
 export default async function PartPage({params}:Props){
  const {id}=await params,asset=assemblies.find(asset=>asset.id===id);if(!asset)notFound();
- return <><AnalyticsPage page="part" modelId={id}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:structuredData([partSchema(asset),breadcrumbSchema(asset)])}}/><Workbench key={id} initialAssetId={id} partPage/></>;
+ const reference=partAnswers(asset);
+ return <><AnalyticsPage page="part" modelId={id}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:structuredData([{...partSchema(asset),...answerResourceSchema(asset,reference)},breadcrumbSchema(asset)])}}/><Workbench key={id} initialAssetId={id} partPage reference={<PartAnswers asset={asset}/>}/></>;
 }
