@@ -1,4 +1,10 @@
 'use client';
+import {fetchModelBuffer} from '@/lib/model-transfer.mjs';
+import {readDeviceLoadingPolicy,watchDeviceLoadingPolicy} from '@/lib/device-loading.mjs';
+import {textureLoads,nextTexturePriority,queuedTextureLoader} from '@/lib/texture-load-queue.mjs';
+import ktx2Assets from '@/lib/ktx2-textures.json';
+import {supportsQualityKtx2,loadWithTextureFallback} from '@/lib/ktx2-policy.mjs';
+import {recentModels,modelResources,disposeModel} from '@/lib/model-memory-cache.mjs';
 import {prefersReducedMotion} from '@/lib/accessibility.mjs';
 import { modelAssetUrl } from '@/lib/model-assets';
 import { versionAssetRequest } from '@/lib/asset-cache.mjs';
@@ -7,6 +13,7 @@ import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 're
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { TransformControls } from 'three/examples/jsm/controls/TransformControls.js';
+import type { KTX2Loader } from 'three/examples/jsm/loaders/KTX2Loader.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
@@ -35,7 +42,12 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
   let selectionComposer: EffectComposer | undefined, selectionOutline: OutlinePass | undefined;
   const section=new THREE.Plane(),sectionEdges=new Map<THREE.Mesh,THREE.LineSegments>();
   let sectionFrame:THREE.LineLoop|undefined;
-  const sourceTextures=new Set<THREE.Texture>(),sourceMaterials=new Set<THREE.Material>();
+  let releaseModel:(()=>void)|undefined;
+  const texturePriority=nextTexturePriority(),loadingAbort=new AbortController();
+  let modelCacheKey:string|undefined;
+  let loadingPolicy=readDeviceLoadingPolicy();
+  const stopWatchingPolicy=watchDeviceLoadingPolicy((policy:ReturnType<typeof readDeviceLoadingPolicy>)=>{loadingPolicy=policy;recentModels.setLimits(policy);textureLoads.setLimit(policy.textureConcurrency);});
+  const sharedGeometries=new Set<THREE.BufferGeometry>();
   let car: ReturnType<typeof createCarSchematic> | undefined;
   let cameraMove:{start:number;from:THREE.Vector3;to:THREE.Vector3;targetFrom:THREE.Vector3;targetTo:THREE.Vector3}|null=null;
   let down: [number, number] | null = null, handleGesture = false, ready = false, frameCount = 0;
@@ -144,11 +156,42 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
     scene.add(new THREE.HemisphereLight(0xffffff,0x888888,1));const keyLight=new THREE.DirectionalLight(0xffffff,2);keyLight.position.set(span*3,span*5,span*4);scene.add(keyLight);const rim=new THREE.DirectionalLight(0xffffff,1);rim.position.set(-span*4,span*2,-span*2);scene.add(rim);
     grid=new THREE.GridHelper(span*4,28);grid.position.set(center.x,lo.y-.025*span,center.z);updateGridTheme(last.dark);scene.add(grid);
     const loadingManager=new THREE.LoadingManager();loadingManager.setURLModifier(url=>versionAssetRequest(url,window.location.href));
-    const gltf=await new GLTFLoader(loadingManager).setMeshoptDecoder(MeshoptDecoder).loadAsync(modelAssetUrl(props.assetId,'model.glb'),e=>{if(e.total)setStatus(`Loading model · ${Math.round(e.loaded/e.total*100)}%`);});
-    gltf.scene.traverse(o=>{if(o instanceof THREE.Mesh){for(const material of Array.isArray(o.material)?o.material:[o.material]){sourceMaterials.add(material);for(const value of Object.values(material))if(value instanceof THREE.Texture)sourceTextures.add(value);}}});
-    if(disposed){for(const texture of sourceTextures)texture.dispose();gltf.scene.traverse(o=>{if(o instanceof THREE.Mesh){o.geometry.dispose();(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose());}});return;}
-    root=gltf.scene;scene.add(root);
-    for(const p of parts){const obj=root.getObjectByName(p.id);if(!obj)throw new Error(`Model and inventory do not agree for ${p.id}.`);const pivot=new THREE.Group();pivot.name=p.id+'-pivot';pivot.position.set(...p.center);obj.parent!.add(pivot);pivot.add(obj);obj.position.set(...p.center).negate();objects.set(p.id,pivot);offsets.set(p.id,new THREE.Vector3());obj.traverse(o=>{if(o instanceof THREE.Mesh){o.userData.partId=p.id;hitMeshes.push(o);o.material=Array.isArray(o.material)?o.material.map(m=>rememberSourceSurface(m.clone())):rememberSourceSurface(o.material.clone());}});}
+    const useKtx2=Object.hasOwn(ktx2Assets.models,props.assetId)&&supportsQualityKtx2(renderer.extensions);
+    let ktx2:KTX2Loader|undefined;
+    if(useKtx2){try{const {KTX2Loader}=await import('three/examples/jsm/loaders/KTX2Loader.js');if(disposed)return;ktx2=new KTX2Loader(loadingManager).setTranscoderPath('/textures/basis/').setWorkerLimit(loadingPolicy.decoderWorkers).detectSupport(renderer);}catch{/* Original textures work if the optional decoder cannot load. */}}
+    if(disposed)return;
+    let lease;
+    try{
+     modelCacheKey=modelAssetUrl(props.assetId,'model.glb')+(ktx2?'|ktx2':'|webp');
+     lease=await recentModels.acquire(modelCacheKey,()=>loadWithTextureFallback(async(compressed:boolean)=>{
+      loadingAbort.signal.throwIfAborted();
+      const failedTextures:string[]=[];loadingManager.onError=url=>{failedTextures.push(url);};
+      const loader=new GLTFLoader(loadingManager).setMeshoptDecoder(MeshoptDecoder).register(parser=>{
+       parser.textureLoader=queuedTextureLoader(parser.textureLoader,textureLoads,texturePriority,(url:string)=>failedTextures.push(url),loadingAbort.signal);
+       return {name:'CAR360_texture_budget'};
+      });
+      if(compressed&&ktx2)loader.setKTX2Loader(queuedTextureLoader(ktx2,textureLoads,texturePriority,(url:string)=>failedTextures.push(url),loadingAbort.signal));
+      const modelUrl=modelAssetUrl(props.assetId,'model.glb');
+      const bytes=await fetchModelBuffer(modelUrl,{signal:loadingAbort.signal,onProgress:(e:{loaded:number;total:number})=>{if(!disposed&&e.total)setStatus(`Loading model · ${Math.min(100,Math.round(e.loaded/e.total*100))}%`);}});
+      loadingAbort.signal.throwIfAborted();
+      const gltf=await loader.parseAsync(bytes,new URL('.',new URL(modelUrl,window.location.href)).href);
+      // Three.js may resolve a scene even when a texture failed. Never publish a
+      // partially textured model: retry with originals or show the loading error.
+      if(loadingAbort.signal.aborted){disposeModel(gltf.scene);loadingAbort.signal.throwIfAborted();}
+      if(failedTextures.length){disposeModel(gltf.scene);throw Error('A texture could not load. Please retry.');}
+      return gltf.scene;
+     },!!ktx2));
+    }finally{ktx2?.dispose();}
+    if(disposed){lease.release();return;}
+    releaseModel=lease.release;
+    // The cached scene stays untouched. Instances share immutable buffers and
+    // textures, while transforms and inspection materials belong to this viewer.
+    const source=lease.value as THREE.Group;
+    modelResources(source).geometries.forEach((geometry:THREE.BufferGeometry)=>sharedGeometries.add(geometry));
+    root=source.clone(true);
+    root.traverse(object=>{if(object instanceof THREE.Mesh)object.material=Array.isArray(object.material)?object.material.map(material=>rememberSourceSurface(material.clone())):rememberSourceSurface(object.material.clone());else if(object instanceof THREE.Line)object.material=Array.isArray(object.material)?object.material.map(material=>material.clone()):object.material.clone();});
+    scene.add(root);
+    for(const p of parts){const obj=root.getObjectByName(p.id);if(!obj)throw new Error(`Model and inventory do not agree for ${p.id}.`);const pivot=new THREE.Group();pivot.name=p.id+'-pivot';pivot.position.set(...p.center);obj.parent!.add(pivot);pivot.add(obj);obj.position.set(...p.center).negate();objects.set(p.id,pivot);offsets.set(p.id,new THREE.Vector3());obj.traverse(o=>{if(o instanceof THREE.Mesh){o.userData.partId=p.id;hitMeshes.push(o);}});}
     car=createCarSchematic(props.assetId,center);scene.add(car.group);controls.maxDistance=Math.max(span*12,car.bounds.getSize(new THREE.Vector3()).length()*4);camera.far=Math.max(span*100,60);camera.updateProjectionMatrix();
     ready=true;update(current.current);appearance();
     const resize=()=>{if(!renderer || disposed)return;const b=el.getBoundingClientRect();renderer.setSize(b.width,b.height);selectionComposer?.setSize(b.width,b.height);camera.aspect=b.width/Math.max(b.height,1);camera.updateProjectionMatrix();if(!frameCount)frame();invalidate();};
@@ -160,7 +203,7 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
    }catch(err){if(!disposed){setError(true);setStatus(err instanceof Error?err.message:'The model could not load. Please retry.');current.current.onReady(false);}}
   }
   void init();
-  return ()=>{disposed=true;api.current=null;cancelAnimationFrame(raf);observer?.disconnect();intersection?.disconnect();document.removeEventListener('visibilitychange',visibility);document.removeEventListener('keydown',key);if(renderer){renderer.domElement.removeEventListener('pointerdown',pointerDown);renderer.domElement.removeEventListener('pointerup',pointerUp);}controls?.dispose();transform?.dispose();selectionComposer?.passes.forEach(pass=>pass.dispose());selectionComposer?.dispose();scene?.traverse(o=>{if(o instanceof THREE.Mesh || o instanceof THREE.Line){o.geometry.dispose();(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose());}});sourceMaterials.forEach(m=>m.dispose());const images=new Set<unknown>();sourceTextures.forEach(texture=>{images.add(texture.image);texture.dispose();});images.forEach(image=>{if(image && typeof (image as {close?:()=>void}).close==='function')(image as {close:()=>void}).close();});environment?.dispose();renderer?.dispose();renderer?.domElement.remove();};
+  return ()=>{disposed=true;stopWatchingPolicy();if(!modelCacheKey||recentModels.forgetPending(modelCacheKey))loadingAbort.abort();api.current=null;cancelAnimationFrame(raf);observer?.disconnect();intersection?.disconnect();document.removeEventListener('visibilitychange',visibility);document.removeEventListener('keydown',key);if(renderer){renderer.domElement.removeEventListener('pointerdown',pointerDown);renderer.domElement.removeEventListener('pointerup',pointerUp);}controls?.dispose();transform?.dispose();selectionComposer?.passes.forEach(pass=>pass.dispose());selectionComposer?.dispose();scene?.traverse(o=>{if(o instanceof THREE.Mesh || o instanceof THREE.Line){if(!sharedGeometries.has(o.geometry))o.geometry.dispose();(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose());}});releaseModel?.();environment?.dispose();renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();};
  }, [props.assetId,props.inventory,retry]);
  return <div className="scene-wrap"><div ref={host} className="three-host" />{status?<div className={'scene-status '+(error?'error':'')} role="status"><span className="loading-orbit"/><p>{status}</p>{error?<button onClick={()=>setRetry(v=>v+1)}>Retry model</button>:null}</div>:null}</div>;
 });

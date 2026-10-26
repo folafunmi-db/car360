@@ -1,4 +1,13 @@
 import type { Metadata } from 'next';
+import {SITE_URL,SITE_TITLE,SITE_DESCRIPTION} from '@/lib/seo.mjs';
 import './globals.css';
-export const metadata: Metadata = { metadataBase: new URL('https://car360.folafunmi.com'), title: 'Car360 — Understand what moves you.', description: 'Take a closer look at the mechanics of a car. Explore real 3D assemblies, explore their individual pieces, and discover how automotive systems work.', openGraph: { type: 'website', siteName: 'Car360', url: 'https://car360.folafunmi.com', title: 'Car360 — Understand what moves you.', description: 'Explore real car parts and mechanics in interactive 3D.' }, twitter: { card: 'summary_large_image', title: 'Car360 — Understand what moves you.', description: 'Explore real car parts and mechanics in interactive 3D.', images: [{url: '/opengraph-image', alt: 'Car360 — Understand what moves you. Explore car parts and mechanics in 3D.'}] } };
+export const metadata: Metadata = {
+ metadataBase:new URL(SITE_URL),
+ title:{default:SITE_TITLE,template:'%s | Car360'},
+ description:SITE_DESCRIPTION,
+ applicationName:'Car360',category:'education',
+ robots:{index:true,follow:true,googleBot:{index:true,follow:true,'max-image-preview':'large','max-snippet':-1,'max-video-preview':-1}},
+ openGraph:{type:'website',siteName:'Car360',locale:'en_US',url:SITE_URL,title:SITE_TITLE,description:SITE_DESCRIPTION,images:[{url:'/opengraph-image',width:1200,height:630,alt:'Car360 — Explore car parts and mechanics in 3D'}]},
+ twitter:{card:'summary_large_image',title:SITE_TITLE,description:SITE_DESCRIPTION,images:[{url:'/opengraph-image',alt:'Car360 — Explore car parts and mechanics in 3D'}]},
+};
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) { return <html lang="en" suppressHydrationWarning><body>{children}</body></html>; }

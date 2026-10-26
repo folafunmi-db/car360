@@ -1,0 +1,223 @@
+{
+  "encoder": "KTX-Software 4.4.2 / UASTC quality 2 / Zstd 18 / mipmaps",
+  "qualityGate": {
+    "minPsnr": 45,
+    "maxError": 16,
+    "maxAlphaError": 1,
+    "minByteSaving": 0.05
+  },
+  "textures": {
+    "52a7df4cd76a31c6f00b4bde562ec880ed4d4446793d9e2d91aecd6df94b2e92-srgb": {
+      "source": "/textures/color/52a7df4cd76a31c6f00b4bde562ec880ed4d4446793d9e2d91aecd6df94b2e92.webp",
+      "url": "/textures/ktx2/52a7df4cd76a31c6f00b4bde562ec880ed4d4446793d9e2d91aecd6df94b2e92-srgb.ktx2",
+      "profile": "srgb",
+      "width": 1024,
+      "height": 1024,
+      "psnr": 45.861,
+      "maxError": 8,
+      "alphaError": 0,
+      "originalBytes": 1433324,
+      "bytes": 1081837,
+      "accepted": true,
+      "bc7Psnr": 45.565,
+      "bc7MaxError": 8,
+      "bc7AlphaError": 1,
+      "sourceHash": "a5fc63585b42550d57f0c744603bc8fb7007a1a9b01855c1371086ba91bdec10",
+      "recipe": "uastc2-zstd18-mips-v1"
+    },
+    "7fd85ca255cdebee1b4876c59cbd4e9da3635a8e4e7a7c4d7ec3433191ebc4c3-srgb": {
+      "source": "/textures/color/7fd85ca255cdebee1b4876c59cbd4e9da3635a8e4e7a7c4d7ec3433191ebc4c3.webp",
+      "url": "/textures/ktx2/7fd85ca255cdebee1b4876c59cbd4e9da3635a8e4e7a7c4d7ec3433191ebc4c3-srgb.ktx2",
+      "profile": "srgb",
+      "width": 1024,
+      "height": 1024,
+      "psnr": 45.861,
+      "maxError": 8,
+      "alphaError": 0,
+      "originalBytes": 1433324,
+      "bytes": 1081837,
+      "accepted": true,
+      "bc7Psnr": 45.565,
+      "bc7MaxError": 8,
+      "bc7AlphaError": 1,
+      "sourceHash": "a5fc63585b42550d57f0c744603bc8fb7007a1a9b01855c1371086ba91bdec10",
+      "recipe": "uastc2-zstd18-mips-v1"
+    },
+    "11483872eac7bed857cfebec0d5e69fd8f9b165f9961875681b299d4caf4e887-linear": {
+      "source": "/textures/color/11483872eac7bed857cfebec0d5e69fd8f9b165f9961875681b299d4caf4e887.webp",
+      "url": "/textures/ktx2/11483872eac7bed857cfebec0d5e69fd8f9b165f9961875681b299d4caf4e887-linear.ktx2",
+      "profile": "linear",
+      "width": 1024,
+      "height": 1024,
+      "psnr": 47.907,
+      "maxError": 9,
+      "alphaError": 0,
+      "originalBytes": 1194244,
+      "bytes": 1002041,
+      "accepted": true,
+      "bc7Psnr": 46.974,
+      "bc7MaxError": 8,
+      "bc7AlphaError": 1,
+      "sourceHash": "f2fe0d2148ddd9694d1d05c6a54479bd97741bcf897f82a3e3b59086f3b3f29e",
+      "recipe": "uastc2-zstd18-mips-v1"
+    },
+    "b9e1fc5f1ed4b0aa327158d8fc1eda99b77bd30a8fe48aaec92215f80dce73b7-srgb": {
+      "source": "/textures/color/b9e1fc5f1ed4b0aa327158d8fc1eda99b77bd30a8fe48aaec92215f80dce73b7.webp",
+      "url": "/textures/ktx2/b9e1fc5f1ed4b0aa327158d8fc1eda99b77bd30a8fe48aaec92215f80dce73b7-srgb.ktx2",
+      "profile": "srgb",
+      "width": 1024,
+      "height": 1024,
+      "psnr": 46.52,
+      "maxError": 7,
+      "alphaError": 0,
+      "originalBytes": 1442820,
+      "bytes": 1073196,
+      "accepted": true,
+      "bc7Psnr": 45.328,
+      "bc7MaxError": 8,
+      "bc7AlphaError": 1,
+      "sourceHash": "3cd7a6e4f1cf6c05e1ccbebe99a49f1a3b9dd14bccfd1b10219f8f685644bab0",
+      "recipe": "uastc2-zstd18-mips-v1"
+    },
+    "47fd05be20c1013ec1bc5bcca7a9f5e594a49e0cc233e810a261dfb2644ff0c0-srgb": {
+      "source": "/textures/color/47fd05be20c1013ec1bc5bcca7a9f5e594a49e0cc233e810a261dfb2644ff0c0.webp",
+      "url": "/textures/ktx2/47fd05be20c1013ec1bc5bcca7a9f5e594a49e0cc233e810a261dfb2644ff0c0-srgb.ktx2",
+      "profile": "srgb",
+      "width": 1024,
+      "height": 1024,
+      "psnr": 49.56,
+      "maxError": 9,
+      "alphaError": 0,
+      "originalBytes": 1249502,
+      "bytes": 1156775,
+      "accepted": true,
+      "bc7Psnr": 48.508,
+      "bc7MaxError": 9,
+      "bc7AlphaError": 1,
+      "sourceHash": "9b0bf9718497c54f81754b8e426d555dfff9527d2581ec02c34fdf1cd7de2ddf",
+      "recipe": "uastc2-zstd18-mips-v1"
+    },
+    "114f4ee647fde041c6072bb999b2151718591dc6a082a9eb4fc44cb7c5c24462-srgb": {
+      "source": "/textures/color/114f4ee647fde041c6072bb999b2151718591dc6a082a9eb4fc44cb7c5c24462.webp",
+      "url": "/textures/ktx2/114f4ee647fde041c6072bb999b2151718591dc6a082a9eb4fc44cb7c5c24462-srgb.ktx2",
+      "profile": "srgb",
+      "width": 1024,
+      "height": 1024,
+      "psnr": 48.191,
+      "maxError": 5,
+      "alphaError": 0,
+      "originalBytes": 1204982,
+      "bytes": 1017716,
+      "accepted": true,
+      "bc7Psnr": 46.502,
+      "bc7MaxError": 6,
+      "bc7AlphaError": 1,
+      "sourceHash": "4677a7831bcb17a01eef0c6b4c194161089ff6928fca3182de9da5df1d8c1bc5",
+      "recipe": "uastc2-zstd18-mips-v1"
+    },
+    "3092328eb0742bce4994cc98d33a18e765d9cd1de5ae9edac05df3aebf5f9dd1-srgb": {
+      "source": "/textures/color/3092328eb0742bce4994cc98d33a18e765d9cd1de5ae9edac05df3aebf5f9dd1.webp",
+      "url": "/textures/ktx2/3092328eb0742bce4994cc98d33a18e765d9cd1de5ae9edac05df3aebf5f9dd1-srgb.ktx2",
+      "profile": "srgb",
+      "width": 1024,
+      "height": 1024,
+      "psnr": 48.985,
+      "maxError": 8,
+      "alphaError": 0,
+      "originalBytes": 1199310,
+      "bytes": 1089696,
+      "accepted": true,
+      "bc7Psnr": 48.094,
+      "bc7MaxError": 8,
+      "bc7AlphaError": 1,
+      "sourceHash": "03a15530435e920a6cdbf507add4e1b5d04a55b5bb36a948a0890dc6a2caabb2",
+      "recipe": "uastc2-zstd18-mips-v1"
+    }
+  },
+  "models": {
+    "brake-caliper": {
+      "textures": 1,
+      "binaryHash": "9eb67e71cfa0e807dfab63da15c7a3f780dc050e23c1da28fab8f1a643278398"
+    },
+    "brake-hose": {
+      "textures": 1,
+      "binaryHash": "39e2298f894193dcf15b21266580adc3b24ea080a2085ee8645d4e4757d52026"
+    },
+    "brake-rotor": {
+      "textures": 1,
+      "binaryHash": "7f9dbe3a9fad9fa014dbbac749c866ac30e3c08bf057c044bdbb4087cb0b5b66"
+    },
+    "brakes": {
+      "textures": 1,
+      "binaryHash": "298897c58ba8e997b448c4171781cd629d6bb4b291bea39f8ae5c2e8ced07aec"
+    },
+    "control-arm-link": {
+      "textures": 1,
+      "binaryHash": "0ca835f4c72a001c2d47c5597b7ff1e5f4b356be511801de3b669091663c6b17"
+    },
+    "engine": {
+      "textures": 1,
+      "binaryHash": "ce80954b5544d799851865d88614c78b1aa2277f6c5ca520995b7826837c5685"
+    },
+    "fuel-injector": {
+      "textures": 1,
+      "binaryHash": "8fa940e54545fcbf2562f6d0710d05083da1fc8534b90f13140d45486378f991"
+    },
+    "grille": {
+      "textures": 1,
+      "binaryHash": "e70d245862712ed1406371023880fe35a2b4b0f47de722d29ca433c7da02afa7"
+    },
+    "headlining": {
+      "textures": 1,
+      "binaryHash": "123c9d6c5a5d9f105f525b63128b7d67fed0293e849a9b11596980281df3ab56"
+    },
+    "inner-tie-rod": {
+      "textures": 1,
+      "binaryHash": "73e49a1c78f0b4689686c7f3378c5838e6e24e94e182c17422c7117bd3aebe71"
+    },
+    "lower-control-arm": {
+      "textures": 1,
+      "binaryHash": "4c548dbed6f04d3f11aa65d1ca0a98fac5c4ef60b8dddad2d52ced905e0256b0"
+    },
+    "oil-filter": {
+      "textures": 1,
+      "binaryHash": "fe08a49febd8706c323f36d16672db6511ca413e9dccfb56c9923afea94cce8f"
+    },
+    "outer-tie-rod": {
+      "textures": 2,
+      "binaryHash": "ea93d482c12fc805efcbdd7bd98aa1a4a8e45b8b86a58de969fdec98478c2833"
+    },
+    "side-mirror": {
+      "textures": 1,
+      "binaryHash": "5d8257ec3f2a7527e80c2bda177e8aa6204debb0b0941cccd990d4ecd25bc6f4"
+    },
+    "starter": {
+      "textures": 1,
+      "binaryHash": "8f898a4fa3427fde1aee0ac6205c0ea1c197bb9694aae805d363bcfb31c8e0b3"
+    },
+    "transfer-case": {
+      "textures": 1,
+      "binaryHash": "7db14a84040c6c60ffd73c359b5396f65595ae94040a203ecf9a622c6e776b4e"
+    },
+    "upper-control-arm": {
+      "textures": 1,
+      "binaryHash": "08f0f6244bfa4e468ee3a7da734256b16fb0a66e8294f304c57cd2c013db36c9"
+    },
+    "v8": {
+      "textures": 1,
+      "binaryHash": "36735b8347e6d46bca6ccda9c8a2e7829614c4a11a0587e948e6f7d3c0d16e61"
+    },
+    "wheel-hub": {
+      "textures": 1,
+      "binaryHash": "5a060b51f0506d84df79c77cb177a9e973090a3f6b1b4b78ff9f1cc8efa52c5e"
+    },
+    "wheel-rim": {
+      "textures": 1,
+      "binaryHash": "23a00fec83c08a6f3a776b257c02fe4dc0cd6c9110a8310bbd52aedcaf149b47"
+    },
+    "wiper-blade": {
+      "textures": 1,
+      "binaryHash": "aec9b40fe13916ff4f09bf025d3cacd8a44249b93f01d16837a9b60c05f6da21"
+    }
+  }
+}

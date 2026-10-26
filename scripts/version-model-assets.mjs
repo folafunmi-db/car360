@@ -11,7 +11,7 @@ async function visit(directory){
  for(const entry of (await readdir(directory,{withFileTypes:true})).sort((a,b)=>a.name.localeCompare(b.name))){
   const file=path.join(directory,entry.name);
   if(entry.isDirectory()){await visit(file);continue;}
-  if(!/\.(glb|json|png|webp)$/.test(entry.name))continue;
+  if(!/\.(glb|json|png|webp|ktx2|js|wasm)$/.test(entry.name))continue;
   const hash=createHash('sha256');
   for await(const chunk of createReadStream(file))hash.update(chunk);
   versions['/'+path.relative(publicRoot,file).split(path.sep).join('/')]=hash.digest('hex');

@@ -22,7 +22,7 @@ for(const id of await readdir(new URL('../public/models/',import.meta.url))){
   }
   for(const image of doc.images??[]){
    const file=new URL(image.uri,root);assert.equal(file.protocol,'file:');assert.ok((await stat(file)).size>0);
-   const data=await readFile(file);assert.equal(data.toString('ascii',0,4),'RIFF');assert.equal(data.toString('ascii',8,12),'WEBP');
+   const data=await readFile(file);if(image.mimeType==='image/ktx2'){assert.equal(data.subarray(0,12).toString('hex'),'ab4b5458203230bb0d0a1a0a');}else{assert.equal(data.toString('ascii',0,4),'RIFF');assert.equal(data.toString('ascii',8,12),'WEBP');}
   }
   for(const mesh of doc.meshes)for(const primitive of mesh.primitives){
    const material=doc.materials[primitive.material],pbr=material.pbrMetallicRoughness??{};

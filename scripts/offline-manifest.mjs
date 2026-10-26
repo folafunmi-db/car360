@@ -17,6 +17,7 @@ export async function offlineManifest(versions){
    if(resolved.origin!=='https://car360.local')throw Error('External offline dependency');
    paths.add(resolved.pathname);
   }
+  if((document.extensionsUsed??[]).includes('KHR_texture_basisu'))for(const file of ['basis_transcoder.js','basis_transcoder.wasm'])paths.add('/textures/basis/'+file);
   const files=await Promise.all([...paths].map(async p=>({url:url(p),bytes:(await stat(path.join(publicRoot,p))).size})));
   assets[id]={files,bytes:files.reduce((n,f)=>n+f.bytes,0),version:createHash('sha256').update(JSON.stringify(files)).digest('hex')};
  }
