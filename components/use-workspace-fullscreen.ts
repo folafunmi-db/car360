@@ -1,11 +1,17 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import {useRouter} from 'next/navigation';
 import { createFullscreenController } from '@/lib/fullscreen-controller.mjs';
 
 export function useWorkspaceFullscreen() {
+  const router=useRouter();
+  const restoreIsolation=useRef<(()=>void)|null>(null);
+  const navigating=useRef(false);
+  const expandedRef=useRef(false);
   const workspace = useRef<HTMLDivElement>(null);
   const [expanded, setExpanded] = useState(false);
+  expandedRef.current=expanded;
   const controller = useRef<ReturnType<typeof createFullscreenController> | null>(null);
 
   useEffect(() => {
@@ -59,13 +65,58 @@ export function useWorkspaceFullscreen() {
       }
     };
     document.addEventListener('keydown', keydown);
-    return () => {
+    let restored=false;
+    const restore=()=>{
+      if(restored)return;
+      restored=true;
       document.body.style.overflow = previousOverflow;
       siblings.forEach(({ element, inert }) => { element.inert = inert; });
       document.removeEventListener('keydown', keydown);
       previousFocus?.focus({ preventScroll: true });
+      if(restoreIsolation.current===restore)restoreIsolation.current=null;
     };
+    restoreIsolation.current=restore;
+    return restore;
   }, [expanded]);
+
+  useEffect(()=>{
+    const root=workspace.current;
+    if(!root)return;
+    let disposed=false;
+    const click=(event:MouseEvent)=>{
+      if(!expandedRef.current&&document.fullscreenElement!==root&&!navigating.current)return;
+      if(event.defaultPrevented||event.button!==0||!(event.target instanceof Element))return;
+      const anchor=event.target.closest('a[href]');
+      if(!(anchor instanceof HTMLAnchorElement)||!root.contains(anchor)||anchor.hasAttribute('download'))return;
+      const destination=new URL(anchor.href,window.location.href);
+      if(!['http:','https:'].includes(destination.protocol))return;
+      // Section links stay inside the fullscreen view.
+      if(destination.origin===location.origin&&destination.pathname===location.pathname&&destination.search===location.search&&destination.hash)return;
+      const release=restoreIsolation.current;
+      const separate=event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||(anchor.target&&anchor.target!=='_self');
+      if(separate){
+        // Preserve browser new-tab behaviour and the original user gesture.
+        void controller.current?.exit().then(()=>release?.());
+        return;
+      }
+      event.preventDefault();
+      if(navigating.current)return;
+      navigating.current=true;
+      void (async()=>{
+        try{
+          const closed=await (controller.current?.exit()??true);
+          if(disposed)return;
+          // Release the fallback's scroll lock and inert siblings before the new
+          // route mounts, including when the browser has no Fullscreen API.
+          release?.();
+          if(closed&&destination.origin===location.origin)router.push(destination.pathname+destination.search+destination.hash);
+          else window.location.assign(destination.href);
+        }finally{navigating.current=false;}
+      })();
+    };
+    root.addEventListener('click',click,true);
+    return()=>{disposed=true;root.removeEventListener('click',click,true);};
+  },[router]);
 
   const toggleFullscreen = () => controller.current?.toggle();
 

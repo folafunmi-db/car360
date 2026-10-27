@@ -1900,5 +1900,29 @@
     "fr": "La vue 3D nécessite WebGL. Vous pouvez lire tous les chapitres ci-dessous.",
     "de": "Die 3D-Ansicht benötigt WebGL. Du kannst alle Kapitel unten lesen.",
     "pt": "A vista 3D precisa de WebGL. Pode ler todos os capítulos abaixo."
+  },
+  "View part details": {
+    "es": "Ver detalles de la pieza",
+    "fr": "Voir les détails de la pièce",
+    "de": "Teiledetails ansehen",
+    "pt": "Ver detalhes da peça"
+  },
+  "Interactive car walkthrough. Drag to orbit; click a part to highlight its name.": {
+    "es": "Recorrido interactivo del coche. Arrastra para girar; pulsa una pieza para resaltar su nombre.",
+    "fr": "Parcours interactif de la voiture. Faites glisser pour tourner ; cliquez sur une pièce pour surligner son nom.",
+    "de": "Interaktiver Fahrzeugrundgang. Ziehen zum Drehen; ein Teil anklicken, um seinen Namen hervorzuheben.",
+    "pt": "Percurso interativo do automóvel. Arraste para rodar; selecione uma peça para destacar o seu nome."
+  },
+  "Selected part": {
+    "es": "Pieza seleccionada",
+    "fr": "Pièce sélectionnée",
+    "de": "Ausgewähltes Teil",
+    "pt": "Peça selecionada"
+  },
+  "How a car moves": {
+    "es": "Cómo se mueve un coche",
+    "fr": "Comment une voiture avance",
+    "de": "Wie ein Auto fährt",
+    "pt": "Como um automóvel se move"
   }
 }

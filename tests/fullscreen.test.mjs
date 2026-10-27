@@ -43,3 +43,24 @@ test('the button state toggles even if the browser omits fullscreenchange events
  const f=fixture({request:async(doc,element)=>{doc.fullscreenElement=element;},exit:async doc=>{doc.fullscreenElement=null;}});
  await f.controller.toggle();await f.controller.toggle();assert.equal(f.doc.fullscreenElement,null);assert.deepEqual(f.values,[true,false]);
 });
+test('explicit exit closes the mobile fallback without toggling it back on',async()=>{
+ const f=fixture({enabled:false});await f.controller.toggle();assert.equal(await f.controller.exit(),true);assert.equal(await f.controller.exit(),true);
+ assert.equal(f.values.at(-1),false);assert.equal(f.requests,0);assert.equal(f.exits,0);
+});
+test('navigation can await a real native exit before opening the next component',async()=>{
+ let resolve;const pending=new Promise(r=>{resolve=r});const order=[];
+ const f=fixture({exit:async(doc,c)=>{order.push('exiting');await pending;doc.fullscreenElement=null;c.sync();order.push('exited');}});
+ await f.controller.toggle();const navigation=f.controller.exit().then(closed=>{assert.equal(closed,true);order.push('navigate');});
+ await Promise.resolve();assert.deepEqual(order,['exiting']);assert.equal(f.doc.fullscreenElement,f.element);
+ resolve();await navigation;assert.deepEqual(order,['exiting','exited','navigate']);assert.equal(f.doc.fullscreenElement,null);
+});
+test('a link waits for an exit already in progress rather than navigating early',async()=>{
+ let resolve;const pending=new Promise(r=>{resolve=r});let opened=false;
+ const f=fixture({exit:async(doc,c)=>{await pending;doc.fullscreenElement=null;c.sync();}});
+ await f.controller.toggle();const leaving=f.controller.toggle();const link=f.controller.exit().then(()=>{opened=true;});
+ await Promise.resolve();assert.equal(opened,false);assert.equal(f.exits,1);
+ resolve();await Promise.all([leaving,link]);assert.equal(opened,true);assert.equal(f.doc.fullscreenElement,null);
+});
+test('failed native exit is reported so a full document navigation can close it',async()=>{
+ const f=fixture({exit:async()=>{throw new Error('Exit denied');}});await f.controller.toggle();assert.equal(await f.controller.exit(),false);assert.equal(f.doc.fullscreenElement,f.element);assert.equal(f.values.at(-1),true);
+});
