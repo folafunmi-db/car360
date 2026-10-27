@@ -50,3 +50,26 @@ test('regional aliases have country provenance and only reference existing model
   }
  }
 });
+
+test('Nigerian workshop names find the intended parts or containing assemblies',()=>{
+ for(const [query,id] of [['Boris','wheel-hub'],['wheel boris','wheel-hub'],['engine seat','engine-mount'],['engine seating','engine-mount'],['engine sitting','engine-mount'],['shaft head','axle-shaft'],['shaft cup','axle-shaft'],['inner shaft cup','axle-shaft'],['auxiliary gear','transfer-case'],['injector nozzle','fuel-injector'],['Indomie','catalytic-converter'],['master brake','master-cylinder']])assert.equal(ids(query)[0],id,query);
+ assert.deepEqual(new Set(ids('camber').slice(0,2)),new Set(['upper-control-arm','lower-control-arm']));
+ for(const [query,expected] of [['packing',['head-gasket','intake-manifold-gasket']],['salancer',['muffler','exhaust-assembly']],['shaft',['axle-shaft','drive-shaft']]]){
+  const matches=ids(query);
+  for(const id of expected)assert.ok(matches.includes(id),`${query}: ${id}`);
+ }
+ assert.equal(search('Boris')[0].title,'Wheel hub / ABS assembly');
+ assert.deepEqual(search('Boris','Electrical'),[]);
+ assert.ok(!ids('shaft head').includes('cylinder-head'));
+ assert.ok(!ids('shaft cup').includes('clutch-plate'));
+});
+
+test('Spanish, French, German and Portuguese workshop names work across the catalog',()=>{
+ for(const [query,id] of [['balatas','brake-pad'],['cáliper','brake-caliper'],['mordaza','brake-caliper'],['banda de tiempo','timing-belt'],['cofre','bonnet'],['capot','bonnet'],['rines','wheel-rim'],['cardan','axle-shaft'],['tete de cardan','axle-shaft'],['silencieux','muffler'],['LIMA','alternator'],['Li Ma','alternator'],['Anlasser','starter'],['Kerze','spark-plug'],['Auspufftopf','muffler'],['embreagem','clutch-plate'],['embraiagem','clutch-plate'],['travoes','brakes'],['freios','brakes'],['coxim de motor','engine-mount'],['homocinetica','axle-shaft'],['deposito de combustivel','fuel-tank']])assert.equal(ids(query)[0],id,query);
+ for(const [query,expected] of [['llanta',['tire','wheel-rim']],['balero',['ball-bearing','wheel-hub']],['ruleman',['ball-bearing','wheel-hub']],['horquilla',['upper-control-arm','lower-control-arm']],['bandeja',['upper-control-arm','lower-control-arm']]]){
+  assert.deepEqual(new Set(ids(query)),new Set(expected),query);
+ }
+ assert.deepEqual(search('llanta','Suspension').map(a=>a.id),['tire','wheel-rim'].filter(id=>assets.find(a=>a.id===id).category==='Suspension'));
+ assert.equal(search('cofre')[0].title,assets.find(a=>a.id==='bonnet').title);
+ assert.ok(!ids('cardan').includes('steering-gearbox'));
+});
