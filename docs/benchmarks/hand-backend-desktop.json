@@ -1,0 +1,20 @@
+{
+  "selected": "CPU",
+  "gpuUnavailable": false,
+  "cpu": {
+    "samples": 30,
+    "inferenceMedianMs": 55.5,
+    "roundTripMedianMs": 55.700000047683716,
+    "displayP95Ms": 17.30000000000291
+  },
+  "gpu": {
+    "samples": 30,
+    "inferenceMedianMs": 64.90000009536743,
+    "roundTripMedianMs": 65.19999992847443,
+    "displayP95Ms": 16.79999999998836
+  },
+  "note": "Same camera frame, full-detail viewer rendering; no recording or upload.",
+  "environment": "Local desktop in-app browser; full-detail disc brake viewer",
+  "date": "2026-10-29",
+  "limitations": "Single static camera-frame trial; not a phone or live-gesture accuracy benchmark."
+}

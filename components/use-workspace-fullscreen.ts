@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import {useRouter} from 'next/navigation';
 import { createFullscreenController,preferViewportFullscreen } from '@/lib/fullscreen-controller.mjs';
 import {useViewerTooltips} from './use-viewer-tooltips';
@@ -20,7 +20,7 @@ export function useWorkspaceFullscreen() {
     const instance = createFullscreenController({
       document,
       getElement: () => workspace.current,
-      onChange: (value: boolean) => setExpanded(value),
+      onChange: (value: boolean) => {expandedRef.current=value;setExpanded(value);},
       embedded: window.self !== window.top || preferViewportFullscreen(navigator.userAgent),
     });
     controller.current = instance;
@@ -122,5 +122,7 @@ export function useWorkspaceFullscreen() {
 
   const toggleFullscreen = () => controller.current?.toggle();
 
-  return { workspace, expanded, toggleFullscreen };
+  const enterFullscreen=useCallback(()=>{if(!expandedRef.current)return controller.current?.toggle();},[]);
+  const exitFullscreen=useCallback(()=>controller.current?.exit(),[]);
+  return { workspace, expanded, toggleFullscreen, enterFullscreen, exitFullscreen };
 }

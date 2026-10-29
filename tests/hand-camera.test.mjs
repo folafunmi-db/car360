@@ -25,3 +25,14 @@ test('hand camera smoothly rotates, zooms within limits, pans and detaches',()=>
  send({rotateX:.02});detach();assert.equal(frames.size,0);send({rotateX:.04});assert.equal(interactions,7);
  }finally{globalThis.requestAnimationFrame=originalRaf;globalThis.cancelAnimationFrame=originalCancel;}
 });
+test('benchmark rendering invalidates the viewer without moving the camera and stops cleanly',()=>{
+ const originalRaf=globalThis.requestAnimationFrame,originalCancel=globalThis.cancelAnimationFrame;
+ let id=0;const frames=new Map();globalThis.requestAnimationFrame=fn=>{frames.set(++id,fn);return id;};globalThis.cancelAnimationFrame=id=>frames.delete(id);
+ try{
+ const element=new EventTarget(),camera=new PerspectiveCamera(40,1,.01,100),controls=new OrbitControls(camera),before=camera.position.clone();let renders=0;controls.addEventListener('change',()=>renders++);
+ const detach=attachHandCamera(element,camera,controls,()=>{});
+ element.dispatchEvent(new CustomEvent('car360-hand-benchmark',{detail:true}));const callbacks=[...frames.values()];frames.clear();callbacks.forEach(fn=>fn(16));assert.equal(renders,1);assert.ok(camera.position.equals(before));
+ element.dispatchEvent(new CustomEvent('car360-hand-benchmark',{detail:false}));assert.equal(frames.size,0);
+ element.dispatchEvent(new CustomEvent('car360-hand-benchmark',{detail:true}));detach();assert.equal(frames.size,0);
+ }finally{globalThis.requestAnimationFrame=originalRaf;globalThis.cancelAnimationFrame=originalCancel;}
+});

@@ -2050,5 +2050,167 @@
     "fr": "Caméra arrière",
     "de": "Rückkamera",
     "pt": "Câmera traseira"
+  },
+  "Gesture mode": {
+    "es": "Modo de gestos",
+    "fr": "Mode gestuel",
+    "de": "Gestenmodus",
+    "pt": "Modo de gestos"
+  },
+  "Move camera": {
+    "es": "Mover cámara",
+    "fr": "Déplacer la caméra",
+    "de": "Kamera bewegen",
+    "pt": "Mover câmera"
+  },
+  "Select pieces": {
+    "es": "Seleccionar piezas",
+    "fr": "Sélectionner des pièces",
+    "de": "Teile auswählen",
+    "pt": "Selecionar peças"
+  },
+  "Spread or bring together two pinches": {
+    "es": "Separa o acerca las manos en pinza",
+    "fr": "Écartez ou rapprochez les mains pincées",
+    "de": "Beide Hände mit Pinch-Geste auseinander oder zusammen bewegen",
+    "pt": "Afaste ou aproxime as mãos em pinça"
+  },
+  "Aim, then pinch to select": {
+    "es": "Apunta y pellizca para seleccionar",
+    "fr": "Visez, puis pincez pour sélectionner",
+    "de": "Zielen, dann zum Auswählen pinchen",
+    "pt": "Aponte e faça uma pinça para selecionar"
+  },
+  "Pinch with both hands. Spread apart to explode; bring together to assemble.": {
+    "es": "Pellizca con ambas manos. Sepáralas para desmontar la vista; júntalas para ensamblar.",
+    "fr": "Pincez avec les deux mains. Écartez-les pour séparer les pièces ; rapprochez-les pour les réunir.",
+    "de": "Mit beiden Händen pinchen. Auseinander bewegen, um Teile zu trennen; zusammen bewegen, um sie zusammenzusetzen.",
+    "pt": "Faça uma pinça com as duas mãos. Afaste para separar as peças; aproxime para montar."
+  },
+  "Move your index finger to aim. Release your pinch, then pinch to select.": {
+    "es": "Mueve el índice para apuntar. Suelta la pinza y vuelve a pellizcar para seleccionar.",
+    "fr": "Déplacez votre index pour viser. Relâchez, puis pincez pour sélectionner.",
+    "de": "Den Zeigefinger zum Zielen bewegen. Pinch lösen, dann zum Auswählen erneut pinchen.",
+    "pt": "Mova o indicador para apontar. Solte a pinça e faça outra para selecionar."
+  },
+  "Point steadily to select": {
+    "es": "Apunta sin moverte para seleccionar",
+    "fr": "Pointez sans bouger pour sélectionner",
+    "de": "Zum Auswählen ruhig zeigen",
+    "pt": "Aponte sem mover para selecionar"
+  },
+  "Recognizing gesture…": {
+    "es": "Reconociendo gesto…",
+    "fr": "Reconnaissance du geste…",
+    "de": "Geste wird erkannt…",
+    "pt": "Reconhecendo gesto…"
+  },
+  "Index pinch: rotate. Two index pinches: zoom and pan. Two middle-finger pinches: spread to explode. Point steadily to select. Open palm: pause.": {
+    "es": "Pinza con índice: girar. Con ambas manos: zoom y desplazamiento. Pinza con el dedo medio en ambas manos: separar las piezas. Apunta sin moverte para seleccionar. Palma abierta: pausa.",
+    "fr": "Pince pouce-index : tourner. Deux pinces : zoomer et déplacer. Deux pinces pouce-majeur : écarter pour séparer les pièces. Pointez sans bouger pour sélectionner. Paume ouverte : pause.",
+    "de": "Daumen und Zeigefinger pinchen: drehen. Mit beiden Händen: zoomen und verschieben. Daumen und Mittelfinger beider Hände pinchen: auseinander bewegen, um Teile zu trennen. Ruhig zeigen zum Auswählen. Offene Hand: Pause.",
+    "pt": "Pinça com indicador: girar. Duas pinças: zoom e deslocamento. Pinças com dedo médio nas duas mãos: afaste para separar as peças. Aponte sem mover para selecionar. Palma aberta: pausar."
+  },
+  "Index pinch: rotate.": {
+    "es": "Pinza con índice: girar.",
+    "fr": "Pince pouce-index : tourner.",
+    "de": "Daumen-Zeigefinger-Pinch: drehen.",
+    "pt": "Pinça com indicador: girar."
+  },
+  "Two index pinches: zoom and pan.": {
+    "es": "Dos pinzas con índice: zoom y desplazamiento.",
+    "fr": "Deux pinces pouce-index : zoomer et déplacer.",
+    "de": "Zwei Zeigefinger-Pinches: zoomen und verschieben.",
+    "pt": "Duas pinças com indicador: zoom e deslocamento."
+  },
+  "Two middle-finger pinches: spread to explode.": {
+    "es": "Dos pinzas con el dedo medio: separa las manos para separar las piezas.",
+    "fr": "Deux pinces pouce-majeur : écarter pour séparer les pièces.",
+    "de": "Zwei Mittelfinger-Pinches: auseinander bewegen, um Teile zu trennen.",
+    "pt": "Duas pinças com dedo médio: afaste para separar as peças."
+  },
+  "Point steadily to select.": {
+    "es": "Apunta sin moverte para seleccionar.",
+    "fr": "Pointez sans bouger pour sélectionner.",
+    "de": "Zum Auswählen ruhig zeigen.",
+    "pt": "Aponte sem mover para selecionar."
+  },
+  "Open palm: pause.": {
+    "es": "Palma abierta: pausa.",
+    "fr": "Paume ouverte : pause.",
+    "de": "Offene Hand: Pause.",
+    "pt": "Palma aberta: pausar."
+  },
+  "Move your palms apart or together": {
+    "es": "Separa o junta las palmas",
+    "fr": "Écartez ou rapprochez vos paumes",
+    "de": "Handflächen auseinander oder zusammen bewegen",
+    "pt": "Afaste ou aproxime as palmas"
+  },
+  "Two open palms: spread to explode; bring together to assemble.": {
+    "es": "Dos palmas abiertas: separa para ver las piezas; junta para ensamblar.",
+    "fr": "Deux paumes ouvertes : écarter pour séparer les pièces ; rapprocher pour les réunir.",
+    "de": "Zwei offene Hände: auseinander zum Trennen, zusammen zum Zusammensetzen.",
+    "pt": "Duas palmas abertas: afaste para separar; aproxime para montar."
+  },
+  "One open palm: pause.": {
+    "es": "Una palma abierta: pausa.",
+    "fr": "Une paume ouverte : pause.",
+    "de": "Eine offene Hand: Pause.",
+    "pt": "Uma palma aberta: pausar."
+  },
+  "Start with palms together, like a clap. Pull apart to explode; bring together to assemble.": {
+    "es": "Empieza con las palmas juntas, como al aplaudir. Sepáralas para separar las piezas; júntalas para ensamblar.",
+    "fr": "Commencez les paumes jointes, comme pour applaudir. Écartez-les pour séparer les pièces ; rapprochez-les pour les réunir.",
+    "de": "Handflächen wie beim Klatschen zusammenbringen. Auseinander ziehen, um Teile zu trennen; zusammenbringen zum Zusammensetzen.",
+    "pt": "Comece com as palmas juntas, como ao bater palmas. Afaste para separar as peças; aproxime para montar."
+  },
+  "Hold a closed fist to resume": {
+    "es": "Mantén el puño cerrado para continuar",
+    "fr": "Gardez le poing fermé pour reprendre",
+    "de": "Geschlossene Faust halten, um fortzufahren",
+    "pt": "Mantenha o punho fechado para retomar"
+  },
+  "Hold a closed fist to resume.": {
+    "es": "Mantén el puño cerrado para continuar.",
+    "fr": "Gardez le poing fermé pour reprendre.",
+    "de": "Geschlossene Faust halten, um fortzufahren.",
+    "pt": "Mantenha o punho fechado para retomar."
+  },
+  "Hand controls resumed": {
+    "es": "Control por gestos reanudado",
+    "fr": "Commandes gestuelles reprises",
+    "de": "Handsteuerung fortgesetzt",
+    "pt": "Controles por gestos retomados"
+  },
+  "Optimizing hand tracking…": {
+    "es": "Optimizando el seguimiento de manos…",
+    "fr": "Optimisation du suivi des mains…",
+    "de": "Handverfolgung wird optimiert…",
+    "pt": "Otimizando o rastreamento das mãos…"
+  },
+  "Move your index fingers apart or together": {
+    "es": "Separa o junta los índices",
+    "fr": "Écartez ou rapprochez vos index",
+    "de": "Zeigefinger auseinander oder zusammen bewegen",
+    "pt": "Afaste ou aproxime os indicadores"
+  },
+  "Two pointing index fingers: move apart to explode; together to assemble.": {
+    "es": "Apunta con ambos índices: sepáralos para separar las piezas; júntalos para ensamblar.",
+    "fr": "Deux index tendus : écartez-les pour séparer les pièces ; rapprochez-les pour les réunir.",
+    "de": "Beide Zeigefinger ausstrecken: auseinander zum Trennen, zusammen zum Zusammensetzen.",
+    "pt": "Dois indicadores estendidos: afaste para separar as peças; aproxime para montar."
+  },
+  "Gesture example": {
+    "es": "Ejemplo de gesto",
+    "fr": "Exemple de geste",
+    "de": "Gestenbeispiel",
+    "pt": "Exemplo de gesto"
+  },
+  "Close gesture example": {
+    "es": "Cerrar ejemplo de gesto",
+    "fr": "Fermer l’exemple de geste",
+    "de": "Gestenbeispiel schließen",
+    "pt": "Fechar exemplo de gesto"
   }
 }

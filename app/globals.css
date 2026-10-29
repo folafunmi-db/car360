@@ -489,3 +489,28 @@ body,.workspace,.viewer-surface,.library,.learning-panel,.info-dialog .dialog-in
 .canvas-bottom .hand-controls-panel{top:auto;bottom:calc(100% + 10px)}
 
 .hand-camera-select{display:block;margin-bottom:10px;font-size:calc(12px * var(--text-scale,1));color:var(--muted)}.hand-camera-select>span{display:block;margin-bottom:4px}.hand-camera-select>div{position:relative}.hand-camera-select select{appearance:none;width:100%;padding:8px 28px 8px 9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer}.hand-camera-select svg{position:absolute;right:9px;top:50%;transform:translateY(-50%);pointer-events:none}.hand-controls-panel{max-height:calc(100dvh - 150px);overflow-y:auto}
+
+.hand-selection-cursor{position:absolute;width:22px;height:22px;border:2px solid var(--accent);border-radius:50%;box-shadow:0 0 0 3px #0005;transform:translate(-50%,-50%);pointer-events:none;z-index:8;transition:left .07s linear,top .07s linear}.hand-selection-cursor:after{content:"";position:absolute;width:4px;height:4px;border-radius:50%;background:var(--accent);left:7px;top:7px}
+
+/* Reserve status space so wrapping gesture labels cannot move the bottom-anchored preview. */
+.hand-status{line-height:1.5;height:4.5em;overflow-y:auto;overflow-wrap:anywhere;scrollbar-gutter:stable}.hand-controls-panel{scrollbar-gutter:stable}
+
+.hand-selection-cursor{background:conic-gradient(var(--accent) calc(var(--hand-dwell,0)*360deg),transparent 0)}.hand-selection-cursor:before{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--surface)}
+
+/* Keep live gesture feedback floating over the preview, outside panel flow. */
+.hand-camera-preview{margin-bottom:10px}.hand-camera-preview .hand-status{position:absolute;left:7px;right:7px;bottom:7px;z-index:2;margin:0;padding:5px 7px;height:auto;max-height:calc(100% - 14px);overflow-y:auto;border-radius:7px;background:#101215d9;color:#fff;font-size:calc(11px * var(--text-scale,1));line-height:1.4;scrollbar-gutter:auto;pointer-events:auto}.hand-camera-preview .hand-status.error{color:#ffad8f}
+
+ul.hand-instructions{padding-left:15px;display:grid;gap:5px}ul.hand-instructions li::marker{color:var(--accent)}
+
+/* SVG gesture examples overlay the preview, preserving the panel's footprint. */
+ul.hand-instructions{list-style:none;padding-left:0;gap:3px}.hand-instructions li>button{display:flex;align-items:flex-start;gap:6px;text-align:left;width:100%;padding:4px 3px;border-radius:6px;font:inherit;color:var(--muted)}.hand-instructions li>button>svg{margin-top:3px}.hand-instructions li>button:hover,.hand-instructions li>button[aria-expanded=true]{background:var(--accent-soft);color:var(--accent)}.gesture-example{position:absolute;inset:0;z-index:4;background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--accent);overflow:auto}.hand-camera-preview .gesture-example>svg{position:static;width:100%;height:auto;min-height:0;max-height:calc(100% - 36px);object-fit:contain;flex:1}.gesture-example>p{font-size:calc(10px * var(--text-scale,1));line-height:1.25;color:var(--ink);margin:0;padding:3px 20px 5px;text-align:center}.gesture-example-close{position:absolute;right:3px;top:3px;z-index:2;display:grid;place-items:center;width:24px;height:24px;border-radius:6px;background:var(--panel);color:var(--muted)}.gesture-demo-left,.gesture-demo-right{animation:gesture-spread 2.4s ease-in-out infinite}.gesture-example-rotate .gesture-demo-single{animation:gesture-rotate 2.4s ease-in-out infinite}.gesture-demo-dwell{animation:gesture-dwell 2.4s ease-in-out infinite}.gesture-demo-hold{animation:gesture-hold 2.4s ease-in-out infinite}.gesture-demo-arrows{opacity:.65}@keyframes gesture-spread{0%,15%,100%{transform:translateX(12px)}50%,70%{transform:translateX(-16px)}}@keyframes gesture-rotate{0%,100%{transform:translateX(-16px) rotate(-8deg)}50%{transform:translateX(16px) rotate(8deg)}}@keyframes gesture-dwell{0%,15%{stroke-dashoffset:76}65%,100%{stroke-dashoffset:0}}@keyframes gesture-hold{0%,100%{opacity:.25}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.gesture-example *{animation:none!important}}[data-reduce-motion=true] .gesture-example *{animation:none!important}
+
+.gesture-example-zoom .gesture-demo-pair{animation:gesture-pan 4.8s ease-in-out infinite}@keyframes gesture-pan{0%,50%,100%{transform:translate(0,0)}70%{transform:translate(10px,-6px)}85%{transform:translate(-10px,6px)}}
+
+/* Anchor examples beside the controls rather than covering the camera. */
+.gesture-example-float{position:fixed;z-index:40;pointer-events:auto}.gesture-example-float .gesture-example{border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 36px #0004;padding:22px 8px 10px;background:var(--panel);animation:language-menu-in .18s var(--ease-out)}.gesture-example-float .gesture-example>svg{position:static;display:block;width:100%;height:auto;min-height:0;max-height:calc(100% - 44px);object-fit:contain;flex:1}.gesture-example-float .gesture-example>p{padding:5px 2px 0;font-size:calc(11px * var(--text-scale,1));line-height:1.4}
+
+/* Mirror hand anatomy independently of the movement direction. */
+.gesture-demo-left{animation:gesture-spread-left 3s ease-in-out infinite}.gesture-demo-right{animation:gesture-spread-right 3s ease-in-out infinite}@keyframes gesture-spread-left{0%,15%,100%{transform:translateX(12px)}50%,70%{transform:translateX(-12px)}}@keyframes gesture-spread-right{0%,15%,100%{transform:translateX(-12px)}50%,70%{transform:translateX(12px)}}
+
+.gesture-demo-dwell{animation-duration:1.6s}.gesture-demo-hold{animation-duration:1.4s}
