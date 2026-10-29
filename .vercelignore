@@ -7,3 +7,5 @@ tests
 *.tsbuildinfo
 !scripts/offline-manifest.mjs
 !scripts/offline-shell.mjs
+
+!scripts/prepare-hand-tracking.mjs
