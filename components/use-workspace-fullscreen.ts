@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from 'react';
 import {useRouter} from 'next/navigation';
-import { createFullscreenController } from '@/lib/fullscreen-controller.mjs';
+import { createFullscreenController,preferViewportFullscreen } from '@/lib/fullscreen-controller.mjs';
+import {useViewerTooltips} from './use-viewer-tooltips';
 
 export function useWorkspaceFullscreen() {
   const router=useRouter();
@@ -11,6 +12,7 @@ export function useWorkspaceFullscreen() {
   const expandedRef=useRef(false);
   const workspace = useRef<HTMLDivElement>(null);
   const [expanded, setExpanded] = useState(false);
+  useViewerTooltips(workspace,expanded);
   expandedRef.current=expanded;
   const controller = useRef<ReturnType<typeof createFullscreenController> | null>(null);
 
@@ -19,7 +21,7 @@ export function useWorkspaceFullscreen() {
       document,
       getElement: () => workspace.current,
       onChange: (value: boolean) => setExpanded(value),
-      embedded: window.self !== window.top,
+      embedded: window.self !== window.top || preferViewportFullscreen(navigator.userAgent),
     });
     controller.current = instance;
     document.addEventListener('fullscreenchange', instance.sync);

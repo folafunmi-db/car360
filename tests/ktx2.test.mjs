@@ -46,7 +46,7 @@ test('KTX2 models retain all original model buffers and WebP texture fallbacks',
 });
 test('Three.js loads KTX2 when configured and retains its WebP path without a decoder',async()=>{
  const {GLTFLoader}=await import('three/examples/jsm/loaders/GLTFLoader.js');
- const {MeshoptDecoder}=await import('three/examples/jsm/libs/meshopt_decoder.module.js');
+ const {MeshoptDecoder}=await import('../lib/meshopt-decoder.mjs');
  const {Texture}=await import('three');
  const bytes=await readFile(new URL('../public/models/brakes/model.glb',import.meta.url)),data=bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength),requests=[];
  const previousSelf=globalThis.self;globalThis.self=globalThis;

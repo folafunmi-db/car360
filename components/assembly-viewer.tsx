@@ -17,11 +17,12 @@ import { versionAssetRequest } from '@/lib/asset-cache.mjs';
 import { rememberSourceSurface, setSurfaceFaded } from '@/lib/material-surface.mjs';
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import * as THREE from 'three';
+import {attachHandCamera} from '@/lib/hand-camera.mjs';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { TransformControls } from 'three/examples/jsm/controls/TransformControls.js';
 import type { KTX2Loader } from 'three/examples/jsm/loaders/KTX2Loader.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
+import { MeshoptDecoder } from '@/lib/meshopt-decoder.mjs';
 import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { OutlinePass } from 'three/examples/jsm/postprocessing/OutlinePass.js';
@@ -49,6 +50,7 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
  useEffect(() => {
   const el = host.current!; let disposed = false, renderer: THREE.WebGLRenderer | undefined, root: THREE.Group | undefined;
   let observer: ResizeObserver | undefined, intersection: IntersectionObserver | undefined, environment: THREE.WebGLRenderTarget | undefined;
+  let detachHands:(()=>void)|undefined;
   let controls: OrbitControls | undefined, transform: TransformControls | undefined, raf = 0, visible = true;
   const loadId=analyticsId(),loadStarted=performance.now();let firstFrameTracked=false,loadFailed=false,cacheStatus='miss',textureMode='webp';
   let modelCacheKey:string|undefined;
@@ -222,13 +224,14 @@ const AssemblyViewer = forwardRef<ViewerHandle, Props>(function AssemblyViewer(p
     observer=new ResizeObserver(resize);observer.observe(el);resize();frame();
     intersection=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible)invalidate();});intersection.observe(el);
     renderer.domElement.addEventListener('pointerdown',pointerDown);renderer.domElement.addEventListener('pointerup',pointerUp);document.addEventListener('visibilitychange',visibility);document.addEventListener('keydown',key);
+    detachHands=attachHandCamera(el,camera,controls,()=>{cameraMove=null;invalidate();});
     api.current={update,focus,resetPart,resetAll,frame,getView,setView};
     if(process.env.NODE_ENV==='development')(window as unknown as {car360: unknown}).car360={objects,offsets,scene,camera,controls,transform,frame,focus,resetAll,get renders(){return frameCount;},get selected(){return last.selected;}};
    }catch(err){if(!disposed){loadFailed=true;window.clearInterval(progressTimer);const message=err instanceof Error?err.message.toLowerCase():'';capture('model_load_failed',{model_id:props.assetId,load_id:loadId,duration_ms:Math.round(performance.now()-loadStarted),error_code:message.includes('webgl')?'webgl_unavailable':message.includes('texture')?'texture_failed':message.includes('download')?'download_failed':'model_unavailable'});setError(true);setStatus(err instanceof Error?err.message:'The model could not load. Please retry.');current.current.onReady(false);}}
   }
   void init();
   return ()=>{if(!firstFrameTracked&&!loadFailed)capture(modelCacheKey?'model_view_left_while_loading':'model_load_cancelled',{model_id:props.assetId,load_id:loadId,duration_ms:Math.round(performance.now()-loadStarted)});disposed=true;window.clearInterval(progressTimer);stopWatchingPolicy();// Once cached, the shared download owns its lifetime; leaving only disposes this viewer.
-   if(!modelCacheKey)loadingAbort.abort();api.current=null;cancelAnimationFrame(raf);observer?.disconnect();intersection?.disconnect();document.removeEventListener('visibilitychange',visibility);document.removeEventListener('keydown',key);if(renderer){renderer.domElement.removeEventListener('pointerdown',pointerDown);renderer.domElement.removeEventListener('pointerup',pointerUp);}controls?.dispose();transform?.dispose();selectionComposer?.passes.forEach(pass=>pass.dispose());selectionComposer?.dispose();scene?.traverse(o=>{if(o instanceof THREE.Mesh || o instanceof THREE.Line){if(!sharedGeometries.has(o.geometry))o.geometry.dispose();(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose());}});releaseModel?.();environment?.dispose();renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();};
+   if(!modelCacheKey)loadingAbort.abort();api.current=null;detachHands?.();cancelAnimationFrame(raf);observer?.disconnect();intersection?.disconnect();document.removeEventListener('visibilitychange',visibility);document.removeEventListener('keydown',key);if(renderer){renderer.domElement.removeEventListener('pointerdown',pointerDown);renderer.domElement.removeEventListener('pointerup',pointerUp);}controls?.dispose();transform?.dispose();selectionComposer?.passes.forEach(pass=>pass.dispose());selectionComposer?.dispose();scene?.traverse(o=>{if(o instanceof THREE.Mesh || o instanceof THREE.Line){if(!sharedGeometries.has(o.geometry))o.geometry.dispose();(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose());}});releaseModel?.();environment?.dispose();renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();};
  }, [props.assetId,props.inventory,retry]);
  useEffect(()=>{host.current?.querySelector('canvas')?.setAttribute('aria-label',t('Interactive 3D assembly. Drag to orbit, scroll to zoom, click a piece to select.'));},[t,status]);
  return <div className="scene-wrap"><div ref={host} className="three-host" />{status?<div className={'scene-status '+(error?'error':'')} role={error?'alert':undefined}>

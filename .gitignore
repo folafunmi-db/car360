@@ -12,3 +12,5 @@ __pycache__/
 out/
 
 !.env.example
+
+/public/hand-tracking/runtime/

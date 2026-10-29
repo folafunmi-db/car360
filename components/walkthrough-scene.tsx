@@ -4,6 +4,7 @@ import {useEffect,useRef} from 'react';
 import * as THREE from 'three';
 import {OutlinePass} from 'three/examples/jsm/postprocessing/OutlinePass.js';
 import {walkthroughSelectionObjects,pickWalkthroughPart,isWalkthroughClick} from '@/lib/walkthrough-selection.mjs';
+import {attachHandCamera} from '@/lib/hand-camera.mjs';
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
 import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
 import {walkthroughConnection} from '@/lib/walkthrough-flow.mjs';
@@ -29,6 +30,7 @@ export default function WalkthroughScene(props:Props){
  useEffect(()=>{api.current?.select();},[props.selected]);
  useEffect(()=>{
   let disposed=false,raf=0,serial=0,elapsed=0,lastTime=0,lastReport=0,loading=true,completed=false,loadTimer:number|undefined,fade=1,failure:string|null=null;
+  let detachHands:(()=>void)|undefined;
   let renderer:THREE.WebGLRenderer|undefined,controls:OrbitControls|undefined,environment:THREE.WebGLRenderTarget|undefined,observer:ResizeObserver|undefined,intersection:IntersectionObserver|undefined,themeObserver:MutationObserver|undefined;
   let visible=true,stage=walkthroughSteps[latest.current.step],currentGroup=new THREE.Group(),releases:Array<()=>void>=[],spinners:THREE.Group[]=[],flowCurve:THREE.CatmullRomCurve3|undefined,arrows:THREE.Mesh[]=[],flowGroup=new THREE.Group();
   let selectionTarget:THREE.WebGLRenderTarget|undefined,selectionOutline:OutlinePass|undefined;
@@ -152,9 +154,10 @@ export default function WalkthroughScene(props:Props){
    observer=new ResizeObserver(()=>{if(disposed||!renderer||!host.current)return;const rect=host.current.getBoundingClientRect();renderer.setSize(rect.width,rect.height);selectionTarget?.setSize(rect.width,rect.height);selectionOutline?.setSize(rect.width,rect.height);camera.aspect=rect.width/Math.max(rect.height,1);camera.updateProjectionMatrix();invalidate();});observer.observe(host.current!);
    intersection=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;lastTime=0;if(visible)invalidate();});intersection.observe(host.current!);themeObserver=new MutationObserver(theme);themeObserver.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme','data-reduce-motion']});theme();document.addEventListener('visibilitychange',visibility);
    renderer.domElement.addEventListener('pointerdown',pointerDown);renderer.domElement.addEventListener('pointerup',pointerUp);renderer.domElement.addEventListener('pointercancel',pointerCancel);
+   detachHands=attachHandCamera(host.current!,camera,controls,()=>{move=null;latest.current.onInspect();invalidate();});
    api.current={select:updateSelection,go:index=>{void go(index);},focus,invalidate,body:show=>{body.group.visible=show;invalidate();}};body.group.visible=latest.current.body;void go(latest.current.step);
   }catch{latest.current.onStatus({elapsed:0,ready:false,percent:0,error:'The 3D view needs WebGL. You can still follow every chapter below.'});}
-  return()=>{disposed=true;serial++;api.current=null;cancelAnimationFrame(raf);window.clearInterval(loadTimer);stopPolicy();document.removeEventListener('visibilitychange',visibility);observer?.disconnect();intersection?.disconnect();themeObserver?.disconnect();controls?.dispose();renderer?.domElement.removeEventListener('pointerdown',pointerDown);renderer?.domElement.removeEventListener('pointerup',pointerUp);renderer?.domElement.removeEventListener('pointercancel',pointerCancel);selectionOutline?.dispose();selectionTarget?.dispose();clearModels();clearPreview();disposeGroup(flowGroup,true);disposeGroup(body.group,true);grid.geometry.dispose();gridMaterial.dispose();environment?.dispose();renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();};
+  return()=>{disposed=true;serial++;api.current=null;detachHands?.();cancelAnimationFrame(raf);window.clearInterval(loadTimer);stopPolicy();document.removeEventListener('visibilitychange',visibility);observer?.disconnect();intersection?.disconnect();themeObserver?.disconnect();controls?.dispose();renderer?.domElement.removeEventListener('pointerdown',pointerDown);renderer?.domElement.removeEventListener('pointerup',pointerUp);renderer?.domElement.removeEventListener('pointercancel',pointerCancel);selectionOutline?.dispose();selectionTarget?.dispose();clearModels();clearPreview();disposeGroup(flowGroup,true);disposeGroup(body.group,true);grid.geometry.dispose();gridMaterial.dispose();environment?.dispose();renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();};
  },[]);
  useEffect(()=>{host.current?.querySelector('canvas')?.setAttribute('aria-label',t('Interactive car walkthrough. Drag to orbit; click a part to highlight its name.'));},[t]);
  return <div className="tour-three-host" ref={host}/>;

@@ -1,0 +1,123 @@
+{
+  "model": "engine",
+  "encoder": "meshoptimizer 1.3.0",
+  "originalSha256": "0c2264fc387e82c69e742d43c448df1df67d7f2aa14dd8a779df1e9be5d7ba8c",
+  "optimizedSha256": "6373c2aa7adbda20a1317db12e4776554fd69bc1c71d77a06a8136d1950026b8",
+  "originalBytes": 38694848,
+  "optimizedBytes": 37712760,
+  "savedBytes": 982088,
+  "savedPercent": 2.5380329701773174,
+  "structureSha256": "fd0b9883dddf0316439195d3ae26bcab7b14820542318ce9b0ab6f945bdaaff7",
+  "views": [
+    {
+      "index": 0,
+      "mode": "ATTRIBUTES",
+      "count": 1604030,
+      "stride": 12,
+      "originalBytes": 11479036,
+      "outputBytes": 11158803,
+      "decodedSha256": "5faf076636521acf05b51d82e52640eb571ba2327ec4baedc156284c04da01dd",
+      "identical": true,
+      "encoder": "Meshopt 1.3.0 / vertex v1 / level 2"
+    },
+    {
+      "index": 1,
+      "mode": "ATTRIBUTES",
+      "count": 1604030,
+      "stride": 12,
+      "originalBytes": 16183220,
+      "outputBytes": 15749618,
+      "decodedSha256": "ebd2c4516dd81eee02cdb3b242e86c12976a638da09f938e1ada006af1edb9ed",
+      "identical": true,
+      "encoder": "Meshopt 1.3.0 / vertex v1 / level 2"
+    },
+    {
+      "index": 2,
+      "mode": "ATTRIBUTES",
+      "count": 1604030,
+      "stride": 8,
+      "originalBytes": 7479360,
+      "outputBytes": 7251103,
+      "decodedSha256": "e95767790a78a5a7acfe87331e06449f07437d16b1a9794972b90bd55b8773da",
+      "identical": true,
+      "encoder": "Meshopt 1.3.0 / vertex v1 / level 2"
+    },
+    {
+      "index": 3,
+      "mode": "TRIANGLES",
+      "count": 6861693,
+      "stride": 2,
+      "originalBytes": 2612715,
+      "outputBytes": 2612715,
+      "decodedSha256": "7690f4978e1ea5c536522ad6699c3ac78536e7f25c7c8aa22fa3be7d14706615",
+      "identical": true,
+      "encoder": "original"
+    },
+    {
+      "index": 4,
+      "mode": "TRIANGLES",
+      "count": 1086528,
+      "stride": 4,
+      "originalBytes": 404433,
+      "outputBytes": 404433,
+      "decodedSha256": "77ebb6a22f431f75794ba54e6f41298d8a56099340967a8f0af217e5b9b23c6b",
+      "identical": true,
+      "encoder": "original"
+    }
+  ],
+  "decodeBenchmark": {
+    "note": "Node.js CPU-only microbenchmark; excludes download, textures, GPU upload and first frame. Not an FPS measurement.",
+    "original": {
+      "meanMs": 39.00320133333332,
+      "samples": [
+        39.8107500000001,
+        38.7807499999999,
+        38.82979099999989,
+        37.52491699999996,
+        39.66104100000007,
+        39.411959000000024
+      ]
+    },
+    "optimized": {
+      "meanMs": 36.76343050000006,
+      "samples": [
+        40.062625000000025,
+        36.89825000000019,
+        34.986667000000125,
+        36.050707999999986,
+        36.27687500000002,
+        36.305458000000044
+      ]
+    }
+  },
+  "inventorySha256": "714166674033ca27a4a48879fbc5f8782235b89cdd224f821215848e671a25d0",
+  "imageFiles": {
+    "../../textures/color/fb39af2642a80895bc738c0694f1ce4e977cd3de475bc67f936c03ea3972ae32.webp": "36464c8ccec1745527a46ad30b618bbfbaf6147820471a359b728cbf14550965",
+    "../../textures/color/041a35143d82ee9155273bcd09a80323872b381cfd15463292abe29e0e382117.webp": "f6a04d78206d8fb33e710268e84d7fc1b821467b01b800d5da3ff232b0d25c24",
+    "../../textures/color/cc54d44da84692552773876acc7e78d0c7ba89e9cc2a7c7db031a7439bd0fd00.webp": "4f9669fea7a322557237fd60f968d7ff68dca4781a34de045b89b8e2832ebde8",
+    "../../textures/color/37dd3e0ac225f2085e197e846f950f2e21ea45fe123ef3307817dab02cbbee97.webp": "41dff0b64ba303c83ae5e1ba161b9fd8e6ee7cd1f8e2d7f080f94fecc7ec4cea",
+    "../../textures/color/bbb6a7fd1d0627aa44115b96a93c293d11b8eb164b5e0cbd767813644e47e65b.webp": "935e1ebcbaefc7481aa9d3de494c82e17079bb974ddbc4c8344c75bca4ff24f0",
+    "../../textures/color/6d9b0891ee9d4a8dca391cfe5f0f0800d40754465d0b0ca25b95352565457e8d.webp": "45dd1d975b6ea2ccf5f920e235bc32edcb09cd852edeb3df1cacd3e27904baad",
+    "../../textures/color/02bb406ae220814968c7a3dfd1b9fb941478d96a496f5d837b585236a5d5690e.webp": "0fcc850fdb00e7e584e7c983f84e2767817ad643954e336818872a10a7402040",
+    "../../textures/color/7841a0680ca7a49f8887ad657f6f44f8e48a282ca2b9e18ee77429a1e253c5b5.webp": "447ac6197c3175f804e2902f1dd73d7faa9b93809d3877f6d3abd00453fb90b8",
+    "../../textures/color/c173e37df5bbe3da9d85f17f5166296ddddf81e2345c794618bc78daeb45c150.webp": "4c247b054e5abe5bed3b8ed56b8d42ad6d9a625cb960aa2afd3b161873104b51",
+    "../../textures/color/74fab2d505c4856048435abc2b466292a96f866172aaa4cd1202dbeea53e8762.webp": "1b5db81651ca73cd1d2211e5e92d0aa4f0301963b7959188364cfcd1b0288ad2",
+    "../../textures/color/0f3f8d8c7f3b877b2845b7758b37cc321a7183ebf8e7277955541e6ddc722347.webp": "22f7180b6d5073527270a91b4e0eea42f61f15a5a045f5d360a02e0b5b86146f",
+    "../../textures/color/48b5c7ff9aa0bded5bfb81a2a880ed856639aabb25d51ad9d37a384329cc7430.webp": "5cb62164bed0342d2f35a0666dfd60ae2e40a2ef5c5a91d25728def3dc9dfc27",
+    "../../textures/color/b080205d540a690a8c42c478fa6ea58109e9b7c50abd2ece24cd8068ff29010f.webp": "dec78c07767595ac318da9e8432528a59542340a4fdfb673cc1760eae4353ea8",
+    "../../textures/color/747fdfb0184e6b15f41f97e13f8d2befa3fc6e043d300221601abb8c5d3a235f.webp": "ef17e126fb0456c55efa331ed928832fa6810afa2e1d56498d62a74c6084dfae",
+    "../../textures/color/380c45c7a96f18c5778cbe9dd5dd07c2ef095a6ef43489058d91936a9af8d9cd.webp": "d896cefcf48938c3c9ab833b9f638273e04da725ebcedde0c0c542aeea093017",
+    "../../textures/color/3ec67f9e1bf23eb38226c4722daaf691d0e4fef9313551cb27b1f2a1b6df5880.webp": "e937b15a9869050dc5cf4837b8acb6fcddb8374decee4a60d80803ec05eb6009",
+    "../../textures/color/60af1f5ed7df5be29668922a5be6f30e3d0ee1d52f3b3b865ca201def43f166e.webp": "a0adc5cfbd99c7c03185bc3a86332355faefefd3e058d98c43864ec4a6840de7",
+    "../../textures/color/bb6a7c455d50ecb9a8c6e572aafcf26c6414f0560bd8eefb20353d42bdf8b4bd.webp": "c8bade3b5a640e9567226dd87bfbd3489e01e6bb8e851dc344315a678c97e337",
+    "../../textures/color/6f7f9860122cb0d88b43a6ef255da3b6cda275fecae70463758b0a30d2cd9848.webp": "37005820c5840e8cae6d91dc1c82f9edbfe1c8fc3ca06c4797e3f4ffd05a0038",
+    "../../textures/color/20fe51937828869ed01a3fdd330de761802d080dbe052250f2a26720d1f73335.webp": "4f51dbad46b8615040da9cacf61442ea4f51993454db9f1f7361778622be947a",
+    "../../textures/color/a289c0493b8e889bb79e12bc5d3f3c82cb22407d1279689fe04b516f716c4210.webp": "00bc27597ff90a5d2b1a480760b5aed3161dc3d5d5a6af4a04c6e7104c8e3f63",
+    "../../textures/color/256efbfef9d0960a4673c452c8cf4251f544e2e0148fd64233b7e3877ba033e6.webp": "54cfd5c1c4e747c6d6aab53b1c79aed33c52e24f899c0e3384ba871490c09916",
+    "../../textures/color/b481b6965cd5b4166332c8e3bd6bc1c51da44ac884bd6df5b785dec33c25469c.webp": "1d1e12552d7769f699980fb1086ae6c9534f3a289cc869453daf30369dad561c",
+    "../../textures/color/fa399c8d5f221d3bcff5e82d5ee049145778b3aace5adad43e74cf6345cfb2a5.webp": "2e11f2ebc4fe6febc9e279678e62e19b4d9d3c7c73be845a57a4a55e5b5abb51",
+    "../../textures/color/52a7df4cd76a31c6f00b4bde562ec880ed4d4446793d9e2d91aecd6df94b2e92.webp": "a5fc63585b42550d57f0c744603bc8fb7007a1a9b01855c1371086ba91bdec10",
+    "../../textures/color/394f71f414aef43409560ce9e7dc827a82efa83c125a15ddc7c0256db874e4fc.webp": "5ea2872e0125ae9b5310a985c666612e839d6e0b3283af5e81d7ecec37e1f347",
+    "../../textures/ktx2/52a7df4cd76a31c6f00b4bde562ec880ed4d4446793d9e2d91aecd6df94b2e92-srgb.ktx2": "87e95715df651641d8181d43125dc2250e289a792ef332c27b23adf7fcec820e"
+  }
+}

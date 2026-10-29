@@ -1924,5 +1924,131 @@
     "fr": "Comment une voiture avance",
     "de": "Wie ein Auto fährt",
     "pt": "Como um automóvel se move"
+  },
+  "Hand controls": {
+    "es": "Control con las manos",
+    "fr": "Commandes gestuelles",
+    "de": "Handsteuerung",
+    "pt": "Controlo por gestos"
+  },
+  "Turn off hand controls": {
+    "es": "Desactivar control con las manos",
+    "fr": "Désactiver les commandes gestuelles",
+    "de": "Handsteuerung ausschalten",
+    "pt": "Desativar controlo por gestos"
+  },
+  "Camera preview": {
+    "es": "Vista previa de la cámara",
+    "fr": "Aperçu de la caméra",
+    "de": "Kameravorschau",
+    "pt": "Pré-visualização da câmara"
+  },
+  "Show your hands": {
+    "es": "Muestra las manos",
+    "fr": "Montrez vos mains",
+    "de": "Hände zeigen",
+    "pt": "Mostre as mãos"
+  },
+  "Pinch to begin": {
+    "es": "Junta pulgar e índice para empezar",
+    "fr": "Pincez pour commencer",
+    "de": "Zum Starten Daumen und Zeigefinger zusammenführen",
+    "pt": "Junte o polegar e o indicador para começar"
+  },
+  "Rotating": {
+    "es": "Girando",
+    "fr": "Rotation",
+    "de": "Drehen",
+    "pt": "A rodar"
+  },
+  "Zooming · move together to pan": {
+    "es": "Zoom · mueve ambas manos juntas para desplazar",
+    "fr": "Zoom · déplacez les deux mains ensemble pour déplacer la vue",
+    "de": "Zoom · beide Hände gemeinsam zum Verschieben bewegen",
+    "pt": "Zoom · mova ambas as mãos juntas para deslocar"
+  },
+  "Hand controls paused": {
+    "es": "Control con las manos en pausa",
+    "fr": "Commandes gestuelles en pause",
+    "de": "Handsteuerung pausiert",
+    "pt": "Controlo por gestos em pausa"
+  },
+  "Starting camera…": {
+    "es": "Iniciando cámara…",
+    "fr": "Démarrage de la caméra…",
+    "de": "Kamera wird gestartet…",
+    "pt": "A iniciar a câmara…"
+  },
+  "Preparing hand tracking…": {
+    "es": "Preparando seguimiento de manos…",
+    "fr": "Préparation du suivi des mains…",
+    "de": "Handerkennung wird vorbereitet…",
+    "pt": "A preparar o seguimento das mãos…"
+  },
+  "One pinch: rotate. Two pinches: zoom and pan. Hold an open palm to pause.": {
+    "es": "Junta pulgar e índice de una mano para girar; de ambas manos para acercar y desplazar. Mantén la palma abierta para pausar.",
+    "fr": "Pincez avec une main pour tourner, avec les deux pour zoomer et déplacer. Maintenez une paume ouverte pour mettre en pause.",
+    "de": "Eine Hand zusammenführen: drehen. Beide Hände: zoomen und verschieben. Offene Handfläche halten: pausieren.",
+    "pt": "Junte o polegar e o indicador de uma mão para rodar; das duas mãos para ampliar e deslocar. Mantenha a palma aberta para pausar."
+  },
+  "Pause hand controls": {
+    "es": "Pausar control con las manos",
+    "fr": "Mettre les commandes gestuelles en pause",
+    "de": "Handsteuerung pausieren",
+    "pt": "Pausar controlo por gestos"
+  },
+  "Resume hand controls": {
+    "es": "Reanudar control con las manos",
+    "fr": "Reprendre les commandes gestuelles",
+    "de": "Handsteuerung fortsetzen",
+    "pt": "Retomar controlo por gestos"
+  },
+  "Camera stays on your device. Nothing is recorded or uploaded.": {
+    "es": "La imagen permanece en tu dispositivo. No se graba ni se envía.",
+    "fr": "Les images restent sur votre appareil. Rien n’est enregistré ni envoyé.",
+    "de": "Kamerabilder bleiben auf deinem Gerät. Nichts wird aufgezeichnet oder hochgeladen.",
+    "pt": "As imagens ficam no seu dispositivo. Nada é gravado ou enviado."
+  },
+  "Mouse or touch control active": {
+    "es": "Control con ratón o táctil activo",
+    "fr": "Commande souris ou tactile active",
+    "de": "Maus- oder Touchsteuerung aktiv",
+    "pt": "Controlo por rato ou toque ativo"
+  },
+  "Waiting for the model…": {
+    "es": "Esperando el modelo…",
+    "fr": "En attente du modèle…",
+    "de": "Warten auf das Modell…",
+    "pt": "A aguardar o modelo…"
+  },
+  "Camera": {
+    "es": "Cámara",
+    "fr": "Caméra",
+    "de": "Kamera",
+    "pt": "Câmera"
+  },
+  "Choose camera": {
+    "es": "Elegir cámara",
+    "fr": "Choisir la caméra",
+    "de": "Kamera auswählen",
+    "pt": "Escolher câmera"
+  },
+  "Default camera": {
+    "es": "Cámara predeterminada",
+    "fr": "Caméra par défaut",
+    "de": "Standardkamera",
+    "pt": "Câmera padrão"
+  },
+  "Selfie camera": {
+    "es": "Cámara frontal",
+    "fr": "Caméra avant",
+    "de": "Frontkamera",
+    "pt": "Câmera frontal"
+  },
+  "Rear camera": {
+    "es": "Cámara trasera",
+    "fr": "Caméra arrière",
+    "de": "Rückkamera",
+    "pt": "Câmera traseira"
   }
 }

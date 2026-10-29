@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile,readdir} from 'node:fs/promises';
 import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
-import {MeshoptDecoder} from 'three/examples/jsm/libs/meshopt_decoder.module.js';
+import {MeshoptDecoder} from '../lib/meshopt-decoder.mjs';
 import {Box3,Vector3,Group,Texture} from 'three';
 for(const id of await readdir(new URL('../public/models/',import.meta.url))){
  test(`${id}: compressed geometry agrees with source inventory and preserves assembled coordinates`,async()=>{

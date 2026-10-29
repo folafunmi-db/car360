@@ -1,6 +1,6 @@
 import {LoadingManager} from 'three';
 import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
-import {MeshoptDecoder} from 'three/examples/jsm/libs/meshopt_decoder.module.js';
+import {MeshoptDecoder} from '@/lib/meshopt-decoder.mjs';
 import {recentModels,disposeModel} from './model-memory-cache.mjs';
 import {fetchModelBuffer} from './model-transfer.mjs';
 import {createModelLoadingProgress} from './model-loading-progress.mjs';

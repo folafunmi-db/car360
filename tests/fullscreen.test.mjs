@@ -1,6 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {createFullscreenController} from '../lib/fullscreen-controller.mjs';
+import {createFullscreenController,preferViewportFullscreen} from '../lib/fullscreen-controller.mjs';
+test('WebKit viewers keep interactive controls in the live page, while Chromium retains native fullscreen',()=>{
+ assert.equal(preferViewportFullscreen('Mozilla/5.0 (Macintosh) AppleWebKit/605.1.15'),true);
+ assert.equal(preferViewportFullscreen('Mozilla/5.0 (Macintosh) AppleWebKit/605.1.15 Version/18.0 Safari/605.1.15'),true);
+ assert.equal(preferViewportFullscreen('Mozilla/5.0 (iPhone) AppleWebKit/605.1.15 Mobile/15E148'),true);
+ assert.equal(preferViewportFullscreen('Mozilla/5.0 AppleWebKit/537.36 Chrome/140.0.0.0 Safari/537.36'),false);
+ assert.equal(preferViewportFullscreen('Mozilla/5.0 Gecko/20100101 Firefox/140.0'),false);
+ assert.equal(preferViewportFullscreen(''),false);
+});
 function fixture({enabled=true,embedded=false,request,exit}={}){
  const values=[];let requests=0,exits=0,controller;
  const doc={fullscreenEnabled:enabled,fullscreenElement:null,async exitFullscreen(){exits++;if(exit)return exit(doc,controller);doc.fullscreenElement=null;controller.sync();}};
