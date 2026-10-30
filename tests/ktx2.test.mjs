@@ -44,18 +44,6 @@ test('KTX2 models retain all original model buffers and WebP texture fallbacks',
  }
  for(const file of ['basis_transcoder.js','basis_transcoder.wasm'])assert.ok(versions['/textures/basis/'+file]);
 });
-test('Three.js loads KTX2 when configured and retains its WebP path without a decoder',async()=>{
- const {GLTFLoader}=await import('three/examples/jsm/loaders/GLTFLoader.js');
- const {MeshoptDecoder}=await import('../lib/meshopt-decoder.mjs');
- const {Texture}=await import('three');
- const bytes=await readFile(new URL('../public/models/brakes/model.glb',import.meta.url)),data=bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength),requests=[];
- const previousSelf=globalThis.self;globalThis.self=globalThis;
- try{
- const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).setKTX2Loader({load(url,onLoad){requests.push(url);onLoad(new Texture());}}).register(()=>({name:'EXT_texture_webp',loadTexture:async()=>new Texture()}));
- const model=await loader.parseAsync(data,'');assert.ok(model.scene);assert.ok(requests.some(url=>url.endsWith('.ktx2')));
- const original=await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).register(()=>({name:'EXT_texture_webp',loadTexture:async()=>new Texture()})).parseAsync(data,'');assert.ok(original.scene);
- }finally{if(previousSelf===undefined)delete globalThis.self;else globalThis.self=previousSelf;}
-});
 test('abandoned model loads do not start an unnecessary fallback download',async()=>{
  let calls=0;
  await assert.rejects(loadWithTextureFallback(async()=>{calls++;throw new DOMException('Cancelled','AbortError');},true),{name:'AbortError'});

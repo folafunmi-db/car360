@@ -11,7 +11,8 @@ test('all requested catalog additions have distinct real assets, lessons, proven
   const base=new URL(`../public/models/${asset.id}/`,import.meta.url);
   const inventory=JSON.parse(await readFile(new URL('inventory.json',base),'utf8'));
   assert.equal(inventory.title,asset.title);
-  assert.ok(inventory.sourceUrl.endsWith('/'+asset.package));
+  assert.ok(inventory.sourceUrl.endsWith('/'+asset.package+(inventory.conversion?'.glb':'')));
+  if(inventory.conversion)assert.ok(inventory.originalSourceUrl.endsWith('/'+asset.package));
   assert.equal(inventory.author,'NVIDIA');assert.equal(inventory.license,'CC BY 4.0');
   assert.ok(asset.function.length>30&&asset.principle.length>30&&asset.connection.length>30);
   assert.ok(asset.lessons.length>=3&&asset.lessons.every(lesson=>lesson.title&&lesson.body.length>30));

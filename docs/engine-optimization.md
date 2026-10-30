@@ -1,3 +1,5 @@
+> Historical trial: the active catalog now uses the requested codepawl conversion. See `codepawl-model-migration.md`.
+
 # V6 lossless compression trial
 
 The V6 uses a newer Meshopt encoder, borrowing the compressed-GLB delivery approach without replacing our model or reducing detail. Runtime decoding now uses pinned meshoptimizer 1.3.0, which also supports the existing models.

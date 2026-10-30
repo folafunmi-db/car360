@@ -47,6 +47,8 @@ test('piston and coilover guides group visually matched regions into components'
  assert.equal(piston.find(g=>g.label==='Oil control ring assembly').ids.length,3);
  assert.equal(piston.find(g=>g.label==='Compression rings').ids.length,2);
  for(const id of ['front-coilover','rear-coilover']){
-  const groups=componentGroups(applyComponentResearch(await load(id),id));assert.equal(groups.find(g=>g.label==='Coil springs').ids.length,2);assert.ok(groups.length>=6);
+  const groups=componentGroups(applyComponentResearch(await load(id),id));assert.equal(groups.find(g=>g.label==='Coil springs').ids.length,2);for(const label of ['Coil springs','Upper spring seat','Upper mounting plate'])assert.ok(groups.some(g=>g.label===label));
+  // The replacement joins some damper/bracket pieces; absent old IDs must not be relabelled.
+  assert.ok(groups.every(g=>g.ids.every(id=>!id.startsWith('cp-'))));
  }
 });
