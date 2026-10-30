@@ -1,0 +1,135 @@
+[
+  {
+    "page": "home",
+    "baselineBytes": 47032,
+    "baselineFiles": [
+      "-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2",
+      "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2"
+    ],
+    "finalBytes": 45540,
+    "finalFiles": [
+      "car360-mono-400-core-3156e73880e2.woff2",
+      "car360-sans-core-13733ad8ca14.woff2"
+    ],
+    "savedBytes": 1492
+  },
+  {
+    "page": "parts",
+    "baselineBytes": 47032,
+    "baselineFiles": [
+      "-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2",
+      "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2"
+    ],
+    "finalBytes": 45540,
+    "finalFiles": [
+      "car360-mono-400-core-3156e73880e2.woff2",
+      "car360-sans-core-13733ad8ca14.woff2"
+    ],
+    "savedBytes": 1492
+  },
+  {
+    "page": "v8",
+    "baselineBytes": 47032,
+    "baselineFiles": [
+      "-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2",
+      "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2"
+    ],
+    "finalBytes": 45540,
+    "finalFiles": [
+      "car360-mono-400-core-3156e73880e2.woff2",
+      "car360-sans-core-13733ad8ca14.woff2"
+    ],
+    "savedBytes": 1492
+  },
+  {
+    "page": "about",
+    "baselineBytes": 47032,
+    "baselineFiles": [
+      "-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2",
+      "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2"
+    ],
+    "finalBytes": 45540,
+    "finalFiles": [
+      "car360-mono-400-core-3156e73880e2.woff2",
+      "car360-sans-core-13733ad8ca14.woff2"
+    ],
+    "savedBytes": 1492
+  },
+  {
+    "page": "walkthrough",
+    "baselineBytes": 47032,
+    "baselineFiles": [
+      "-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2",
+      "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2"
+    ],
+    "finalBytes": 45540,
+    "finalFiles": [
+      "car360-mono-400-core-3156e73880e2.woff2",
+      "car360-sans-core-13733ad8ca14.woff2"
+    ],
+    "savedBytes": 1492
+  },
+  {
+    "page": "core-only",
+    "baselineBytes": 47032,
+    "baselineFiles": [
+      "-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2",
+      "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2"
+    ],
+    "finalBytes": 45540,
+    "finalFiles": [
+      "car360-mono-400-core-3156e73880e2.woff2",
+      "car360-sans-core-13733ad8ca14.woff2"
+    ],
+    "savedBytes": 1492
+  },
+  {
+    "page": "extended",
+    "baselineBytes": 74084,
+    "baselineFiles": [
+      "-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2",
+      "-F63fjptAgt5VM-kVkqdyU8n1iEq131nj-otFQ.woff2",
+      "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2",
+      "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6z9mXgjU0.woff2"
+    ],
+    "finalBytes": 69208,
+    "finalFiles": [
+      "car360-mono-400-core-3156e73880e2.woff2",
+      "car360-mono-400-extended-ab231493fbf3.woff2",
+      "car360-sans-core-13733ad8ca14.woff2",
+      "car360-sans-extended-9dc19e32b997.woff2"
+    ],
+    "savedBytes": 4876
+  },
+  {
+    "page": "cjk",
+    "baselineBytes": 36980,
+    "baselineFiles": [
+      "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2"
+    ],
+    "finalBytes": 45540,
+    "finalFiles": [
+      "car360-mono-400-core-3156e73880e2.woff2",
+      "car360-sans-core-13733ad8ca14.woff2"
+    ],
+    "savedBytes": -8560
+  },
+  {
+    "page": "specimens",
+    "baselineBytes": 75284,
+    "baselineFiles": [
+      "-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2",
+      "-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgsAXHNk.woff2",
+      "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2",
+      "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6z9mXgjU0.woff2"
+    ],
+    "finalBytes": 72580,
+    "finalFiles": [
+      "car360-mono-400-core-3156e73880e2.woff2",
+      "car360-mono-500-core-e4f002d79dce.woff2",
+      "car360-sans-core-13733ad8ca14.woff2",
+      "car360-sans-extended-9dc19e32b997.woff2"
+    ],
+    "savedBytes": 2704
+  }
+]

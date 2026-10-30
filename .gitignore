@@ -14,3 +14,7 @@ out/
 !.env.example
 
 /public/hand-tracking/runtime/
+
+# Temporary manual font audit routes (never deploy)
+/public/__font-audit.html
+/public/__font-proof/

@@ -20,7 +20,7 @@ test('blocked or unavailable storage never prevents page rendering',()=>{
 });
 test('bootstrap is in the document head and hydration does not overwrite it',async()=>{
  const layout=await readFile(new URL('../app/layout.tsx',import.meta.url),'utf8');
- assert.match(layout,/<head><script dangerouslySetInnerHTML=\{\{__html:themeBootstrap\}\}\/><\/head><body>/);
+ assert.match(layout,/<head><script dangerouslySetInnerHTML=\{\{__html:themeBootstrap\}\}\/>[\s\S]*?<\/head><body>/);
  const workbench=await readFile(new URL('../components/workbench.tsx',import.meta.url),'utf8');
  assert.ok(!workbench.includes("useEffect(()=>{document.documentElement.dataset.theme=dark?"));
 });

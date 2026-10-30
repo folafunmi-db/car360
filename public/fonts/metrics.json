@@ -1,0 +1,731 @@
+{
+  "fonttools": "4.45.1",
+  "experimental": false,
+  "sourceRevision": "6157dfaa640ca5738b4d1a7070fe389c3036d7fc",
+  "scannedFiles": [
+    "app/about/page.tsx",
+    "app/globals.css",
+    "app/layout.tsx",
+    "app/opengraph-image.tsx",
+    "app/page.tsx",
+    "app/parts/[id]/page.tsx",
+    "app/parts/page.tsx",
+    "app/robots.ts",
+    "app/sitemap.ts",
+    "app/walkthrough/page.tsx",
+    "components/accessibility-settings.tsx",
+    "components/analytics.tsx",
+    "components/assembly-viewer.tsx",
+    "components/cutaway-controls.tsx",
+    "components/gesture-example.tsx",
+    "components/hand-controls.tsx",
+    "components/i18n.tsx",
+    "components/language-picker.tsx",
+    "components/learning-tools.tsx",
+    "components/mechanical-glossary.tsx",
+    "components/offline-downloads.tsx",
+    "components/part-answers.tsx",
+    "components/parts-directory.tsx",
+    "components/share-view.tsx",
+    "components/site-credit.tsx",
+    "components/symptom-guide.tsx",
+    "components/system-filter.tsx",
+    "components/use-viewer-tooltips.ts",
+    "components/use-workspace-fullscreen.ts",
+    "components/walkthrough-scene.tsx",
+    "components/walkthrough.tsx",
+    "components/workbench.tsx",
+    "lib/accessibility.mjs",
+    "lib/additional-assets.json",
+    "lib/additional-component-references.json",
+    "lib/analytics-policy.mjs",
+    "lib/analytics.ts",
+    "lib/answer-content.mjs",
+    "lib/asset-cache.mjs",
+    "lib/asset-versions.json",
+    "lib/car-context-fit.mjs",
+    "lib/car-locations.mjs",
+    "lib/car-placement.mjs",
+    "lib/car-schematic.mjs",
+    "lib/catalog.ts",
+    "lib/component-research.mjs",
+    "lib/component-teaching.mjs",
+    "lib/cutaway.mjs",
+    "lib/device-loading.mjs",
+    "lib/explanation-text.mjs",
+    "lib/fullscreen-controller.mjs",
+    "lib/hand-backend-policy.mjs",
+    "lib/hand-camera-constraints.mjs",
+    "lib/hand-camera.mjs",
+    "lib/hand-gestures.mjs",
+    "lib/ktx2-policy.mjs",
+    "lib/ktx2-textures.json",
+    "lib/language.mjs",
+    "lib/learning-analytics.mjs",
+    "lib/learning-map.mjs",
+    "lib/locales/explanations.json",
+    "lib/locales/parts.json",
+    "lib/locales/ui.json",
+    "lib/locales/walkthrough.json",
+    "lib/localized-glossary.mjs",
+    "lib/material-surface.mjs",
+    "lib/mechanical-glossary.mjs",
+    "lib/meshopt-decoder.mjs",
+    "lib/model-assets.ts",
+    "lib/model-loading-progress.mjs",
+    "lib/model-loading-sizes.json",
+    "lib/model-memory-cache.mjs",
+    "lib/model-transfer.mjs",
+    "lib/offline-storage.ts",
+    "lib/part-search.mjs",
+    "lib/posthog-config.mjs",
+    "lib/regional-part-names.mjs",
+    "lib/seo.mjs",
+    "lib/share-view.mjs",
+    "lib/symptoms.mjs",
+    "lib/texture-load-queue.mjs",
+    "lib/theme.mjs",
+    "lib/types.ts",
+    "lib/walkthrough-flow.mjs",
+    "lib/walkthrough-model.ts",
+    "lib/walkthrough-preview.mjs",
+    "lib/walkthrough-selection.mjs",
+    "lib/walkthrough.mjs"
+  ],
+  "usedCodepoints": [
+    10,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    169,
+    183,
+    192,
+    193,
+    194,
+    195,
+    196,
+    199,
+    200,
+    201,
+    202,
+    205,
+    206,
+    207,
+    209,
+    211,
+    212,
+    213,
+    214,
+    215,
+    217,
+    218,
+    219,
+    220,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    231,
+    232,
+    233,
+    234,
+    237,
+    238,
+    239,
+    241,
+    243,
+    244,
+    245,
+    246,
+    249,
+    250,
+    251,
+    252,
+    338,
+    339,
+    768,
+    769,
+    770,
+    771,
+    776,
+    807,
+    8211,
+    8212,
+    8217,
+    8230,
+    8594
+  ],
+  "baseline": [
+    {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6z9mXgjU0.woff2",
+      "file": "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6z9mXgjU0.woff2",
+      "bytes": 18192,
+      "sha256": "219b02c7d8884817d3d6ad4c8771f2c000ce4c5669a67ef4e2e5617ffa25c4cc",
+      "glyphs": 216,
+      "characters": 149,
+      "family": "DM Sans 9pt",
+      "version": "Version 4.004;gftools[0.9.30]",
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 100.0,
+          "default": 400.0,
+          "max": 1000.0
+        }
+      ],
+      "features": {
+        "GSUB": [
+          "ccmp",
+          "locl"
+        ],
+        "GPOS": [
+          "kern",
+          "mark",
+          "mkmk"
+        ]
+      },
+      "hinting": {
+        "tables": [
+          "gasp"
+        ],
+        "glyphInstructions": 0
+      }
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2",
+      "file": "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2",
+      "bytes": 36980,
+      "sha256": "468d56b6b25b05b70190b6c233d773f6f1770e8579827ce022a57f03fa8002fb",
+      "glyphs": 270,
+      "characters": 222,
+      "family": "DM Sans 9pt",
+      "version": "Version 4.004;gftools[0.9.30]",
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 100.0,
+          "default": 400.0,
+          "max": 1000.0
+        }
+      ],
+      "features": {
+        "GSUB": [
+          "calt",
+          "ccmp",
+          "dnom",
+          "frac",
+          "liga",
+          "locl",
+          "numr"
+        ],
+        "GPOS": [
+          "kern",
+          "mark",
+          "mkmk"
+        ]
+      },
+      "hinting": {
+        "tables": [
+          "gasp"
+        ],
+        "glyphInstructions": 0
+      }
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1iIq131nj-otFQ.woff2",
+      "file": "-F63fjptAgt5VM-kVkqdyU8n1iIq131nj-otFQ.woff2",
+      "bytes": 4348,
+      "sha256": "c6f09ee0e0a24b7c85ecb2a601eb99332f65b1f6b37c31e0bbe73fb307625eca",
+      "glyphs": 109,
+      "characters": 75,
+      "family": "IBM Plex Mono",
+      "version": "Version 2.3",
+      "axes": [],
+      "features": {
+        "GSUB": [],
+        "GPOS": []
+      },
+      "hinting": {
+        "tables": [
+          "gasp"
+        ],
+        "glyphInstructions": 0
+      }
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1isq131nj-otFQ.woff2",
+      "file": "-F63fjptAgt5VM-kVkqdyU8n1isq131nj-otFQ.woff2",
+      "bytes": 5476,
+      "sha256": "7b59d6bf7f8b8408ac28f27d01dca9a890abeae77045d343b1d8ccb089a92e54",
+      "glyphs": 142,
+      "characters": 108,
+      "family": "IBM Plex Mono",
+      "version": "Version 2.3",
+      "axes": [],
+      "features": {
+        "GSUB": [],
+        "GPOS": [
+          "mark"
+        ]
+      },
+      "hinting": {
+        "tables": [
+          "gasp"
+        ],
+        "glyphInstructions": 0
+      }
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1iAq131nj-otFQ.woff2",
+      "file": "-F63fjptAgt5VM-kVkqdyU8n1iAq131nj-otFQ.woff2",
+      "bytes": 4000,
+      "sha256": "0a8b854cc18641bd1b8222afa7ec82a75e59bc6501f777744ec87db1b6cd7a2c",
+      "glyphs": 167,
+      "characters": 116,
+      "family": "IBM Plex Mono",
+      "version": "Version 2.3",
+      "axes": [],
+      "features": {
+        "GSUB": [
+          "ccmp"
+        ],
+        "GPOS": [
+          "mark"
+        ]
+      },
+      "hinting": {
+        "tables": [
+          "gasp"
+        ],
+        "glyphInstructions": 0
+      }
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1iEq131nj-otFQ.woff2",
+      "file": "-F63fjptAgt5VM-kVkqdyU8n1iEq131nj-otFQ.woff2",
+      "bytes": 8860,
+      "sha256": "f1050dc5317b43434c0aeda599d4624c774ffc162e87a8cf204b949b6a85816d",
+      "glyphs": 285,
+      "characters": 210,
+      "family": "IBM Plex Mono",
+      "version": "Version 2.3",
+      "axes": [],
+      "features": {
+        "GSUB": [
+          "ccmp"
+        ],
+        "GPOS": [
+          "mark"
+        ]
+      },
+      "hinting": {
+        "tables": [
+          "gasp"
+        ],
+        "glyphInstructions": 0
+      }
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2",
+      "file": "-F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2",
+      "bytes": 10052,
+      "sha256": "c36f509c0a8f9f85f29cb44bc8701d8a9e0b14c499e77a884f789ead7093a7ac",
+      "glyphs": 280,
+      "characters": 229,
+      "family": "IBM Plex Mono",
+      "version": "Version 2.3",
+      "axes": [],
+      "features": {
+        "GSUB": [
+          "ccmp",
+          "dnom",
+          "frac",
+          "numr"
+        ],
+        "GPOS": [
+          "mark"
+        ]
+      },
+      "hinting": {
+        "tables": [
+          "gasp"
+        ],
+        "glyphInstructions": 0
+      }
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3twJwl1FgsAXHNlYzg.woff2",
+      "file": "-F6qfjptAgt5VM-kVkqdyU8n3twJwl1FgsAXHNlYzg.woff2",
+      "bytes": 4336,
+      "sha256": "311098be73eac339128f0b5a6e33d72645b6f87488541fdf467c402152d297fd",
+      "glyphs": 109,
+      "characters": 75,
+      "family": "IBM Plex Mono Medium",
+      "version": "Version 2.3",
+      "axes": [],
+      "features": {
+        "GSUB": [],
+        "GPOS": []
+      },
+      "hinting": {
+        "tables": [
+          "gasp"
+        ],
+        "glyphInstructions": 0
+      }
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3twJwlRFgsAXHNlYzg.woff2",
+      "file": "-F6qfjptAgt5VM-kVkqdyU8n3twJwlRFgsAXHNlYzg.woff2",
+      "bytes": 5500,
+      "sha256": "d524dc8ff6dbf7ed69772f3b2ff4affaf5a89b5762b270e36c3f21da0d4e39f5",
+      "glyphs": 142,
+      "characters": 108,
+      "family": "IBM Plex Mono Medium",
+      "version": "Version 2.3",
+      "axes": [],
+      "features": {
+        "GSUB": [],
+        "GPOS": [
+          "mark"
+        ]
+      },
+      "hinting": {
+        "tables": [
+          "gasp"
+        ],
+        "glyphInstructions": 0
+      }
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3twJwl9FgsAXHNlYzg.woff2",
+      "file": "-F6qfjptAgt5VM-kVkqdyU8n3twJwl9FgsAXHNlYzg.woff2",
+      "bytes": 4036,
+      "sha256": "b2529fba93fd07a50ffb8fc3d103eb04b0c298d4f6564d2833c44fde286de7e4",
+      "glyphs": 167,
+      "characters": 116,
+      "family": "IBM Plex Mono Medium",
+      "version": "Version 2.3",
+      "axes": [],
+      "features": {
+        "GSUB": [
+          "ccmp"
+        ],
+        "GPOS": [
+          "mark"
+        ]
+      },
+      "hinting": {
+        "tables": [
+          "gasp"
+        ],
+        "glyphInstructions": 0
+      }
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3twJwl5FgsAXHNlYzg.woff2",
+      "file": "-F6qfjptAgt5VM-kVkqdyU8n3twJwl5FgsAXHNlYzg.woff2",
+      "bytes": 8848,
+      "sha256": "77f03e26f981c582bdba3a7abed4baa2d3149211c01366bb3ab3ba7622ec4ae5",
+      "glyphs": 285,
+      "characters": 210,
+      "family": "IBM Plex Mono Medium",
+      "version": "Version 2.3",
+      "axes": [],
+      "features": {
+        "GSUB": [
+          "ccmp"
+        ],
+        "GPOS": [
+          "mark"
+        ]
+      },
+      "hinting": {
+        "tables": [
+          "gasp"
+        ],
+        "glyphInstructions": 0
+      }
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgsAXHNk.woff2",
+      "file": "-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgsAXHNk.woff2",
+      "bytes": 10060,
+      "sha256": "a76f53ca6612e7b3828eec2311098675b7f9849ae4169a8bcef6302aec02a6c0",
+      "glyphs": 280,
+      "characters": 229,
+      "family": "IBM Plex Mono Medium",
+      "version": "Version 2.3",
+      "axes": [],
+      "features": {
+        "GSUB": [
+          "ccmp",
+          "dnom",
+          "frac",
+          "numr"
+        ],
+        "GPOS": [
+          "mark"
+        ]
+      },
+      "hinting": {
+        "tables": [
+          "gasp"
+        ],
+        "glyphInstructions": 0
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "font": "sans",
+      "section": "core",
+      "file": "car360-sans-core-13733ad8ca14.woff2",
+      "url": "/fonts/car360-sans-core-13733ad8ca14.woff2",
+      "bytes": 36628,
+      "sha256": "13733ad8ca14b1f98190694894b984b54996730b0a12ffa0845fc6662a853139",
+      "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+      "actualUnicodeRange": "U+000D,U+0020-007E,U+00A0-00AC,U+00AE-00FF,U+0102,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+0300-0301,U+0303-0304,U+0308,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+2044,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215",
+      "glyphs": 270,
+      "characters": 222,
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 100.0,
+          "default": 400.0,
+          "max": 1000.0
+        }
+      ],
+      "features": {
+        "GSUB": [
+          "calt",
+          "ccmp",
+          "liga",
+          "locl"
+        ],
+        "GPOS": [
+          "kern",
+          "mark",
+          "mkmk"
+        ]
+      },
+      "hintTables": [],
+      "instructionBytes": 0
+    },
+    {
+      "font": "sans",
+      "section": "extended",
+      "file": "car360-sans-extended-9dc19e32b997.woff2",
+      "url": "/fonts/car360-sans-extended-9dc19e32b997.woff2",
+      "bytes": 18068,
+      "sha256": "9dc19e32b9979e1d6cc09a89578120880bc40c0de0da65310a3cd2989068b5e8",
+      "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+      "actualUnicodeRange": "U+000D,U+0020,U+0041,U+00A0,U+00C1,U+0100-0107,U+010A-011B,U+011E-0123,U+0126-0130,U+0132-0133,U+0136-0137,U+0139-0148,U+014A-0151,U+0154-015B,U+015E-0165,U+0168-017E,U+018F,U+0192,U+01FC-01FD,U+0218-021B,U+0237,U+0259,U+02C7,U+02DD,U+0300-0301,U+0303-0304,U+0308,U+1E80-1E85,U+1E9E,U+1EF2-1EF3,U+1EF8-1EF9,U+2020,U+20A8,U+20B9-20BA,U+20BD,U+2113",
+      "glyphs": 216,
+      "characters": 149,
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 100.0,
+          "default": 400.0,
+          "max": 1000.0
+        }
+      ],
+      "features": {
+        "GSUB": [
+          "ccmp",
+          "locl"
+        ],
+        "GPOS": [
+          "kern",
+          "mark",
+          "mkmk"
+        ]
+      },
+      "hintTables": [],
+      "instructionBytes": 0
+    },
+    {
+      "font": "mono-400",
+      "section": "core",
+      "file": "car360-mono-400-core-3156e73880e2.woff2",
+      "url": "/fonts/car360-mono-400-core-3156e73880e2.woff2",
+      "bytes": 8912,
+      "sha256": "3156e73880e2d67eeae4440950d4a61fe177fafa29cfd465a66efbe5512a6c84",
+      "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+      "actualUnicodeRange": "U+0000,U+000D,U+0020-007E,U+00A0-00FF,U+0131,U+0152-0153,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026",
+      "glyphs": 240,
+      "characters": 213,
+      "axes": [],
+      "features": {
+        "GSUB": [
+          "ccmp"
+        ],
+        "GPOS": [
+          "mark"
+        ]
+      },
+      "hintTables": [],
+      "instructionBytes": 0
+    },
+    {
+      "font": "mono-400",
+      "section": "extended",
+      "file": "car360-mono-400-extended-ab231493fbf3.woff2",
+      "url": "/fonts/car360-mono-400-extended-ab231493fbf3.woff2",
+      "bytes": 5600,
+      "sha256": "ab231493fbf346739be865714ce4a80a2eb128286435ffdaa833f3dfd9838351",
+      "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+      "actualUnicodeRange": "U+0100-0130,U+0132-0151,U+0154-017F,U+0300-0301,U+0303",
+      "glyphs": 192,
+      "characters": 128,
+      "axes": [],
+      "features": {
+        "GSUB": [],
+        "GPOS": [
+          "mark"
+        ]
+      },
+      "hintTables": [],
+      "instructionBytes": 0
+    },
+    {
+      "font": "mono-500",
+      "section": "core",
+      "file": "car360-mono-500-core-e4f002d79dce.woff2",
+      "url": "/fonts/car360-mono-500-core-e4f002d79dce.woff2",
+      "bytes": 8972,
+      "sha256": "e4f002d79dce8b61ee8319767f5bd25e0064e9b0de5e8901c1c14a4aad4e7803",
+      "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+      "actualUnicodeRange": "U+0000,U+000D,U+0020-007E,U+00A0-00FF,U+0131,U+0152-0153,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026",
+      "glyphs": 240,
+      "characters": 213,
+      "axes": [],
+      "features": {
+        "GSUB": [
+          "ccmp"
+        ],
+        "GPOS": [
+          "mark"
+        ]
+      },
+      "hintTables": [],
+      "instructionBytes": 0
+    },
+    {
+      "font": "mono-500",
+      "section": "extended",
+      "file": "car360-mono-500-extended-7c2521e01320.woff2",
+      "url": "/fonts/car360-mono-500-extended-7c2521e01320.woff2",
+      "bytes": 5676,
+      "sha256": "7c2521e0132071a0f162f7d2db29b66f5f6c7d48d8f08e8d5fbfc47da046af12",
+      "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF",
+      "actualUnicodeRange": "U+0100-0130,U+0132-0151,U+0154-017F,U+0300-0301,U+0303",
+      "glyphs": 192,
+      "characters": 128,
+      "axes": [],
+      "features": {
+        "GSUB": [],
+        "GPOS": [
+          "mark"
+        ]
+      },
+      "hintTables": [],
+      "instructionBytes": 0
+    }
+  ]
+}

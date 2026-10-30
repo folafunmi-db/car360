@@ -1,0 +1,294 @@
+{
+  "method": "Exact RGB comparison, zero tolerance. Same frozen DOM/CSS, browser session, viewport, theme; canvas replaced with the same image; animations/caret disabled on both sides.",
+  "cases": [
+    {
+      "case": "home-dark-desktop",
+      "width": 1100,
+      "height": 1235,
+      "changedPixels": 0,
+      "beforeSha256": "71c02dbfd9b6476ccbaf934200dcaca2736d803616ecfc1065d6a336f1b60891",
+      "afterSha256": "71c02dbfd9b6476ccbaf934200dcaca2736d803616ecfc1065d6a336f1b60891"
+    },
+    {
+      "case": "parts-dark-desktop",
+      "width": 1100,
+      "height": 7078,
+      "changedPixels": 0,
+      "beforeSha256": "2d25c7debdebb21325ed6ec375fb2d4d6aeedc7169a5b45396dd6fd932d84dff",
+      "afterSha256": "2d25c7debdebb21325ed6ec375fb2d4d6aeedc7169a5b45396dd6fd932d84dff"
+    },
+    {
+      "case": "v8-dark-desktop",
+      "width": 1100,
+      "height": 2141,
+      "changedPixels": 0,
+      "beforeSha256": "d0fe368f8216846ae025e0bdf06dcb63da0244793b9660c63c8abfb28cb9a508",
+      "afterSha256": "d0fe368f8216846ae025e0bdf06dcb63da0244793b9660c63c8abfb28cb9a508"
+    },
+    {
+      "case": "about-dark-desktop",
+      "width": 1100,
+      "height": 956,
+      "changedPixels": 0,
+      "beforeSha256": "f57cfb75023ed328672ed717d88d8e238e43164bc30c63622fb1bef275a7a706",
+      "afterSha256": "f57cfb75023ed328672ed717d88d8e238e43164bc30c63622fb1bef275a7a706"
+    },
+    {
+      "case": "walkthrough-dark-desktop",
+      "width": 1100,
+      "height": 1175,
+      "changedPixels": 0,
+      "beforeSha256": "c7def44d566409139d2d389ed65104ad0047c56706990de26ed469124bb7a39d",
+      "afterSha256": "c7def44d566409139d2d389ed65104ad0047c56706990de26ed469124bb7a39d"
+    },
+    {
+      "case": "specimens-dark-desktop",
+      "width": 1100,
+      "height": 913,
+      "changedPixels": 0,
+      "beforeSha256": "8357119da13dbcba28ea279d50629fb3257c20fb016e3964c317609a2f1c8afb",
+      "afterSha256": "8357119da13dbcba28ea279d50629fb3257c20fb016e3964c317609a2f1c8afb"
+    },
+    {
+      "case": "core-only-dark-desktop",
+      "width": 1100,
+      "height": 900,
+      "changedPixels": 0,
+      "beforeSha256": "e10b30ac87d9121d952adbf9717a28aeb6b1960988a0ffff269df95366b372bc",
+      "afterSha256": "e10b30ac87d9121d952adbf9717a28aeb6b1960988a0ffff269df95366b372bc"
+    },
+    {
+      "case": "extended-dark-desktop",
+      "width": 1100,
+      "height": 900,
+      "changedPixels": 0,
+      "beforeSha256": "fb77fecc2cd2743bd7622991da27c172b1aa245b2dbaef39e8b73ca28e899cb1",
+      "afterSha256": "fb77fecc2cd2743bd7622991da27c172b1aa245b2dbaef39e8b73ca28e899cb1"
+    },
+    {
+      "case": "cjk-dark-desktop",
+      "width": 1100,
+      "height": 900,
+      "changedPixels": 0,
+      "beforeSha256": "8302ea8d84bf4745162f96dc737fe25ff335ba5ba2dd2fef0fd697cfabc26177",
+      "afterSha256": "8302ea8d84bf4745162f96dc737fe25ff335ba5ba2dd2fef0fd697cfabc26177"
+    },
+    {
+      "case": "home-light-desktop",
+      "width": 1100,
+      "height": 1235,
+      "changedPixels": 0,
+      "beforeSha256": "cec79ac144cf11378596bf5603e7379a9ea8762751f179dd5f01edc905493660",
+      "afterSha256": "cec79ac144cf11378596bf5603e7379a9ea8762751f179dd5f01edc905493660"
+    },
+    {
+      "case": "parts-light-desktop",
+      "width": 1100,
+      "height": 7078,
+      "changedPixels": 0,
+      "beforeSha256": "792d3904d49cc8a766dba57c49a933f1c97ddf053aea89e385536e39604fd82d",
+      "afterSha256": "792d3904d49cc8a766dba57c49a933f1c97ddf053aea89e385536e39604fd82d"
+    },
+    {
+      "case": "v8-light-desktop",
+      "width": 1100,
+      "height": 2141,
+      "changedPixels": 0,
+      "beforeSha256": "351e2b1f18f34fa3b2c5a2ca44c1e10070e4a2bdacfcc0d4da9ab035a5425829",
+      "afterSha256": "351e2b1f18f34fa3b2c5a2ca44c1e10070e4a2bdacfcc0d4da9ab035a5425829"
+    },
+    {
+      "case": "about-light-desktop",
+      "width": 1100,
+      "height": 956,
+      "changedPixels": 0,
+      "beforeSha256": "3cf5f0d3e224fb56a1cb20366e07f21a8519a589133a831c709c04c8005ddd8e",
+      "afterSha256": "3cf5f0d3e224fb56a1cb20366e07f21a8519a589133a831c709c04c8005ddd8e"
+    },
+    {
+      "case": "walkthrough-light-desktop",
+      "width": 1100,
+      "height": 1175,
+      "changedPixels": 0,
+      "beforeSha256": "e855336a6a44bf8037f7d59d44b2a8e086c4a466128d32e04b37c591280d7404",
+      "afterSha256": "e855336a6a44bf8037f7d59d44b2a8e086c4a466128d32e04b37c591280d7404"
+    },
+    {
+      "case": "specimens-light-desktop",
+      "width": 1100,
+      "height": 913,
+      "changedPixels": 0,
+      "beforeSha256": "bfb9a6582c797c02d45e8ba1cf6e0db4ff2b1dd3f8902ca057313ea74271898f",
+      "afterSha256": "bfb9a6582c797c02d45e8ba1cf6e0db4ff2b1dd3f8902ca057313ea74271898f"
+    },
+    {
+      "case": "core-only-light-desktop",
+      "width": 1100,
+      "height": 900,
+      "changedPixels": 0,
+      "beforeSha256": "d2adcfac6c742058b0da8896329b4df395e2ebef4106b5f843e45445d74e04fd",
+      "afterSha256": "d2adcfac6c742058b0da8896329b4df395e2ebef4106b5f843e45445d74e04fd"
+    },
+    {
+      "case": "extended-light-desktop",
+      "width": 1100,
+      "height": 900,
+      "changedPixels": 0,
+      "beforeSha256": "5d0c6b264ff3f735ab668ca34901c4382d4471d1b77be5a3cb37b9c3f94f615b",
+      "afterSha256": "5d0c6b264ff3f735ab668ca34901c4382d4471d1b77be5a3cb37b9c3f94f615b"
+    },
+    {
+      "case": "cjk-light-desktop",
+      "width": 1100,
+      "height": 900,
+      "changedPixels": 0,
+      "beforeSha256": "886d8d11cd48f03c57eb3895f769c3f682438c10e1b711c7dc8dd5c9ec9a0228",
+      "afterSha256": "886d8d11cd48f03c57eb3895f769c3f682438c10e1b711c7dc8dd5c9ec9a0228"
+    },
+    {
+      "case": "home-dark-mobile",
+      "width": 390,
+      "height": 2067,
+      "changedPixels": 0,
+      "beforeSha256": "cee15a84844092228d4e83bb57e762fe9e849b6af5c2baac95380523f0d2fab8",
+      "afterSha256": "cee15a84844092228d4e83bb57e762fe9e849b6af5c2baac95380523f0d2fab8"
+    },
+    {
+      "case": "parts-dark-mobile",
+      "width": 390,
+      "height": 15980,
+      "changedPixels": 0,
+      "beforeSha256": "e87ab75f977c3ce45929a2fef861b44f963e918dd9844faa1e427a9f089acf7b",
+      "afterSha256": "e87ab75f977c3ce45929a2fef861b44f963e918dd9844faa1e427a9f089acf7b"
+    },
+    {
+      "case": "v8-dark-mobile",
+      "width": 390,
+      "height": 3452,
+      "changedPixels": 0,
+      "beforeSha256": "0978b4ce2af308cac3e0df4373799440c4bf722e27f4e56cc2362f80fee73666",
+      "afterSha256": "0978b4ce2af308cac3e0df4373799440c4bf722e27f4e56cc2362f80fee73666"
+    },
+    {
+      "case": "about-dark-mobile",
+      "width": 390,
+      "height": 1518,
+      "changedPixels": 0,
+      "beforeSha256": "e4dfade423088e57fd4f114b4a9a19976b1830cbc47751cc5015b5bdf2bc8d32",
+      "afterSha256": "e4dfade423088e57fd4f114b4a9a19976b1830cbc47751cc5015b5bdf2bc8d32"
+    },
+    {
+      "case": "walkthrough-dark-mobile",
+      "width": 390,
+      "height": 1591,
+      "changedPixels": 0,
+      "beforeSha256": "4f53b412e7c2e4d19d328eee33ab3641b4d1c8d6b475fc7a0a1e220cce406c40",
+      "afterSha256": "4f53b412e7c2e4d19d328eee33ab3641b4d1c8d6b475fc7a0a1e220cce406c40"
+    },
+    {
+      "case": "specimens-dark-mobile",
+      "width": 390,
+      "height": 1424,
+      "changedPixels": 0,
+      "beforeSha256": "9fc6f05b63f6da306f88b6569e8a462016b814d7b17953281a7e6bbe449582b3",
+      "afterSha256": "9fc6f05b63f6da306f88b6569e8a462016b814d7b17953281a7e6bbe449582b3"
+    },
+    {
+      "case": "core-only-dark-mobile",
+      "width": 390,
+      "height": 844,
+      "changedPixels": 0,
+      "beforeSha256": "a5bff27b9b91fbfb56b53eb1c2f9d2611e306cb727e0f4ae5a2556d7d20c6f25",
+      "afterSha256": "a5bff27b9b91fbfb56b53eb1c2f9d2611e306cb727e0f4ae5a2556d7d20c6f25"
+    },
+    {
+      "case": "extended-dark-mobile",
+      "width": 390,
+      "height": 844,
+      "changedPixels": 0,
+      "beforeSha256": "a3e2a5b16fd4936b841679753eb895eb3799f77138b006e80fdb9c8bd26c0d54",
+      "afterSha256": "a3e2a5b16fd4936b841679753eb895eb3799f77138b006e80fdb9c8bd26c0d54"
+    },
+    {
+      "case": "cjk-dark-mobile",
+      "width": 390,
+      "height": 844,
+      "changedPixels": 0,
+      "beforeSha256": "206a4386b9a98ffefd02ba13e736dba2e58a61f062bddc2528b8839de5099f80",
+      "afterSha256": "206a4386b9a98ffefd02ba13e736dba2e58a61f062bddc2528b8839de5099f80"
+    },
+    {
+      "case": "home-light-mobile",
+      "width": 390,
+      "height": 2067,
+      "changedPixels": 0,
+      "beforeSha256": "dbfd3f32852aa3d82f11299dbc2cde5e2f89a4bacac1907a369aaf0bff961818",
+      "afterSha256": "dbfd3f32852aa3d82f11299dbc2cde5e2f89a4bacac1907a369aaf0bff961818"
+    },
+    {
+      "case": "parts-light-mobile",
+      "width": 390,
+      "height": 15980,
+      "changedPixels": 0,
+      "beforeSha256": "3adda19e9b38b04bb35cb519dde7ab225b21dadbf36f04d52e47394e973ddde7",
+      "afterSha256": "3adda19e9b38b04bb35cb519dde7ab225b21dadbf36f04d52e47394e973ddde7"
+    },
+    {
+      "case": "v8-light-mobile",
+      "width": 390,
+      "height": 3452,
+      "changedPixels": 0,
+      "beforeSha256": "b2bb6c3a9d36eca6e60e01d952397b0486c90d9d04c248866b58d1192e62d1f0",
+      "afterSha256": "b2bb6c3a9d36eca6e60e01d952397b0486c90d9d04c248866b58d1192e62d1f0"
+    },
+    {
+      "case": "about-light-mobile",
+      "width": 390,
+      "height": 1518,
+      "changedPixels": 0,
+      "beforeSha256": "a9cde7cf8e2c712305a8dcf0613a9a230ef17adcdf45a80d90dda72b862f8ccc",
+      "afterSha256": "a9cde7cf8e2c712305a8dcf0613a9a230ef17adcdf45a80d90dda72b862f8ccc"
+    },
+    {
+      "case": "walkthrough-light-mobile",
+      "width": 390,
+      "height": 1591,
+      "changedPixels": 0,
+      "beforeSha256": "bd350a61da3e859e3c9dd8e04eb4a6736915d4339bab6c93f46ae0af8a92c5b6",
+      "afterSha256": "bd350a61da3e859e3c9dd8e04eb4a6736915d4339bab6c93f46ae0af8a92c5b6"
+    },
+    {
+      "case": "specimens-light-mobile",
+      "width": 390,
+      "height": 1424,
+      "changedPixels": 0,
+      "beforeSha256": "7d4b977247250a6eb5325dc4e6936b617ab67408572215c5d49914f8dfe35e33",
+      "afterSha256": "7d4b977247250a6eb5325dc4e6936b617ab67408572215c5d49914f8dfe35e33"
+    },
+    {
+      "case": "core-only-light-mobile",
+      "width": 390,
+      "height": 844,
+      "changedPixels": 0,
+      "beforeSha256": "9bfc694310075812ad9cbb18f99185c41e646be9f461dafea89f5e77c2c64c12",
+      "afterSha256": "9bfc694310075812ad9cbb18f99185c41e646be9f461dafea89f5e77c2c64c12"
+    },
+    {
+      "case": "extended-light-mobile",
+      "width": 390,
+      "height": 844,
+      "changedPixels": 0,
+      "beforeSha256": "bd47ea98c06fa51605126774ca5a512f5a1c4a8d5300d8cffb3f19c155414fff",
+      "afterSha256": "bd47ea98c06fa51605126774ca5a512f5a1c4a8d5300d8cffb3f19c155414fff"
+    },
+    {
+      "case": "cjk-light-mobile",
+      "width": 390,
+      "height": 844,
+      "changedPixels": 0,
+      "beforeSha256": "c6ed9356c0e52b7d1e2458393f63633d77561c3917c2e17d7ba122f847eb4693",
+      "afterSha256": "c6ed9356c0e52b7d1e2458393f63633d77561c3917c2e17d7ba122f847eb4693"
+    }
+  ],
+  "controlNote": "One initial full-page dark parts capture differed by 609 rounded-border/SVG pixels. A baseline-only repeat reproduced the difference; paired repeat is zero. No font or content was changed between those controls."
+}

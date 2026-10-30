@@ -12,6 +12,7 @@ const config: NextConfig = {
   const paths=['/models/:path*','/textures/:path*'];
   const production=process.env.NODE_ENV==='production';
   return [
+   {source:'/fonts/:file(car360-.*\\.woff2)',headers:[{key:'Cache-Control',value:production?'public, max-age=31536000, immutable':'no-cache'}]},
    {source:'/offline-worker.js',headers:[{key:'Cache-Control',value:'no-cache'},{key:'Service-Worker-Allowed',value:'/'}]},
    {source:'/offline-manifest.json',headers:[{key:'Cache-Control',value:'no-cache'}]},
    ...paths.map(source=>({source,headers:[{key:'Cache-Control',value:production?'public, max-age=0, must-revalidate':'no-store'}]})),
