@@ -1,0 +1,68 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "intake-manifold-gasket",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 12,
+  "components": [
+    {
+      "id": "bolt-hole-eyelets",
+      "label": "Bolt hole eyelets",
+      "category": "seals-and-gaskets",
+      "description": "These small rings line the bolt holes around the gasket's edge. They likely reinforce the holes where the manifold bolts clamp down. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "gasket",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0006",
+        "mesh01-island0007",
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "intake-manifold-gasket",
+      "label": "Intake manifold gasket",
+      "category": "seals-and-gaskets",
+      "description": "This long formed metal sheet with four round ports and bolt holes seals the joint between the intake manifold and the cylinder head. It stops air and vacuum leaks around each port.",
+      "source": "gasket",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "port-sealing-rings-1",
+      "label": "Port sealing rings · 1",
+      "category": "seals-and-gaskets",
+      "description": "These raised rings sit around the two ports at one end of the gasket. They concentrate clamping force around each port to seal it.",
+      "source": "gasket",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0009",
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "port-sealing-rings-2",
+      "label": "Port sealing rings · 2",
+      "category": "seals-and-gaskets",
+      "description": "These raised rings sit around the two ports at the other end of the gasket. They concentrate clamping force around each port to seal it.",
+      "source": "gasket",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0011",
+        "mesh01-island0012"
+      ]
+    }
+  ]
+}

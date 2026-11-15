@@ -1,0 +1,66 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "brake-rotor",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 22,
+  "components": [
+    {
+      "id": "drive-pins",
+      "label": "Drive pins",
+      "category": "braking",
+      "description": "These small cylinders sit around the joint between the hat and the friction ring. Pins or bobbins like these link a two-piece rotor so the ring can expand with heat while still taking the braking torque. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0006",
+        "mesh01-island0007",
+        "mesh01-island0008",
+        "mesh01-island0009",
+        "mesh01-island0010",
+        "mesh01-island0011",
+        "mesh01-island0012",
+        "mesh01-island0013",
+        "mesh01-island0014",
+        "mesh01-island0015",
+        "mesh01-island0016",
+        "mesh01-island0017",
+        "mesh01-island0018",
+        "mesh01-island0019",
+        "mesh01-island0020"
+      ]
+    },
+    {
+      "id": "friction-ring",
+      "label": "Friction ring",
+      "category": "braking",
+      "description": "This wide flat ring with a ventilated double-face edge forms the outer part of the rotor. The brake pads clamp its two faces to slow the wheel.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0021"
+      ]
+    },
+    {
+      "id": "rotor-hat",
+      "label": "Rotor hat",
+      "category": "braking",
+      "description": "This stainless dished centre with a large bore, a ring of drilled holes and toothed edge sits inside the friction ring. It bolts to the wheel hub and carries the ring.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0022"
+      ]
+    }
+  ]
+}

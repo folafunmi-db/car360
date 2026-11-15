@@ -1,0 +1,86 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "master-cylinder",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 6,
+  "components": [
+    {
+      "id": "end-plug",
+      "label": "End plug",
+      "category": "braking",
+      "description": "This short round cap with a hex head closes the far end of the cylinder body. A plug like this seals the end of the bore. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "master",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "cp-0-2"
+      ]
+    },
+    {
+      "id": "master-cylinder-body",
+      "label": "Master cylinder body",
+      "category": "braking",
+      "description": "This cast aluminium tube with raised ports and mounting bosses on top forms the body of the master cylinder. Pushing its piston forces brake fluid out through the ports to the brakes.",
+      "source": "master",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "cp-0-3"
+      ]
+    },
+    {
+      "id": "port-dust-cap",
+      "label": "Port dust cap",
+      "category": "braking",
+      "description": "This flat red disc with a tab sits over a port on top of the body. A cap like this keeps dirt out of a bleed screw or port. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "master",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "port-fitting",
+      "label": "Port fitting",
+      "category": "braking",
+      "description": "This small chrome threaded fitting with a hex collar sits in one of the ports on top of the body. It may be a bleed screw or a line fitting. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "master",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-0-5"
+      ]
+    },
+    {
+      "id": "pushrod-dust-boot",
+      "label": "Pushrod dust boot",
+      "category": "braking",
+      "description": "This black ribbed rubber boot covers the open end of the cylinder where the pushrod enters. It keeps dirt and water out of the bore while the rod moves.",
+      "source": "master",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "pushrod-threaded-end",
+      "label": "Pushrod threaded end",
+      "category": "braking",
+      "description": "This short threaded orange rod sticks out of the end of the rubber boot. It is the end of the pushrod that links the cylinder to the pedal. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "master",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

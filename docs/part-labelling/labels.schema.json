@@ -1,0 +1,218 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "car360/part-labels",
+  "title": "Car360 part labels for one model",
+  "description": "Groups the selectable geometry islands of one model (public/models/<assetId>/inventory.json) into named components. Every island id must appear in exactly one component.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "assetId",
+    "inventoryRevision",
+    "partCount",
+    "components"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "assetId": {
+      "description": "Catalog id of the model, matching its folder in public/models/.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "inventoryRevision": {
+      "description": "The `revision` field of the inventory these ids were taken from. If the importer is re-run and the revision changes, the labels must be re-checked.",
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "partCount": {
+      "description": "Must equal inventory.parts.length. Guards against labelling a stale inventory.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "components": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/component"
+      }
+    }
+  },
+  "$defs": {
+    "component": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "label",
+        "category",
+        "description",
+        "source",
+        "evidence",
+        "reviewed",
+        "ids"
+      ],
+      "properties": {
+        "id": {
+          "description": "Stable kebab-case slug, unique within the file.",
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "label": {
+          "description": "Name shown in the app. Never 'Island', 'Model piece', 'region 012' or a bare number.",
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 60,
+          "not": {
+            "pattern": "^([Ii]sland|[Mm]odel piece|[Pp]iece|[Pp]art|[Rr]egion)\\b|[Ii]sland \\d|^\\d+$"
+          }
+        },
+        "category": {
+          "description": "System the component belongs to; used for filtering and the parts list.",
+          "enum": [
+            "block-and-heads",
+            "valve-train-covers",
+            "intake",
+            "exhaust",
+            "ignition",
+            "fuel",
+            "accessory-drive",
+            "cooling",
+            "lubrication",
+            "electrical-and-wiring",
+            "output-side",
+            "mounting-and-brackets",
+            "fasteners",
+            "hoses-and-lines",
+            "stand-or-display-base",
+            "braking",
+            "steering",
+            "suspension",
+            "wheels-and-tyres",
+            "drivetrain",
+            "transmission",
+            "forced-induction",
+            "electric-drive",
+            "body-panels",
+            "structure-and-frame",
+            "lighting",
+            "glazing-and-mirrors",
+            "interior-and-controls",
+            "seals-and-gaskets",
+            "bearings-and-bushings",
+            "housings-and-casings",
+            "sensors-and-control",
+            "unidentified"
+          ]
+        },
+        "description": {
+          "description": "One to three plain sentences: what it looks like, where it sits, what that kind of part typically does. Do not claim hidden internals, part numbers, torque values or fitment.",
+          "type": "string",
+          "minLength": 40,
+          "maxLength": 420
+        },
+        "source": {
+          "description": "Key of technicalSources in lib/component-research.mjs that the app links as background reading.",
+          "enum": [
+            "timingbelt",
+            "gasket",
+            "cabinfilter",
+            "bearing",
+            "seal",
+            "fuse",
+            "relay",
+            "bulb",
+            "headlight",
+            "washer",
+            "wiper",
+            "glazing",
+            "body",
+            "engine",
+            "piston",
+            "rings",
+            "electrical",
+            "plug",
+            "brake",
+            "master",
+            "booster",
+            "strut",
+            "mount",
+            "chassis",
+            "cooling",
+            "pump",
+            "tank",
+            "belt",
+            "drive",
+            "transmission",
+            "clutch",
+            "turbo",
+            "supercharger",
+            "fuel",
+            "carb",
+            "filter",
+            "exhaust",
+            "catalyst",
+            "ecu",
+            "motor",
+            "battery",
+            "wheel",
+            "mirror",
+            "frame",
+            "oilfilter",
+            "fuelfilter",
+            "cam",
+            "timing"
+          ]
+        },
+        "evidence": {
+          "description": "'visual interpretation' = named from renders; 'human verified' = approved in the review page; 'source mesh name' = the source model names this mesh; 'source package' = the whole source asset is this one part.",
+          "enum": [
+            "visual interpretation",
+            "human verified",
+            "source mesh name",
+            "source package"
+          ]
+        },
+        "reviewed": {
+          "description": "True only after a person approved or edited this entry in the review page. Must be true when evidence is 'human verified'.",
+          "type": "boolean"
+        },
+        "confidence": {
+          "description": "Optional drafting confidence (0-1) recorded by the labelling pass; the review page sorts low-confidence entries first.",
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "note": {
+          "description": "Optional reviewer or labeller note, not shown to end users.",
+          "type": "string",
+          "maxLength": 300
+        },
+        "ids": {
+          "description": "Inventory part ids (e.g. mesh01-island0495 or cp-0-6) that together make this component. Copy them exactly from inventory.json.",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^(mesh\\d{2}-island\\d{4}|cp-\\d+-\\d+)$"
+          }
+        }
+      },
+      "if": {
+        "properties": {
+          "evidence": {
+            "const": "human verified"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "reviewed": {
+            "const": true
+          }
+        }
+      }
+    }
+  }
+}

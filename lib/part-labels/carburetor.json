@@ -1,0 +1,580 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "carburetor",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 68,
+  "components": [
+    {
+      "id": "fitting-nut-upper-rear",
+      "label": "Fitting nut · upper rear",
+      "category": "fasteners",
+      "description": "This stepped nut-like fitting sits on the upper rear of the body with an O-ring at its base. It holds a plug or adjuster in its bore. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-48"
+      ]
+    },
+    {
+      "id": "hex-nut-side-fitting",
+      "label": "Hex nut · side fitting",
+      "category": "fasteners",
+      "description": "This small hex nut sits on a threaded sleeve on the side of the body opposite the round end cover. It locks a fitting or adjuster in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0027"
+      ]
+    },
+    {
+      "id": "hex-nut-vent-tube",
+      "label": "Hex nut · vent tube",
+      "category": "fasteners",
+      "description": "This hex nut sits on the upper vent tube where it enters the body. It holds the tube in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "screws-diaphragm-chamber-cover",
+      "label": "Screws · diaphragm chamber cover",
+      "category": "fasteners",
+      "description": "These small cross-head screws hold the triangular cover plate to the rear diaphragm chamber. Their name follows their position.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0019",
+        "mesh01-island0020",
+        "mesh01-island0021"
+      ]
+    },
+    {
+      "id": "screws-end-cover",
+      "label": "Screws · end cover",
+      "category": "fasteners",
+      "description": "These cross-head screws hold the large round cover to the end of the body. Their name follows their position.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0059",
+        "mesh01-island0061",
+        "mesh01-island0064",
+        "mesh01-island0066"
+      ]
+    },
+    {
+      "id": "screws-side-chamber-cover",
+      "label": "Screws · side chamber cover",
+      "category": "fasteners",
+      "description": "These cross-head screws hold the shaped side cover to the side of the body opposite the round end cover. Their name follows their position.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0007",
+        "mesh01-island0010",
+        "mesh01-island0015",
+        "mesh01-island0016"
+      ]
+    },
+    {
+      "id": "screws-small-front-cover",
+      "label": "Screws · small front cover",
+      "category": "fasteners",
+      "description": "These cross-head screws hold the small front cover with the hose spigot to the body. Their name follows their position.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0031",
+        "mesh01-island0032"
+      ]
+    },
+    {
+      "id": "screws-throttle-plate",
+      "label": "Screws · throttle plate",
+      "category": "fasteners",
+      "description": "These small cross-head screws sit on the round plate inside the air bore. Screws like these fix the throttle butterfly to its shaft. Their name follows their position.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0022",
+        "mesh01-island0023"
+      ]
+    },
+    {
+      "id": "threaded-insert-upper",
+      "label": "Threaded insert · upper",
+      "category": "fasteners",
+      "description": "This short threaded cylinder sits in the upper part of the body. It is a threaded insert or the shank of an adjuster screw. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0025"
+      ]
+    },
+    {
+      "id": "washer-front-adjuster",
+      "label": "Washer · front adjuster",
+      "category": "fasteners",
+      "description": "This thin flat washer sits on the front face near the small cover and adjuster. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-0-51"
+      ]
+    },
+    {
+      "id": "washers-end-cover",
+      "label": "Washers · end cover",
+      "category": "fasteners",
+      "description": "These thin flat washers sit under the screws of the large round end cover. Their name follows their position.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0060",
+        "mesh01-island0062",
+        "mesh01-island0063",
+        "mesh01-island0065"
+      ]
+    },
+    {
+      "id": "washers-side-chamber-cover",
+      "label": "Washers · side chamber cover",
+      "category": "fasteners",
+      "description": "These thin washers sit under the screws of the shaped side chamber cover. Their name follows their position.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "cp-0-65",
+        "cp-0-66",
+        "cp-0-67",
+        "cp-0-68"
+      ]
+    },
+    {
+      "id": "carburetor-body",
+      "label": "Carburetor body",
+      "category": "fuel",
+      "description": "This large cast body carries the round air bore, the mounting bosses and the drillings that every other cover and fitting bolts onto. It holds the venturi and fuel passages that meter fuel into the incoming air.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "cp-0-1"
+      ]
+    },
+    {
+      "id": "diaphragm-chamber-cover",
+      "label": "Diaphragm chamber cover",
+      "category": "fuel",
+      "description": "This flat three-lobed plate with a raised centre closes the round chamber on the rear face, held by screws at its lobes. It seals the diaphragm chamber of the carburettor. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0050"
+      ]
+    },
+    {
+      "id": "diaphragm-chamber-housing",
+      "label": "Diaphragm chamber housing",
+      "category": "fuel",
+      "description": "This round stepped housing sits high on the rear face under the triangular cover plate. On a constant-velocity carburettor a chamber like this holds the vacuum diaphragm that lifts the slide. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0070"
+      ]
+    },
+    {
+      "id": "front-fitting-cap",
+      "label": "Front fitting cap",
+      "category": "fuel",
+      "description": "This cup-shaped cap with a side hole sits on the front face of the body, with a small insert inside it. It closes the end of a bore or adjuster. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "cp-0-55",
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "idle-adjust-knob",
+      "label": "Idle adjust knob",
+      "category": "fuel",
+      "description": "This knurled knob sits at the end of the low front adjuster. Knobs like this turn the idle speed screw by hand. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "cp-0-64"
+      ]
+    },
+    {
+      "id": "idle-adjust-screw",
+      "label": "Idle adjust screw",
+      "category": "fuel",
+      "description": "This small cylinder sits inside the spring of the low front adjuster. It is the shank of the adjusting screw. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0030"
+      ]
+    },
+    {
+      "id": "idle-adjust-spring",
+      "label": "Idle adjust spring",
+      "category": "fuel",
+      "description": "This small coil spring sits on the low front adjuster under the knurled knob. A spring like this keeps an adjusting screw from turning on its own. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "passage-sealing-balls",
+      "label": "Passage sealing balls",
+      "category": "fuel",
+      "description": "These small spheres sit flush in the body casting at several spots. Carburettor bodies often close drilled passages with pressed-in balls like these. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "cp-0-43",
+        "cp-0-44",
+        "cp-0-60",
+        "cp-0-61"
+      ]
+    },
+    {
+      "id": "round-end-cover",
+      "label": "Round end cover",
+      "category": "fuel",
+      "description": "This large dish-shaped round cover with screw ears closes one end of the carburettor. It seals a chamber in the body, possibly the vacuum chamber or an air passage. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0052"
+      ]
+    },
+    {
+      "id": "side-chamber-cover",
+      "label": "Side chamber cover",
+      "category": "fuel",
+      "description": "This shaped cast cover with bulges and small spigots bolts onto the side of the body opposite the round end cover. It closes a fuel or air chamber, and may be the float bowl. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0069"
+      ]
+    },
+    {
+      "id": "slotted-jet-plugs-lower",
+      "label": "Slotted jet plugs · lower",
+      "category": "fuel",
+      "description": "These small round discs with a cross slot and a centre hole sit low on the body. They look like the ends of jets or slotted plugs screwed into the casting. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "cp-0-52",
+        "cp-0-53",
+        "cp-0-54"
+      ]
+    },
+    {
+      "id": "small-diaphragm-cover-front",
+      "label": "Small diaphragm cover · front",
+      "category": "fuel",
+      "description": "This small lobed cover with an angled hose spigot sits low on the front face. Covers like this close a small diaphragm chamber such as an accelerator pump or enrichment valve. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0051"
+      ]
+    },
+    {
+      "id": "starter-plunger-cap",
+      "label": "Starter plunger cap",
+      "category": "fuel",
+      "description": "This knurled cylindrical cap with a domed end sits on the front of the body. Caps like this close the bore of the cold-start (choke) plunger. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0053"
+      ]
+    },
+    {
+      "id": "threaded-sleeve-side-fitting",
+      "label": "Threaded sleeve · side fitting",
+      "category": "fuel",
+      "description": "This short threaded sleeve sits under the hex nut on the side of the body opposite the round end cover. It is the body of a fitting or adjuster screwed into the casting. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0026"
+      ]
+    },
+    {
+      "id": "throttle-plate",
+      "label": "Throttle plate",
+      "category": "fuel",
+      "description": "This round flat disc with a central slot sits inside the air bore. A butterfly plate like this opens and closes the bore to control how much air the engine draws in.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "cp-0-56"
+      ]
+    },
+    {
+      "id": "throttle-shaft",
+      "label": "Throttle shaft",
+      "category": "fuel",
+      "description": "This thin flat strip crosses the air bore at the same spot as the round throttle plate. It reads as the slotted throttle shaft that carries the butterfly and turns it. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-40"
+      ]
+    },
+    {
+      "id": "hose-end-fitting-lower",
+      "label": "Hose end fitting · lower",
+      "category": "hoses-and-lines",
+      "description": "These small knurled ring, sleeve and cap pieces form the fitting at the lower end of the long hose. They hold and finish the hose end. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-0-42",
+        "cp-0-47",
+        "cp-0-63",
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "hose-fitting-upper",
+      "label": "Hose fitting · upper",
+      "category": "hoses-and-lines",
+      "description": "This small flanged fitting sits at the top where the long hose meets the upper vent tube. It joins the hose to the tube. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0029"
+      ]
+    },
+    {
+      "id": "hose-nipple-upper-left",
+      "label": "Hose nipple · upper left",
+      "category": "hoses-and-lines",
+      "description": "This short stepped nipple sticks out high on the front-left of the body, with a seal ring at its base. It takes a small hose. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-0-46"
+      ]
+    },
+    {
+      "id": "hose-spring-clip",
+      "label": "Hose spring clip",
+      "category": "hoses-and-lines",
+      "description": "This bent wire clip sits at the lower end of the long hose. A spring clip like this holds a hose onto its spigot. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "hose-support-spring",
+      "label": "Hose support spring",
+      "category": "hoses-and-lines",
+      "description": "This short coil spring wraps the long hose near its upper fitting. Springs like this stop a hose kinking where it bends. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0028"
+      ]
+    },
+    {
+      "id": "hose-t-fitting",
+      "label": "Hose T-fitting",
+      "category": "hoses-and-lines",
+      "description": "This small T-shaped fitting with a ribbed spigot sits on the side near the long hose. It splits or joins small vent or fuel lines. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "cp-0-41"
+      ]
+    },
+    {
+      "id": "small-hose-spigot-front",
+      "label": "Small hose spigot · front",
+      "category": "hoses-and-lines",
+      "description": "This short tube with a ribbed end sticks out from the front face of the body. A spigot like this takes a small vent, drain or vacuum hose. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-62"
+      ]
+    },
+    {
+      "id": "vent-hose-long-loop",
+      "label": "Vent hose · long loop",
+      "category": "hoses-and-lines",
+      "description": "This long curved hose loops over the top of the carburettor from the upper fitting down to the lower outlet. Hoses like this carry vent or overflow air and fuel away from the float chamber. Its exact role follows its route; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "cp-0-49"
+      ]
+    },
+    {
+      "id": "vent-tube-upper",
+      "label": "Vent tube · upper",
+      "category": "hoses-and-lines",
+      "description": "This bent metal tube with a ribbed end sticks out from the top of the carburettor. Small tubes like this vent the float chamber or take a hose. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "diaphragm-cover-gasket",
+      "label": "Diaphragm cover gasket",
+      "category": "seals-and-gaskets",
+      "description": "This thin three-lobed sheet sits directly under the rear chamber cover plate. A gasket like this seals the cover to its housing. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "gasket",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-0-59"
+      ]
+    },
+    {
+      "id": "nipple-seal-rings",
+      "label": "Nipple seal rings",
+      "category": "seals-and-gaskets",
+      "description": "These small rings sit at the base of the upper-left hose nipple. Rings like this seal a fitting where it enters the body. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-0-45",
+        "cp-0-50"
+      ]
+    },
+    {
+      "id": "o-ring-upper-rear-fitting",
+      "label": "O-ring · upper rear fitting",
+      "category": "seals-and-gaskets",
+      "description": "This O-ring sits at the base of the upper rear fitting. It seals the fitting to the body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "cp-0-57"
+      ]
+    },
+    {
+      "id": "small-cover-gasket-front",
+      "label": "Small cover gasket · front",
+      "category": "seals-and-gaskets",
+      "description": "This thin lobed sheet sits under the small front cover with the hose spigot. It seals that cover to the body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "gasket",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-0-58"
+      ]
+    },
+    {
+      "id": "unidentified-sliver-upper",
+      "label": "Unidentified sliver · upper",
+      "category": "unidentified",
+      "description": "This tiny thin triangle sits on the upper face of the body near the bore. It is a mesh fragment with no clear part shape. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "carb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.2,
+      "ids": [
+        "mesh01-island0068"
+      ]
+    }
+  ]
+}

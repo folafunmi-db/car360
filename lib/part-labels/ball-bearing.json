@@ -1,0 +1,90 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "ball-bearing",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 22,
+  "components": [
+    {
+      "id": "ball-cage-lower",
+      "label": "Ball cage · lower",
+      "category": "bearings-and-bushings",
+      "description": "This thin flat ring sits at the ball circle on the lower face, mostly hidden between the races. It is likely one half of the cage that keeps the balls evenly spaced. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "ball-cage-upper",
+      "label": "Ball cage · upper",
+      "category": "bearings-and-bushings",
+      "description": "This thin flat ring sits at the ball circle on the upper face, between the inner and outer races. It is likely one half of the cage or a shield that spaces and covers the balls. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "bearing-balls",
+      "label": "Bearing balls",
+      "category": "bearings-and-bushings",
+      "description": "These eighteen steel balls sit in a ring between the inner and outer races. They roll in the race grooves so the two rings can turn against each other with little friction.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0008",
+        "mesh01-island0009",
+        "mesh01-island0010",
+        "mesh01-island0011",
+        "mesh01-island0012",
+        "mesh01-island0013",
+        "mesh01-island0014",
+        "mesh01-island0015",
+        "mesh01-island0016",
+        "mesh01-island0017",
+        "mesh01-island0018",
+        "mesh01-island0019",
+        "mesh01-island0020",
+        "mesh01-island0021"
+      ]
+    },
+    {
+      "id": "flanged-outer-ring",
+      "label": "Flanged outer ring",
+      "category": "bearings-and-bushings",
+      "description": "This wide ring with a flange around its outside forms the outer race of the bearing. The balls roll in a groove on its inner face, and the flange locates the bearing in its housing.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "cp-0-22"
+      ]
+    },
+    {
+      "id": "inner-bearing-ring",
+      "label": "Inner bearing ring",
+      "category": "bearings-and-bushings",
+      "description": "This inner ring provides the bearing bore and inner raceway region.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    }
+  ]
+}

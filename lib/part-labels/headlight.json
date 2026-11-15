@@ -1,0 +1,314 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "headlight",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 54,
+  "components": [
+    {
+      "id": "black-clips-lamp-face",
+      "label": "Black clips · lamp face",
+      "category": "fasteners",
+      "description": "Small black U-shaped clips sit at points around the lamp face and housing. Clips like these hold trims, bezels or lenses in place. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0042",
+        "mesh02-island0043",
+        "mesh02-island0044",
+        "mesh02-island0045",
+        "mesh02-island0046",
+        "mesh02-island0047",
+        "mesh02-island0048",
+        "mesh02-island0049",
+        "mesh02-island0050"
+      ]
+    },
+    {
+      "id": "amber-emitter-rods",
+      "label": "Amber emitter rods",
+      "category": "lighting",
+      "description": "Two small capsule-shaped rods with an amber glow material sit near the outer LED units. They may be indicator light sources or small light guides. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0011",
+        "mesh02-island0012"
+      ]
+    },
+    {
+      "id": "amber-light-blocks",
+      "label": "Amber light blocks",
+      "category": "lighting",
+      "description": "Two wedge-shaped blocks with an amber glow material sit inside the lamp behind the lens. They mark lit amber areas, usually part of the turn indicator. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0029",
+        "mesh02-island0030"
+      ]
+    },
+    {
+      "id": "amber-light-strip-long",
+      "label": "Amber light strip · long",
+      "category": "lighting",
+      "description": "A long thin strip with an amber glow material runs beside the clear light guide. Amber light in a headlight usually belongs to the turn indicator. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0015"
+      ]
+    },
+    {
+      "id": "amber-light-strip-lower",
+      "label": "Amber light strip · lower",
+      "category": "lighting",
+      "description": "A short L-shaped strip with an amber glow material sits at the lower inner end. Amber light in a headlight usually belongs to the turn indicator. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0013"
+      ]
+    },
+    {
+      "id": "amber-light-tubes",
+      "label": "Amber light tubes",
+      "category": "lighting",
+      "description": "Short bent tubes with an amber glow material sit near the ends of the lamp. They carry or show amber light, usually for the turn indicator. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0014",
+        "mesh02-island0016"
+      ]
+    },
+    {
+      "id": "black-trim-strips",
+      "label": "Black trim strips",
+      "category": "lighting",
+      "description": "Thin black strips, some straight and some bent, run along the edges of the lit areas behind the lens. Strips like these mask joints and stop light leaking between sections. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0033",
+        "mesh02-island0034",
+        "mesh02-island0035",
+        "mesh02-island0036",
+        "mesh02-island0037",
+        "mesh02-island0038",
+        "mesh02-island0039",
+        "mesh02-island0040",
+        "mesh02-island0041"
+      ]
+    },
+    {
+      "id": "chrome-reflector-main",
+      "label": "Chrome reflector · main",
+      "category": "lighting",
+      "description": "A large chrome-faced moulding sits in the middle of the housing behind the lens. A reflector like this shapes and directs light from the light units. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0021"
+      ]
+    },
+    {
+      "id": "chrome-trim-plates",
+      "label": "Chrome trim plates",
+      "category": "lighting",
+      "description": "Thin flat chrome plates sit behind the lens along the lamp face. Plates like these trim and brighten the inside of the lamp. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0022",
+        "mesh02-island0023",
+        "mesh02-island0024",
+        "mesh02-island0025",
+        "mesh02-island0026",
+        "mesh02-island0052",
+        "mesh02-island0053"
+      ]
+    },
+    {
+      "id": "clear-light-guide-long",
+      "label": "Clear light guide · long",
+      "category": "lighting",
+      "description": "A long clear curved strip runs along the upper edge of the lamp face. A light guide like this spreads light from LEDs into a continuous lit line, often for the daytime running light. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "clear-light-guide-lower",
+      "label": "Clear light guide · lower",
+      "category": "lighting",
+      "description": "A short clear strip sits at the lower inner end of the lamp. It spreads light from LEDs along that part of the lamp face. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "glossy-inner-shell",
+      "label": "Glossy inner shell",
+      "category": "lighting",
+      "description": "A large glossy moulding sits just behind the lens and follows its curve. It may be a reflective liner or a decorative inner shell. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0017"
+      ]
+    },
+    {
+      "id": "headlight-housing",
+      "label": "Headlight housing",
+      "category": "lighting",
+      "description": "The large rough black moulded shell that makes up the back and sides of the lamp, with ribs, sockets and mounting lugs. It holds the lens, reflectors and light units and bolts the headlight to the car. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh02-island0051"
+      ]
+    },
+    {
+      "id": "inner-bezel",
+      "label": "Inner bezel",
+      "category": "lighting",
+      "description": "A black shaped panel sits behind the outer lens and wraps around the light units. A bezel like this hides the inside of the housing and frames the lit areas. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh02-island0031"
+      ]
+    },
+    {
+      "id": "led-cup-lenses",
+      "label": "LED cup lenses",
+      "category": "lighting",
+      "description": "Small clear box-shaped covers sit over the chrome LED reflector cups. They shape or spread the light from the LEDs. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "led-emitter-arrays",
+      "label": "LED emitter arrays",
+      "category": "lighting",
+      "description": "Small chrome combs with rows of white glowing pads sit inside the reflector cups. These are the visible light sources of the LED units; their circuit boards are not modelled. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0027",
+        "mesh02-island0028"
+      ]
+    },
+    {
+      "id": "led-reflector-cups",
+      "label": "LED reflector cups",
+      "category": "lighting",
+      "description": "Small open chrome boxes sit at the outer end of the lamp around the LED emitter combs. Cups like these collect LED light and send it forward. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0019",
+        "mesh02-island0020"
+      ]
+    },
+    {
+      "id": "lens-frame",
+      "label": "Lens frame",
+      "category": "lighting",
+      "description": "A thin black frame follows the outline of the lamp face just inside the lens edge. A frame like this seats the lens on the housing or masks the joint. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0032"
+      ]
+    },
+    {
+      "id": "light-guide-surround-lower",
+      "label": "Light guide surround · lower",
+      "category": "lighting",
+      "description": "A narrow glossy strip sits around the short clear light guide at the lower inner end. It frames or reflects the light from that guide. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0018"
+      ]
+    },
+    {
+      "id": "outer-lens",
+      "label": "Outer lens",
+      "category": "lighting",
+      "description": "The large clear curved cover across the front of the lamp. It seals the headlight against water and dirt while letting the light through. The lens is modelled as one clear piece.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "white-led-light-guides",
+      "label": "White LED light guides",
+      "category": "lighting",
+      "description": "Thin J-shaped strips with a white glow material sit near the outer LED units. Guides like these carry LED light out to a lit line on the lamp face. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0001",
+        "mesh02-island0002",
+        "mesh02-island0005",
+        "mesh02-island0006",
+        "mesh02-island0008",
+        "mesh02-island0009"
+      ]
+    }
+  ]
+}

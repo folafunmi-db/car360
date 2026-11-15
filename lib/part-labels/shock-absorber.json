@@ -1,0 +1,169 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "shock-absorber",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 17,
+  "components": [
+    {
+      "id": "eye-bushings",
+      "label": "Eye bushings",
+      "category": "bearings-and-bushings",
+      "description": "These two short round bushes sit in the upper and lower mounting eyes. They cushion the mounting bolts.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0014",
+        "mesh01-island0015"
+      ]
+    },
+    {
+      "id": "small-retaining-discs-lower-eye",
+      "label": "Small retaining discs · lower eye",
+      "category": "fasteners",
+      "description": "These tiny discs sit on the bolt ends at the lower eye. They likely retain the eye fittings. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0005",
+        "mesh01-island0007",
+        "mesh01-island0008",
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "damper-body-housing-upper",
+      "label": "Damper body housing · upper",
+      "category": "suspension",
+      "description": "This wide chrome cylinder sits at the top end of the unit next to the upper eye. It forms the upper body of the damper. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "damper-tube",
+      "label": "Damper tube",
+      "category": "suspension",
+      "description": "This white tube sits inside the springs between the rod and the upper body. It holds the damping oil that slows suspension movement.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "inner-coil-spring",
+      "label": "Inner coil spring",
+      "category": "suspension",
+      "description": "This red coil spring sits inside the larger blue spring around the damper. It adds spring force and changes the rate as the suspension compresses. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0016"
+      ]
+    },
+    {
+      "id": "lower-eye-link-plates",
+      "label": "Lower eye link plates",
+      "category": "suspension",
+      "description": "These two small plates with two holes sit by the lower eye. They likely hold a clevis or bolt at that end. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0006",
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "outer-coil-spring",
+      "label": "Outer coil spring",
+      "category": "suspension",
+      "description": "This large blue coil spring wraps round the damper body. It carries the load and lets the wheel move over bumps.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0017"
+      ]
+    },
+    {
+      "id": "piston-rod-with-lower-eye",
+      "label": "Piston rod with lower eye",
+      "category": "suspension",
+      "description": "This long chrome rod ends in a mounting eye at one end of the unit. It slides in and out of the damper tube as the suspension moves.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "preload-adjuster-collar",
+      "label": "Preload adjuster collar",
+      "category": "suspension",
+      "description": "This notched collar sits near the lower spring seat. Turning it moves the seat and changes spring preload. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "spring-seat-plate-lower",
+      "label": "Spring seat plate · lower",
+      "category": "suspension",
+      "description": "This flat round plate sits at the rod end of the springs. It holds the lower end of the coil springs.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "spring-seat-washer-lower",
+      "label": "Spring seat washer · lower",
+      "category": "suspension",
+      "description": "This thin round washer sits beside the lower spring seat plate. It likely spaces the seat on the rod. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "upper-mount-eye",
+      "label": "Upper mount eye",
+      "category": "suspension",
+      "description": "This chrome eye with a round base plate sits at the top end of the unit. It bolts the shock absorber to the frame.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    }
+  ]
+}

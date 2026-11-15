@@ -1,0 +1,21 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "side-skirt",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 1,
+  "components": [
+    {
+      "id": "side-skirt",
+      "label": "Side skirt",
+      "category": "body-panels",
+      "description": "This panel covers or trims the lower body side. The panel follows the sill area between the wheel openings. Its styling and aerodynamic role depend on its design.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

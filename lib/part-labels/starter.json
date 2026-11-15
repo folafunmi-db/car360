@@ -1,0 +1,342 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "starter",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 34,
+  "components": [
+    {
+      "id": "cable-lug",
+      "label": "Cable lug",
+      "category": "electrical-and-wiring",
+      "description": "This bent steel tab with a round eye sits on the solenoid terminal. It is the end of a power lead that bolts to the stud. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "insulating-boot-motor-lead",
+      "label": "Insulating boot · motor lead",
+      "category": "electrical-and-wiring",
+      "description": "This small blue sleeve covers the motor lead where it leaves the solenoid. It insulates the live connection. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0029"
+      ]
+    },
+    {
+      "id": "lead-terminal-plate",
+      "label": "Lead terminal plate",
+      "category": "electrical-and-wiring",
+      "description": "This flat plate with a short stud sits at the back of the solenoid where the motor lead leaves it. It likely carries the field lead connection. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0021"
+      ]
+    },
+    {
+      "id": "motor-lead-strap",
+      "label": "Motor lead strap",
+      "category": "electrical-and-wiring",
+      "description": "This short orange strip runs from the solenoid terminal towards the motor body. It likely carries current from the solenoid to the motor brushes. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0020"
+      ]
+    },
+    {
+      "id": "motor-yoke",
+      "label": "Motor yoke",
+      "category": "electrical-and-wiring",
+      "description": "This plain steel tube forms the middle of the starter between the brush end cap and the drive-end housing. It is the motor frame that holds the field poles inside.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0022"
+      ]
+    },
+    {
+      "id": "pinion-gears",
+      "label": "Pinion gears",
+      "category": "electrical-and-wiring",
+      "description": "These small steel toothed wheels stick out at both ends of the starter body. The pinion at the drive end slides out to mesh with the flywheel ring gear and crank the engine; the source mesh names them only \"gear\", so which end drives the engine is not certain from the model.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0001",
+        "mesh02-island0002",
+        "mesh02-island0003",
+        "mesh02-island0004",
+        "mesh02-island0005",
+        "mesh02-island0006"
+      ]
+    },
+    {
+      "id": "solenoid",
+      "label": "Solenoid",
+      "category": "electrical-and-wiring",
+      "description": "This black cylinder with a plug socket sits on top of the starter above the drive end. The solenoid pushes the pinion into mesh and switches the heavy current to the motor.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0028"
+      ]
+    },
+    {
+      "id": "solenoid-terminal-stud",
+      "label": "Solenoid terminal stud",
+      "category": "electrical-and-wiring",
+      "description": "This short threaded stud sticks out of the solenoid end cap. The heavy battery or motor cable bolts onto it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0016"
+      ]
+    },
+    {
+      "id": "terminal-cap-solenoid-top",
+      "label": "Terminal cap · solenoid top",
+      "category": "electrical-and-wiring",
+      "description": "This small domed cap sits on top of the solenoid. It likely covers a small terminal. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0018"
+      ]
+    },
+    {
+      "id": "terminal-strap-solenoid",
+      "label": "Terminal strap · solenoid",
+      "category": "electrical-and-wiring",
+      "description": "This bent steel strap with a hex eye sits at the solenoid's rear terminal. It links the terminal stud to the motor lead. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "flange-washers",
+      "label": "Flange washers",
+      "category": "fasteners",
+      "description": "These two thin washers sit at the drive-end housing near the mounting flange. They likely sit under the mounting or housing bolts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0005",
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "shim-washer-drive-end",
+      "label": "Shim washer · drive end",
+      "category": "fasteners",
+      "description": "This thin grey washer sits on the drive-end shaft just inside the pinion. It spaces the pinion from the housing. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "terminal-nut",
+      "label": "Terminal nut",
+      "category": "fasteners",
+      "description": "This hex nut sits on the solenoid terminal stud. It clamps the cable lug in place.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0017"
+      ]
+    },
+    {
+      "id": "terminal-washer",
+      "label": "Terminal washer",
+      "category": "fasteners",
+      "description": "This flat steel disc sits on the solenoid terminal stud under the nut. It spreads the clamping load on the cable lug.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0015"
+      ]
+    },
+    {
+      "id": "through-bolts",
+      "label": "Through bolts",
+      "category": "fasteners",
+      "description": "These two long thin rods run along the outside of the motor yoke. They clamp the brush end cap, yoke and drive-end housing together.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0006",
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "through-bolt-nuts",
+      "label": "Through-bolt nuts",
+      "category": "fasteners",
+      "description": "These two flanged hex nuts sit on the brush end cap at the ends of the through bolts. They tighten the bolts that hold the starter together.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0008",
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "brush-end-cap",
+      "label": "Brush end cap",
+      "category": "housings-and-casings",
+      "description": "This rounded aluminium cap closes the rear end of the motor tube opposite the drive end. On a starter it usually carries the rear shaft bushing and the brush holder.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "drive-end-housing",
+      "label": "Drive-end housing",
+      "category": "housings-and-casings",
+      "description": "This cast aluminium nose housing carries the two-hole mounting flange, the solenoid seat and the pinion opening. It bolts the starter to the engine and supports the drive end of the motor shaft.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "end-cap-plug",
+      "label": "End cap plug",
+      "category": "housings-and-casings",
+      "description": "This small glossy black disc sits in the centre of the brush end cap. It likely closes the rear bearing boss. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0019"
+      ]
+    },
+    {
+      "id": "curved-strap-under-solenoid",
+      "label": "Curved strap · under solenoid",
+      "category": "mounting-and-brackets",
+      "description": "This black curved strip lies on top of the starter body below the solenoid. It likely clamps or shields the area between solenoid and housing. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0023"
+      ]
+    },
+    {
+      "id": "seal-strips-yoke",
+      "label": "Seal strips · yoke",
+      "category": "seals-and-gaskets",
+      "description": "These two thin black curved slivers sit on the outside of the motor yoke. They are likely seals or trim strips. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0031",
+        "mesh01-island0032"
+      ]
+    },
+    {
+      "id": "sealing-ring-yoke-to-housing",
+      "label": "Sealing ring · yoke to housing",
+      "category": "seals-and-gaskets",
+      "description": "This thin ring sits at the joint where the motor yoke meets the drive-end housing. It likely seals the seam against water and dirt. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0024"
+      ]
+    },
+    {
+      "id": "terminal-sealing-ring",
+      "label": "Terminal sealing ring",
+      "category": "seals-and-gaskets",
+      "description": "This tiny ring sits at the base of a solenoid terminal. It likely seals the terminal where it passes through the cap. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "pinion-stop-collar",
+      "label": "Pinion stop collar",
+      "category": "transmission",
+      "description": "This steel ring sits on the shaft at the outer end beside the drive-end pinion. It likely limits how far the pinion can travel. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-0-11"
+      ]
+    },
+    {
+      "id": "marker-strip-under-solenoid",
+      "label": "Marker strip · under solenoid",
+      "category": "unidentified",
+      "description": "This small blue bar sits beside the curved strap under the solenoid. Its role is not clear from the model. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.25,
+      "ids": [
+        "mesh01-island0030"
+      ]
+    }
+  ]
+}

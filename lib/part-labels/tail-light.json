@@ -1,0 +1,374 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "tail-light",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 54,
+  "components": [
+    {
+      "id": "socket-contact-blades",
+      "label": "Socket contact blades",
+      "category": "electrical-and-wiring",
+      "description": "Thin flat chrome blades sit in the bulb socket area on the back of the housing. Blades like these are the terminals that the wiring plug connects to. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0003",
+        "mesh02-island0004",
+        "mesh02-island0005",
+        "mesh02-island0006",
+        "mesh02-island0007",
+        "mesh02-island0008",
+        "mesh02-island0009",
+        "mesh02-island0010",
+        "mesh02-island0011",
+        "mesh02-island0012",
+        "mesh02-island0013",
+        "mesh02-island0014",
+        "mesh02-island0015",
+        "mesh02-island0016",
+        "mesh02-island0017"
+      ]
+    },
+    {
+      "id": "mounting-stud",
+      "label": "Mounting stud",
+      "category": "fasteners",
+      "description": "A threaded chrome stud with a flat head sticks out of the back of the housing. Studs like this pass through the body and take nuts to hold the lamp on. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh02-island0030"
+      ]
+    },
+    {
+      "id": "nuts-mounting-lugs",
+      "label": "Nuts · mounting lugs",
+      "category": "fasteners",
+      "description": "Two small chrome hex nuts sit at the housing's mounting lugs. Nuts like these hold the lamp to the body on its studs. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0032",
+        "mesh02-island0034"
+      ]
+    },
+    {
+      "id": "push-in-mounting-clips",
+      "label": "Push-in mounting clips",
+      "category": "fasteners",
+      "description": "Two black plastic plugs with a round head and split shank sit on the housing's mounting lugs. Clips like these push into holes in the body to locate and hold the lamp. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh02-island0001",
+        "mesh02-island0002"
+      ]
+    },
+    {
+      "id": "screws-housing",
+      "label": "Screws · housing",
+      "category": "fasteners",
+      "description": "Tiny chrome screw heads with cross-shaped recesses sit around the housing. Small screws like these hold the inner parts and brackets of the lamp together. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0020",
+        "mesh02-island0021",
+        "mesh02-island0022",
+        "mesh02-island0023",
+        "mesh02-island0024",
+        "mesh02-island0025",
+        "mesh02-island0026",
+        "mesh02-island0027",
+        "mesh02-island0028",
+        "mesh02-island0029"
+      ]
+    },
+    {
+      "id": "threaded-inserts-mounting-lugs",
+      "label": "Threaded inserts · mounting lugs",
+      "category": "fasteners",
+      "description": "Short threaded metal sleeves sit in the housing's mounting lugs. Inserts like these give bolts a strong thread in the plastic housing. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0031",
+        "mesh02-island0033"
+      ]
+    },
+    {
+      "id": "amber-indicator-panel",
+      "label": "Amber indicator panel",
+      "category": "lighting",
+      "description": "A small flat orange panel sits at the inner end of the lamp in front of a slatted reflector. Amber areas in a tail light usually belong to the turn indicator. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "amber-trim-strip",
+      "label": "Amber trim strip",
+      "category": "lighting",
+      "description": "A small flat orange bar sits at the outer end of the lamp beside the red panel. It may be an amber reflector or a coloured lens section. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "black-trim-strips-lower-segment",
+      "label": "Black trim strips · lower segment",
+      "category": "lighting",
+      "description": "Thin glossy black curved strips sit in the lower lit segment of the lamp. Strips like these mask edges between lit sections. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0039",
+        "mesh02-island0040"
+      ]
+    },
+    {
+      "id": "chrome-reflector-centre",
+      "label": "Chrome reflector · centre",
+      "category": "lighting",
+      "description": "A chrome-faced moulding sits in the middle of the lamp behind the lens. A reflector like this throws a bulb's light out through the lens. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0037"
+      ]
+    },
+    {
+      "id": "chrome-trim-strip-lower-segment",
+      "label": "Chrome trim strip · lower segment",
+      "category": "lighting",
+      "description": "A thin bent chrome strip sits beside the lower lit segment. It may reflect light or trim the edge of that segment. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0038"
+      ]
+    },
+    {
+      "id": "indicator-reflector",
+      "label": "Indicator reflector",
+      "category": "lighting",
+      "description": "A small slatted chrome piece sits at the inner end of the lamp behind the amber panel. It reflects the indicator light out through the lens. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0044"
+      ]
+    },
+    {
+      "id": "inner-bezel",
+      "label": "Inner bezel",
+      "category": "lighting",
+      "description": "A glossy black shaped frame sits just behind the outer lens and follows its outline. A bezel like this masks the inside of the lamp and frames the lit areas. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0036"
+      ]
+    },
+    {
+      "id": "inner-lens-lower-segment",
+      "label": "Inner lens · lower segment",
+      "category": "lighting",
+      "description": "A clear curved block sits in the lower lit segment of the lamp. It spreads light from a bulb behind it across that segment. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "inner-lens-upper",
+      "label": "Inner lens · upper",
+      "category": "lighting",
+      "description": "A thin clear cover sits in front of the upper chrome reflector bowl. It shapes or diffuses the light from that section. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "lamp-housing",
+      "label": "Lamp housing",
+      "category": "lighting",
+      "description": "The black moulded back shell of the tail light, with mounting lugs, bulb socket openings and ribs on its rear face. It holds the lenses, reflectors and bulbs and fixes the lamp to the car body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh02-island0035"
+      ]
+    },
+    {
+      "id": "light-guide-reflector",
+      "label": "Light guide reflector",
+      "category": "lighting",
+      "description": "A thin chrome strip of the same curve sits right behind the clear light guide strip. It reflects light back out through the strip. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0041"
+      ]
+    },
+    {
+      "id": "light-guide-strip",
+      "label": "Light guide strip",
+      "category": "lighting",
+      "description": "A thin clear curved strip about 141 mm long runs along the lamp face. A strip like this spreads light along a line to make a lit signature. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "outer-lens",
+      "label": "Outer lens",
+      "category": "lighting",
+      "description": "The large clear curved cover across the whole face of the lamp. It seals the lamp against water and dirt while letting the light out. The lens is modelled clear, with colour coming from the parts behind it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "red-reflector-panel",
+      "label": "Red reflector panel",
+      "category": "lighting",
+      "description": "A flat red panel sits at the outer end of the lamp. A red panel like this is often a passive reflector that shines back at other cars' headlights. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "reflector-bowl-upper",
+      "label": "Reflector bowl · upper",
+      "category": "lighting",
+      "description": "A ribbed chrome bowl sits in the upper part of the lamp. A reflector bowl like this gathers a bulb's light and sends it out through the lens. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0047"
+      ]
+    },
+    {
+      "id": "reflector-insert",
+      "label": "Reflector insert",
+      "category": "lighting",
+      "description": "A large chrome, black and red inner moulding sits behind the bezel across most of the lamp. It carries the reflecting surfaces and red sections that shape and colour the light. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "cp-0-1"
+      ]
+    },
+    {
+      "id": "reflector-pad-backing",
+      "label": "Reflector pad backing",
+      "category": "lighting",
+      "description": "A shallow chrome tray sits at the outer end of the lamp behind the red pad. It backs the red reflector panel there. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0046",
+        "mesh02-island0048"
+      ]
+    },
+    {
+      "id": "round-cap-housing-rear",
+      "label": "Round cap · housing rear",
+      "category": "lighting",
+      "description": "A small round chrome disc sits on the rear of the housing. It may be a plug, vent cap or socket cover. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0018"
+      ]
+    },
+    {
+      "id": "small-inner-lens-inner-end",
+      "label": "Small inner lens · inner end",
+      "category": "lighting",
+      "description": "A small clear curved cover sits in front of the matching chrome piece near the inner end of the lamp. It shapes or spreads light from that section. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "small-reflector-inner-end",
+      "label": "Small reflector · inner end",
+      "category": "lighting",
+      "description": "A small curved chrome piece sits near the inner end of the lamp. It reflects light from a nearby bulb out through the lens. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "headlight",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0045"
+      ]
+    }
+  ]
+}

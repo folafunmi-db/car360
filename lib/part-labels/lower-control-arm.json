@@ -1,0 +1,64 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "lower-control-arm",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 8,
+  "components": [
+    {
+      "id": "bushing-sleeve-rear-mount",
+      "label": "Bushing sleeve · rear mount",
+      "category": "bearings-and-bushings",
+      "description": "This short metal sleeve sits in the mount at one end of the arm. It forms the housing for the bushing that lets the arm pivot against the body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "bushing-washers",
+      "label": "Bushing washers",
+      "category": "bearings-and-bushings",
+      "description": "These dished black washers sit on both faces of the two round eyes of the arm. They cap the bushings and help keep them centred in the eyes. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "pivot-bushings",
+      "label": "Pivot bushings",
+      "category": "bearings-and-bushings",
+      "description": "These two cylindrical bushings with a centre hole sit inside the round eyes of the arm. They let the arm pivot on its mounting bolts while damping road vibration.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0006",
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "lower-control-arm",
+      "label": "Lower control arm",
+      "category": "suspension",
+      "description": "This long stamped steel arm has round eyes at each end and a mount at the outer end. It links the wheel hub carrier to the car body and lets the wheel move up and down while keeping it in position.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

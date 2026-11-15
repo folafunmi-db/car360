@@ -1,0 +1,142 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "brake-hose",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 14,
+  "components": [
+    {
+      "id": "tube-nut",
+      "label": "Tube nut",
+      "category": "fasteners",
+      "description": "This small stainless hex nut is the last piece at the bent end of the hose. A tube nut clamps a rigid brake pipe into a threaded port. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "bent-end-tube",
+      "label": "Bent end tube",
+      "category": "hoses-and-lines",
+      "description": "This short stainless tube bends at a right angle at one end of the hose. It works as a rigid outlet that routes the fluid into the next fitting, a common detail on brake hose ends. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "braided-hose-body",
+      "label": "Braided hose body",
+      "category": "hoses-and-lines",
+      "description": "This long glossy black flexible line forms the main loop of the hose. A braided brake hose carries brake fluid from the rigid pipe on the body to the caliper while letting the wheel steer and move with the suspension.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "bulkhead-fitting",
+      "label": "Bulkhead fitting",
+      "category": "hoses-and-lines",
+      "description": "This black hex fitting with a flange sits part-way along the hose. A bulkhead fitting like this passes through a bracket so the hose can be clipped to the body or strut. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "crimp-ferrule-1",
+      "label": "Crimp ferrule · 1",
+      "category": "hoses-and-lines",
+      "description": "This short black sleeve wraps the hose next to one end fitting. Brake hoses use crimped ferrules like this to clamp the hose to its end fitting. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "crimp-ferrule-2",
+      "label": "Crimp ferrule · 2",
+      "category": "hoses-and-lines",
+      "description": "This short black sleeve wraps the hose next to the other end fitting. Brake hoses use crimped ferrules like this to clamp the hose to its end fitting. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "identification-band",
+      "label": "Identification band",
+      "category": "hoses-and-lines",
+      "description": "This small yellow ring wraps the hose near the bulkhead fitting. Hoses often carry a coloured band or tag that marks the specification or side. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "male-threaded-end-fitting",
+      "label": "Male threaded end fitting",
+      "category": "hoses-and-lines",
+      "description": "This stainless hex fitting with an outer thread sits at the bent end of the hose. Threaded end fittings like this screw into a caliper or a mating union to seal the brake line. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "printed-markings",
+      "label": "Printed markings",
+      "category": "hoses-and-lines",
+      "description": "These tiny raised characters sit on the hose next to the yellow band. Brake hoses are printed with codes and dates so the part can be traced. Its name follows its visible shape; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0006",
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "threaded-adapter",
+      "label": "Threaded adapter",
+      "category": "hoses-and-lines",
+      "description": "This stainless hex piece with external thread sits beside the male end fitting. Adapters like this join two brake line threads of different types. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0009"
+      ]
+    }
+  ]
+}

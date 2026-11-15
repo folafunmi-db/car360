@@ -1,0 +1,21 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "serpentine-belt",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 1,
+  "components": [
+    {
+      "id": "serpentine-belt",
+      "label": "Serpentine belt",
+      "category": "accessory-drive",
+      "description": "This single long flat belt loops in a figure shape around where the accessory pulleys would sit. It carries engine rotation to belt-driven equipment such as the alternator and pumps, with its ribbed face following the pulley grooves.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

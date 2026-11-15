@@ -1,0 +1,78 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "windscreen",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 10,
+  "components": [
+    {
+      "id": "mirror-mounting-pad",
+      "label": "Mirror mounting pad",
+      "category": "glazing-and-mirrors",
+      "description": "This small chrome rectangular pad sits on the inner face of the glass. Pads like this hold the interior mirror or a sensor. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "windscreen-glazing",
+      "label": "Windscreen glazing",
+      "category": "glazing-and-mirrors",
+      "description": "This source-named glass geometry forms the forward cabin viewing surface.",
+      "source": "glazing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "mounting-buttons-centre",
+      "label": "Mounting buttons · centre",
+      "category": "mounting-and-brackets",
+      "description": "These four small chrome cups sit on the glass near the mounting pad. They likely hold a bracket or trim to the glass. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "glazing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0006",
+        "mesh01-island0007",
+        "mesh01-island0008",
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "edge-seal-strips-edge-1",
+      "label": "Edge seal strips · edge 1",
+      "category": "seals-and-gaskets",
+      "description": "These black rubber-looking strips run along one long curved edge of the glass. They likely seal and trim the screen against the body opening.",
+      "source": "glazing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "edge-seal-strips-edge-2",
+      "label": "Edge seal strips · edge 2",
+      "category": "seals-and-gaskets",
+      "description": "These black rubber-looking strips run along the opposite long curved edge of the glass. They likely seal and trim the screen against the body opening.",
+      "source": "glazing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0004"
+      ]
+    }
+  ]
+}

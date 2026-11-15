@@ -1,0 +1,140 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "fuel-injector",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 12,
+  "components": [
+    {
+      "id": "connector-pins",
+      "label": "Connector pins",
+      "category": "electrical-and-wiring",
+      "description": "These tiny flat blades sit inside the angled plug socket. They carry the signal that opens the injector.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0007",
+        "mesh01-island0008",
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "electrical-connector-housing",
+      "label": "Electrical connector housing",
+      "category": "electrical-and-wiring",
+      "description": "This grey sleeve wraps the middle of the injector and carries an angled plug socket. The wiring harness clips into this socket to energise the injector's solenoid. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "cp-0-1"
+      ]
+    },
+    {
+      "id": "retaining-ring-lower-body",
+      "label": "Retaining ring · lower body",
+      "category": "fasteners",
+      "description": "This thin split ring sits on the lower injector body beside the collar. It likely clips a sleeve or seal in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "body-collar",
+      "label": "Body collar",
+      "category": "fuel",
+      "description": "This grey flanged ring sits on the injector body beside the connector housing. It likely locates the injector in its bore. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "injector-core-tube",
+      "label": "Injector core tube",
+      "category": "fuel",
+      "description": "This long stepped metal tube runs the full length of the injector from the fuel inlet to the nozzle tip. It carries fuel through the injector body.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "nozzle-collar",
+      "label": "Nozzle collar",
+      "category": "fuel",
+      "description": "This short grey sleeve sits near the nozzle end of the injector. It likely backs up the lower seal. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "nozzle-tip-ring",
+      "label": "Nozzle tip ring",
+      "category": "fuel",
+      "description": "This tiny steel ring sits at the very tip of the nozzle end. It likely caps or protects the spray tip. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "spacer-ring-body",
+      "label": "Spacer ring · body",
+      "category": "fuel",
+      "description": "This thin metal ring sits next to the body collar on the injector. It likely spaces the collar from the connector housing. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "backup-ring-inlet",
+      "label": "Backup ring · inlet",
+      "category": "seals-and-gaskets",
+      "description": "This yellow split ring sits on the inlet end next to the black O-ring. It supports the O-ring that seals the injector in the fuel rail.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "o-ring-inlet",
+      "label": "O-ring · inlet",
+      "category": "seals-and-gaskets",
+      "description": "This black rubber ring sits on the inlet end of the injector. It seals the injector into the fuel rail.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0010"
+      ]
+    }
+  ]
+}

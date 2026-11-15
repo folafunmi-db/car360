@@ -1,0 +1,168 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "wiper-blade",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 28,
+  "components": [
+    {
+      "id": "flexor-strips",
+      "label": "Flexor strips",
+      "category": "body-panels",
+      "description": "Two thin steel strips run the full length of the blade, one along each side of the rubber element. Strips like this stiffen the rubber and keep it in an even curve. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "wiper",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0023",
+        "mesh01-island0024"
+      ]
+    },
+    {
+      "id": "primary-yoke",
+      "label": "Primary yoke",
+      "category": "body-panels",
+      "description": "The long black bridge in the middle of the blade carries the arm adapter at its centre and a smaller yoke at each end. It spreads the wiper arm's pressure along the blade.",
+      "source": "wiper",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "rubber-wiping-element",
+      "label": "Rubber wiping element",
+      "category": "body-panels",
+      "description": "A long black rubber strip runs the full length of the blade along its lower edge. Its thin lip is pressed against the windscreen and wipes water away as the blade sweeps.",
+      "source": "wiper",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "secondary-yokes-inner",
+      "label": "Secondary yokes · inner",
+      "category": "body-panels",
+      "description": "Two shorter curved black yokes hang from the ends of the primary yoke, one each side of centre. They carry the outer yokes and share the pressure along the blade.",
+      "source": "wiper",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0012",
+        "mesh01-island0016"
+      ]
+    },
+    {
+      "id": "secondary-yokes-outer",
+      "label": "Secondary yokes · outer",
+      "category": "body-panels",
+      "description": "Two curved black yokes sit at the outer ends of the blade and grip the rubber element with claws. They pass the pressure from the yokes above to the blade tips.",
+      "source": "wiper",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0009",
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "adapter-pivot-pin",
+      "label": "Adapter pivot pin",
+      "category": "fasteners",
+      "description": "A short steel tube passes through the arm adapter at the centre of the blade. It lets the blade pivot on the arm as it follows the curve of the glass. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "wiper",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0025"
+      ]
+    },
+    {
+      "id": "pin-caps-arm-adapter",
+      "label": "Pin caps · arm adapter",
+      "category": "fasteners",
+      "description": "Two small black shallow caps sit on each side of the arm adapter at the centre of the blade. They cover the ends of the adapter pivot pin. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "wiper",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0003",
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "rivet-heads-yoke-joints",
+      "label": "Rivet heads · yoke joints",
+      "category": "fasteners",
+      "description": "Eight small black domed discs sit on the sides of the yoke joints along the blade. They look like the rounded heads of the pins or rivets that hold the joints together. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "wiper",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0006",
+        "mesh01-island0008",
+        "mesh01-island0010",
+        "mesh01-island0011",
+        "mesh01-island0014",
+        "mesh01-island0015"
+      ]
+    },
+    {
+      "id": "yoke-pivot-clips",
+      "label": "Yoke pivot clips",
+      "category": "fasteners",
+      "description": "Small grey C-shaped clips sit at the joints between the yokes. Clips like these hold one yoke onto the next while letting it pivot. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "wiper",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0018",
+        "mesh01-island0019",
+        "mesh01-island0020",
+        "mesh01-island0021"
+      ]
+    },
+    {
+      "id": "yoke-pivot-pins",
+      "label": "Yoke pivot pins",
+      "category": "fasteners",
+      "description": "Short steel tubes sit through the joints between the yokes. Pins like these act as the hinge on which each yoke swings. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "wiper",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0022",
+        "mesh01-island0026",
+        "mesh01-island0027",
+        "mesh01-island0028"
+      ]
+    },
+    {
+      "id": "arm-adapter",
+      "label": "Arm adapter",
+      "category": "mounting-and-brackets",
+      "description": "A grey moulded block with slots sits at the centre of the primary yoke. Adapters like this clip the blade onto the hook or pin of the wiper arm.",
+      "source": "wiper",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0017"
+      ]
+    }
+  ]
+}

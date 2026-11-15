@@ -1,0 +1,49 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "coolant-hose",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 5,
+  "components": [
+    {
+      "id": "coolant-hose",
+      "label": "Coolant hose",
+      "category": "hoses-and-lines",
+      "description": "The long curved rubber section forms the upper part of the S-shaped hose. A coolant hose carries hot coolant between the engine and the radiator or heater circuit. It is modelled in several sections that together make one hose.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.78,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "hose-end-coupling",
+      "label": "Hose end coupling",
+      "category": "hoses-and-lines",
+      "description": "A ribbed cylindrical collar caps the lower end of the hose. A coupling or clamp collar like this secures the hose onto a pipe stub on the engine or radiator. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "hose-joint-band",
+      "label": "Hose joint band",
+      "category": "hoses-and-lines",
+      "description": "A thin ring sits around the hose where the upper section meets the lower elbow. It may be a reinforcing band or a joint between moulded sections. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    }
+  ]
+}

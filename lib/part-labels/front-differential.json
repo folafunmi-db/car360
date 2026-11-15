@@ -1,0 +1,249 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "front-differential",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 37,
+  "components": [
+    {
+      "id": "thrust-washers-internal",
+      "label": "Thrust washers · internal",
+      "category": "bearings-and-bushings",
+      "description": "These three thin flat rings sit inside the case beside the internal hubs. Washers like this take sideways load between turning parts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "cp-0-23",
+        "cp-0-28",
+        "cp-0-32"
+      ]
+    },
+    {
+      "id": "input-flange",
+      "label": "Input flange",
+      "category": "drivetrain",
+      "description": "This round flange with a ring of bolt holes sits at the input end of the differential. The propeller shaft bolts to it to bring drive into the unit.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "cp-1-1"
+      ]
+    },
+    {
+      "id": "input-flange-collar",
+      "label": "Input flange collar",
+      "category": "drivetrain",
+      "description": "This thick ring sits behind the input flange at the end of the differential. It appears to be a collar or dust shield around the input shaft. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "output-splined-rings",
+      "label": "Output splined rings",
+      "category": "drivetrain",
+      "description": "These two rings with teeth on the inside sit just inside the axle ports. They appear to be the splined ends that the drive shafts engage. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-24",
+        "cp-0-25"
+      ]
+    },
+    {
+      "id": "small-splined-gear-internal",
+      "label": "Small splined gear · internal",
+      "category": "drivetrain",
+      "description": "This small toothed ring sits inside the case near the side cover and is hidden from outside. It appears to be part of the gear set the model includes. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "cp-0-26"
+      ]
+    },
+    {
+      "id": "splined-hubs-internal",
+      "label": "Splined hubs · internal",
+      "category": "drivetrain",
+      "description": "These three toothed hubs sit inside the case around the axle line and are hidden from outside. They appear to be part of the modelled gear set that carries drive to the axles. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "cp-0-22",
+        "cp-0-27",
+        "cp-0-31"
+      ]
+    },
+    {
+      "id": "splined-sleeves-internal",
+      "label": "Splined sleeves · internal",
+      "category": "drivetrain",
+      "description": "These two wide rings with internal splines sit inside the case on the axle line. They appear to be sleeves that join the internal gears to the output shafts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "cp-0-29",
+        "cp-0-30"
+      ]
+    },
+    {
+      "id": "bolts-pinion-housing",
+      "label": "Bolts · pinion housing",
+      "category": "fasteners",
+      "description": "These flanged bolts sit around the pinion housing flange at the input end. They clamp the input end to the main case.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "cp-0-10",
+        "cp-0-11",
+        "cp-0-12",
+        "cp-0-8",
+        "cp-0-9"
+      ]
+    },
+    {
+      "id": "bolts-side-cover",
+      "label": "Bolts · side cover",
+      "category": "fasteners",
+      "description": "These flanged bolts ring the side cover and case flange of the differential. They hold the cover tightly to the case so it stays sealed.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "cp-0-13",
+        "cp-0-14",
+        "cp-0-15",
+        "cp-0-16",
+        "cp-0-17",
+        "cp-0-18",
+        "cp-0-19",
+        "cp-0-20",
+        "cp-0-21"
+      ]
+    },
+    {
+      "id": "pinion-nut",
+      "label": "Pinion nut",
+      "category": "fasteners",
+      "description": "This short castellated ring sits at the centre of the input flange. It likely holds the flange onto the pinion shaft. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-1-3"
+      ]
+    },
+    {
+      "id": "pinion-washer",
+      "label": "Pinion washer",
+      "category": "fasteners",
+      "description": "This thin flat washer sits at the centre of the input flange, under the pinion nut. It spreads the clamping load of the nut. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-1-2"
+      ]
+    },
+    {
+      "id": "differential-case",
+      "label": "Differential case",
+      "category": "housings-and-casings",
+      "description": "This large ribbed cast housing with a bolted side cover, mounting ears and two axle ports forms the body of the front differential. It holds the gears and oil and lets the wheels on each side turn at different speeds through corners.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "cp-0-6"
+      ]
+    },
+    {
+      "id": "pinion-housing-flange",
+      "label": "Pinion housing flange",
+      "category": "housings-and-casings",
+      "description": "This flat bolted frame sits between the main case and the input flange at one end. It likely carries the pinion shaft bearings and closes the input end of the case. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "cp-0-2"
+      ]
+    },
+    {
+      "id": "clip-bracket-lower",
+      "label": "Clip bracket · lower",
+      "category": "mounting-and-brackets",
+      "description": "This small bent bracket with a square opening sits low on the side of the case. It likely holds a pipe, cable or breather line. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "cp-0-7"
+      ]
+    },
+    {
+      "id": "knurled-mounting-posts",
+      "label": "Knurled mounting posts",
+      "category": "mounting-and-brackets",
+      "description": "These short ribbed cylinders stick up from the top and side of the differential case. They look like pressed-in mounting posts or bushings for attaching the unit to the car. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "cp-0-4",
+        "cp-0-5"
+      ]
+    },
+    {
+      "id": "input-shaft-seal",
+      "label": "Input shaft seal",
+      "category": "seals-and-gaskets",
+      "description": "This thin ring sits around the input shaft behind the flange. It likely seals the shaft so oil stays inside the case. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "output-shaft-seals",
+      "label": "Output shaft seals",
+      "category": "seals-and-gaskets",
+      "description": "These two round rings sit in the axle ports on each side of the case. They seal around the drive shafts so oil stays inside the differential.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "cp-0-33",
+        "cp-0-34"
+      ]
+    }
+  ]
+}

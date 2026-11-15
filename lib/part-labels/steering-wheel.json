@@ -1,0 +1,452 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "steering-wheel",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 156,
+  "components": [
+    {
+      "id": "airbag-connector",
+      "label": "Airbag connector",
+      "category": "electrical-and-wiring",
+      "description": "This yellow plug sits at the back of the hub. Yellow connectors are the usual colour code for airbag circuits that link the module to the clock spring. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh11-island0034",
+        "mesh11-island0035"
+      ]
+    },
+    {
+      "id": "wiring-connectors-hub",
+      "label": "Wiring connectors · hub",
+      "category": "electrical-and-wiring",
+      "description": "These two small black and red plug bodies sit side by side in the hub. They connect the switch panels and paddles to the column wiring. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh11-island0036",
+        "mesh11-island0037"
+      ]
+    },
+    {
+      "id": "hub-bolts",
+      "label": "Hub bolts",
+      "category": "fasteners",
+      "description": "These five grey flanged bolts sit on the back of the hub. They fasten the airbag module and hub parts to the wheel frame. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh11-island0004",
+        "mesh11-island0006",
+        "mesh11-island0008",
+        "mesh11-island0010",
+        "mesh11-island0012"
+      ]
+    },
+    {
+      "id": "hub-bushings",
+      "label": "Hub bushings",
+      "category": "fasteners",
+      "description": "These four small grey sleeves sit near the hub bolts. They look like spacer bushings or damping mounts for the airbag module. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh11-island0030",
+        "mesh11-island0031",
+        "mesh11-island0032",
+        "mesh11-island0033"
+      ]
+    },
+    {
+      "id": "hub-washers",
+      "label": "Hub washers",
+      "category": "fasteners",
+      "description": "These five grey flat washers sit with the hub bolts. Washers spread the clamping load of the bolts. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh11-island0005",
+        "mesh11-island0007",
+        "mesh11-island0009",
+        "mesh11-island0011",
+        "mesh11-island0013"
+      ]
+    },
+    {
+      "id": "airbag-cover",
+      "label": "Airbag cover",
+      "category": "interior-and-controls",
+      "description": "This black octagonal pad with a chevron emblem fills the centre of the wheel. It covers the driver airbag and splits open along hidden tear lines when the bag deploys.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh11-island0002"
+      ]
+    },
+    {
+      "id": "airbag-module-housing",
+      "label": "Airbag module housing",
+      "category": "interior-and-controls",
+      "description": "This black octagonal shell sits behind the centre pad, mostly hidden. The driver airbag module is housed in the hub like this; the folded bag and inflator inside are not modelled. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh11-island0003"
+      ]
+    },
+    {
+      "id": "button-bezels",
+      "label": "Button bezels",
+      "category": "interior-and-controls",
+      "description": "These black frames with round openings sit in the switch panels on the spokes. They surround a roller or round button in each panel. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "ecu",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh11-island0001",
+        "mesh11-island0025",
+        "mesh11-island0026",
+        "mesh11-island0027"
+      ]
+    },
+    {
+      "id": "button-illumination-rings",
+      "label": "Button illumination rings",
+      "category": "interior-and-controls",
+      "description": "These thin white rings sit round buttons in the switch panels. They are the backlit rings that glow so the buttons can be found at night. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "ecu",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh11-island0041",
+        "mesh11-island0044"
+      ]
+    },
+    {
+      "id": "button-symbols",
+      "label": "Button symbols",
+      "category": "interior-and-controls",
+      "description": "These tiny white triangles are printed on the switch panel buttons. They model the icons that show what each button does. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "ecu",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh11-island0039",
+        "mesh11-island0040",
+        "mesh11-island0042",
+        "mesh11-island0043"
+      ]
+    },
+    {
+      "id": "rim-grip-left",
+      "label": "Rim grip · left",
+      "category": "interior-and-controls",
+      "description": "This curved black section forms the left part of the rim between the trim joints. Rim sections like this are wrapped in leather or similar for grip. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh11-island0022"
+      ]
+    },
+    {
+      "id": "rim-grip-right",
+      "label": "Rim grip · right",
+      "category": "interior-and-controls",
+      "description": "This curved black section forms the right part of the rim between the trim joints. Rim sections like this are wrapped in leather or similar for grip. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh11-island0021"
+      ]
+    },
+    {
+      "id": "rim-grip-upper-and-lower",
+      "label": "Rim grip · upper and lower",
+      "category": "interior-and-controls",
+      "description": "These two glossy curved sections form the top and bottom of the rim. They join the side grips to complete the round wheel rim. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh11-island0019",
+        "mesh11-island0020"
+      ]
+    },
+    {
+      "id": "rim-marker-band",
+      "label": "Rim marker band",
+      "category": "interior-and-controls",
+      "description": "This red ring wraps the rim at one point on its edge. Sporty wheels often carry a coloured band like this to show the straight-ahead position. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh11-island0023"
+      ]
+    },
+    {
+      "id": "rim-seam-strips",
+      "label": "Rim seam strips",
+      "category": "interior-and-controls",
+      "description": "These two thin black strips run along the inner face of the rim. They look like the seams or trim inlays where the rim covering meets. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh11-island0016",
+        "mesh11-island0017"
+      ]
+    },
+    {
+      "id": "rim-stitching",
+      "label": "Rim stitching",
+      "category": "interior-and-controls",
+      "description": "These small grey thread-like segments run along the rim seams. They model the stitching that holds the rim's leather covering together. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh11-island0045",
+        "mesh11-island0046",
+        "mesh11-island0047",
+        "mesh11-island0048",
+        "mesh11-island0049",
+        "mesh11-island0050",
+        "mesh11-island0051",
+        "mesh11-island0052",
+        "mesh11-island0053",
+        "mesh11-island0054",
+        "mesh11-island0055",
+        "mesh11-island0056",
+        "mesh11-island0057",
+        "mesh11-island0058",
+        "mesh11-island0059",
+        "mesh11-island0060",
+        "mesh11-island0061",
+        "mesh11-island0062",
+        "mesh11-island0063",
+        "mesh11-island0064",
+        "mesh11-island0065",
+        "mesh11-island0066",
+        "mesh11-island0067",
+        "mesh11-island0068",
+        "mesh11-island0069",
+        "mesh11-island0070",
+        "mesh11-island0071",
+        "mesh11-island0072",
+        "mesh11-island0073",
+        "mesh11-island0074",
+        "mesh11-island0075",
+        "mesh11-island0076",
+        "mesh11-island0077",
+        "mesh11-island0078",
+        "mesh11-island0079",
+        "mesh11-island0080",
+        "mesh11-island0081",
+        "mesh11-island0082",
+        "mesh11-island0083",
+        "mesh11-island0084",
+        "mesh11-island0085",
+        "mesh11-island0086",
+        "mesh11-island0087",
+        "mesh11-island0088",
+        "mesh11-island0089",
+        "mesh11-island0090",
+        "mesh11-island0091",
+        "mesh11-island0092",
+        "mesh11-island0093",
+        "mesh11-island0094",
+        "mesh11-island0095",
+        "mesh11-island0096",
+        "mesh11-island0097",
+        "mesh11-island0098",
+        "mesh11-island0099",
+        "mesh11-island0100",
+        "mesh11-island0101",
+        "mesh11-island0102",
+        "mesh11-island0103",
+        "mesh11-island0104",
+        "mesh11-island0105",
+        "mesh11-island0106",
+        "mesh11-island0107",
+        "mesh11-island0108",
+        "mesh11-island0109",
+        "mesh11-island0110",
+        "mesh11-island0111",
+        "mesh11-island0112",
+        "mesh11-island0113",
+        "mesh11-island0114",
+        "mesh11-island0115",
+        "mesh11-island0116",
+        "mesh11-island0117",
+        "mesh11-island0118",
+        "mesh11-island0119",
+        "mesh11-island0120",
+        "mesh11-island0121",
+        "mesh11-island0122",
+        "mesh11-island0123",
+        "mesh11-island0124",
+        "mesh11-island0125",
+        "mesh11-island0126",
+        "mesh11-island0127",
+        "mesh11-island0128",
+        "mesh11-island0129",
+        "mesh11-island0130",
+        "mesh11-island0131",
+        "mesh11-island0132",
+        "mesh11-island0133",
+        "mesh11-island0134"
+      ]
+    },
+    {
+      "id": "rotary-selector-base",
+      "label": "Rotary selector base",
+      "category": "interior-and-controls",
+      "description": "This black tapered block sits on the right spoke under the round knob. It forms the mount for a rotary controller, such as a drive-mode selector. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "ecu",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh11-island0018"
+      ]
+    },
+    {
+      "id": "rotary-selector-knob",
+      "label": "Rotary selector knob",
+      "category": "interior-and-controls",
+      "description": "This grey round cap sits on top of its base on the right spoke. Turning a knob like this usually changes the drive mode. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "ecu",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh11-island0038"
+      ]
+    },
+    {
+      "id": "shift-paddles",
+      "label": "Shift paddles",
+      "category": "interior-and-controls",
+      "description": "These two grey levers stick out behind the spokes, one on each side. On a car with an automatic or dual-clutch gearbox, pulling a paddle asks for an up- or down-shift; the source names these meshes as paddles.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh05-island0001",
+        "mesh09-island0001"
+      ]
+    },
+    {
+      "id": "spoke-frame-and-trim",
+      "label": "Spoke frame and trim",
+      "category": "interior-and-controls",
+      "description": "This black moulding forms the three spokes and the surround round the centre pad. It carries the switch panels and joins the rim to the hub. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh11-island0014"
+      ]
+    },
+    {
+      "id": "steering-wheel-buttons",
+      "label": "Steering wheel buttons",
+      "category": "interior-and-controls",
+      "description": "These small black and white keys sit in the switch panels on the left and right spokes. They let the driver work audio, phone, cruise control and display functions without taking a hand off the wheel; the source names them as buttons.",
+      "source": "ecu",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0001",
+        "mesh02-island0001",
+        "mesh03-island0001",
+        "mesh04-island0001",
+        "mesh04-island0002",
+        "mesh04-island0003",
+        "mesh04-island0004",
+        "mesh06-island0001",
+        "mesh06-island0002",
+        "mesh07-island0001",
+        "mesh07-island0002",
+        "mesh08-island0001",
+        "mesh08-island0002",
+        "mesh10-island0001",
+        "mesh10-island0002",
+        "mesh10-island0003",
+        "mesh10-island0004",
+        "mesh12-island0001",
+        "mesh12-island0002",
+        "mesh12-island0003"
+      ]
+    },
+    {
+      "id": "switch-housing-lower-right-spoke",
+      "label": "Switch housing · lower right spoke",
+      "category": "interior-and-controls",
+      "description": "This small black box sits hidden under the right spoke. It looks like a housing for switch electronics or a connector. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "ecu",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh11-island0015"
+      ]
+    },
+    {
+      "id": "hub-brackets",
+      "label": "Hub brackets",
+      "category": "mounting-and-brackets",
+      "description": "These two small grey bent plates with holes sit near the hub at the back of the wheel. They look like brackets that fix the airbag module to the wheel frame. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh11-island0028",
+        "mesh11-island0029"
+      ]
+    },
+    {
+      "id": "hub-mounting-plate",
+      "label": "Hub mounting plate",
+      "category": "mounting-and-brackets",
+      "description": "This grey metal plate with a central hole and bolt holes sits at the back of the hub. It ties the wheel's frame to the steering column hub. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh11-island0024"
+      ]
+    }
+  ]
+}

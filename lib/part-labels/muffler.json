@@ -1,0 +1,60 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "muffler",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 4,
+  "components": [
+    {
+      "id": "inlet-pipe-and-baffles",
+      "label": "Inlet pipe and baffles",
+      "category": "exhaust",
+      "description": "This single pipe enters the other end of the muffler and passes through round baffle plates inside the body. It brings exhaust gas in from the system and the plates divide the muffler into chambers.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "muffler-shell-inner",
+      "label": "Muffler shell · inner",
+      "category": "exhaust",
+      "description": "This oval sheet sits just inside the outer casing and follows its shape. A second skin like this lines the muffler and adds insulation between the layers. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "muffler-shell-outer",
+      "label": "Muffler shell · outer",
+      "category": "exhaust",
+      "description": "This oval sheet-metal casing forms the outside of the muffler body between the inlet and outlet pipes. It encloses the chambers that quieten the exhaust.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "twin-outlet-pipes-and-baffles",
+      "label": "Twin outlet pipes and baffles",
+      "category": "exhaust",
+      "description": "These two parallel pipes leave the muffler with curved tips and pass through round baffle plates inside the body. They carry the quietened gas out and the plates divide the muffler into chambers.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

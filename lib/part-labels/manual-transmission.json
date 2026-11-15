@@ -1,0 +1,432 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "manual-transmission",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 88,
+  "components": [
+    {
+      "id": "switch-wires-top",
+      "label": "Switch wires · top",
+      "category": "electrical-and-wiring",
+      "description": "These short red, yellow and white wire ends sit on top of the case by the small cover plates. They lead from the switches mounted there. Their name follows their visible colour and position; the source model does not name them.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh03-island0072",
+        "mesh03-island0073",
+        "mesh03-island0074",
+        "mesh03-island0075",
+        "mesh03-island0076",
+        "mesh03-island0077"
+      ]
+    },
+    {
+      "id": "wire-terminals-top",
+      "label": "Wire terminals · top",
+      "category": "electrical-and-wiring",
+      "description": "These tiny black blocks sit at the ends of the coloured wires on top of the case. They are the terminals or connectors of the switch wires. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0029",
+        "mesh03-island0030",
+        "mesh03-island0031",
+        "mesh03-island0032"
+      ]
+    },
+    {
+      "id": "wiring-loom-rear",
+      "label": "Wiring loom · rear",
+      "category": "electrical-and-wiring",
+      "description": "This thin black line winds over the rear half of the case between the fittings on top and the side. Leads like this carry signals from switches and sensors on the gearbox. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0026",
+        "mesh03-island0027"
+      ]
+    },
+    {
+      "id": "bolts-front-bearing-retainer",
+      "label": "Bolts · front bearing retainer",
+      "category": "fasteners",
+      "description": "These flanged bolts sit around the flanged retainer in the centre of the bell housing. They hold the retainer to the case. Their name follows their position.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh03-island0046",
+        "mesh03-island0047",
+        "mesh03-island0048",
+        "mesh03-island0049"
+      ]
+    },
+    {
+      "id": "flange-bolts-case",
+      "label": "Flange bolts · case",
+      "category": "fasteners",
+      "description": "These flanged hex bolts sit around the middle and top of the case. They hold the case sections and covers together. Their name follows their position.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh03-island0064",
+        "mesh03-island0065",
+        "mesh03-island0066",
+        "mesh03-island0067",
+        "mesh03-island0068",
+        "mesh03-island0069",
+        "mesh03-island0070",
+        "mesh03-island0071"
+      ]
+    },
+    {
+      "id": "retaining-clip-side",
+      "label": "Retaining clip · side",
+      "category": "fasteners",
+      "description": "This small bent U-shaped clip sits on the side of the case near the tail. A clip like this holds a line or pin in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0019"
+      ]
+    },
+    {
+      "id": "screws-lower-case",
+      "label": "Screws · lower case",
+      "category": "fasteners",
+      "description": "These small socket screws sit on the lower side of the case near the pan. They hold small covers or the pan. Their name follows their position.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh03-island0057",
+        "mesh03-island0058",
+        "mesh03-island0059",
+        "mesh03-island0060",
+        "mesh03-island0061"
+      ]
+    },
+    {
+      "id": "screws-rear-case",
+      "label": "Screws · rear case",
+      "category": "fasteners",
+      "description": "These small socket-head screws sit on the upper rear of the case. They hold small covers or brackets. Their name follows their position.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh03-island0050",
+        "mesh03-island0051",
+        "mesh03-island0062"
+      ]
+    },
+    {
+      "id": "torx-screws-top-covers",
+      "label": "Torx screws · top covers",
+      "category": "fasteners",
+      "description": "These small Torx-head screws hold the small cover plates on top of the case. Their name follows their position.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh03-island0052",
+        "mesh03-island0053",
+        "mesh03-island0054",
+        "mesh03-island0055"
+      ]
+    },
+    {
+      "id": "bent-pipe-side",
+      "label": "Bent pipe · side",
+      "category": "hoses-and-lines",
+      "description": "This black pipe bends in an S shape on the side of the case near a small brown housing. A pipe like this is a breather or fluid line. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0015"
+      ]
+    },
+    {
+      "id": "domed-case-plugs",
+      "label": "Domed case plugs",
+      "category": "housings-and-casings",
+      "description": "These flat domed round caps with a small socket sit on the sides of the case. They close bores in the casing. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0033",
+        "mesh03-island0034",
+        "mesh03-island0035",
+        "mesh03-island0036",
+        "mesh03-island0037",
+        "mesh03-island0038",
+        "mesh03-island0041",
+        "mesh03-island0042",
+        "mesh03-island0043",
+        "mesh03-island0045"
+      ]
+    },
+    {
+      "id": "lower-side-pan",
+      "label": "Lower side pan",
+      "category": "housings-and-casings",
+      "description": "This long shallow brown pan is bolted along the lower side of the case. A pan like this closes an opening in the case and holds oil or covers a control unit. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0020"
+      ]
+    },
+    {
+      "id": "round-top-cover",
+      "label": "Round top cover",
+      "category": "housings-and-casings",
+      "description": "This flat round dished plate sits on top of the case near the rear. It closes an opening in the case top. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0025"
+      ]
+    },
+    {
+      "id": "small-round-cap-side",
+      "label": "Small round cap · side",
+      "category": "housings-and-casings",
+      "description": "This small round cap with a socket recess sits on the side of the case near the tail. It closes a small bore. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0056"
+      ]
+    },
+    {
+      "id": "small-side-housing",
+      "label": "Small side housing",
+      "category": "housings-and-casings",
+      "description": "This small brown box with a round boss sits low on the side of the case beside the bent pipe. It may house a sensor or switch. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0016"
+      ]
+    },
+    {
+      "id": "small-top-cover-plates",
+      "label": "Small top cover plates",
+      "category": "housings-and-casings",
+      "description": "These small shaped plates with a screw ear sit on top of the case beside the round cover. They close small openings or hold switches. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0021",
+        "mesh03-island0024"
+      ]
+    },
+    {
+      "id": "transmission-case",
+      "label": "Transmission case",
+      "category": "housings-and-casings",
+      "description": "The large ribbed aluminium casing runs from the flared bell housing at one end to the narrow tail at the other, with bosses for every fitting on its surface. It supports the shafts and holds the gearbox oil; the gears inside are not modelled as separate pieces.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh03-island0011"
+      ]
+    },
+    {
+      "id": "drain-plug",
+      "label": "Drain plug",
+      "category": "lubrication",
+      "description": "This hex-headed threaded plug sits low on the case near the tail. A plug in this spot usually drains the gearbox oil. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "cp-6-34"
+      ]
+    },
+    {
+      "id": "large-hex-plugs-side",
+      "label": "Large hex plugs · side",
+      "category": "lubrication",
+      "description": "These large round plugs with a hex socket sit on both sides of the case. Plugs like this close fill or inspection holes. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0039",
+        "mesh03-island0040"
+      ]
+    },
+    {
+      "id": "canister-bracket",
+      "label": "Canister bracket",
+      "category": "mounting-and-brackets",
+      "description": "This U-shaped sheet bracket wraps the short black cylinder on the lower side near the bell housing. It holds the cylinder to the case. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0012"
+      ]
+    },
+    {
+      "id": "canister-strap-clamp",
+      "label": "Canister strap clamp",
+      "category": "mounting-and-brackets",
+      "description": "This black band with a raised lug wraps the long cylinder on the lower side. A strap clamp like this holds the cylinder to the case. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0014"
+      ]
+    },
+    {
+      "id": "sensor-connectors-side",
+      "label": "Sensor connectors · side",
+      "category": "sensors-and-control",
+      "description": "These black plugs with ribbed boots and short stems sit on the side and lower side of the case. They look like the connector ends of sensors or switches screwed into the case. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0022",
+        "mesh03-island0023",
+        "mesh03-island0028"
+      ]
+    },
+    {
+      "id": "cylindrical-canister-long",
+      "label": "Cylindrical canister · long",
+      "category": "transmission",
+      "description": "This long black cylinder with rounded ends lies along the lower side of the case, held by a strap. It may be a hydraulic accumulator or actuator cylinder. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0017"
+      ]
+    },
+    {
+      "id": "cylindrical-canister-short",
+      "label": "Cylindrical canister · short",
+      "category": "transmission",
+      "description": "This short black cylinder sits in its bracket on the lower side near the bell housing. It may be an actuator or accumulator cylinder. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0018"
+      ]
+    },
+    {
+      "id": "front-bearing-retainer",
+      "label": "Front bearing retainer",
+      "category": "transmission",
+      "description": "This flanged sleeve with four ears sits in the centre of the bell housing around the input shaft. A retainer like this holds the front bearing and guides the clutch release bearing. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh03-island0013"
+      ]
+    },
+    {
+      "id": "idler-gear",
+      "label": "Idler gear",
+      "category": "transmission",
+      "description": "This short shaft with a collar and cross hole sticks out at the rear of the case. The source mesh names it an idler gear, which in a gearbox usually reverses rotation for reverse gear; only its shaft-like end is visible here, so the role follows the source name.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh04-island0001",
+        "mesh04-island0002",
+        "mesh04-island0003"
+      ]
+    },
+    {
+      "id": "input-shaft",
+      "label": "Input shaft",
+      "category": "transmission",
+      "description": "This splined shaft sits at the bell-housing end of the gearbox. In a manual transmission the input shaft takes engine torque from the clutch disc into the gear train; the source names this mesh inputShaft.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "output-flange",
+      "label": "Output flange",
+      "category": "transmission",
+      "description": "This bolted flange with six bosses sits at the rear end of the gearbox. The output shaft drives the propeller shaft through a flange or flexible coupling like this; the source names this mesh outputShaft.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0006",
+        "mesh01-island0007",
+        "mesh01-island0008",
+        "mesh01-island0009",
+        "mesh01-island0010",
+        "mesh01-island0011",
+        "mesh01-island0012",
+        "mesh01-island0013",
+        "mesh01-island0014",
+        "mesh01-island0015",
+        "mesh01-island0016",
+        "mesh01-island0017",
+        "mesh01-island0018"
+      ]
+    }
+  ]
+}

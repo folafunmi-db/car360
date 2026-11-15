@@ -1,0 +1,21 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "intermediate-sprocket",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 1,
+  "components": [
+    {
+      "id": "intermediate-timing-sprocket",
+      "label": "Intermediate timing sprocket",
+      "category": "block-and-heads",
+      "description": "This flat steel toothed wheel has a central bore and spoked cut-outs between its hub and rim. An intermediate sprocket carries the timing chain between the crankshaft and camshaft drives.",
+      "source": "timing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

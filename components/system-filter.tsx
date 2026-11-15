@@ -5,10 +5,15 @@ import {Text,useI18n} from '@/components/i18n';
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react';
 import { Check, ChevronDown, SlidersHorizontal } from 'lucide-react';
 
-export default function SystemFilter({ value, options, onChange }: {
+export default function SystemFilter({ value, options, onChange, label = 'Filter by car system', heading = 'BROWSE BY SYSTEM', listLabel = 'Car systems', disabled = false }: {
   value: string;
   options: string[];
   onChange: (value: string) => void;
+  /** Optional overrides so the same picker can be reused outside the parts library. */
+  label?: string;
+  heading?: string;
+  listLabel?: string;
+  disabled?: boolean;
 }) {
  const {t}=useI18n();
   const [open, setOpen] = useState(false);
@@ -59,15 +64,15 @@ export default function SystemFilter({ value, options, onChange }: {
     if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false);
   }}>
     <button type="button" className="system-filter-trigger" role="combobox"
-      aria-label={t("Filter by car system")} aria-haspopup="listbox" aria-expanded={open}
+      aria-label={t(label)} aria-haspopup="listbox" disabled={disabled} aria-expanded={open}
       aria-controls={id} aria-activedescendant={open ? `${id}-${active}` : undefined}
       onKeyDown={onKeyDown} onClick={() => open ? setOpen(false) : reveal()}>
       <SlidersHorizontal size={12} aria-hidden="true"/><span><Text value={value}/></span>
       <ChevronDown className="system-filter-chevron" size={13} aria-hidden="true"/>
     </button>
     <div className="system-filter-menu" data-open={open} aria-hidden={!open} inert={!open}>
-      <span className="system-filter-heading" aria-hidden="true"><Text value={"BROWSE BY SYSTEM"}/></span>
-      <ul id={id} role="listbox" aria-label={t("Car systems")}>
+      <span className="system-filter-heading" aria-hidden="true"><Text value={heading}/></span>
+      <ul id={id} role="listbox" aria-label={t(listLabel)}>
         {options.map((option, index) => <li key={option} id={`${id}-${index}`}
           role="option" aria-selected={value === option}
           className={active === index ? 'is-active' : ''}

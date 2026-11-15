@@ -1,0 +1,75 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "upper-control-arm",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 7,
+  "components": [
+    {
+      "id": "bush-collars-large-eye",
+      "label": "Bush collars · large eye",
+      "category": "bearings-and-bushings",
+      "description": "Two black dished rings sit on each face of the large eye, one above and one below. They look like the flanged faces of the rubber bush that cushion the arm against its mount. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "bush-inner-sleeve-large-eye",
+      "label": "Bush inner sleeve · large eye",
+      "category": "bearings-and-bushings",
+      "description": "A short thick steel tube sits in the centre of the large eye. A sleeve like this carries the mounting bolt while the bush around it flexes. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "bush-outer-shell-large-eye",
+      "label": "Bush outer shell · large eye",
+      "category": "bearings-and-bushings",
+      "description": "A thin steel ring lines the inside of the large eye around the inner sleeve. Shells like this hold the rubber bush pressed into the arm. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "bush-small-eye",
+      "label": "Bush · small eye",
+      "category": "bearings-and-bushings",
+      "description": "A black rubber bush with a wide flared collar and a short spigot sits in the small eye at the other end of the arm. Bushes like this let the arm pivot while soaking up vibration. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0004",
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "control-arm-body",
+      "label": "Control arm body",
+      "category": "suspension",
+      "description": "This slim stainless steel arm has a large round eye at one end and a smaller eye with a short spigot at the other. An upper control arm like this locates the top of the wheel carrier and guides it as the suspension moves.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

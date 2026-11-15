@@ -1,0 +1,23 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "idler-pulley",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 3,
+  "components": [
+    {
+      "id": "idler-pulley",
+      "label": "Idler pulley",
+      "category": "accessory-drive",
+      "description": "This smooth black wheel has a central hex bolt and a threaded stud below it. An idler pulley guides the accessory drive belt round its path and keeps enough wrap on the other pulleys; it turns on an internal bearing that is not modelled separately.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0003"
+      ]
+    }
+  ]
+}

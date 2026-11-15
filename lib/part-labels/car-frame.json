@@ -1,0 +1,1139 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "car-frame",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 159,
+  "components": [
+    {
+      "id": "body-side-outer-panels",
+      "label": "Body side outer panels",
+      "category": "body-panels",
+      "description": "These two large panels form each whole side of the body, from the front pillar over the roof rail to the rear quarter, with the door openings. They give the car its side shape and carry the doors.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "boot-floor-pan",
+      "label": "Boot floor pan",
+      "category": "body-panels",
+      "description": "This deep tub with ribbed stampings forms the floor of the boot. It usually holds the spare wheel well and carries load in the boot.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0079"
+      ]
+    },
+    {
+      "id": "boot-floor-side-panels",
+      "label": "Boot floor side panels",
+      "category": "body-panels",
+      "description": "These two flat panels sit at the sides of the boot floor. They appear to fill in between the boot floor and the rear wheel arches. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0042",
+        "mesh01-island0044"
+      ]
+    },
+    {
+      "id": "boot-floor-surround-panel",
+      "label": "Boot floor surround panel",
+      "category": "body-panels",
+      "description": "This thin flat panel with a large curved cut-out sits around the boot floor at the rear. It appears to frame the spare wheel well and join it to the rear body sides. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0080"
+      ]
+    },
+    {
+      "id": "bulkhead-panel",
+      "label": "Bulkhead panel",
+      "category": "body-panels",
+      "description": "This tall wide panel with deep recesses separates the engine bay from the cabin. The bulkhead blocks heat and noise from the engine and carries pedals and dashboard mounts.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0018"
+      ]
+    },
+    {
+      "id": "front-floor-pans",
+      "label": "Front floor pans",
+      "category": "body-panels",
+      "description": "These two large stamped panels form the floor under the front seats on each side of the tunnel. They make up most of the cabin floor.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0020",
+        "mesh01-island0021"
+      ]
+    },
+    {
+      "id": "parcel-shelf-panel",
+      "label": "Parcel shelf panel",
+      "category": "body-panels",
+      "description": "This wide flat panel with two large round holes sits behind the rear seats under the rear window. It closes off the boot from the cabin and holds the rear speakers.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0082"
+      ]
+    },
+    {
+      "id": "rear-end-panel",
+      "label": "Rear end panel",
+      "category": "body-panels",
+      "description": "This wide panel closes the very back of the body below the boot opening. It ties the rear rails and quarter panels together and carries the boot latch area. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh02-island0050"
+      ]
+    },
+    {
+      "id": "rear-floor-panel",
+      "label": "Rear floor panel",
+      "category": "body-panels",
+      "description": "This panel with large stamped holes sits under the rear seats. It forms part of the floor pan between the cabin floor and the boot. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0045"
+      ]
+    },
+    {
+      "id": "rear-quarter-inner-panels",
+      "label": "Rear quarter inner panels",
+      "category": "body-panels",
+      "description": "These two shaped panels sit inside the rear corners of the body around the boot. They join the rear wheel arches, rear end and roof pillars. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0058",
+        "mesh01-island0059"
+      ]
+    },
+    {
+      "id": "rear-wheel-arches",
+      "label": "Rear wheel arches",
+      "category": "body-panels",
+      "description": "These two curved housings sit over the rear wheels. They close the rear wheel openings and carry the rear suspension tops.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh02-island0001",
+        "mesh02-island0002"
+      ]
+    },
+    {
+      "id": "bonnet-latch-bracket",
+      "label": "Bonnet latch bracket",
+      "category": "mounting-and-brackets",
+      "description": "This triangular bracket sits in the middle of the top of the radiator support. The bonnet latch usually mounts here so the bonnet can lock shut. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0010"
+      ]
+    },
+    {
+      "id": "bulkhead-corner-brackets",
+      "label": "Bulkhead corner brackets",
+      "category": "mounting-and-brackets",
+      "description": "These two shaped brackets sit at the lower corners of the bulkhead. They likely brace the bulkhead to the front rails. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0011",
+        "mesh02-island0020"
+      ]
+    },
+    {
+      "id": "cowl-mounting-tabs",
+      "label": "Cowl mounting tabs",
+      "category": "mounting-and-brackets",
+      "description": "These two small flat tabs with holes sit at the cowl. They likely hold the wiper or cowl trim mounts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0075",
+        "mesh01-island0077"
+      ]
+    },
+    {
+      "id": "cowl-side-brackets",
+      "label": "Cowl side brackets",
+      "category": "mounting-and-brackets",
+      "description": "These two small shaped brackets sit at the ends of the cowl near the front pillars. They join the cowl to the body sides. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0076",
+        "mesh01-island0078"
+      ]
+    },
+    {
+      "id": "floor-bracket-centre",
+      "label": "Floor bracket · centre",
+      "category": "mounting-and-brackets",
+      "description": "This small bent bracket sits on the floor near the middle of the cabin. It likely carries a seat, console or trim mount. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0017"
+      ]
+    },
+    {
+      "id": "front-end-vertical-brackets",
+      "label": "Front end vertical brackets",
+      "category": "mounting-and-brackets",
+      "description": "These upright brackets sit just behind the front bumper beam. They likely hold the bumper cover or radiator support to the rails. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh03-island0015",
+        "mesh03-island0017",
+        "mesh03-island0018",
+        "mesh03-island0020"
+      ]
+    },
+    {
+      "id": "lower-front-gussets",
+      "label": "Lower front gussets",
+      "category": "mounting-and-brackets",
+      "description": "These two triangular gussets sit low at the front of the body. They likely brace a subframe or bumper mount. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh03-island0003",
+        "mesh03-island0007"
+      ]
+    },
+    {
+      "id": "lower-front-mount-brackets",
+      "label": "Lower front mount brackets",
+      "category": "mounting-and-brackets",
+      "description": "These two shaped brackets sit low at the front of the body. They likely carry a subframe or radiator mount. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh03-island0002",
+        "mesh03-island0006"
+      ]
+    },
+    {
+      "id": "lower-front-stiffener-plates",
+      "label": "Lower front stiffener plates",
+      "category": "mounting-and-brackets",
+      "description": "These four small bent plates sit low at the front of the body. They likely stiffen a lower bracket. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh03-island0004",
+        "mesh03-island0005",
+        "mesh03-island0008",
+        "mesh03-island0009"
+      ]
+    },
+    {
+      "id": "lower-front-uprights",
+      "label": "Lower front uprights",
+      "category": "mounting-and-brackets",
+      "description": "These two upright brackets sit low at the front of the body. They likely join the lower crossbar to the rails. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh03-island0012",
+        "mesh03-island0014"
+      ]
+    },
+    {
+      "id": "radiator-support-corner-brackets",
+      "label": "Radiator support corner brackets",
+      "category": "mounting-and-brackets",
+      "description": "These two box-shaped brackets sit at the upper corners of the radiator support. They likely carry headlamp or radiator mounts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0016",
+        "mesh03-island0019"
+      ]
+    },
+    {
+      "id": "rear-floor-brackets",
+      "label": "Rear floor brackets",
+      "category": "mounting-and-brackets",
+      "description": "These two small shaped brackets sit on the rear floor. They likely carry seat or trim mounts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0063",
+        "mesh01-island0064"
+      ]
+    },
+    {
+      "id": "seat-anchor-brackets",
+      "label": "Seat anchor brackets",
+      "category": "mounting-and-brackets",
+      "description": "These two shaped brackets with a bolt hole sit on the floor near the rear seats. They likely anchor a seat or seat belt. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0027",
+        "mesh02-island0034"
+      ]
+    },
+    {
+      "id": "small-brackets-front-end",
+      "label": "Small brackets · front end",
+      "category": "mounting-and-brackets",
+      "description": "These small bent brackets sit near the front strut towers and front rails. They likely hold wiring, pipes or other parts to the front structure. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0009",
+        "mesh01-island0011",
+        "mesh02-island0046",
+        "mesh02-island0048"
+      ]
+    },
+    {
+      "id": "tunnel-bracket-centre",
+      "label": "Tunnel bracket · centre",
+      "category": "mounting-and-brackets",
+      "description": "This flat bracket with bolt holes sits on the floor tunnel near the middle of the cabin. It likely carries a console, shifter or exhaust mount. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0016"
+      ]
+    },
+    {
+      "id": "tunnel-bracket-front",
+      "label": "Tunnel bracket · front",
+      "category": "mounting-and-brackets",
+      "description": "This small bracket with two holes sits on the tunnel just ahead of the cabin centre. It likely carries a console or shifter mount. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0013"
+      ]
+    },
+    {
+      "id": "tunnel-front-brackets",
+      "label": "Tunnel front brackets",
+      "category": "mounting-and-brackets",
+      "description": "These two bridge-shaped brackets sit at the front of the tunnel near the bulkhead. They likely carry a pipe, cable or shifter mount. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0014",
+        "mesh02-island0021"
+      ]
+    },
+    {
+      "id": "u-brackets-front-bumper",
+      "label": "U-brackets · front bumper",
+      "category": "mounting-and-brackets",
+      "description": "These small U-shaped brackets sit at the front of the body near the bumper beam. They likely hold the bumper cover or lamps. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh03-island0024",
+        "mesh03-island0025",
+        "mesh03-island0026",
+        "mesh03-island0027"
+      ]
+    },
+    {
+      "id": "body-side-inner-frames",
+      "label": "Body side inner frames",
+      "category": "structure-and-frame",
+      "description": "These two large frames sit just inside the outer body sides and follow the pillars, roof rails and sills. They stiffen the side structure around the door openings. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh02-island0007",
+        "mesh02-island0008"
+      ]
+    },
+    {
+      "id": "boot-floor-edge-strips",
+      "label": "Boot floor edge strips",
+      "category": "structure-and-frame",
+      "description": "These two thin curved strips sit along the edges of the boot floor. They appear to close or stiffen the boot floor edges. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0066",
+        "mesh01-island0067"
+      ]
+    },
+    {
+      "id": "bulkhead-lower-crossmember",
+      "label": "Bulkhead lower crossmember",
+      "category": "structure-and-frame",
+      "description": "This angular member runs across the lower part of the bulkhead between the engine bay and the cabin. It stiffens the base of the bulkhead where it meets the floor. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0019"
+      ]
+    },
+    {
+      "id": "bulkhead-side-braces",
+      "label": "Bulkhead side braces",
+      "category": "structure-and-frame",
+      "description": "These two bent braces run up the sides of the bulkhead. They stiffen the joint between the bulkhead and the body sides. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0022",
+        "mesh01-island0024"
+      ]
+    },
+    {
+      "id": "centre-floor-gussets",
+      "label": "Centre floor gussets",
+      "category": "structure-and-frame",
+      "description": "These two shaped gussets sit on the floor near the centre of the cabin. They likely brace the floor where crossmembers join. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0029",
+        "mesh01-island0036"
+      ]
+    },
+    {
+      "id": "cowl-crossmember",
+      "label": "Cowl crossmember",
+      "category": "structure-and-frame",
+      "description": "This narrow shaped member runs across the top of the bulkhead behind the cowl panel. It stiffens the upper bulkhead across the width of the car. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0049"
+      ]
+    },
+    {
+      "id": "cowl-panel",
+      "label": "Cowl panel",
+      "category": "structure-and-frame",
+      "description": "This curved panel runs across the body just in front of the windscreen base. The cowl carries the windscreen's lower edge and stiffens the top of the bulkhead. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0070"
+      ]
+    },
+    {
+      "id": "cowl-reinforcement-strip",
+      "label": "Cowl reinforcement strip",
+      "category": "structure-and-frame",
+      "description": "This thin strip runs across the body at the top of the cowl. It appears to stiffen the edge where the windscreen sits. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0074"
+      ]
+    },
+    {
+      "id": "crash-boxes",
+      "label": "Crash boxes",
+      "category": "structure-and-frame",
+      "description": "These short box sections sit behind each end of the front bumper beam. Crash boxes crumple in a low-speed impact to protect the front rails. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh02-island0040",
+        "mesh02-island0041"
+      ]
+    },
+    {
+      "id": "fender-brace-rod",
+      "label": "Fender brace rod",
+      "category": "structure-and-frame",
+      "description": "This thin diagonal rod runs from the strut tower area toward the front of the engine bay. It braces the tower against the front structure. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0084"
+      ]
+    },
+    {
+      "id": "floor-crossmember-boot",
+      "label": "Floor crossmember · boot",
+      "category": "structure-and-frame",
+      "description": "This narrow member runs across the floor at the rear, under the boot area. It ties the rear rails together. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0062"
+      ]
+    },
+    {
+      "id": "floor-crossmember-rear",
+      "label": "Floor crossmember · rear",
+      "category": "structure-and-frame",
+      "description": "This steel member runs across the floor behind the rear seat area. It ties the two rear rails together and supports the rear floor. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0036"
+      ]
+    },
+    {
+      "id": "floor-rail-stiffeners",
+      "label": "Floor rail stiffeners",
+      "category": "structure-and-frame",
+      "description": "These two shaped strips run front to back under the front floor, near the centre. They reinforce the floor where it meets the tunnel and rails. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0031",
+        "mesh01-island0038"
+      ]
+    },
+    {
+      "id": "floor-side-gussets",
+      "label": "Floor side gussets",
+      "category": "structure-and-frame",
+      "description": "These two shaped gussets sit on the floor near the middle pillars. They likely brace the floor-to-sill joint. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0030",
+        "mesh01-island0037"
+      ]
+    },
+    {
+      "id": "floor-stiffener-strips",
+      "label": "Floor stiffener strips",
+      "category": "structure-and-frame",
+      "description": "These two thin strips run front to back along the front floor. They stiffen the floor between the crossmembers. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0028",
+        "mesh01-island0040"
+      ]
+    },
+    {
+      "id": "floor-tunnel-reinforcement",
+      "label": "Floor tunnel reinforcement",
+      "category": "structure-and-frame",
+      "description": "This long steel member runs front to back along the centre of the floor. It stiffens the central tunnel that runs down the middle of the cabin floor. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0012"
+      ]
+    },
+    {
+      "id": "front-apron-upper-rails",
+      "label": "Front apron upper rails",
+      "category": "structure-and-frame",
+      "description": "These two long rails run along the upper edge of the engine bay on each side. They tie the front end back to the front pillars. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0045",
+        "mesh02-island0047"
+      ]
+    },
+    {
+      "id": "front-bumper-beam",
+      "label": "Front bumper beam",
+      "category": "structure-and-frame",
+      "description": "These curved aluminium beams run across the very front of the body, ahead of the radiator opening. A bumper beam spreads the force of a frontal impact into the front rails. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh03-island0021",
+        "mesh03-island0022"
+      ]
+    },
+    {
+      "id": "front-frame-rails",
+      "label": "Front frame rails",
+      "category": "structure-and-frame",
+      "description": "These long members run front to back on each side of the engine bay, low down. Front rails carry the engine and front suspension and absorb frontal impacts.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh02-island0003",
+        "mesh02-island0004",
+        "mesh02-island0005",
+        "mesh02-island0006"
+      ]
+    },
+    {
+      "id": "front-lower-crossbar",
+      "label": "Front lower crossbar",
+      "category": "structure-and-frame",
+      "description": "This low curved bar runs across the bottom of the front end below the bumper beam. Bars like this stiffen the lower front and give support to the bumper and undertray. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0023"
+      ]
+    },
+    {
+      "id": "front-rail-extensions",
+      "label": "Front rail extensions",
+      "category": "structure-and-frame",
+      "description": "These two shaped panels sit where the front rails meet the floor and bulkhead. They carry rail loads into the floor structure. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0007",
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "front-strut-towers",
+      "label": "Front strut towers",
+      "category": "structure-and-frame",
+      "description": "These box-shaped housings with a top opening rise inside the engine bay at each front corner. The front suspension struts mount into them, so they carry the suspension loads into the body.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "cp-0-6",
+        "mesh01-island0015"
+      ]
+    },
+    {
+      "id": "front-upper-cross-rail",
+      "label": "Front upper cross rail",
+      "category": "structure-and-frame",
+      "description": "This long U-shaped rail runs across the top of the front end and bends back at both ends. It ties the top of the radiator support to the front body structure. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0044"
+      ]
+    },
+    {
+      "id": "front-wheel-arch-aprons",
+      "label": "Front wheel arch aprons",
+      "category": "structure-and-frame",
+      "description": "These long shaped panels run along each side of the engine bay above the front wheels. They form the inner fender aprons that tie the front end back to the pillars. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "hinge-pillar-reinforcements",
+      "label": "Hinge pillar reinforcements",
+      "category": "structure-and-frame",
+      "description": "These two shaped plates with holes sit at the base of the front pillars. Front door hinges usually bolt to this area. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0042",
+        "mesh02-island0043"
+      ]
+    },
+    {
+      "id": "lower-front-rail-extensions",
+      "label": "Lower front rail extensions",
+      "category": "structure-and-frame",
+      "description": "These two short channel sections sit low at the front, ahead of the front rails. They likely carry the lower bumper or crossbar. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh03-island0011",
+        "mesh03-island0013"
+      ]
+    },
+    {
+      "id": "radiator-support-crossbar",
+      "label": "Radiator support crossbar",
+      "category": "structure-and-frame",
+      "description": "This thin bent bar runs across the front of the body behind the bumper beam. It appears to form part of the frame that holds the radiator and lamps. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0001"
+      ]
+    },
+    {
+      "id": "radiator-support-side-members",
+      "label": "Radiator support side members",
+      "category": "structure-and-frame",
+      "description": "These upright members sit at the sides of the radiator opening at the front. They form the sides of the frame that holds the radiator. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0013",
+        "mesh01-island0014",
+        "mesh01-island0016",
+        "mesh01-island0017"
+      ]
+    },
+    {
+      "id": "rear-corner-gussets",
+      "label": "Rear corner gussets",
+      "category": "structure-and-frame",
+      "description": "These two small shaped brackets sit high at the rear corners of the body. They likely brace the joint between the rear pillars and the rear end. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0060",
+        "mesh01-island0061"
+      ]
+    },
+    {
+      "id": "rear-end-crossmember-upper",
+      "label": "Rear end crossmember · upper",
+      "category": "structure-and-frame",
+      "description": "This curved member runs across the rear of the body above the rear end panel. It stiffens the lower edge of the boot opening. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0023"
+      ]
+    },
+    {
+      "id": "rear-floor-side-rails",
+      "label": "Rear floor side rails",
+      "category": "structure-and-frame",
+      "description": "These two long shaped members run along the sides of the rear floor toward the rear wheel arches. They stiffen the rear floor edges. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0041",
+        "mesh01-island0043"
+      ]
+    },
+    {
+      "id": "rear-frame-rails",
+      "label": "Rear frame rails",
+      "category": "structure-and-frame",
+      "description": "These two long members run front to back under the rear of the body. Rear rails carry the rear suspension mounts and absorb rear-impact loads.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh02-island0038",
+        "mesh02-island0039"
+      ]
+    },
+    {
+      "id": "rear-pillar-inner-braces",
+      "label": "Rear pillar inner braces",
+      "category": "structure-and-frame",
+      "description": "These two thin bent braces run down inside the rear pillars. They stiffen the pillars behind the rear doors. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0056",
+        "mesh01-island0057"
+      ]
+    },
+    {
+      "id": "rear-pillar-lower-reinforcements",
+      "label": "Rear pillar lower reinforcements",
+      "category": "structure-and-frame",
+      "description": "These two shaped members sit at the base of the rear pillars, above the rear wheel arches. They tie the pillars to the wheel arches. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0052",
+        "mesh01-island0053"
+      ]
+    },
+    {
+      "id": "rear-seat-crossmember",
+      "label": "Rear seat crossmember",
+      "category": "structure-and-frame",
+      "description": "These steel members run across the floor in front of the rear seats. A crossmember like this ties the two sides of the floor together and carries seat mounts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-2-15",
+        "mesh02-island0037"
+      ]
+    },
+    {
+      "id": "rear-shock-mount-brackets",
+      "label": "Rear shock mount brackets",
+      "category": "structure-and-frame",
+      "description": "These two shaped brackets with a large opening sit inside the rear wheel arches. The rear shock absorbers likely mount to them. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0046",
+        "mesh01-island0049"
+      ]
+    },
+    {
+      "id": "rear-shock-mount-gussets",
+      "label": "Rear shock mount gussets",
+      "category": "structure-and-frame",
+      "description": "These four small curved gussets sit next to the rear shock mount brackets. They brace the mounts to the wheel arches. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0047",
+        "mesh01-island0048",
+        "mesh01-island0050",
+        "mesh01-island0051"
+      ]
+    },
+    {
+      "id": "rear-upper-crossmember",
+      "label": "Rear upper crossmember",
+      "category": "structure-and-frame",
+      "description": "This shaped member runs across the rear of the body above the boot, behind the parcel shelf. It ties the rear pillars together and frames the boot opening. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0065"
+      ]
+    },
+    {
+      "id": "rear-wheel-arch-reinforcements",
+      "label": "Rear wheel arch reinforcements",
+      "category": "structure-and-frame",
+      "description": "These two arched strips follow the curve of the rear wheel openings. They stiffen the edge of each rear wheel arch. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0054",
+        "mesh01-island0055"
+      ]
+    },
+    {
+      "id": "roof-crossmembers",
+      "label": "Roof crossmembers",
+      "category": "structure-and-frame",
+      "description": "These curved bows run across the roof between the two roof rails. They stiffen the roof and help it resist crushing.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0071",
+        "mesh01-island0072",
+        "mesh01-island0073",
+        "mesh01-island0081"
+      ]
+    },
+    {
+      "id": "seat-mounting-crossmembers",
+      "label": "Seat mounting crossmembers",
+      "category": "structure-and-frame",
+      "description": "These hat-shaped steel members run across the cabin floor at the front seat positions. Crossmembers like this carry the front seat mounts and stiffen the floor against side impacts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0029",
+        "mesh02-island0030"
+      ]
+    },
+    {
+      "id": "seat-mounting-rails",
+      "label": "Seat mounting rails",
+      "category": "structure-and-frame",
+      "description": "These short channel rails with holes run across the cabin floor at the seat positions. Seats bolt to rails like these. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0026",
+        "mesh01-island0027",
+        "mesh01-island0033",
+        "mesh01-island0034"
+      ]
+    },
+    {
+      "id": "seat-rail-stiffeners",
+      "label": "Seat rail stiffeners",
+      "category": "structure-and-frame",
+      "description": "These two thin strips run across the floor next to the seat mounting rails. They appear to stiffen the rails. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0032",
+        "mesh01-island0035"
+      ]
+    },
+    {
+      "id": "sill-inner-reinforcements-rear",
+      "label": "Sill inner reinforcements · rear",
+      "category": "structure-and-frame",
+      "description": "These two shaped members sit along the inside of the sills under the rear doors. They stiffen the sills where the rear floor meets them. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0068",
+        "mesh01-island0069"
+      ]
+    },
+    {
+      "id": "sill-lower-strips",
+      "label": "Sill lower strips",
+      "category": "structure-and-frame",
+      "description": "These two long thin strips run along the bottom of the body sides. They appear to close the lower edge of the sills. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0003",
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "sill-reinforcements",
+      "label": "Sill reinforcements",
+      "category": "structure-and-frame",
+      "description": "These two long thin strips run along the inside of each side sill at floor level. They stiffen the sills, the strong beams below the door openings. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0023",
+        "mesh01-island0025"
+      ]
+    },
+    {
+      "id": "strut-tower-top-plates",
+      "label": "Strut tower top plates",
+      "category": "structure-and-frame",
+      "description": "These two domed plates with a central hole cap the front strut towers. The top of each suspension strut bolts through them.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0039",
+        "mesh01-island0083"
+      ]
+    },
+    {
+      "id": "tunnel-side-reinforcements",
+      "label": "Tunnel side reinforcements",
+      "category": "structure-and-frame",
+      "description": "These two long members run along each side of the floor tunnel. They stiffen the tunnel edges. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0009",
+        "mesh02-island0018"
+      ]
+    },
+    {
+      "id": "tunnel-top-reinforcements",
+      "label": "Tunnel top reinforcements",
+      "category": "structure-and-frame",
+      "description": "These two long members run along the top of the front floor tunnel. They stiffen the tunnel near the bulkhead. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0010",
+        "mesh02-island0019"
+      ]
+    },
+    {
+      "id": "underfloor-rails-front",
+      "label": "Underfloor rails · front",
+      "category": "structure-and-frame",
+      "description": "These two long members run front to back under the front floor. They continue the front rails under the cabin. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0024",
+        "mesh02-island0031"
+      ]
+    },
+    {
+      "id": "underfloor-rails-middle",
+      "label": "Underfloor rails · middle",
+      "category": "structure-and-frame",
+      "description": "These two long members with holes run front to back under the middle of the floor. They stiffen the floor and carry underbody mounts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0025",
+        "mesh02-island0032"
+      ]
+    },
+    {
+      "id": "underfloor-seat-mount-reinforcements",
+      "label": "Underfloor seat-mount reinforcements",
+      "category": "structure-and-frame",
+      "description": "These short channel sections sit under the front floor at the seat positions. They likely reinforce the floor where the seat mounts attach. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0026",
+        "mesh02-island0028",
+        "mesh02-island0033",
+        "mesh02-island0035"
+      ]
+    }
+  ]
+}

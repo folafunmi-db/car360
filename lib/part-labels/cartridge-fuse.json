@@ -1,0 +1,49 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "cartridge-fuse",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 5,
+  "components": [
+    {
+      "id": "bolt-on-blade-terminals",
+      "label": "Bolt-on blade terminals",
+      "category": "electrical-and-wiring",
+      "description": "These two flat tabs, each with a round bolt hole, stick out from either end of the fuse. They bolt to the circuit and carry current into and out of the fuse.",
+      "source": "fuse",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "end-caps",
+      "label": "End caps",
+      "category": "electrical-and-wiring",
+      "description": "These two short metal caps close each end of the fuse barrel and join it to the blade terminals. They make the electrical connection between the terminals and the fuse element inside.",
+      "source": "fuse",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0004",
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "fuse-body",
+      "label": "Fuse body",
+      "category": "electrical-and-wiring",
+      "description": "This cylindrical barrel forms the middle of the cartridge fuse between the two end caps. It insulates and encloses the fuse element, which melts to break the circuit when too much current flows.",
+      "source": "fuse",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

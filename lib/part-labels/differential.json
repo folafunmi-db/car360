@@ -1,0 +1,115 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "differential",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 11,
+  "components": [
+    {
+      "id": "input-flange",
+      "label": "Input flange",
+      "category": "drivetrain",
+      "description": "This bolted flange with a ring of holes sits on the narrow nose of the housing. The propeller shaft bolts to it to drive the pinion.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "output-flange-centre-caps",
+      "label": "Output flange centre caps",
+      "category": "drivetrain",
+      "description": "These small round caps sit in the centre of each side output flange. They close or retain the end of the output shaft. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0010",
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "output-flanges",
+      "label": "Output flanges",
+      "category": "drivetrain",
+      "description": "These round flanges with bolt holes stick out of each side of the housing. The drive shafts to the wheels bolt to them.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0008",
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "pinion-nut",
+      "label": "Pinion nut",
+      "category": "fasteners",
+      "description": "This short round piece sits in the centre of the input flange. It is the nut that holds the flange onto the pinion shaft. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "differential-housing",
+      "label": "Differential housing",
+      "category": "housings-and-casings",
+      "description": "This large black cast case tapers from the wide rear cover face to the narrow pinion nose and carries round bosses on each side for the output flanges. It holds the gear set and the oil; the gears inside are not modelled as separate pieces.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "rear-cover",
+      "label": "Rear cover",
+      "category": "housings-and-casings",
+      "description": "This bolted aluminium plate with ribs and bosses closes the wide back face of the housing. A cover like this gives access to the gear set and holds the fill or vent fittings.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "fill-and-drain-plugs",
+      "label": "Fill and drain plugs",
+      "category": "lubrication",
+      "description": "These hex plugs with a round cap sit on the rear cover and housing. Plugs like these fill and drain the differential oil. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0005",
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "pinion-seal-shield",
+      "label": "Pinion seal shield",
+      "category": "seals-and-gaskets",
+      "description": "This round dished plate sits on the pinion nose, just behind the input flange. A shield like this guards the pinion seal from dirt. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    }
+  ]
+}

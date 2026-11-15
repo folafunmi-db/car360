@@ -1,0 +1,151 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "washer-reservoir",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 35,
+  "components": [
+    {
+      "id": "pump-electrical-connector",
+      "label": "Pump electrical connector",
+      "category": "electrical-and-wiring",
+      "description": "This small red socket with a boxy latch sits on the side of the washer pump. A wiring plug clips into it to give the pump power.",
+      "source": "washer",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "pump-end-cap-lower",
+      "label": "Pump end cap · lower",
+      "category": "electrical-and-wiring",
+      "description": "This flat black disc with a spoked pattern sits at the bottom end of the washer pump. It appears to close the lower end of the pump body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "washer",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "pump-end-cap-upper",
+      "label": "Pump end cap · upper",
+      "category": "electrical-and-wiring",
+      "description": "This flat black disc with a raised centre sits at the upper end of the washer pump, where it meets the tank. It appears to cap or seal that end of the pump body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "washer",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "pump-terminal-tabs",
+      "label": "Pump terminal tabs",
+      "category": "electrical-and-wiring",
+      "description": "These two small flat metal tabs with holes sit inside the pump connector. They carry current from the wiring plug into the washer pump.",
+      "source": "washer",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "washer-pump-exterior",
+      "label": "Washer pump exterior",
+      "category": "electrical-and-wiring",
+      "description": "This small black cylindrical pump body with a side outlet spout sits low on the tank. An electric pump like this pushes fluid up to the washer jets when the driver works the washer switch.",
+      "source": "washer",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "embossed-lettering-label-panel",
+      "label": "Embossed lettering · label panel",
+      "category": "housings-and-casings",
+      "description": "These thin raised letters sit on the moulded label panel on the side of the washer tank. They spell out text such as a fluid or warning marking rather than forming a working part. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "washer",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0009",
+        "mesh01-island0010",
+        "mesh01-island0011",
+        "mesh01-island0012",
+        "mesh01-island0013",
+        "mesh01-island0014",
+        "mesh01-island0015",
+        "mesh01-island0016",
+        "mesh01-island0017",
+        "mesh01-island0018",
+        "mesh01-island0019",
+        "mesh01-island0020",
+        "mesh01-island0021",
+        "mesh01-island0022",
+        "mesh01-island0023",
+        "mesh01-island0024",
+        "mesh01-island0025",
+        "mesh01-island0026",
+        "mesh01-island0027",
+        "mesh01-island0028",
+        "mesh01-island0029",
+        "mesh01-island0030",
+        "mesh01-island0031",
+        "mesh01-island0032",
+        "mesh01-island0033",
+        "mesh01-island0034"
+      ]
+    },
+    {
+      "id": "moulded-label-panel",
+      "label": "Moulded label panel",
+      "category": "housings-and-casings",
+      "description": "This raised flat panel stands out on one side of the washer tank and carries embossed lettering. It is moulded as part of the tank surface for markings. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "washer",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0035"
+      ]
+    },
+    {
+      "id": "washer-filler-cap",
+      "label": "Washer filler cap",
+      "category": "housings-and-casings",
+      "description": "This round red cap with a tether loop and a washer symbol closes the filler neck on top of the tank. It keeps fluid in and dirt out and is opened to top up the washer fluid.",
+      "source": "washer",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "washer-fluid-tank",
+      "label": "Washer fluid tank",
+      "category": "housings-and-casings",
+      "description": "This upright plastic tank holds the windscreen washer fluid. It has a filler neck on top and a socket at the bottom where the pump fits.",
+      "source": "washer",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

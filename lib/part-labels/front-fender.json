@@ -1,0 +1,21 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "front-fender",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 1,
+  "components": [
+    {
+      "id": "front-wing-fender",
+      "label": "Front wing / fender",
+      "category": "body-panels",
+      "description": "This panel encloses the body area beside the front wheel. The curved wheel opening provides clearance around the wheel.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

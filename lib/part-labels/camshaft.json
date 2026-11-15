@@ -1,0 +1,36 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "camshaft",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 4,
+  "components": [
+    {
+      "id": "camshaft-body-and-lobes",
+      "label": "Camshaft body and lobes",
+      "category": "valve-train-covers",
+      "description": "The long brushed-steel shaft carries a row of egg-shaped cam lobes and round bearing journals. As it turns, each lobe opens a valve at the right moment in the engine cycle. The lobes and journals are one connected piece in this model.",
+      "source": "cam",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "camshaft-drive-gear",
+      "label": "Camshaft drive gear",
+      "category": "valve-train-covers",
+      "description": "A helically toothed gear with a flanged hub and a thin ring sits on one end of the camshaft. A gear here takes drive from the crankshaft so the camshaft turns in time with the engine. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cam",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004"
+      ]
+    }
+  ]
+}

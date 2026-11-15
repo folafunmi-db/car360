@@ -1,0 +1,164 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "drive-shaft",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 24,
+  "components": [
+    {
+      "id": "centre-support-bearing",
+      "label": "Centre support bearing",
+      "category": "bearings-and-bushings",
+      "description": "This round rubber-and-steel ring sits inside the centre bracket. It supports the middle of the shaft and soaks up vibration.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "universal-joint-bearing-caps",
+      "label": "Universal joint bearing caps",
+      "category": "bearings-and-bushings",
+      "description": "These two round caps sit on the ends of the joint cross arms. They hold the needle bearings in which the cross turns.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0003",
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "drive-shaft-half-with-yoke",
+      "label": "Drive shaft half with yoke",
+      "category": "drivetrain",
+      "description": "This long black tube has a round flange at its outer end and a forked yoke at its inner end near the middle of the shaft. It carries engine torque along the car, and the yoke holds one side of the universal joint. The source names this mesh \"yoke\"; the split into halves follows the model's pieces.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh02-island0001",
+        "mesh02-island0002",
+        "mesh02-island0003",
+        "mesh02-island0004",
+        "mesh02-island0005",
+        "mesh02-island0006"
+      ]
+    },
+    {
+      "id": "end-coupling-flange",
+      "label": "End coupling flange",
+      "category": "drivetrain",
+      "description": "This round flange with a bolt circle sits at the far end of the shaft. It bolts to the axle or gearbox output.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0015"
+      ]
+    },
+    {
+      "id": "grooved-collars-end",
+      "label": "Grooved collars · end",
+      "category": "drivetrain",
+      "description": "These two grooved rings sit near the end fitting of the tube. They likely carry a seal or dust boot. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0011",
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "shaft-sleeve-centre",
+      "label": "Shaft sleeve · centre",
+      "category": "drivetrain",
+      "description": "This short tube sits next to the centre bearing. It likely forms the shaft spigot through the bearing. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0017"
+      ]
+    },
+    {
+      "id": "shaft-tube-second-half",
+      "label": "Shaft tube · second half",
+      "category": "drivetrain",
+      "description": "This long black tube runs from the centre joint to the flange at the far end. It carries engine torque along the car.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0016"
+      ]
+    },
+    {
+      "id": "tube-end-fitting",
+      "label": "Tube end fitting",
+      "category": "drivetrain",
+      "description": "This flared fitting sits near the far end of the tube. It joins the tube to the end flange. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "universal-joint-cross",
+      "label": "Universal joint cross",
+      "category": "drivetrain",
+      "description": "This cross-shaped joint sits in the middle of the shaft between the yokes. It lets the two shaft halves turn together at an angle.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0006",
+        "mesh01-island0008",
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "universal-joint-yoke",
+      "label": "Universal joint yoke",
+      "category": "drivetrain",
+      "description": "This forked yoke sits at the centre of the shaft. It holds two arms of the universal joint cross.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0018"
+      ]
+    },
+    {
+      "id": "centre-bearing-bracket",
+      "label": "Centre bearing bracket",
+      "category": "mounting-and-brackets",
+      "description": "This bent strap with bolt holes sits round the shaft near the middle. It holds the centre support bearing to the car's floor.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    }
+  ]
+}

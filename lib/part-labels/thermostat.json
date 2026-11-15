@@ -1,0 +1,190 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "thermostat",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 14,
+  "components": [
+    {
+      "id": "bypass-valve-disc",
+      "label": "Bypass valve disc",
+      "category": "cooling",
+      "description": "This small dished disc sits at the very bottom of the thermostat. It likely opens or closes the bypass passage as the element moves. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "bypass-valve-spring",
+      "label": "Bypass valve spring",
+      "category": "cooling",
+      "description": "This small coil spring sits near the bottom of the thermostat under the bypass disc. It holds the bypass valve against its seat.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "element-stem-lower",
+      "label": "Element stem · lower",
+      "category": "cooling",
+      "description": "This small black cylinder sits at the bottom of the element near the bypass disc. It likely guides the bypass valve. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "housing-flange-with-bridge",
+      "label": "Housing flange with bridge",
+      "category": "cooling",
+      "description": "This round aluminium flange carries a raised bridge across the top. It holds the thermostat in place and anchors the top of the wax element.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "lower-spring-frame",
+      "label": "Lower spring frame",
+      "category": "cooling",
+      "description": "This U-shaped strap with a ring at the bottom hangs from the flange. It carries the lower end of the main spring and the bypass valve.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "main-valve-disc",
+      "label": "Main valve disc",
+      "category": "cooling",
+      "description": "This gold disc sits under the flange opening. It lifts off its seat to let coolant through to the radiator as the engine warms.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "main-valve-spring",
+      "label": "Main valve spring",
+      "category": "cooling",
+      "description": "This large coil spring sits between the main valve and the lower frame. It closes the valve again as the coolant cools.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "piston-guide-top",
+      "label": "Piston guide · top",
+      "category": "cooling",
+      "description": "This small gold flared sleeve sits under the bridge at the top. It likely guides the element piston against the bridge. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "spring-seat-washer",
+      "label": "Spring seat washer",
+      "category": "cooling",
+      "description": "This flat black washer sits low in the frame under the main spring. It likely seats the spring. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "valve-seat-ring",
+      "label": "Valve seat ring",
+      "category": "cooling",
+      "description": "This flat black ring with small tabs sits just under the flange round the valve opening. It likely forms the seal the main valve closes against. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "wax-element-cup",
+      "label": "Wax element cup",
+      "category": "cooling",
+      "description": "This thin gold cylinder sits in the middle of the thermostat inside the main spring. The wax inside expands with heat and pushes the valve open.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "retaining-ring-bottom",
+      "label": "Retaining ring · bottom",
+      "category": "fasteners",
+      "description": "This small black ring sits at the very bottom of the thermostat. It likely holds the bypass disc in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "flange-sealing-ring",
+      "label": "Flange sealing ring",
+      "category": "seals-and-gaskets",
+      "description": "This black rubber ring sits round the rim of the thermostat flange. It seals the thermostat in its housing so coolant cannot bypass it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "lower-seal-ring",
+      "label": "Lower seal ring",
+      "category": "seals-and-gaskets",
+      "description": "This thin black ring sits inside the spring frame round the element. It likely seals or guides the element. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    }
+  ]
+}

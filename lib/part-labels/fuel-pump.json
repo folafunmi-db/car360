@@ -1,0 +1,276 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "fuel-pump",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 28,
+  "components": [
+    {
+      "id": "connector-latch",
+      "label": "Connector latch",
+      "category": "electrical-and-wiring",
+      "description": "This small black Y-shaped clip sits on the connector plug. It likely locks the plug to its mating socket. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0015"
+      ]
+    },
+    {
+      "id": "insulator-plate-outlet-end",
+      "label": "Insulator plate · outlet end",
+      "category": "electrical-and-wiring",
+      "description": "This thin black half-disc sits against the outlet end of the pump. It likely insulates the terminals from the metal end. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "power-leads",
+      "label": "Power leads",
+      "category": "electrical-and-wiring",
+      "description": "These two long black wires loop away from the outlet end of the pump to a plug. They carry battery power to the pump motor.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0020",
+        "mesh01-island0021"
+      ]
+    },
+    {
+      "id": "terminal-block-outlet-end",
+      "label": "Terminal block · outlet end",
+      "category": "electrical-and-wiring",
+      "description": "This small steel block sits on the outlet end of the pump. It likely carries a power terminal. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0028"
+      ]
+    },
+    {
+      "id": "terminal-cover-lid-outlet-end",
+      "label": "Terminal cover lid · outlet end",
+      "category": "electrical-and-wiring",
+      "description": "This flat black tab sits beside the terminal cover on the outlet end. It likely closes the cover. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "terminal-cover-outlet-end",
+      "label": "Terminal cover · outlet end",
+      "category": "electrical-and-wiring",
+      "description": "This small black hood sits over a terminal on the outlet end. It shields the live connection. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "wire-entry-sleeve-plug",
+      "label": "Wire entry sleeve · plug",
+      "category": "electrical-and-wiring",
+      "description": "This short black tube sits where a lead enters the connector plug. It likely guides and seals the wire. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "wire-entry-sleeves-plug",
+      "label": "Wire entry sleeves · plug",
+      "category": "electrical-and-wiring",
+      "description": "These two short tubes sit where the leads enter the connector plug. They likely guide and seal the wires. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0017",
+        "mesh01-island0018"
+      ]
+    },
+    {
+      "id": "wire-grommet",
+      "label": "Wire grommet",
+      "category": "electrical-and-wiring",
+      "description": "This black stepped rubber boot sits on the power leads near the middle of the pump. It seals and protects the wires where they pass through. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "wiring-connector-plug",
+      "label": "Wiring connector plug",
+      "category": "electrical-and-wiring",
+      "description": "This black moulded plug sits at the end of the power leads. It joins the pump to the vehicle wiring harness.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "cp-0-6",
+        "mesh01-island0010",
+        "mesh01-island0011",
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "cable-ties",
+      "label": "Cable ties",
+      "category": "fasteners",
+      "description": "These white plastic straps wrap round the power leads. They bundle the wires and hold them to the pump.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0024",
+        "mesh01-island0025",
+        "mesh01-island0026",
+        "mesh01-island0027"
+      ]
+    },
+    {
+      "id": "retaining-clip-outlet-end",
+      "label": "Retaining clip · outlet end",
+      "category": "fasteners",
+      "description": "This flat steel C-shaped plate sits on the outlet end of the pump. It likely holds the end cap or terminal cover in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0029"
+      ]
+    },
+    {
+      "id": "terminal-washer",
+      "label": "Terminal washer",
+      "category": "fasteners",
+      "description": "This tiny washer sits on a terminal at the outlet end. It sits under the terminal nut or lug.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "dust-cap-inlet",
+      "label": "Dust cap · inlet",
+      "category": "fuel",
+      "description": "This grey rounded cap covers the inlet spigot. It keeps dirt out of the pump before it is fitted.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0023"
+      ]
+    },
+    {
+      "id": "dust-cap-outlet",
+      "label": "Dust cap · outlet",
+      "category": "fuel",
+      "description": "This grey rounded cap covers the tip of the outlet fitting. It keeps dirt out of the pump before it is fitted.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0022"
+      ]
+    },
+    {
+      "id": "inlet-fitting",
+      "label": "Inlet fitting",
+      "category": "fuel",
+      "description": "This green flanged spigot sits at the inlet end of the pump. Fuel from the tank enters the pump through it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0016"
+      ]
+    },
+    {
+      "id": "outlet-fitting",
+      "label": "Outlet fitting",
+      "category": "fuel",
+      "description": "This bronze-coloured barbed nipple sticks out of the outlet end. The pressure line to the engine slides onto it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "cp-0-14"
+      ]
+    },
+    {
+      "id": "pump-body",
+      "label": "Pump body",
+      "category": "fuel",
+      "description": "This long chrome canister is the main body of the electric fuel pump. It houses the motor and pumping element between the inlet and outlet ends.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "end-cap-outlet-end",
+      "label": "End cap · outlet end",
+      "category": "housings-and-casings",
+      "description": "This white moulded cap closes the outlet end of the pump body around the outlet fitting. It carries the electrical terminals. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "rubber-mounting-sleeve",
+      "label": "Rubber mounting sleeve",
+      "category": "mounting-and-brackets",
+      "description": "This black ribbed sleeve wraps the middle of the pump body. It cushions the pump in its clamp and cuts vibration and noise. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0019"
+      ]
+    }
+  ]
+}

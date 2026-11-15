@@ -1,0 +1,268 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "roof-panel",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 68,
+  "components": [
+    {
+      "id": "roof-skin",
+      "label": "Roof skin",
+      "category": "body-panels",
+      "description": "This large curved aluminium sheet forms the outer roof, with two rectangular openings side by side. It closes the top of the cabin and adds stiffness to the body shell.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "cover-caps-end-1",
+      "label": "Cover caps · end 1",
+      "category": "fasteners",
+      "description": "These two flat round caps sit near the end 1 edge of the roof. They likely cover holes or bolt heads. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0057",
+        "mesh01-island0058"
+      ]
+    },
+    {
+      "id": "fastener-heads-end-2-edge",
+      "label": "Fastener heads · end 2 edge",
+      "category": "fasteners",
+      "description": "These oval dish-shaped heads sit along the end 2 edge of the roof. They look like rivet heads joining the skin to the header. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0014",
+        "mesh01-island0015",
+        "mesh01-island0016",
+        "mesh01-island0017",
+        "mesh01-island0018",
+        "mesh01-island0019",
+        "mesh01-island0020",
+        "mesh01-island0021"
+      ]
+    },
+    {
+      "id": "fastener-heads-side-edges",
+      "label": "Fastener heads · side edges",
+      "category": "fasteners",
+      "description": "These shallow dish-shaped heads run in lines along both long edges of the roof. They look like rivet heads joining the skin to the side rails. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0024",
+        "mesh01-island0025",
+        "mesh01-island0026",
+        "mesh01-island0027",
+        "mesh01-island0034",
+        "mesh01-island0035",
+        "mesh01-island0036",
+        "mesh01-island0037",
+        "mesh01-island0038",
+        "mesh01-island0039",
+        "mesh01-island0040",
+        "mesh01-island0041",
+        "mesh01-island0042",
+        "mesh01-island0043",
+        "mesh01-island0044",
+        "mesh01-island0045",
+        "mesh01-island0046",
+        "mesh01-island0047",
+        "mesh01-island0048",
+        "mesh01-island0049",
+        "mesh01-island0061"
+      ]
+    },
+    {
+      "id": "flanged-bolts-end-1",
+      "label": "Flanged bolts · end 1",
+      "category": "fasteners",
+      "description": "These two hex bolts with flanges sit near the end 1 edge of the roof. They fix the roof or a bracket to the body.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0059",
+        "mesh01-island0060"
+      ]
+    },
+    {
+      "id": "hex-head-caps-side-1",
+      "label": "Hex-head caps · side 1",
+      "category": "fasteners",
+      "description": "These three domed caps with a hex inside sit along one long side of the roof. They likely cover or form nuts on fixing studs. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0064",
+        "mesh01-island0065",
+        "mesh01-island0066"
+      ]
+    },
+    {
+      "id": "hex-head-caps-side-2",
+      "label": "Hex-head caps · side 2",
+      "category": "fasteners",
+      "description": "These three domed caps with a hex inside sit along the other long side of the roof. They likely cover or form nuts on fixing studs. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0054",
+        "mesh01-island0055",
+        "mesh01-island0056"
+      ]
+    },
+    {
+      "id": "rivets-roof-edges",
+      "label": "Rivets · roof edges",
+      "category": "fasteners",
+      "description": "These small domed buttons are spread along the roof edges. They look like rivet or plug-weld heads that join the skin to its frame. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0011",
+        "mesh01-island0012",
+        "mesh01-island0013",
+        "mesh01-island0022",
+        "mesh01-island0023",
+        "mesh01-island0028",
+        "mesh01-island0029",
+        "mesh01-island0030",
+        "mesh01-island0031",
+        "mesh01-island0032",
+        "mesh01-island0033",
+        "mesh01-island0050",
+        "mesh01-island0051",
+        "mesh01-island0052",
+        "mesh01-island0053",
+        "mesh01-island0062",
+        "mesh01-island0063"
+      ]
+    },
+    {
+      "id": "corner-brackets-end-2",
+      "label": "Corner brackets · end 2",
+      "category": "mounting-and-brackets",
+      "description": "These two formed brackets with a slot sit at the corners of the end 2 edge. They likely locate or fix the roof panel to the body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0009",
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "corner-mounting-tabs-end-1",
+      "label": "Corner mounting tabs · end 1",
+      "category": "mounting-and-brackets",
+      "description": "These two thin plates with slots sit at the corners of the end 1 edge. They likely locate or fix the roof to the body frame. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0007",
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "centre-roof-bow",
+      "label": "Centre roof bow",
+      "category": "structure-and-frame",
+      "description": "This waisted bar runs between the two roof openings under the skin. It braces the centre of the roof across its width. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "opening-frame",
+      "label": "Opening frame",
+      "category": "structure-and-frame",
+      "description": "This flat ring frame sits under the skin around both roof openings. It stiffens the cut-outs and likely carries the seals or panels that close them. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0068"
+      ]
+    },
+    {
+      "id": "roof-cross-bow-end-2",
+      "label": "Roof cross bow · end 2",
+      "category": "structure-and-frame",
+      "description": "This narrow straight rail runs across the roof under the skin, just inside the end 2 header. It likely braces the roof across its width. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "roof-header-reinforcement-end-1",
+      "label": "Roof header reinforcement · end 1",
+      "category": "structure-and-frame",
+      "description": "This curved strip with notches runs under the roof skin along one short end. It likely stiffens the roof edge where it meets the windscreen or rear frame. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0067"
+      ]
+    },
+    {
+      "id": "roof-header-reinforcement-end-2",
+      "label": "Roof header reinforcement · end 2",
+      "category": "structure-and-frame",
+      "description": "This curved strip with holes runs under the roof skin along the opposite short end. It likely stiffens the roof edge where it meets the windscreen or rear frame. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "side-rail-reinforcements",
+      "label": "Side rail reinforcements",
+      "category": "structure-and-frame",
+      "description": "These two long shaped strips run under both long sides of the roof skin. They likely stiffen the roof edges along the door openings. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "frame",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0003",
+        "mesh01-island0004"
+      ]
+    }
+  ]
+}

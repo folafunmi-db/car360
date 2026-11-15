@@ -1,0 +1,151 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "coolant-reservoir",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 11,
+  "components": [
+    {
+      "id": "cap-shell",
+      "label": "Cap shell",
+      "category": "cooling",
+      "description": "This ribbed black screw cap closes the filler neck on top of the reservoir. It keeps coolant in and lets the system be topped up.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "cp-0-1"
+      ]
+    },
+    {
+      "id": "pressure-valve-body",
+      "label": "Pressure valve body",
+      "category": "cooling",
+      "description": "This black spool-shaped piece sits in the middle of the cap. It carries the valve that lets coolant out under pressure. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh03-island0005"
+      ]
+    },
+    {
+      "id": "pressure-valve-spring",
+      "label": "Pressure valve spring",
+      "category": "cooling",
+      "description": "This coil spring sits inside the cap round the valve. It holds the pressure valve shut until the system pressure gets too high.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh03-island0008"
+      ]
+    },
+    {
+      "id": "reservoir-tank",
+      "label": "Reservoir tank",
+      "category": "cooling",
+      "description": "This moulded plastic tank holds spare coolant, with hose spigots, a strap band and a mounting tab. It takes up coolant as it expands with heat and returns it as the engine cools.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "cp-4-1"
+      ]
+    },
+    {
+      "id": "vacuum-valve-spring",
+      "label": "Vacuum valve spring",
+      "category": "cooling",
+      "description": "This small coil spring sits on the valve stem inside the cap. It holds the vacuum valve shut. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh03-island0007"
+      ]
+    },
+    {
+      "id": "vacuum-valve-stem",
+      "label": "Vacuum valve stem",
+      "category": "cooling",
+      "description": "This small stem with a flange at each end sits at the centre of the cap. It likely lets air back in as the coolant cools. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0006"
+      ]
+    },
+    {
+      "id": "hose-spigot-sleeve-side",
+      "label": "Hose spigot sleeve · side",
+      "category": "hoses-and-lines",
+      "description": "This short orange metal tube sits on the side hose spigot of the tank. It likely reinforces or covers the hose connection. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0003"
+      ]
+    },
+    {
+      "id": "hose-spigot-sleeve-upper",
+      "label": "Hose spigot sleeve · upper",
+      "category": "hoses-and-lines",
+      "description": "This short orange metal tube sits on a hose spigot near the filler neck. It likely reinforces or covers the hose connection. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "mounting-grommet",
+      "label": "Mounting grommet",
+      "category": "mounting-and-brackets",
+      "description": "This small folded tab with a round hole sits in the mounting lug at the base of the tank. It likely cushions the tank where it bolts to the body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0002"
+      ]
+    },
+    {
+      "id": "cap-seal-lower",
+      "label": "Cap seal · lower",
+      "category": "seals-and-gaskets",
+      "description": "This black ring sits at the bottom of the cap. It seals the cap on the filler neck. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh03-island0002"
+      ]
+    },
+    {
+      "id": "cap-seal-upper",
+      "label": "Cap seal · upper",
+      "category": "seals-and-gaskets",
+      "description": "This flat black ring sits high inside the cap. It likely seals the top of the valve. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh03-island0003"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "catalytic-converter",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 10,
+  "components": [
+    {
+      "id": "catalyst-face-outlet",
+      "label": "Catalyst face · outlet",
+      "category": "exhaust",
+      "description": "This flat disc fills the bore just inside the outlet flange. It represents the end face of the catalyst brick that the gas passes through. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "catalyst",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "converter-shell-and-flanges",
+      "label": "Converter shell and flanges",
+      "category": "exhaust",
+      "description": "This rounded metal can with an angled inlet pipe, a triangular inlet flange and a square outlet flange forms the outside of the converter. It carries the exhaust gas through the catalyst and bolts into the exhaust line.",
+      "source": "catalyst",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0009",
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "heat-shield",
+      "label": "Heat shield",
+      "category": "exhaust",
+      "description": "This perforated metal sleeve wraps the main body of the converter. It keeps the hot catalyst can away from nearby parts and the floor.",
+      "source": "catalyst",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "inlet-diffuser-tube",
+      "label": "Inlet diffuser tube",
+      "category": "exhaust",
+      "description": "This short tube with a slanted cut end sits inside the angled inlet pipe. It likely spreads the incoming gas across the catalyst face. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "catalyst",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "retaining-ring-outlet",
+      "label": "Retaining ring · outlet",
+      "category": "exhaust",
+      "description": "This thin ring sits inside the outlet end of the converter. It likely holds the catalyst brick in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "catalyst",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "substrate-housing-inner",
+      "label": "Substrate housing · inner",
+      "category": "exhaust",
+      "description": "This slightly smaller cylinder sits just inside the outer housing and shows at the outlet opening. It likely is the mat or liner around the catalyst brick. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "catalyst",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "substrate-housing-outer",
+      "label": "Substrate housing · outer",
+      "category": "exhaust",
+      "description": "This thin cylinder sits inside the converter body near the outlet flange. It likely is the outer can that holds the catalyst brick. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "catalyst",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "oxygen-sensor-boss",
+      "label": "Oxygen sensor boss",
+      "category": "sensors-and-control",
+      "description": "This short threaded boss sticks out of the angled inlet pipe. An oxygen sensor screws into it to measure the exhaust gas before the catalyst.",
+      "source": "catalyst",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    }
+  ]
+}

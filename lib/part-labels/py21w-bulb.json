@@ -1,0 +1,88 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "py21w-bulb",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 8,
+  "components": [
+    {
+      "id": "amber-glass-bulb",
+      "label": "Amber glass bulb",
+      "category": "lighting",
+      "description": "This round amber glass envelope forms the top of the indicator bulb. It encloses the filament and colours the light orange for use in turn signals.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "base-contact",
+      "label": "Base contact",
+      "category": "lighting",
+      "description": "This small domed contact sits at the centre of the bottom of the cap. It touches the spring contact in the lamp holder to feed current to the filament.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "bayonet-cap",
+      "label": "Bayonet cap",
+      "category": "lighting",
+      "description": "This metal cylinder with a small side pin forms the base of the bulb. It twists and locks into the lamp holder and acts as one electrical contact.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh02-island0002"
+      ]
+    },
+    {
+      "id": "filament-coil",
+      "label": "Filament coil",
+      "category": "lighting",
+      "description": "This tiny coiled wire sits inside the glass between the two support wires. It heats up and glows when current flows through it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh02-island0006"
+      ]
+    },
+    {
+      "id": "filament-support-wires",
+      "label": "Filament support wires",
+      "category": "lighting",
+      "description": "These two bent wires rise from the cap into the glass and end in small hooks. They hold the filament in place and carry current to it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh02-island0005",
+        "mesh02-island0007"
+      ]
+    },
+    {
+      "id": "lead-wires-base",
+      "label": "Lead wires · base",
+      "category": "lighting",
+      "description": "These two short straight wires run along the inside of the metal cap. They likely carry current from the base contact and cap up to the filament supports. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0003",
+        "mesh02-island0004"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "brake-booster",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 30,
+  "components": [
+    {
+      "id": "booster-shell-front",
+      "label": "Booster shell · front",
+      "category": "braking",
+      "description": "This domed black shell forms the front half of the booster drum and carries the vacuum port and master cylinder studs. It crimps onto the rear shell to close the vacuum chamber.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "booster-shell-rear",
+      "label": "Booster shell · rear",
+      "category": "braking",
+      "description": "This wide shallow black pan forms the rear half of the booster drum, on the pushrod side. It mounts against the bulkhead and holds the vacuum chamber behind the diaphragm.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "input-pushrod",
+      "label": "Input pushrod",
+      "category": "braking",
+      "description": "This threaded brass-coloured rod sticks out of the rear of the booster below the boot. It links the brake pedal to the booster valve.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0029"
+      ]
+    },
+    {
+      "id": "output-pushrod",
+      "label": "Output pushrod",
+      "category": "braking",
+      "description": "This short threaded chrome rod sticks out of the centre of the front shell. It pushes on the master cylinder piston.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "pushrod-clevis",
+      "label": "Pushrod clevis",
+      "category": "braking",
+      "description": "This forked bracket with two eyes sits at the bottom end of the input pushrod. A pin through it joins the pushrod to the brake pedal.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0027"
+      ]
+    },
+    {
+      "id": "boot-clamp-ring",
+      "label": "Boot clamp ring",
+      "category": "fasteners",
+      "description": "This grey ring sits at the lower end of the pushrod boot. It holds the boot onto the rod. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0020"
+      ]
+    },
+    {
+      "id": "clevis-lock-nut",
+      "label": "Clevis lock nut",
+      "category": "fasteners",
+      "description": "This hex nut sits on the input pushrod above the clevis. It locks the clevis at its set position.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0028"
+      ]
+    },
+    {
+      "id": "master-cylinder-studs",
+      "label": "Master cylinder studs",
+      "category": "fasteners",
+      "description": "These two threaded studs stick out of the front shell either side of the output rod. The master cylinder bolts onto them.",
+      "source": "master",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0016",
+        "mesh01-island0017"
+      ]
+    },
+    {
+      "id": "mounting-studs-rear",
+      "label": "Mounting studs · rear",
+      "category": "fasteners",
+      "description": "These four threaded studs stick out of the rear shell beside the pushrod boot. They pass through the bulkhead to hold the booster in place.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0023",
+        "mesh01-island0024",
+        "mesh01-island0025",
+        "mesh01-island0026"
+      ]
+    },
+    {
+      "id": "nuts-master-cylinder-studs",
+      "label": "Nuts · master cylinder studs",
+      "category": "fasteners",
+      "description": "These two flanged hex nuts sit on the front studs. They clamp the master cylinder flange to the booster.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0021",
+        "mesh01-island0022"
+      ]
+    },
+    {
+      "id": "output-rod-nut-inner",
+      "label": "Output rod nut · inner",
+      "category": "fasteners",
+      "description": "This hex nut sits on the output pushrod close to the front shell. It likely sets the rod length. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "output-rod-nut-outer",
+      "label": "Output rod nut · outer",
+      "category": "fasteners",
+      "description": "This hex nut sits near the tip of the output pushrod. It likely locks the rod adjustment. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "washers-master-cylinder-studs",
+      "label": "Washers · master cylinder studs",
+      "category": "fasteners",
+      "description": "These two flat washers sit on the front studs that carry the master cylinder. They sit under the stud nuts.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "washers-rear-mounting-studs",
+      "label": "Washers · rear mounting studs",
+      "category": "fasteners",
+      "description": "These four flat washers sit at the base of the rear mounting studs. They spread the load where the booster bolts to the bulkhead.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0006",
+        "mesh01-island0007",
+        "mesh01-island0008",
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "vacuum-hose-fitting",
+      "label": "Vacuum hose fitting",
+      "category": "hoses-and-lines",
+      "description": "This ribbed black fitting sits at the end of the vacuum pipe. It likely is the hose connection or check valve end. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "vacuum-port-pipe",
+      "label": "Vacuum port pipe",
+      "category": "hoses-and-lines",
+      "description": "This curved black tube rises from the front shell to one side. The vacuum hose from the engine connects here.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "mounting-gasket-rear-face",
+      "label": "Mounting gasket · rear face",
+      "category": "seals-and-gaskets",
+      "description": "This flat chrome ring sits on the rear face of the booster around the pushrod opening. It likely seals the booster against the bulkhead. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "gasket",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "output-rod-seal",
+      "label": "Output rod seal",
+      "category": "seals-and-gaskets",
+      "description": "This chrome ring sits around the output pushrod at the centre of the front shell. It likely seals the rod opening where the master cylinder mounts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0018"
+      ]
+    },
+    {
+      "id": "pushrod-boot",
+      "label": "Pushrod boot",
+      "category": "seals-and-gaskets",
+      "description": "This black ribbed rubber bellows covers the input rod where it leaves the rear of the booster. It keeps dirt out of the valve body.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0019",
+        "mesh01-island0030"
+      ]
+    },
+    {
+      "id": "vacuum-port-grommet",
+      "label": "Vacuum port grommet",
+      "category": "seals-and-gaskets",
+      "description": "This black rubber ring sits where the vacuum pipe enters the front shell. It seals the port in the shell.",
+      "source": "booster",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0015"
+      ]
+    }
+  ]
+}

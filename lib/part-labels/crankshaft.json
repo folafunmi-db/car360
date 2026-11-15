@@ -1,0 +1,21 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "crankshaft",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 1,
+  "components": [
+    {
+      "id": "crankshaft",
+      "label": "Crankshaft",
+      "category": "block-and-heads",
+      "description": "This long forged shaft with a row of offset crank throws and counterweights runs along the bottom of the engine. The connecting rods turn on its throws, so it converts the up-and-down motion of the pistons into rotation.",
+      "source": "piston",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.95,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

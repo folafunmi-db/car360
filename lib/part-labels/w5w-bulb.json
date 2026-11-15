@@ -1,0 +1,87 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "w5w-bulb",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 7,
+  "components": [
+    {
+      "id": "lead-wires",
+      "label": "Lead wires",
+      "category": "electrical-and-wiring",
+      "description": "These two wires run from the filament through the glass and fold back over the wedge base. They act as the contacts that touch the lamp holder.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0004",
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "filament",
+      "label": "Filament",
+      "category": "lighting",
+      "description": "This bent wire spans the inside of the glass between the leads. It glows when current flows and makes the light.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "filament-support-wire",
+      "label": "Filament support wire",
+      "category": "lighting",
+      "description": "This short thin wire with a hooked end sits inside the glass. It likely helps hold the filament in position. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "glass-support-bead",
+      "label": "Glass support bead",
+      "category": "lighting",
+      "description": "This tiny bead sits inside the glass where the wires meet. It likely holds the wires apart and steady. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "glass-wedge-envelope",
+      "label": "Glass wedge envelope",
+      "category": "lighting",
+      "description": "This clear glass capsule with a flat wedge base is the outer body of the bulb. The wedge base pushes straight into the lamp holder with no metal cap.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "inner-glass-surface",
+      "label": "Inner glass surface",
+      "category": "lighting",
+      "description": "This shape matches the inside of the glass capsule and sits within it. It is likely the inner wall or a coating of the glass. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0002"
+      ]
+    }
+  ]
+}

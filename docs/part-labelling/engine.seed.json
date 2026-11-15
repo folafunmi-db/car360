@@ -1,0 +1,68 @@
+{
+  "$schema": "./labels.schema.json",
+  "assetId": "engine",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 810,
+  "components": [
+    {
+      "id": "drive-belt",
+      "label": "Drive belt",
+      "category": "accessory-drive",
+      "description": "This continuous belt-shaped region links engine pulleys. In a typical accessory drive, a belt transfers crankshaft rotation to accessories such as the alternator. The exact routing and driven accessories are not verified here.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "ids": [
+        "mesh01-island0495"
+      ]
+    },
+    {
+      "id": "toothed-ring-gear",
+      "label": "Toothed ring gear",
+      "category": "output-side",
+      "description": "The teeth on this ring provide an engagement surface for a starter pinion. In a typical engine, the starter uses a ring gear to turn the crankshaft during starting. This identity is inferred from the visible teeth and ring geometry.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "ids": [
+        "mesh02-island0052"
+      ]
+    },
+    {
+      "id": "drive-plate-region",
+      "label": "Drive plate region",
+      "category": "output-side",
+      "description": "This thin circular plate belongs to the engine’s output-side geometry. A drive plate transfers rotation toward the transmission; exact transmission compatibility and construction are not verified from this mesh.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "ids": [
+        "mesh02-island0053"
+      ]
+    },
+    {
+      "id": "ignition-coil-cover-bank-1",
+      "label": "Ignition-coil cover · bank 1",
+      "category": "ignition",
+      "description": "This red three-position cover region is visually associated with the engine’s ignition coil bank. In a typical spark-ignition engine, coils raise electrical voltage to fire the spark plugs. The cover shape does not establish hidden windings or electrical connections.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "ids": [
+        "mesh02-island0030"
+      ]
+    },
+    {
+      "id": "ignition-coil-cover-bank-2",
+      "label": "Ignition-coil cover · bank 2",
+      "category": "ignition",
+      "description": "This matching red cover region is visually associated with the opposite bank’s ignition coils. Coils provide high voltage to spark plugs to initiate combustion. Its identity is a visual interpretation, not an authored component label.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "ids": [
+        "mesh02-island0031"
+      ]
+    }
+  ]
+}

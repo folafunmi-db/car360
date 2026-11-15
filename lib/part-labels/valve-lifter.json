@@ -1,0 +1,23 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "valve-lifter",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 3,
+  "components": [
+    {
+      "id": "valve-lifter",
+      "label": "Valve lifter",
+      "category": "valve-train-covers",
+      "description": "A small aluminium cylinder with a rounded cap on top, standing about 37 mm tall. A valve lifter rides on a cam lobe and passes its lift on toward the valve. The model is one selection; any oil passages or plunger inside are not modelled.",
+      "source": "cam",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0003"
+      ]
+    }
+  ]
+}

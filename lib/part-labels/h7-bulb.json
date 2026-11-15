@@ -1,0 +1,181 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "h7-bulb",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 17,
+  "components": [
+    {
+      "id": "lamp-terminal-contacts",
+      "label": "Lamp terminal contacts",
+      "category": "electrical-and-wiring",
+      "description": "Two flat metal tabs with holes stick out of the back of the bulb base. They plug into the headlamp connector and carry current to the bulb.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "lead-wire-1",
+      "label": "Lead wire · 1",
+      "category": "electrical-and-wiring",
+      "description": "A thin straight wire runs lengthwise inside the glass envelope. Wires like this carry current from the base to the filament and hold it in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "lead-wire-2",
+      "label": "Lead wire · 2",
+      "category": "electrical-and-wiring",
+      "description": "A second thin straight wire runs alongside the first inside the glass envelope. Wires like this carry current from the base to the filament and hold it in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "lead-wire-3",
+      "label": "Lead wire · 3",
+      "category": "electrical-and-wiring",
+      "description": "A shorter thin wire sits inside the glass envelope near the filament coils. It likely links or supports the filament. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "base-collar-rear",
+      "label": "Base collar · rear",
+      "category": "housings-and-casings",
+      "description": "A short black ring sits at the back of the bulb base, behind the mounting flange. It forms the rear of the base around the terminal tabs. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "base-sleeve",
+      "label": "Base sleeve",
+      "category": "housings-and-casings",
+      "description": "A metal cylinder forms the main body of the bulb base, between the black collar and the glass. It holds the glass envelope and carries the mounting flange.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "black-tip-cap",
+      "label": "Black tip cap",
+      "category": "lighting",
+      "description": "A small black dome sits over the sealed tip at the front end of the glass. A dark coating or cap here stops stray light shining straight forward out of the headlamp.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0015"
+      ]
+    },
+    {
+      "id": "filament-coils",
+      "label": "Filament coils",
+      "category": "lighting",
+      "description": "Two small coiled-wire sections sit inside the glass envelope. The coiled wire glows and gives off light as current heats it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0008",
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "filament-support-bead",
+      "label": "Filament support bead",
+      "category": "lighting",
+      "description": "A tiny bead sits between the lead wires inside the glass, close to the base. It may be an insulating support that holds the wires apart. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "glass-envelope",
+      "label": "Glass envelope",
+      "category": "lighting",
+      "description": "A clear glass capsule with a small sealed tip stands out from the front of the base. It surrounds the filament and holds the halogen gas fill around it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh02-island0001",
+        "mesh02-island0002"
+      ]
+    },
+    {
+      "id": "inner-deflector-plate",
+      "label": "Inner deflector plate",
+      "category": "lighting",
+      "description": "A small curved plate sits inside the glass envelope beside the filament. It may shape or block part of the light. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "flange-retaining-ring",
+      "label": "Flange retaining ring",
+      "category": "mounting-and-brackets",
+      "description": "A notched metal ring sits just in front of the mounting flange around the base. Rings like this clamp the flange onto the base sleeve. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "lamp-mounting-flange",
+      "label": "Lamp mounting flange",
+      "category": "mounting-and-brackets",
+      "description": "A shaped metal flange with locating tabs rings the bulb base. It locates and retains the bulb at the right depth and angle in the headlamp reflector.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    }
+  ]
+}

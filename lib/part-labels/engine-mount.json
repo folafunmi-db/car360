@@ -1,0 +1,155 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "engine-mount",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 15,
+  "components": [
+    {
+      "id": "cable-clip",
+      "label": "Cable clip",
+      "category": "electrical-and-wiring",
+      "description": "This small white clip sits on the side of the housing. It likely holds the wiring lead against the mount. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "cable-grommet",
+      "label": "Cable grommet",
+      "category": "electrical-and-wiring",
+      "description": "This white ring sits on the cable near the housing. It likely holds or protects the cable where it passes the housing. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "mount-connector-socket",
+      "label": "Mount connector socket",
+      "category": "electrical-and-wiring",
+      "description": "This black plug body sits on the side of the housing where the cable enters. It connects the wiring lead to the mount. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "plug-contact-pins",
+      "label": "Plug contact pins",
+      "category": "electrical-and-wiring",
+      "description": "These three tiny metal pins sit inside the wiring plug. They make the electrical contacts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0015",
+        "mesh01-island0016",
+        "mesh01-island0017"
+      ]
+    },
+    {
+      "id": "wiring-lead",
+      "label": "Wiring lead",
+      "category": "electrical-and-wiring",
+      "description": "This black cable runs round the outside of the mount body from the connector on the housing to a plug at the far end. It carries the electrical signal that controls the active mount.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "wiring-plug",
+      "label": "Wiring plug",
+      "category": "electrical-and-wiring",
+      "description": "This grey plug sits at the far end of the wiring lead. It connects the mount to the car's wiring harness.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "bracket-insert-block",
+      "label": "Bracket insert block",
+      "category": "mounting-and-brackets",
+      "description": "This small steel block sits inside the lower bracket. It likely reinforces the bolt-on joint. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "lower-mounting-bracket",
+      "label": "Lower mounting bracket",
+      "category": "mounting-and-brackets",
+      "description": "This rough cast bracket with bolt feet sits under the mount body. It likely bolts the mount to the subframe or chassis. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "mount-housing",
+      "label": "Mount housing",
+      "category": "mounting-and-brackets",
+      "description": "This round cast cup with a side arm holds the mount's cushion. The side arm carries bolt holes for fixing it in the car.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "rubber-cushion-element",
+      "label": "Rubber cushion element",
+      "category": "mounting-and-brackets",
+      "description": "This grey and black bowl sits inside the housing. It soaks up engine vibration before it reaches the body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "cp-0-3"
+      ]
+    },
+    {
+      "id": "top-cover-cap",
+      "label": "Top cover cap",
+      "category": "mounting-and-brackets",
+      "description": "This chrome cap with bolt holes closes the top of the mount. The engine side of the mount likely bolts to it. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0014"
+      ]
+    }
+  ]
+}

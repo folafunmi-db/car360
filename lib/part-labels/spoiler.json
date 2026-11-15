@@ -1,0 +1,224 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "spoiler",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 60,
+  "components": [
+    {
+      "id": "end-plates",
+      "label": "End plates",
+      "category": "body-panels",
+      "description": "These two flat black plates close off each end of the wing blade. End plates stop high-pressure air spilling round the wing tips, which keeps the wing working along its whole width.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0085",
+        "mesh01-island0086"
+      ]
+    },
+    {
+      "id": "wing-blade",
+      "label": "Wing blade",
+      "category": "body-panels",
+      "description": "This long black aerofoil runs the full width of the spoiler, with raised ends and a dip in the middle. Air flowing over and under the blade pushes the rear of the car down at speed.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0087"
+      ]
+    },
+    {
+      "id": "wing-reinforcement-plate",
+      "label": "Wing reinforcement plate",
+      "category": "body-panels",
+      "description": "This flat black strip sits hidden under the middle of the wing blade. It looks like a backing plate that spreads the load from the upright mounting bolts into the blade. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0092"
+      ]
+    },
+    {
+      "id": "bolts-base-feet",
+      "label": "Bolts · base feet",
+      "category": "fasteners",
+      "description": "These six chrome bolts with nuts pass through the base feet. Bolts like this clamp the spoiler to the boot lid from underneath. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0069",
+        "mesh01-island0072",
+        "mesh01-island0073",
+        "mesh01-island0076",
+        "mesh01-island0079",
+        "mesh01-island0080"
+      ]
+    },
+    {
+      "id": "bolts-end-plates",
+      "label": "Bolts · end plates",
+      "category": "fasteners",
+      "description": "These four chrome flanged bolts sit where the end plates meet the ends of the wing blade. They hold the end plates to the blade. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "cp-0-1",
+        "cp-0-2",
+        "cp-0-21",
+        "cp-0-22"
+      ]
+    },
+    {
+      "id": "bolts-upright-tops",
+      "label": "Bolts · upright tops",
+      "category": "fasteners",
+      "description": "These two chrome bolts with nuts sit at the tops of the uprights, under the wing. They join the uprights to the wing mounts. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0067",
+        "mesh01-island0074"
+      ]
+    },
+    {
+      "id": "bolts-wing-mounts",
+      "label": "Bolts · wing mounts",
+      "category": "fasteners",
+      "description": "These six chrome flanged bolts sit in the wing mounting brackets at the tops of the uprights. They fasten the brackets to the wing. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "cp-0-23",
+        "cp-0-24",
+        "cp-0-25",
+        "cp-0-3",
+        "cp-0-4",
+        "cp-0-5"
+      ]
+    },
+    {
+      "id": "countersunk-screw-heads-wing-top",
+      "label": "Countersunk screw heads · wing top",
+      "category": "fasteners",
+      "description": "These twelve chrome countersunk heads sit flush on the top face of the wing blade above the uprights. They are the heads of the screws that hold the blade to its mounts. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0028",
+        "mesh01-island0029",
+        "mesh01-island0030",
+        "mesh01-island0031",
+        "mesh01-island0032",
+        "mesh01-island0033",
+        "mesh01-island0061",
+        "mesh01-island0062",
+        "mesh01-island0063",
+        "mesh01-island0064",
+        "mesh01-island0065",
+        "mesh01-island0066"
+      ]
+    },
+    {
+      "id": "nuts-base-feet",
+      "label": "Nuts · base feet",
+      "category": "fasteners",
+      "description": "These four chrome hex nuts sit on bolts at the base feet of the uprights. They lock the spoiler mounting bolts in place. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0070",
+        "mesh01-island0071",
+        "mesh01-island0077",
+        "mesh01-island0078"
+      ]
+    },
+    {
+      "id": "screws-base-feet",
+      "label": "Screws · base feet",
+      "category": "fasteners",
+      "description": "These sixteen small chrome flanged screws sit in the base feet of the uprights. They fasten the feet to the uprights or the boot lid. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "cp-0-10",
+        "cp-0-11",
+        "cp-0-12",
+        "cp-0-13",
+        "cp-0-14",
+        "cp-0-27",
+        "cp-0-28",
+        "cp-0-29",
+        "cp-0-30",
+        "cp-0-31",
+        "cp-0-32",
+        "cp-0-33",
+        "cp-0-34",
+        "cp-0-7",
+        "cp-0-8",
+        "cp-0-9"
+      ]
+    },
+    {
+      "id": "upright-base-feet",
+      "label": "Upright base feet",
+      "category": "mounting-and-brackets",
+      "description": "These two flat black feet sit at the bottom of the uprights. They spread the load onto the boot lid and carry the bolts that fix the spoiler to the car. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0083",
+        "mesh01-island0084"
+      ]
+    },
+    {
+      "id": "uprights",
+      "label": "Uprights",
+      "category": "mounting-and-brackets",
+      "description": "These two black swan-neck style stands with open lattice cut-outs hold the wing blade above the boot lid. They carry the wing's downforce down into the body.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "cp-0-58",
+        "cp-0-59"
+      ]
+    },
+    {
+      "id": "wing-mounting-brackets",
+      "label": "Wing mounting brackets",
+      "category": "mounting-and-brackets",
+      "description": "These two black channel brackets sit under the wing blade at the top of each upright. They clamp the upright to the blade and may allow the wing angle to be set. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0081",
+        "mesh01-island0082"
+      ]
+    }
+  ]
+}

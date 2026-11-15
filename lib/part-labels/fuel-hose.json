@@ -1,0 +1,62 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "fuel-hose",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 6,
+  "components": [
+    {
+      "id": "clamp-screw-heads",
+      "label": "Clamp screw heads",
+      "category": "fasteners",
+      "description": "These tiny hex-headed pieces sit at the hose clamp housings. They appear to be the screw heads used to tighten the clamp bands. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-3",
+        "cp-0-4"
+      ]
+    },
+    {
+      "id": "hose-clamps",
+      "label": "Hose clamps",
+      "category": "fasteners",
+      "description": "These banded worm-drive clamps wrap around the ends of the fuel hose. Tightening the band squeezes the hose onto its fitting so fuel cannot leak.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "cp-0-5",
+        "cp-0-6"
+      ]
+    },
+    {
+      "id": "elbow-fitting",
+      "label": "Elbow fitting",
+      "category": "hoses-and-lines",
+      "description": "This short 90-degree elbow sits on one end of the fuel hose. It turns the fuel path sharply so the hose can meet a port at a right angle.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "fuel-hose",
+      "label": "Fuel hose",
+      "category": "hoses-and-lines",
+      "description": "This long flexible hose snakes along with gentle bends and carries fuel between two fittings. Its rubber construction lets it absorb engine movement and vibration.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    }
+  ]
+}

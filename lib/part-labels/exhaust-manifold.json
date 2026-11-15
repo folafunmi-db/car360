@@ -1,0 +1,34 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "exhaust-manifold",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 2,
+  "components": [
+    {
+      "id": "exhaust-manifold",
+      "label": "Exhaust manifold",
+      "category": "exhaust",
+      "description": "This cast tube has four port flanges along one side that merge into a single collector with an outlet flange. It gathers exhaust gas from each cylinder and leads it into the exhaust pipe.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "plug-boss-outlet",
+      "label": "Plug boss · outlet",
+      "category": "exhaust",
+      "description": "This small round cylinder sits on the manifold near the outlet flange. It may be a blanked sensor boss or plug in the collector wall. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "cabin-filter",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 6,
+  "components": [
+    {
+      "id": "filter-frame",
+      "label": "Filter frame",
+      "category": "housings-and-casings",
+      "description": "The thin white strips run round the edge of the pleated medium, with one corner cut at an angle. The frame holds the pleats in shape and seals the filter in its housing so air cannot bypass it.",
+      "source": "cabinfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "pleated-filter-medium",
+      "label": "Pleated filter medium",
+      "category": "interior-and-controls",
+      "description": "The grey pleated sheet fills the whole frame in tight parallel folds. Air for the cabin passes through it, and the pleats give a large surface for trapping dust and pollen before the air reaches the heater and fan.",
+      "source": "cabinfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    }
+  ]
+}

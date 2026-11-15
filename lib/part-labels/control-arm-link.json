@@ -1,0 +1,99 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "control-arm-link",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 7,
+  "components": [
+    {
+      "id": "bush-inner-sleeve",
+      "label": "Bush inner sleeve",
+      "category": "bearings-and-bushings",
+      "description": "A short steel tube sits through the centre of the large bush eye. A sleeve like this carries the mounting bolt and lets the rubber bush flex around it. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "ball-stud-nut",
+      "label": "Ball stud nut",
+      "category": "fasteners",
+      "description": "A small flanged hex nut in bright steel sits at the tip of the ball stud. It clamps the stud to the part it attaches to. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "ball-joint-dust-boot",
+      "label": "Ball joint dust boot",
+      "category": "seals-and-gaskets",
+      "description": "A black tapered rubber cover sits over the ball joint at the narrow end of the arm. A dust boot like this keeps grease in and dirt out of the joint. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "boot-retaining-ring-lower",
+      "label": "Boot retaining ring · lower",
+      "category": "seals-and-gaskets",
+      "description": "A thin blue wire ring sits around the wide base of the ball joint boot. Rings like this clamp the boot onto the joint housing. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "boot-retaining-ring-upper",
+      "label": "Boot retaining ring · upper",
+      "category": "seals-and-gaskets",
+      "description": "A second thin blue wire ring sits around the dust boot just above the first one. Rings like this clamp the boot onto the joint. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "ball-stud-shank",
+      "label": "Ball stud shank",
+      "category": "suspension",
+      "description": "A short black tube rises from the top of the dust boot. It looks like the exposed shank of the ball stud that bolts into the neighbouring part. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "control-link-arm",
+      "label": "Control link arm",
+      "category": "suspension",
+      "description": "This curved black forged arm has a large round bush eye at one end and a tapered ball-joint seat at the other. A control link like this ties the wheel carrier to the body and keeps the wheel in its set position as the suspension moves.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "cp-0-3"
+      ]
+    }
+  ]
+}

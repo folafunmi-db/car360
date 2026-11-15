@@ -1,0 +1,88 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "axle-shaft",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 8,
+  "components": [
+    {
+      "id": "outer-joint-boot",
+      "label": "Outer joint boot",
+      "category": "drivetrain",
+      "description": "This black ribbed rubber bellows covers the outer joint at the wheel end of the shaft. A boot like this keeps grease in the constant-velocity joint and dirt out while the joint flexes.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "outer-joint-housing",
+      "label": "Outer joint housing",
+      "category": "drivetrain",
+      "description": "This rounded bell-shaped housing sits at the wheel end, inside the end of the outer boot. It is the outer race of the constant-velocity joint that lets the wheel steer and move while it is driven.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "outer-joint-seal-ring",
+      "label": "Outer joint seal ring",
+      "category": "drivetrain",
+      "description": "This thin round ring sits on the outer joint housing just behind the stub shaft. It may be a dust shield or a sensor ring. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "shaft-with-inner-joint",
+      "label": "Shaft with inner joint",
+      "category": "drivetrain",
+      "description": "This long steel bar runs from the flanged inner joint housing with its ribbed boot at one end to the outer joint at the other. It carries torque from the differential to the wheel, while the inner joint lets the shaft move with the suspension. The model makes the shaft, inner housing and inner boot one piece.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "cp-0-1"
+      ]
+    },
+    {
+      "id": "wheel-stub-shaft-and-nut",
+      "label": "Wheel stub shaft and nut",
+      "category": "drivetrain",
+      "description": "This splined stub with a threaded end and a hub nut sticks out from the outer joint. The stub passes through the wheel hub and the nut clamps the hub onto it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "cp-0-8"
+      ]
+    },
+    {
+      "id": "boot-clamps",
+      "label": "Boot clamps",
+      "category": "fasteners",
+      "description": "These thin steel bands with a crimp ear wrap the ends of the rubber joint boots. Clamps like these hold each boot tight on its housing or on the shaft.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0003",
+        "mesh01-island0005",
+        "mesh01-island0006"
+      ]
+    }
+  ]
+}

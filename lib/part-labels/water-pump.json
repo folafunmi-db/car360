@@ -1,0 +1,240 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "water-pump",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 40,
+  "components": [
+    {
+      "id": "pump-volute-housing",
+      "label": "Pump volute housing",
+      "category": "cooling",
+      "description": "This black housing at one end carries the axial inlet spigot and the angled outlet spigot, with ribbed bolt lugs round its rim. Coolant enters the centre, is flung outward by the impeller and leaves through the outlet; the impeller inside is not modelled.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "motor-housing",
+      "label": "Motor housing",
+      "category": "electric-drive",
+      "description": "This rough cylindrical body forms the middle of the electric pump, behind the volute. On an electric water pump it encloses the motor that spins the impeller; the windings are not modelled. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0039"
+      ]
+    },
+    {
+      "id": "connector-terminal-pins",
+      "label": "Connector terminal pins",
+      "category": "electrical-and-wiring",
+      "description": "These three tiny metal strips sit inside the electrical connector socket. They are the contact pins the harness plug slides onto. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0009",
+        "mesh01-island0015",
+        "mesh01-island0025"
+      ]
+    },
+    {
+      "id": "electrical-connector-housing",
+      "label": "Electrical connector housing",
+      "category": "electrical-and-wiring",
+      "description": "This black boxy socket with a ribbed frame sits on top of the motor housing. The wiring harness plugs in here to power and control the electric pump. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "screw-heads-connector",
+      "label": "Screw heads · connector",
+      "category": "fasteners",
+      "description": "These four domed chrome torx heads sit on the connector housing. They fasten the connector to the motor housing. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0008",
+        "mesh01-island0014",
+        "mesh01-island0027",
+        "mesh01-island0036"
+      ]
+    },
+    {
+      "id": "screw-heads-motor-housing",
+      "label": "Screw heads · motor housing",
+      "category": "fasteners",
+      "description": "These three chrome torx-head screw heads sit on lugs along the motor housing. They hold the housing sections together. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0012",
+        "mesh01-island0013",
+        "mesh01-island0034"
+      ]
+    },
+    {
+      "id": "screw-heads-pump-head",
+      "label": "Screw heads · pump head",
+      "category": "fasteners",
+      "description": "These four chrome torx-head screw heads sit on the bolt lugs round the volute housing. They clamp the pump head to the motor housing. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0010",
+        "mesh01-island0020",
+        "mesh01-island0024",
+        "mesh01-island0038"
+      ]
+    },
+    {
+      "id": "screw-heads-rear-end-cap",
+      "label": "Screw heads · rear end cap",
+      "category": "fasteners",
+      "description": "These two small chrome torx-head screw heads sit at the rear end cap. They fix the end cap to the motor housing. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0004",
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "screw-shanks-motor-housing",
+      "label": "Screw shanks · motor housing",
+      "category": "fasteners",
+      "description": "These three short chrome cylinders sit in the lugs along the motor housing. They are the visible shanks or sleeves of the housing screws. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0017",
+        "mesh01-island0022",
+        "mesh01-island0037"
+      ]
+    },
+    {
+      "id": "screw-shanks-pump-head",
+      "label": "Screw shanks · pump head",
+      "category": "fasteners",
+      "description": "These four short chrome cylinders sit in the bolt lugs of the volute housing. They are the visible shanks or sleeves of the pump-head screws. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0016",
+        "mesh01-island0019",
+        "mesh01-island0023",
+        "mesh01-island0033"
+      ]
+    },
+    {
+      "id": "small-screws-connector",
+      "label": "Small screws · connector",
+      "category": "fasteners",
+      "description": "These two tiny chrome torx-head fasteners sit at the side of the connector housing. They likely secure a cover or the connector frame. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0029",
+        "mesh01-island0032"
+      ]
+    },
+    {
+      "id": "washers-connector",
+      "label": "Washers · connector",
+      "category": "fasteners",
+      "description": "These four thin chrome discs sit on the connector housing on top of the pump. They sit under the connector's fixing screws. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0021",
+        "mesh01-island0026",
+        "mesh01-island0030",
+        "mesh01-island0031"
+      ]
+    },
+    {
+      "id": "washers-pump-head",
+      "label": "Washers · pump head",
+      "category": "fasteners",
+      "description": "These four thin chrome discs sit under the screw heads on the volute housing. Washers spread the clamping load of the screws. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0011",
+        "mesh01-island0018",
+        "mesh01-island0028",
+        "mesh01-island0035"
+      ]
+    },
+    {
+      "id": "washers-rear-end-cap",
+      "label": "Washers · rear end cap",
+      "category": "fasteners",
+      "description": "These two small thin chrome discs sit at the rear end cap. Washers like this sit under screw heads to spread their load. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0005",
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "clamp-band",
+      "label": "Clamp band",
+      "category": "housings-and-casings",
+      "description": "This black ring wraps the joint between the pump head and the motor housing. It looks like a clamping band or sleeve that holds the two halves together. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "rear-end-cap",
+      "label": "Rear end cap",
+      "category": "housings-and-casings",
+      "description": "This flat round cover closes the rear end of the motor housing, opposite the coolant spigots. It seals the motor end of the pump. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0040"
+      ]
+    }
+  ]
+}

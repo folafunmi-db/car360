@@ -1,0 +1,278 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "brakes",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 54,
+  "components": [
+    {
+      "id": "bleed-screw",
+      "label": "Bleed screw",
+      "category": "braking",
+      "description": "A small hollow fitting with a hex socket sits on the inner side of the caliper body. A bleed screw lets air be let out of the brake fluid when the system is filled. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0022"
+      ]
+    },
+    {
+      "id": "brake-pads",
+      "label": "Brake pads",
+      "category": "braking",
+      "description": "Two curved friction blocks sit one on each side of the rotor inside the caliper. The caliper presses them against the rotor to slow the wheel, and they wear down over time. The friction material is shown on its own here.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh02-island0037",
+        "mesh02-island0038"
+      ]
+    },
+    {
+      "id": "brake-rotor",
+      "label": "Brake rotor",
+      "category": "braking",
+      "description": "The large drilled and vented steel disc turns with the wheel. Brake pads press against its friction surfaces to oppose rotation, turning motion energy into heat. This is the main friction ring of the rotor.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "caliper-body",
+      "label": "Caliper body",
+      "category": "braking",
+      "description": "The orange caliper body straddles the top of the rotor and has an open window over the pads. The caliper holds the brake pads and pistons; hydraulic pressure at the pistons clamps the pads onto the rotor. Pistons and seals inside it are not separately modelled.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh02-island0012"
+      ]
+    },
+    {
+      "id": "caliper-body-plugs",
+      "label": "Caliper body plugs",
+      "category": "braking",
+      "description": "Small orange flanged plugs sit in the corners and sides of the caliper body, painted to match it. Plugs like these close drilled fluid passages or cover bolt holes in the caliper. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0001",
+        "mesh02-island0002",
+        "mesh02-island0003",
+        "mesh02-island0004",
+        "mesh02-island0005",
+        "mesh02-island0006",
+        "mesh02-island0007",
+        "mesh02-island0008",
+        "mesh02-island0009",
+        "mesh02-island0010",
+        "mesh02-island0011"
+      ]
+    },
+    {
+      "id": "caliper-sleeves",
+      "label": "Caliper sleeves",
+      "category": "braking",
+      "description": "Two short black tubes sit inside the caliper body near its top. They may be sleeves or bushings around the pad pins. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0035",
+        "mesh02-island0036"
+      ]
+    },
+    {
+      "id": "centre-pin-caliper-bridge",
+      "label": "Centre pin · caliper bridge",
+      "category": "braking",
+      "description": "A short chrome pin about 75 mm long lies across the middle of the caliper window above the pads. Pins here usually hold the pad springs or pads in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0015"
+      ]
+    },
+    {
+      "id": "hat-mounting-face",
+      "label": "Hat mounting face",
+      "category": "braking",
+      "description": "A thin flat steel disc with a centre bore and a ring of bolt holes sits in the middle of the rotor. It is the face that sits against the wheel hub, where the wheel studs pass through. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0020"
+      ]
+    },
+    {
+      "id": "pad-abutment-clips",
+      "label": "Pad abutment clips",
+      "category": "braking",
+      "description": "Four thin L-shaped chrome strips sit at the ends of the brake pads. Clips like these give the pads a smooth sliding surface in the caliper. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-0-23",
+        "cp-0-24",
+        "cp-0-25",
+        "cp-0-26"
+      ]
+    },
+    {
+      "id": "pad-anti-rattle-springs",
+      "label": "Pad anti-rattle springs",
+      "category": "braking",
+      "description": "Flat pressed spring clips sit on top of the pads inside the caliper window. They press the pads down so they do not rattle in the caliper. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh02-island0020",
+        "mesh02-island0021"
+      ]
+    },
+    {
+      "id": "pad-backing-plates",
+      "label": "Pad backing plates",
+      "category": "braking",
+      "description": "Two flat steel plates carry the friction blocks, with tabs at their ends. The backing plate takes the push from the caliper pistons and spreads it over the pad. Each plate is shaped to sit in the caliper.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh02-island0013",
+        "mesh02-island0014"
+      ]
+    },
+    {
+      "id": "pad-retaining-pins",
+      "label": "Pad retaining pins",
+      "category": "braking",
+      "description": "Two long chrome pins run across the caliper above the pads. Pins like these hold the pads in the caliper while letting them slide. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh02-island0018",
+        "mesh02-island0019"
+      ]
+    },
+    {
+      "id": "retaining-wires-caliper-top",
+      "label": "Retaining wires · caliper top",
+      "category": "braking",
+      "description": "Two thin bent wires run along the top edges of the caliper body. Wires like these can hold the pads or springs in place. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0016",
+        "mesh02-island0017"
+      ]
+    },
+    {
+      "id": "rotor-hat-region",
+      "label": "Rotor hat region",
+      "category": "braking",
+      "description": "This raised ring connects the rotor's friction ring toward the hub mounting area. On a two-piece rotor this carrier joins the disc to the wheel hub. Its shape is identified visually rather than from a source name.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0019"
+      ]
+    },
+    {
+      "id": "bolt-heads-caliper-mounts",
+      "label": "Bolt heads · caliper mounts",
+      "category": "fasteners",
+      "description": "Four black stepped round heads sit at the corners of the caliper body. They are most likely the bolts or bushings that hold the caliper to its mount. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0031",
+        "mesh02-island0032",
+        "mesh02-island0033",
+        "mesh02-island0034"
+      ]
+    },
+    {
+      "id": "bolts-rotor-hat",
+      "label": "Bolts · rotor hat",
+      "category": "fasteners",
+      "description": "Eight small chrome flanged bolts sit in a ring around the rotor hat. On a two-piece rotor bolts like these join the friction ring to the central hat. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0011",
+        "mesh01-island0012",
+        "mesh01-island0013",
+        "mesh01-island0014",
+        "mesh01-island0015",
+        "mesh01-island0016",
+        "mesh01-island0017",
+        "mesh01-island0018"
+      ]
+    },
+    {
+      "id": "washers-rotor-hat",
+      "label": "Washers · rotor hat",
+      "category": "fasteners",
+      "description": "Eight thin steel washers sit in a ring on the rotor hat. They sit under the bolts that join the rotor's friction ring to its hat. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0006",
+        "mesh01-island0007",
+        "mesh01-island0008",
+        "mesh01-island0009",
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "stray-rotor-fragment",
+      "label": "Stray rotor fragment",
+      "category": "unidentified",
+      "description": "A tiny, almost zero-sized scrap of the rotor's steel material sits below the rotor. It has no visible shape and is most likely a modelling leftover rather than a real part. Its name follows its material and position only.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.15,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    }
+  ]
+}

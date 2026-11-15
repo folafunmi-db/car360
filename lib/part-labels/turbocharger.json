@@ -1,0 +1,222 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "turbocharger",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 34,
+  "components": [
+    {
+      "id": "oil-port-nuts",
+      "label": "Oil port nuts",
+      "category": "fasteners",
+      "description": "Two hex nuts sit on the oil port flanges on top and bottom of the centre housing. They clamp the oil feed and drain flanges onto the bearing housing. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0008",
+        "mesh02-island0009"
+      ]
+    },
+    {
+      "id": "v-band-clamp-compressor-side",
+      "label": "V-band clamp · compressor side",
+      "category": "fasteners",
+      "description": "A thin band, its tightening bolt, trunnions, nut and latch clips sit around the joint between the compressor housing and the centre section. A clamp like this holds the housing on while letting it be turned to any angle.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh02-island0013",
+        "mesh02-island0014",
+        "mesh02-island0015",
+        "mesh02-island0016",
+        "mesh02-island0017",
+        "mesh02-island0018",
+        "mesh02-island0019",
+        "mesh02-island0020",
+        "mesh02-island0021"
+      ]
+    },
+    {
+      "id": "v-band-clamp-turbine-side",
+      "label": "V-band clamp · turbine side",
+      "category": "fasteners",
+      "description": "A thin split band with T-bolts, a bracket and latch straps sits around the joint between the turbine housing and the centre section. A clamp like this holds the turbine housing to the bearing housing.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "cp-0-24",
+        "cp-0-25",
+        "mesh02-island0022",
+        "mesh02-island0023",
+        "mesh02-island0028",
+        "mesh02-island0029"
+      ]
+    },
+    {
+      "id": "centre-bearing-housing",
+      "label": "Centre bearing housing",
+      "category": "forced-induction",
+      "description": "The cast centre section sits between the two housings and carries oil port bosses on its top and bottom. It supports the shaft bearings and carries the oil that lubricates and cools them.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh02-island0007"
+      ]
+    },
+    {
+      "id": "compressor-housing",
+      "label": "Compressor housing",
+      "category": "forced-induction",
+      "description": "This snail-shaped housing sits at the other end of the turbo, with a round air inlet in the centre and a curled outlet. It collects air from the compressor wheel and sends it towards the engine intake.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "compressor-inlet-liner",
+      "label": "Compressor inlet liner",
+      "category": "forced-induction",
+      "description": "A short flanged sleeve sits inside the compressor inlet ring, just ahead of the compressor wheel. Liners like this shape the air path into the wheel. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0003"
+      ]
+    },
+    {
+      "id": "compressor-inlet-ring",
+      "label": "Compressor inlet ring",
+      "category": "forced-induction",
+      "description": "A wide ring forms the mouth of the compressor air inlet at the outer end of the compressor housing. The intake hose fits over this ring. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0002"
+      ]
+    },
+    {
+      "id": "compressor-outlet-pipe",
+      "label": "Compressor outlet pipe",
+      "category": "forced-induction",
+      "description": "A curved tube with a flanged end leads out of the compressor housing scroll. It carries the compressed air on towards the intercooler or intake. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh02-island0004"
+      ]
+    },
+    {
+      "id": "compressor-wheel",
+      "label": "Compressor wheel",
+      "category": "forced-induction",
+      "description": "A small bladed wheel with a threaded stub sits at the centre of the compressor housing, visible through the air inlet. It spins with the shaft and draws in and compresses intake air. The source calls this mesh turbine; its position on the compressor side suggests the compressor wheel.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "turbine-housing",
+      "label": "Turbine housing",
+      "category": "forced-induction",
+      "description": "This large snail-shaped cast housing sits at one end of the turbo, with a square bolt-on flange for the exhaust manifold. It guides exhaust gas onto the turbine wheel and out through the round outlet.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh02-island0005"
+      ]
+    },
+    {
+      "id": "turbine-housing-collar-ring",
+      "label": "Turbine housing collar ring",
+      "category": "forced-induction",
+      "description": "A wide ring sits around the inner end of the turbine housing next to the centre section. It may be a heat shield collar or a locating ring for the housing joint. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0006"
+      ]
+    },
+    {
+      "id": "turbine-outlet-flange-ring",
+      "label": "Turbine outlet flange ring",
+      "category": "forced-induction",
+      "description": "A flat wide ring sits on the outer end face of the turbine housing around the outlet. Rings like this form the flange face for the downpipe joint. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0031"
+      ]
+    },
+    {
+      "id": "turbine-outlet-sleeve",
+      "label": "Turbine outlet sleeve",
+      "category": "forced-induction",
+      "description": "A short tapered sleeve lines the round exhaust outlet in the centre of the turbine housing. It guides exhaust gas out of the turbine towards the downpipe. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0012"
+      ]
+    },
+    {
+      "id": "turbine-wheel-and-shaft",
+      "label": "Turbine wheel and shaft",
+      "category": "forced-induction",
+      "description": "A long shaft with a bladed wheel at one end runs through the centre of the turbo, with the wheel visible through the turbine outlet. Exhaust gas spins this wheel, and the shaft drives the compressor wheel at the other end.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh03-island0001",
+        "mesh03-island0002",
+        "mesh03-island0003"
+      ]
+    },
+    {
+      "id": "oil-port-flanges",
+      "label": "Oil port flanges",
+      "category": "lubrication",
+      "description": "Two oval blocks with three holes sit on the top and bottom of the centre housing. Flanges like these connect the oil feed and drain lines that lubricate the shaft bearings.",
+      "source": "turbo",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh02-island0010",
+        "mesh02-island0011"
+      ]
+    }
+  ]
+}
