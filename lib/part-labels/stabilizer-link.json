@@ -1,0 +1,93 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "stabilizer-link",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 13,
+  "components": [
+    {
+      "id": "rubber-bushings",
+      "label": "Rubber bushings",
+      "category": "bearings-and-bushings",
+      "description": "These four round rubber bushings sit in pairs at each end of the link. They cushion the joints at the anti-roll bar and suspension arm so the link can move slightly without noise.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0006",
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "nuts-rod-ends",
+      "label": "Nuts · rod ends",
+      "category": "fasteners",
+      "description": "These two hex nuts thread onto each end of the link rod. They clamp the washers and rubber bushings tight around the mounting points.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "washer-lower",
+      "label": "Washer · lower",
+      "category": "fasteners",
+      "description": "This flat steel washer sits on the rod at the inner side of one bushing stack. It spreads the clamping load of the bushings onto the rod.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "cup-washers",
+      "label": "Cup washers",
+      "category": "suspension",
+      "description": "These four dished steel washers sit on each side of the rubber bushings. They hold the bushings in shape and spread the clamping force.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0008",
+        "mesh01-island0009",
+        "mesh01-island0010",
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "link-rod",
+      "label": "Link rod",
+      "category": "suspension",
+      "description": "This long thin steel rod runs the full length of the stabilizer link and is threaded at its ends. It joins the anti-roll bar to the suspension arm so the bar can resist body roll.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "spacer-sleeve",
+      "label": "Spacer sleeve",
+      "category": "suspension",
+      "description": "This short flanged steel sleeve sits on the rod near one bushing stack. It sets the spacing between the bushings and the part they clamp.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    }
+  ]
+}

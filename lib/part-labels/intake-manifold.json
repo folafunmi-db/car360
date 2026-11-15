@@ -1,0 +1,48 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "intake-manifold",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 4,
+  "components": [
+    {
+      "id": "domed-stud-head-flange",
+      "label": "Domed stud · head flange",
+      "category": "fasteners",
+      "description": "This short round pin with a domed end sits under the runner flange near one end. It may be a locating dowel or stud that lines the manifold up with the cylinder head. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "intake-manifold-casting",
+      "label": "Intake manifold casting",
+      "category": "intake",
+      "description": "This cast aluminium body joins the long plenum and throttle flange to four curved runners that end in the flat cylinder-head flange. It shares the incoming air between the cylinders.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "threaded-port-fittings",
+      "label": "Threaded port fittings",
+      "category": "intake",
+      "description": "These small threaded tubes sit on the top of the plenum. Fittings like these take vacuum or breather hoses or sensors. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002"
+      ]
+    }
+  ]
+}

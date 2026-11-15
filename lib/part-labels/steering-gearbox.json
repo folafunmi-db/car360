@@ -1,0 +1,171 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "steering-gearbox",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 31,
+  "components": [
+    {
+      "id": "adjuster-lock-nut",
+      "label": "Adjuster lock nut",
+      "category": "fasteners",
+      "description": "A small steel nut sits in the centre of the side cover. A lock nut like this holds the gear lash adjuster screw at its set position. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh02-island0015"
+      ]
+    },
+    {
+      "id": "retaining-ring-segments",
+      "label": "Retaining ring segments",
+      "category": "fasteners",
+      "description": "Eight tiny curved steel pieces sit in a circle around the sector shaft opening. They may be parts of a snap ring or staked retainer that holds the shaft seal. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0004",
+        "mesh02-island0005",
+        "mesh02-island0006",
+        "mesh02-island0007",
+        "mesh02-island0008",
+        "mesh02-island0009",
+        "mesh02-island0010",
+        "mesh02-island0011"
+      ]
+    },
+    {
+      "id": "sealing-ball-plug",
+      "label": "Sealing ball plug",
+      "category": "fasteners",
+      "description": "A tiny steel ball sits flush in the top of the housing. Balls like this are pressed in to plug drilled passages in castings. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0012"
+      ]
+    },
+    {
+      "id": "port-sleeve-with-tab",
+      "label": "Port sleeve with tab",
+      "category": "hoses-and-lines",
+      "description": "A small red tube with a flat tab sits in a boss near the input end of the housing. It may be a fluid port fitting or a protective plug. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0003"
+      ]
+    },
+    {
+      "id": "gearbox-housing",
+      "label": "Gearbox housing",
+      "category": "housings-and-casings",
+      "description": "This large cast aluminium body forms the main case of the steering box, with mounting bosses, fluid ports and openings for both shafts. It holds and supports the steering gear and its oil.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "sector-shaft-side-cover",
+      "label": "Sector shaft side cover",
+      "category": "housings-and-casings",
+      "description": "A round flanged aluminium cover closes the housing opening opposite the sector shaft. Covers like this seal the gear chamber and carry the lash adjuster. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh02-island0002"
+      ]
+    },
+    {
+      "id": "shaft-seal-retaining-ring",
+      "label": "Shaft seal retaining ring",
+      "category": "seals-and-gaskets",
+      "description": "A flat steel ring sits around the sector shaft where it leaves the housing. Rings like this hold the shaft seal in its bore. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0017"
+      ]
+    },
+    {
+      "id": "input-shaft-end-with-dust-shield",
+      "label": "Input shaft end with dust shield",
+      "category": "steering",
+      "description": "A short splined shaft sticks out of one end of the gearbox, with a wide black dished shield around its base. The steering column couples to this shaft, and the shield keeps dirt off the shaft seal. The source names this mesh \"frontGear\"; no gear teeth are visible from outside.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh03-island0001",
+        "mesh03-island0002",
+        "mesh03-island0003",
+        "mesh03-island0004",
+        "mesh03-island0005",
+        "mesh03-island0006",
+        "mesh03-island0007",
+        "mesh03-island0008",
+        "mesh03-island0009",
+        "mesh03-island0011",
+        "mesh03-island0012",
+        "mesh03-island0013",
+        "mesh03-island0014"
+      ]
+    },
+    {
+      "id": "input-shaft-tip",
+      "label": "Input shaft tip",
+      "category": "steering",
+      "description": "A small stepped steel pin sits at the very end of the input shaft. It forms the outer end of the shaft where the column coupling fits. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-1-10"
+      ]
+    },
+    {
+      "id": "lash-adjuster-screw",
+      "label": "Lash adjuster screw",
+      "category": "steering",
+      "description": "A short threaded stud pokes out through the lock nut in the centre of the side cover. A screw like this sets the free play between the steering gears. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0016"
+      ]
+    },
+    {
+      "id": "sector-shaft",
+      "label": "Sector shaft",
+      "category": "steering",
+      "description": "A thick splined and threaded steel shaft rises from the side of the gearbox housing. The Pitman arm fits on its splines and swings as the shaft turns to move the steering linkage. The source names this mesh \"sideGear\"; the gear on its hidden end is not shown.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002"
+      ]
+    }
+  ]
+}

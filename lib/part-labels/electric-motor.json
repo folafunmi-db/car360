@@ -1,0 +1,288 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "electric-motor",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 88,
+  "components": [
+    {
+      "id": "terminal-cover-plate",
+      "label": "Terminal cover plate",
+      "category": "electrical-and-wiring",
+      "description": "A black oval cover with raised lettering sits on the end of the housing near the side mount. Covers like this close a terminal or connector opening for the motor power leads. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0052"
+      ]
+    },
+    {
+      "id": "housing-flange-bolts",
+      "label": "Housing flange bolts",
+      "category": "fasteners",
+      "description": "Many small flanged hex bolts sit around the joints between the housing sections and covers. They clamp the case sections together.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0068",
+        "mesh01-island0069",
+        "mesh01-island0070",
+        "mesh01-island0071",
+        "mesh01-island0072",
+        "mesh01-island0073",
+        "mesh01-island0074",
+        "mesh01-island0075",
+        "mesh01-island0076",
+        "mesh01-island0077",
+        "mesh01-island0078",
+        "mesh01-island0079",
+        "mesh01-island0080",
+        "mesh01-island0081",
+        "mesh01-island0082",
+        "mesh01-island0083",
+        "mesh01-island0084",
+        "mesh01-island0085",
+        "mesh01-island0087",
+        "mesh01-island0088",
+        "mesh01-island0089",
+        "mesh01-island0090"
+      ]
+    },
+    {
+      "id": "label-plate-rivets",
+      "label": "Label plate rivets",
+      "category": "fasteners",
+      "description": "Four tiny round domed heads sit on the black terminal cover plate. They look like rivets that fix the cover or its label. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0091",
+        "mesh01-island0092",
+        "mesh01-island0093",
+        "mesh01-island0094"
+      ]
+    },
+    {
+      "id": "top-cover-screws",
+      "label": "Top cover screws",
+      "category": "fasteners",
+      "description": "Eight flanged Torx-head screws sit around the edge of the flat cover on top of the housing. They hold the cover down on the case.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0060",
+        "mesh01-island0061",
+        "mesh01-island0062",
+        "mesh01-island0063",
+        "mesh01-island0064",
+        "mesh01-island0065",
+        "mesh01-island0066",
+        "mesh01-island0067"
+      ]
+    },
+    {
+      "id": "hose-fittings",
+      "label": "Hose fittings",
+      "category": "hoses-and-lines",
+      "description": "Two steel stepped fittings with a collar stick out from bosses on the housing. Fittings like this connect coolant or oil lines to the case. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0008",
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "port-fitting-with-plug-end-face",
+      "label": "Port fitting with plug · end face",
+      "category": "hoses-and-lines",
+      "description": "A steel fitting with a black pointed plug sits in a boss on the end face of the housing. Fittings like this connect coolant or oil lines to the case. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-4"
+      ]
+    },
+    {
+      "id": "port-fitting-lower-end-face",
+      "label": "Port fitting · lower end face",
+      "category": "hoses-and-lines",
+      "description": "A steel stepped fitting with a hex collar sits low on the end face of the housing. Fittings like this connect coolant or oil lines to the case. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "breather-cap-top",
+      "label": "Breather cap · top",
+      "category": "housings-and-casings",
+      "description": "A black ribbed dome cap sits on top of the housing. Caps like this vent air from the case while keeping water and dirt out. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0059"
+      ]
+    },
+    {
+      "id": "drive-unit-main-housing",
+      "label": "Drive unit main housing",
+      "category": "housings-and-casings",
+      "description": "This large white-painted cast case forms most of the outside of the unit, with two round barrel sections, a flat top cover area, ribs and bolt-on mounting ears at each end. It encloses and supports the motor and its drive parts, which are not modelled as separate pieces.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "end-cover-motor-barrel",
+      "label": "End cover · motor barrel",
+      "category": "housings-and-casings",
+      "description": "A round white cast cover with a bolt flange closes one end of the motor barrel and carries a side mounting arm. Covers like this close the housing and hold the shaft bearing. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "plug-cap-top",
+      "label": "Plug cap · top",
+      "category": "housings-and-casings",
+      "description": "A small round black cap sits in a boss on top of the housing. It likely seals a fill, drain or test opening. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0058"
+      ]
+    },
+    {
+      "id": "protective-port-caps",
+      "label": "Protective port caps",
+      "category": "housings-and-casings",
+      "description": "Three black cup-shaped caps with a small nipple sit over openings on the housing. Caps like these protect open ports or connectors from dirt. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0053",
+        "mesh01-island0055",
+        "mesh01-island0056"
+      ]
+    },
+    {
+      "id": "raised-lettering-cover-plate",
+      "label": "Raised lettering · cover plate",
+      "category": "housings-and-casings",
+      "description": "Many tiny raised strokes stand out on the face of the black terminal cover plate. They form moulded lettering or markings on the cover. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0013",
+        "mesh01-island0014",
+        "mesh01-island0015",
+        "mesh01-island0016",
+        "mesh01-island0017",
+        "mesh01-island0018",
+        "mesh01-island0019",
+        "mesh01-island0020",
+        "mesh01-island0021",
+        "mesh01-island0022",
+        "mesh01-island0023",
+        "mesh01-island0024",
+        "mesh01-island0025",
+        "mesh01-island0026",
+        "mesh01-island0027",
+        "mesh01-island0028",
+        "mesh01-island0029",
+        "mesh01-island0030",
+        "mesh01-island0031",
+        "mesh01-island0032",
+        "mesh01-island0033",
+        "mesh01-island0034",
+        "mesh01-island0035",
+        "mesh01-island0036",
+        "mesh01-island0037",
+        "mesh01-island0038",
+        "mesh01-island0039",
+        "mesh01-island0040",
+        "mesh01-island0041",
+        "mesh01-island0042",
+        "mesh01-island0043",
+        "mesh01-island0044",
+        "mesh01-island0045",
+        "mesh01-island0046",
+        "mesh01-island0047",
+        "mesh01-island0048",
+        "mesh01-island0049",
+        "mesh01-island0050",
+        "mesh01-island0051"
+      ]
+    },
+    {
+      "id": "ribbed-cap-end-face",
+      "label": "Ribbed cap · end face",
+      "category": "housings-and-casings",
+      "description": "A small black cap with radial ribs sits on the lower end face of the housing. It may be a breather or a protective plug cap. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0057"
+      ]
+    },
+    {
+      "id": "round-end-cap-side-face",
+      "label": "Round end cap · side face",
+      "category": "housings-and-casings",
+      "description": "A short white cylindrical cap with a rectangular recess sits on the end face of the housing. It may cover a shaft end or a service opening. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "shaft-end-nut",
+      "label": "Shaft end nut",
+      "category": "output-side",
+      "description": "A small aluminium flanged nut sits at the centre of one barrel end, where the shaft would come out. A nut like this holds a flange or coupling on the shaft end. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "motor",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0086"
+      ]
+    }
+  ]
+}

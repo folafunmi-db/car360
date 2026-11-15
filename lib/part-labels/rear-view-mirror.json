@@ -1,0 +1,86 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "rear-view-mirror",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 6,
+  "components": [
+    {
+      "id": "ball-socket-collar",
+      "label": "Ball socket collar",
+      "category": "glazing-and-mirrors",
+      "description": "This black ring sits on the back of the housing around the ball of the stem. It likely holds the ball in its socket and gives the joint its friction. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0005"
+      ]
+    },
+    {
+      "id": "mirror-glass",
+      "label": "Mirror glass",
+      "category": "glazing-and-mirrors",
+      "description": "This thin flat rectangle on the front of the housing is the reflective glass. It gives the driver a view through the rear window.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh02-island0002"
+      ]
+    },
+    {
+      "id": "mirror-housing",
+      "label": "Mirror housing",
+      "category": "glazing-and-mirrors",
+      "description": "This black shell holds the mirror glass and has a socket on its back for the stem. It protects the glass and gives the mirror its shape.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh02-island0003"
+      ]
+    },
+    {
+      "id": "mirror-mounting-base",
+      "label": "Mirror mounting base",
+      "category": "glazing-and-mirrors",
+      "description": "This black angled block sits at the top of the stem. It clips to a button on the windscreen or roof and holds the whole mirror.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "mirror-stem-and-ball",
+      "label": "Mirror stem and ball",
+      "category": "glazing-and-mirrors",
+      "description": "This curved metal stem ends in a ball that sits in the back of the mirror housing. It links the mounting base to the mirror and lets the driver angle the mirror.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "tilt-tab-lower-edge",
+      "label": "Tilt tab · lower edge",
+      "category": "glazing-and-mirrors",
+      "description": "This small black block sits at the bottom centre of the housing. It is probably the day-night tab that tilts the mirror to cut glare. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0004"
+      ]
+    }
+  ]
+}

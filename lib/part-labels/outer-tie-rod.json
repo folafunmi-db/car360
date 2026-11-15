@@ -1,0 +1,99 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "outer-tie-rod",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 7,
+  "components": [
+    {
+      "id": "housing-base-washer",
+      "label": "Housing base washer",
+      "category": "fasteners",
+      "description": "A flat steel washer sits under the round ball joint cup on the bottom of the housing. It may be a retaining or closing washer for the joint. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "housing-end-cap",
+      "label": "Housing end cap",
+      "category": "housings-and-casings",
+      "description": "A small shallow steel dish closes the bottom of the ball joint cup. Caps like this seal the joint from below. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "ball-joint-dust-boot",
+      "label": "Ball joint dust boot",
+      "category": "seals-and-gaskets",
+      "description": "A black rubber bell-shaped cover sits over the ball joint on top of the housing. It keeps grease in and dirt and water out of the joint.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "boot-clamp-ring-lower",
+      "label": "Boot clamp ring · lower",
+      "category": "seals-and-gaskets",
+      "description": "A thin red ring sits around the base of the rubber boot where it meets the housing. Rings like this hold the boot onto the joint. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "boot-clamp-ring-upper",
+      "label": "Boot clamp ring · upper",
+      "category": "seals-and-gaskets",
+      "description": "A thin yellow ring sits around the narrow neck of the boot near the stud. Rings like this seal the boot neck against the stud. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "ball-stud",
+      "label": "Ball stud",
+      "category": "steering",
+      "description": "A threaded steel stud rises out of the top of the boot. The ball at its hidden end turns inside the housing, and the threaded end bolts into the steering arm.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "tie-rod-end-housing",
+      "label": "Tie rod end housing",
+      "category": "steering",
+      "description": "This forged body has a round cup for the ball joint at one end and a threaded shank at the other. It connects the inner tie rod to the steering arm on the wheel knuckle.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

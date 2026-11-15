@@ -1,0 +1,209 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "power-steering-pump",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 21,
+  "components": [
+    {
+      "id": "pump-pulley",
+      "label": "Pump pulley",
+      "category": "accessory-drive",
+      "description": "This large grooved wheel with four window cut-outs sits on the front of the pump shaft. The accessory belt turns it, which drives the pump.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh02-island0001",
+        "mesh02-island0002",
+        "mesh02-island0003"
+      ]
+    },
+    {
+      "id": "housing-bolts",
+      "label": "Housing bolts",
+      "category": "fasteners",
+      "description": "These five hex-headed bolts sit round the pump body and mounting ears. They hold the pump housing together and fix it in place.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0010",
+        "mesh01-island0011",
+        "mesh01-island0012",
+        "mesh01-island0013",
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "outlet-union-nut",
+      "label": "Outlet union nut",
+      "category": "fasteners",
+      "description": "This bronze hex fitting sits round the outlet pipe stub. It likely clamps the pressure line to the pump. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0017"
+      ]
+    },
+    {
+      "id": "inlet-elbow-pipe",
+      "label": "Inlet elbow pipe",
+      "category": "hoses-and-lines",
+      "description": "This bent pipe with a flange leaves the side of the pump body. The fluid supply hose from the reservoir likely fits on it. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0019"
+      ]
+    },
+    {
+      "id": "inlet-pipe-end-cap",
+      "label": "Inlet pipe end cap",
+      "category": "hoses-and-lines",
+      "description": "This black rounded cap sits on the open end of the inlet pipe. It likely closes the pipe until a hose is fitted. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "outlet-pipe-stub",
+      "label": "Outlet pipe stub",
+      "category": "hoses-and-lines",
+      "description": "This short steel tube sticks out from the outlet union. The pressure line likely connects here. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "blanking-plug-side",
+      "label": "Blanking plug · side",
+      "category": "housings-and-casings",
+      "description": "This tiny dome sits flush on the side of the pump body. It likely closes a drilled passage. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0016"
+      ]
+    },
+    {
+      "id": "blanking-plug-upper",
+      "label": "Blanking plug · upper",
+      "category": "housings-and-casings",
+      "description": "This tiny dome sits on the upper side of the pump body. It likely closes a drilled passage. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0015"
+      ]
+    },
+    {
+      "id": "inlet-pipe-flange-gasket",
+      "label": "Inlet pipe flange gasket",
+      "category": "seals-and-gaskets",
+      "description": "This thin plate sits between the inlet pipe flange and the pump body. It seals the joint. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "gasket",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "outlet-sealing-washer",
+      "label": "Outlet sealing washer",
+      "category": "seals-and-gaskets",
+      "description": "This small ring sits at the base of the outlet union. It likely seals the union against the pump body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "shaft-seal-ring-inner",
+      "label": "Shaft seal ring · inner",
+      "category": "seals-and-gaskets",
+      "description": "This slim ring sits round the pump shaft just inside the outer ring. It likely seals or locates the shaft. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "shaft-seal-ring-outer",
+      "label": "Shaft seal ring · outer",
+      "category": "seals-and-gaskets",
+      "description": "This slim ring sits round the pump shaft under the pulley. It likely seals or locates the shaft. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "outlet-fitting-block",
+      "label": "Outlet fitting block",
+      "category": "steering",
+      "description": "This blocky boss sits on the side of the pump body near the top. The high-pressure outlet likely leaves the pump here. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "pulley-hub-ring",
+      "label": "Pulley hub ring",
+      "category": "steering",
+      "description": "This flat steel ring sits on the shaft under the pulley centre. It likely spaces the pulley on the shaft. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "pump-body-housing",
+      "label": "Pump body housing",
+      "category": "steering",
+      "description": "This cast aluminium housing sits under the pulley with three mounting ears and bolt bosses. It holds the pump that makes hydraulic pressure for the power steering.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "cp-0-9"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "h11-bulb",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 17,
+  "components": [
+    {
+      "id": "plastic-base-and-connector",
+      "label": "Plastic base and connector",
+      "category": "electrical-and-wiring",
+      "description": "This black moulded body forms the right-angled plug end of the bulb, with the connector socket below and a flange that seats in the lamp. The base holds the bulb in the headlight and carries the wiring connection.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "terminal-blades",
+      "label": "Terminal blades",
+      "category": "electrical-and-wiring",
+      "description": "These two flat metal strips sit inside the connector socket of the base. The wiring harness plug slides onto them to supply power to the filament. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0011",
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "capsule-holder-plate",
+      "label": "Capsule holder plate",
+      "category": "lighting",
+      "description": "This round metal disc with cut-outs sits at the root of the glass capsule, with a thin disc inside it. It grips the capsule and fixes the filament's position relative to the reference flange. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0003",
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "filament-coil",
+      "label": "Filament coil",
+      "category": "lighting",
+      "description": "This tightly wound wire coil sits inside the glass capsule. The tungsten filament glows white-hot when current flows, giving the bulb's light.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "filament-lead-wire-long",
+      "label": "Filament lead wire · long",
+      "category": "lighting",
+      "description": "This thin bent wire runs along the inside of the glass capsule. Lead wires carry current from the base contacts to the ends of the filament. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "filament-lead-wire-short",
+      "label": "Filament lead wire · short",
+      "category": "lighting",
+      "description": "This short bent wire sits inside the glass capsule beside the filament. Lead wires carry current from the base contacts to the ends of the filament. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "filament-support-bead",
+      "label": "Filament support bead",
+      "category": "lighting",
+      "description": "This small rounded blob sits inside the glass near the filament. It is probably the glass bead or pinch that holds the lead wires in position. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "glass-capsule",
+      "label": "Glass capsule",
+      "category": "lighting",
+      "description": "This clear tube with a pinched tip sticks out of the front of the bulb. The halogen gas and the filament are sealed inside this glass envelope.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "metal-retaining-collar-front",
+      "label": "Metal retaining collar · front",
+      "category": "lighting",
+      "description": "This metal sleeve with three tabs sits on the neck of the bulb, just behind the glass. It holds the capsule mount in place against the plastic base. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "metal-retaining-collar-rear",
+      "label": "Metal retaining collar · rear",
+      "category": "lighting",
+      "description": "This thin aluminium band with small tabs wraps the base in front of the flange. Metal collars like this lock the bulb's position in the base and in the lamp. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "metal-ring-inner",
+      "label": "Metal ring · inner",
+      "category": "lighting",
+      "description": "This thin metal ring sits hidden inside the collars round the bulb neck. It likely locates the capsule mounting inside the base. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "spring-clip",
+      "label": "Spring clip",
+      "category": "lighting",
+      "description": "These two thin curved metal fragments sit on top of the base under the flange. They look like a small spring clip or latch tab. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0009",
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "flange-gasket",
+      "label": "Flange gasket",
+      "category": "seals-and-gaskets",
+      "description": "This thin black ring sits against the base flange, mostly hidden. It probably acts as a flat seal or spacer where the bulb seats in the lamp. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0015"
+      ]
+    },
+    {
+      "id": "sealing-o-ring",
+      "label": "Sealing O-ring",
+      "category": "seals-and-gaskets",
+      "description": "This red ring sits round the base just behind the flange. An O-ring like this seals the bulb in the lamp housing against water and dust. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0016"
+      ]
+    }
+  ]
+}

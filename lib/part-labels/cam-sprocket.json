@@ -1,0 +1,22 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "cam-sprocket",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 2,
+  "components": [
+    {
+      "id": "camshaft-sprocket",
+      "label": "Camshaft sprocket",
+      "category": "valve-train-covers",
+      "description": "This flat toothed wheel has a ring of fine chain teeth around the rim and a large centre bore with a raised hub. It transfers timing-chain motion to the camshaft, and its angular position sets the valve timing.",
+      "source": "timing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002"
+      ]
+    }
+  ]
+}

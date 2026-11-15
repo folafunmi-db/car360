@@ -1,0 +1,3110 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "engine",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 810,
+  "components": [
+    {
+      "id": "accessory-pulley-front",
+      "label": "Accessory pulley · front",
+      "category": "accessory-drive",
+      "description": "This round pulley at the front of the engine sits in the belt path. Pulleys transmit belt motion to accessories or guide the belt around them. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.51,
+      "ids": [
+        "mesh01-island0188",
+        "mesh01-island0279",
+        "mesh01-island0534",
+        "mesh02-island0088"
+      ]
+    },
+    {
+      "id": "accessory-pulley-front-lower-centre",
+      "label": "Accessory pulley · front lower centre",
+      "category": "accessory-drive",
+      "description": "This round pulley at the front of the engine sits in the belt path. Pulleys transmit belt motion to accessories or guide the belt around them. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.38,
+      "ids": [
+        "mesh01-island0281",
+        "mesh02-island0070",
+        "mesh02-island0159"
+      ]
+    },
+    {
+      "id": "accessory-pulley-front-of-bank-1",
+      "label": "Accessory pulley · front of bank 1",
+      "category": "accessory-drive",
+      "description": "This round pulley at the front of the engine sits in the belt path. Pulleys transmit belt motion to accessories or guide the belt around them. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.38,
+      "ids": [
+        "mesh01-island0163",
+        "mesh02-island0049"
+      ]
+    },
+    {
+      "id": "accessory-pulley-front-upper-bank-2",
+      "label": "Accessory pulley · front upper bank 2",
+      "category": "accessory-drive",
+      "description": "This round pulley at the front of the engine sits in the belt path. Pulleys transmit belt motion to accessories or guide the belt around them. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.38,
+      "ids": [
+        "mesh01-island0049",
+        "mesh01-island0363",
+        "mesh02-island0033",
+        "mesh02-island0087",
+        "mesh02-island0207"
+      ]
+    },
+    {
+      "id": "accessory-pulley-front-upper-centre",
+      "label": "Accessory pulley · front upper centre",
+      "category": "accessory-drive",
+      "description": "This round pulley at the front of the engine sits in the belt path. Pulleys transmit belt motion to accessories or guide the belt around them. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0259",
+        "mesh01-island0353",
+        "mesh01-island0354",
+        "mesh02-island0034",
+        "mesh02-island0075",
+        "mesh02-island0161"
+      ]
+    },
+    {
+      "id": "accessory-unit-front-of-bank-2",
+      "label": "Accessory unit · front of bank 2",
+      "category": "accessory-drive",
+      "description": "This round unit on the side of the engine is driven from the front of the engine. Its shape fits a belt-driven accessory such as an A/C compressor or a pump, but the model does not say which. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0280",
+        "mesh01-island0362"
+      ]
+    },
+    {
+      "id": "accessory-unit-lower-bank-1-side",
+      "label": "Accessory unit · lower bank 1 side",
+      "category": "accessory-drive",
+      "description": "This round unit on the side of the engine is driven from the front of the engine. Its shape fits a belt-driven accessory such as an A/C compressor or a pump, but the model does not say which. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "cp-0-6",
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0008",
+        "mesh01-island0009",
+        "mesh01-island0011",
+        "mesh01-island0012",
+        "mesh01-island0013",
+        "mesh01-island0014",
+        "mesh01-island0015",
+        "mesh01-island0016",
+        "mesh01-island0017",
+        "mesh01-island0018",
+        "mesh01-island0019",
+        "mesh01-island0020",
+        "mesh01-island0021",
+        "mesh01-island0022",
+        "mesh01-island0023",
+        "mesh01-island0024",
+        "mesh01-island0025",
+        "mesh01-island0026",
+        "mesh01-island0027",
+        "mesh01-island0028",
+        "mesh01-island0029",
+        "mesh01-island0030",
+        "mesh01-island0032",
+        "mesh01-island0033",
+        "mesh01-island0036",
+        "mesh01-island0037",
+        "mesh01-island0038",
+        "mesh01-island0039",
+        "mesh01-island0121",
+        "mesh01-island0122",
+        "mesh01-island0123",
+        "mesh01-island0124",
+        "mesh01-island0125",
+        "mesh01-island0126",
+        "mesh01-island0260",
+        "mesh01-island0261",
+        "mesh01-island0262",
+        "mesh01-island0263",
+        "mesh01-island0264",
+        "mesh01-island0265",
+        "mesh01-island0266",
+        "mesh01-island0267",
+        "mesh01-island0268",
+        "mesh01-island0270",
+        "mesh01-island0271",
+        "mesh01-island0272",
+        "mesh01-island0273",
+        "mesh01-island0274",
+        "mesh01-island0275",
+        "mesh01-island0290",
+        "mesh01-island0338",
+        "mesh01-island0339",
+        "mesh01-island0340",
+        "mesh02-island0032",
+        "mesh02-island0101",
+        "mesh02-island0120",
+        "mesh02-island0121",
+        "mesh02-island0210",
+        "mesh02-island0211"
+      ]
+    },
+    {
+      "id": "alternator-pulley",
+      "label": "Alternator pulley",
+      "category": "accessory-drive",
+      "description": "This pulley on the front of the alternator is turned by the drive belt. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0063"
+      ]
+    },
+    {
+      "id": "alternator-stator-windings",
+      "label": "Alternator stator windings",
+      "category": "accessory-drive",
+      "description": "These copper loops are the windings inside the alternator. In a running alternator, the spinning rotor induces current in these windings, which is rectified to charge the battery.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-0-401",
+        "cp-0-433",
+        "cp-0-446",
+        "mesh01-island0375",
+        "mesh01-island0376",
+        "mesh01-island0377",
+        "mesh01-island0378",
+        "mesh01-island0379",
+        "mesh01-island0380",
+        "mesh01-island0381",
+        "mesh01-island0382",
+        "mesh01-island0383",
+        "mesh01-island0384",
+        "mesh01-island0385",
+        "mesh01-island0386",
+        "mesh01-island0387",
+        "mesh01-island0388",
+        "mesh01-island0389",
+        "mesh01-island0390",
+        "mesh01-island0391",
+        "mesh01-island0392",
+        "mesh01-island0393",
+        "mesh01-island0394",
+        "mesh01-island0395",
+        "mesh01-island0396",
+        "mesh01-island0397",
+        "mesh01-island0398",
+        "mesh01-island0399",
+        "mesh01-island0400",
+        "mesh01-island0401",
+        "mesh01-island0402",
+        "mesh01-island0403",
+        "mesh01-island0404",
+        "mesh01-island0405",
+        "mesh01-island0406",
+        "mesh01-island0407",
+        "mesh01-island0409",
+        "mesh01-island0410",
+        "mesh01-island0411",
+        "mesh01-island0412",
+        "mesh01-island0413",
+        "mesh01-island0414",
+        "mesh01-island0415",
+        "mesh01-island0416",
+        "mesh01-island0417",
+        "mesh01-island0418",
+        "mesh01-island0419",
+        "mesh01-island0420",
+        "mesh01-island0421",
+        "mesh01-island0422",
+        "mesh01-island0423",
+        "mesh01-island0425",
+        "mesh01-island0426",
+        "mesh01-island0427",
+        "mesh01-island0428",
+        "mesh01-island0429",
+        "mesh01-island0430",
+        "mesh01-island0431",
+        "mesh01-island0432",
+        "mesh01-island0433",
+        "mesh01-island0434",
+        "mesh01-island0435",
+        "mesh01-island0436",
+        "mesh01-island0437",
+        "mesh01-island0438",
+        "mesh01-island0439",
+        "mesh01-island0441",
+        "mesh01-island0442",
+        "mesh01-island0443",
+        "mesh01-island0444",
+        "mesh01-island0445",
+        "mesh01-island0446",
+        "mesh01-island0447",
+        "mesh01-island0448",
+        "mesh01-island0449",
+        "mesh01-island0450",
+        "mesh01-island0451",
+        "mesh01-island0452",
+        "mesh01-island0454",
+        "mesh01-island0455",
+        "mesh01-island0456",
+        "mesh01-island0457",
+        "mesh01-island0458",
+        "mesh01-island0459",
+        "mesh01-island0460",
+        "mesh01-island0461",
+        "mesh01-island0462",
+        "mesh01-island0463",
+        "mesh01-island0464",
+        "mesh01-island0465",
+        "mesh01-island0466",
+        "mesh01-island0467",
+        "mesh01-island0468",
+        "mesh01-island0469",
+        "mesh01-island0471",
+        "mesh01-island0472",
+        "mesh01-island0473",
+        "mesh01-island0474",
+        "mesh01-island0475",
+        "mesh01-island0476",
+        "mesh01-island0477",
+        "mesh01-island0479",
+        "mesh01-island0480",
+        "mesh01-island0481",
+        "mesh01-island0482",
+        "mesh01-island0483",
+        "mesh01-island0484",
+        "mesh01-island0485",
+        "mesh01-island0486",
+        "mesh01-island0487",
+        "mesh01-island0488",
+        "mesh01-island0489",
+        "mesh01-island0490",
+        "mesh01-island0491",
+        "mesh01-island0492",
+        "mesh01-island0493"
+      ]
+    },
+    {
+      "id": "alternator-lower-bank-2-side",
+      "label": "Alternator · lower bank 2 side",
+      "category": "accessory-drive",
+      "description": "This cylindrical unit low on the bank 2 side is driven by the front belt. Its claw-pole rotor, through-bolts and copper windings are visible. An alternator generates electricity to charge the battery and power the car while the engine runs.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-2-65",
+        "mesh01-island0069",
+        "mesh01-island0070",
+        "mesh01-island0071",
+        "mesh01-island0072",
+        "mesh01-island0073",
+        "mesh01-island0074",
+        "mesh01-island0075",
+        "mesh01-island0089",
+        "mesh01-island0090",
+        "mesh01-island0091",
+        "mesh01-island0092",
+        "mesh01-island0093",
+        "mesh01-island0094",
+        "mesh01-island0144",
+        "mesh01-island0145",
+        "mesh01-island0146",
+        "mesh01-island0147",
+        "mesh01-island0148",
+        "mesh01-island0149",
+        "mesh01-island0150",
+        "mesh01-island0151",
+        "mesh01-island0152",
+        "mesh01-island0153",
+        "mesh01-island0154",
+        "mesh01-island0155",
+        "mesh01-island0156",
+        "mesh01-island0157",
+        "mesh01-island0158",
+        "mesh01-island0159",
+        "mesh01-island0160",
+        "mesh01-island0161",
+        "mesh01-island0205",
+        "mesh01-island0250",
+        "mesh01-island0251",
+        "mesh01-island0289",
+        "mesh01-island0298",
+        "mesh01-island0352",
+        "mesh01-island0358",
+        "mesh01-island0359",
+        "mesh02-island0048",
+        "mesh02-island0067",
+        "mesh02-island0068",
+        "mesh02-island0090",
+        "mesh02-island0091",
+        "mesh02-island0092",
+        "mesh02-island0093",
+        "mesh02-island0094",
+        "mesh02-island0095",
+        "mesh02-island0096",
+        "mesh02-island0138",
+        "mesh02-island0139",
+        "mesh02-island0164"
+      ]
+    },
+    {
+      "id": "belt-tensioner-front-top",
+      "label": "Belt tensioner · front top",
+      "category": "accessory-drive",
+      "description": "These parts at the front top form a sprung arm and roller that press on the drive belt. A tensioner keeps the belt tight as it stretches and wears. Spring rate is not modelled.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.38,
+      "ids": [
+        "mesh01-island0115",
+        "mesh01-island0116",
+        "mesh01-island0117",
+        "mesh01-island0118",
+        "mesh01-island0119",
+        "mesh01-island0120",
+        "mesh01-island0190",
+        "mesh01-island0195",
+        "mesh01-island0201",
+        "mesh01-island0209",
+        "mesh01-island0241",
+        "mesh01-island0276",
+        "mesh01-island0282",
+        "mesh01-island0283",
+        "mesh01-island0293",
+        "mesh01-island0294",
+        "mesh01-island0355",
+        "mesh01-island0356",
+        "mesh01-island0357",
+        "mesh01-island0364",
+        "mesh01-island0369",
+        "mesh02-island0014",
+        "mesh02-island0015",
+        "mesh02-island0016",
+        "mesh02-island0073"
+      ]
+    },
+    {
+      "id": "drive-belt",
+      "label": "Drive belt",
+      "category": "accessory-drive",
+      "description": "This continuous ribbed band wraps the front pulleys. In a typical accessory drive, the belt carries crankshaft rotation to the alternator and other accessories. Its routing is shown as modelled; tension values are not supplied.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0495",
+        "mesh02-island0083",
+        "mesh02-island0084"
+      ]
+    },
+    {
+      "id": "small-accessory-pump-front-of-bank-2",
+      "label": "Small accessory pump · front of bank 2",
+      "category": "accessory-drive",
+      "description": "This small round unit at the front of bank 2 has a pulley face and fittings. Its shape suggests a small belt-driven pump. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "pump",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.33,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0050",
+        "mesh01-island0052",
+        "mesh01-island0053",
+        "mesh01-island0054",
+        "mesh01-island0055",
+        "mesh01-island0056",
+        "mesh01-island0057",
+        "mesh01-island0058",
+        "mesh01-island0059",
+        "mesh01-island0060",
+        "mesh01-island0061",
+        "mesh01-island0062",
+        "mesh02-island0059",
+        "mesh02-island0060",
+        "mesh02-island0061",
+        "mesh02-island0216"
+      ]
+    },
+    {
+      "id": "cover-plate-bank-2-side",
+      "label": "Cover plate · bank 2 side",
+      "category": "block-and-heads",
+      "description": "This flat plate covers an opening on the bank 2 side of the block. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0258"
+      ]
+    },
+    {
+      "id": "cylinder-block-bank-1-side",
+      "label": "Cylinder block · bank 1 side",
+      "category": "block-and-heads",
+      "description": "This large casting forms part of the engine block, which holds the cylinders and supports the crankshaft. The model joins block surfaces into a few large pieces, so this does not split into separate service parts.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh02-island0123"
+      ]
+    },
+    {
+      "id": "cylinder-block-bank-2-side",
+      "label": "Cylinder block · bank 2 side",
+      "category": "block-and-heads",
+      "description": "This large casting forms part of the engine block, which holds the cylinders and supports the crankshaft. The model joins block surfaces into a few large pieces, so this does not split into separate service parts.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh02-island0125"
+      ]
+    },
+    {
+      "id": "cylinder-block-internal-casting",
+      "label": "Cylinder block · internal casting",
+      "category": "block-and-heads",
+      "description": "This large casting forms part of the engine block, which holds the cylinders and supports the crankshaft. The model joins block surfaces into a few large pieces, so this does not split into separate service parts.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0122"
+      ]
+    },
+    {
+      "id": "cylinder-head-bank-1",
+      "label": "Cylinder head · bank 1",
+      "category": "block-and-heads",
+      "description": "This casting sits on top of one bank of cylinders. A cylinder head closes the combustion chambers and carries the valves and camshafts. Internal passages and valves are not modelled.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0044"
+      ]
+    },
+    {
+      "id": "cylinder-head-bank-2",
+      "label": "Cylinder head · bank 2",
+      "category": "block-and-heads",
+      "description": "This casting sits on top of one bank of cylinders. A cylinder head closes the combustion chambers and carries the valves and camshafts. Internal passages and valves are not modelled.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0045"
+      ]
+    },
+    {
+      "id": "ribbed-casting-bank-1-side",
+      "label": "Ribbed casting · bank 1 side",
+      "category": "block-and-heads",
+      "description": "This ribbed casting section lies on the bank 1 side of the block. The ribs stiffen the casting. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0085",
+        "mesh02-island0086"
+      ]
+    },
+    {
+      "id": "coolant-fittings-front-of-bank-2",
+      "label": "Coolant fittings · front of bank 2",
+      "category": "cooling",
+      "description": "These round fittings at the front of bank 2 connect the cooling pipework. Coolant fittings join hoses to the engine and pumps. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "cp-2-54",
+        "mesh01-island0051",
+        "mesh01-island0368",
+        "mesh02-island0055",
+        "mesh02-island0056",
+        "mesh02-island0163",
+        "mesh02-island0213"
+      ]
+    },
+    {
+      "id": "fitting-housing-front-top-of-bank-1",
+      "label": "Fitting housing · front top of bank 1",
+      "category": "cooling",
+      "description": "This housing has hose or pipe outlets. Its shape fits a coolant or thermostat housing, but the model does not confirm that. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0284",
+        "mesh02-island0062"
+      ]
+    },
+    {
+      "id": "fitting-housing-rear-of-bank-2",
+      "label": "Fitting housing · rear of bank 2",
+      "category": "cooling",
+      "description": "This housing has hose or pipe outlets. Its shape fits a coolant or thermostat housing, but the model does not confirm that. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0334",
+        "mesh01-island0335",
+        "mesh02-island0054",
+        "mesh02-island0108"
+      ]
+    },
+    {
+      "id": "valley-fitting-rear",
+      "label": "Valley fitting · rear",
+      "category": "cooling",
+      "description": "This part sits in the valley between the two banks. Fittings and housings here usually carry coolant or route pipes between the banks. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0297",
+        "mesh01-island0332",
+        "mesh01-island0333",
+        "mesh02-island0109",
+        "mesh02-island0110"
+      ]
+    },
+    {
+      "id": "valley-housing-centre",
+      "label": "Valley housing · centre",
+      "category": "cooling",
+      "description": "This part sits in the valley between the two banks. Fittings and housings here usually carry coolant or route pipes between the banks. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0367",
+        "mesh02-island0223"
+      ]
+    },
+    {
+      "id": "valley-housing-rear",
+      "label": "Valley housing · rear",
+      "category": "cooling",
+      "description": "This part sits in the valley between the two banks. Fittings and housings here usually carry coolant or route pipes between the banks. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0336"
+      ]
+    },
+    {
+      "id": "harness-connector-rear-of-bank-1",
+      "label": "Harness connector · rear of bank 1",
+      "category": "electrical-and-wiring",
+      "description": "This block-shaped part is read as a wiring connector. Connectors let a harness be unplugged from a component. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.38,
+      "ids": [
+        "mesh02-island0017",
+        "mesh02-island0018"
+      ]
+    },
+    {
+      "id": "protective-spring-sleeve-front-of-bank-1",
+      "label": "Protective spring sleeve · front of bank 1",
+      "category": "electrical-and-wiring",
+      "description": "This coiled spring wraps a cable or hose. A spring sleeve protects it from chafing and kinking. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0600"
+      ]
+    },
+    {
+      "id": "protective-spring-sleeve-rear-of-bank-2",
+      "label": "Protective spring sleeve · rear of bank 2",
+      "category": "electrical-and-wiring",
+      "description": "This coiled spring wraps a cable or hose. A spring sleeve protects it from chafing and kinking. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0585"
+      ]
+    },
+    {
+      "id": "sensor-rear-of-head-bank-1",
+      "label": "Sensor · rear of head · bank 1",
+      "category": "electrical-and-wiring",
+      "description": "This small housing with a mounting tab is read as a sensor. Engines use sensors like this to report speed or position to the engine computer; the type is not confirmed by the model.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0063"
+      ]
+    },
+    {
+      "id": "sensor-rear-of-head-bank-2",
+      "label": "Sensor · rear of head · bank 2",
+      "category": "electrical-and-wiring",
+      "description": "This small housing with a mounting tab is read as a sensor. Engines use sensors like this to report speed or position to the engine computer; the type is not confirmed by the model.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0064"
+      ]
+    },
+    {
+      "id": "starter-motor",
+      "label": "Starter motor",
+      "category": "electrical-and-wiring",
+      "description": "This cylindrical unit low at the rear of bank 1 sits beside the toothed ring gear. A starter motor turns the engine over through that ring gear until it runs. Its solenoid and internals are not separated in the model.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.48,
+      "ids": [
+        "mesh01-island0216",
+        "mesh01-island0233",
+        "mesh01-island0244",
+        "mesh01-island0341",
+        "mesh01-island0342",
+        "mesh01-island0343",
+        "mesh01-island0344",
+        "mesh01-island0345",
+        "mesh01-island0346",
+        "mesh01-island0348",
+        "mesh01-island0349",
+        "mesh01-island0350",
+        "mesh02-island0072",
+        "mesh02-island0130",
+        "mesh02-island0131"
+      ]
+    },
+    {
+      "id": "wire-clips-front-top-of-bank-1",
+      "label": "Wire clips · front top of bank 1",
+      "category": "electrical-and-wiring",
+      "description": "These small clips hold wires in place. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0601",
+        "mesh01-island0603",
+        "mesh01-island0604"
+      ]
+    },
+    {
+      "id": "wire-connectors-rear-centre",
+      "label": "Wire connectors · rear centre",
+      "category": "electrical-and-wiring",
+      "description": "These small block-shaped parts are read as wiring connectors. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.37,
+      "ids": [
+        "cp-2-139",
+        "mesh01-island0525",
+        "mesh01-island0526",
+        "mesh02-island0140",
+        "mesh02-island0142",
+        "mesh02-island0143",
+        "mesh02-island0144",
+        "mesh02-island0145",
+        "mesh02-island0147",
+        "mesh02-island0149",
+        "mesh02-island0150",
+        "mesh02-island0151",
+        "mesh02-island0152",
+        "mesh02-island0153",
+        "mesh02-island0154",
+        "mesh02-island0155",
+        "mesh02-island0156"
+      ]
+    },
+    {
+      "id": "wires-front-of-bank-1",
+      "label": "Wires · front of bank 1",
+      "category": "electrical-and-wiring",
+      "description": "These thin wires run close together. They carry electrical signals or power between components. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0588"
+      ]
+    },
+    {
+      "id": "wires-rear-centre",
+      "label": "Wires · rear centre",
+      "category": "electrical-and-wiring",
+      "description": "These thin wires run close together. They carry electrical signals or power between components. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-537",
+        "mesh01-island0547",
+        "mesh01-island0548",
+        "mesh01-island0581",
+        "mesh01-island0598"
+      ]
+    },
+    {
+      "id": "wires-rear-of-bank-1",
+      "label": "Wires · rear of bank 1",
+      "category": "electrical-and-wiring",
+      "description": "These thin wires run close together. They carry electrical signals or power between components. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.39,
+      "ids": [
+        "mesh01-island0544",
+        "mesh01-island0545",
+        "mesh01-island0546",
+        "mesh01-island0552",
+        "mesh01-island0580",
+        "mesh01-island0589",
+        "mesh01-island0595",
+        "mesh01-island0596"
+      ]
+    },
+    {
+      "id": "wires-rear-of-bank-2",
+      "label": "Wires · rear of bank 2",
+      "category": "electrical-and-wiring",
+      "description": "These thin wires run close together. They carry electrical signals or power between components. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-508",
+        "mesh01-island0542",
+        "mesh01-island0550",
+        "mesh01-island0551",
+        "mesh01-island0582",
+        "mesh01-island0583",
+        "mesh01-island0584",
+        "mesh01-island0586",
+        "mesh01-island0587",
+        "mesh01-island0594",
+        "mesh01-island0599"
+      ]
+    },
+    {
+      "id": "wires-rear-top-centre",
+      "label": "Wires · rear top centre",
+      "category": "electrical-and-wiring",
+      "description": "These thin wires run close together. They carry electrical signals or power between components. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0501",
+        "mesh01-island0502",
+        "mesh01-island0503",
+        "mesh01-island0504",
+        "mesh01-island0505"
+      ]
+    },
+    {
+      "id": "wiring-harness-front-of-bank-1",
+      "label": "Wiring harness · front of bank 1",
+      "category": "electrical-and-wiring",
+      "description": "This bundle of wires runs across the engine. A wiring harness carries power and sensor signals between the engine and the engine computer. Individual circuits are not modelled.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0569"
+      ]
+    },
+    {
+      "id": "wiring-harness-front-of-bank-2",
+      "label": "Wiring harness · front of bank 2",
+      "category": "electrical-and-wiring",
+      "description": "This bundle of wires runs across the engine. A wiring harness carries power and sensor signals between the engine and the engine computer. Individual circuits are not modelled.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0555",
+        "mesh01-island0556",
+        "mesh01-island0557"
+      ]
+    },
+    {
+      "id": "wiring-harness-front-top",
+      "label": "Wiring harness · front top",
+      "category": "electrical-and-wiring",
+      "description": "This bundle of wires runs across the engine. A wiring harness carries power and sensor signals between the engine and the engine computer. Individual circuits are not modelled.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0558"
+      ]
+    },
+    {
+      "id": "wiring-harness-rear",
+      "label": "Wiring harness · rear",
+      "category": "electrical-and-wiring",
+      "description": "This bundle of wires runs across the engine. A wiring harness carries power and sensor signals between the engine and the engine computer. Individual circuits are not modelled.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.47,
+      "ids": [
+        "mesh01-island0553",
+        "mesh01-island0554"
+      ]
+    },
+    {
+      "id": "wiring-harness-rear-of-bank-2",
+      "label": "Wiring harness · rear of bank 2",
+      "category": "electrical-and-wiring",
+      "description": "This bundle of wires runs across the engine. A wiring harness carries power and sensor signals between the engine and the engine computer. Individual circuits are not modelled.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0568"
+      ]
+    },
+    {
+      "id": "wiring-harness-top-centre",
+      "label": "Wiring harness · top centre",
+      "category": "electrical-and-wiring",
+      "description": "This bundle of wires runs across the engine. A wiring harness carries power and sensor signals between the engine and the engine computer. Individual circuits are not modelled.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0559"
+      ]
+    },
+    {
+      "id": "exhaust-manifold-bank-1",
+      "label": "Exhaust manifold · bank 1",
+      "category": "exhaust",
+      "description": "This set of curved pipes leaves the outer side of one cylinder head. An exhaust manifold collects hot gases from each cylinder and routes them to the exhaust system.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh02-island0081"
+      ]
+    },
+    {
+      "id": "exhaust-manifold-bank-2",
+      "label": "Exhaust manifold · bank 2",
+      "category": "exhaust",
+      "description": "This set of curved pipes leaves the outer side of one cylinder head. An exhaust manifold collects hot gases from each cylinder and routes them to the exhaust system.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh02-island0082"
+      ]
+    },
+    {
+      "id": "cable-ties-rear-centre",
+      "label": "Cable ties · rear centre",
+      "category": "fasteners",
+      "description": "These loops bundle wires and hold them to nearby parts. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0182",
+        "mesh02-island0185",
+        "mesh02-island0186",
+        "mesh02-island0187",
+        "mesh02-island0188",
+        "mesh02-island0190"
+      ]
+    },
+    {
+      "id": "cap-nuts-front",
+      "label": "Cap nuts · front",
+      "category": "fasteners",
+      "description": "These hex nuts hold covers and fittings in place. Tightening specifications are not part of the model.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0191",
+        "mesh01-island0192",
+        "mesh01-island0223"
+      ]
+    },
+    {
+      "id": "caps-rear-top",
+      "label": "Caps · rear top",
+      "category": "fasteners",
+      "description": "These knurled caps close off openings. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0246",
+        "mesh01-island0249"
+      ]
+    },
+    {
+      "id": "clip-front-top-of-bank-1",
+      "label": "Clip · front top of bank 1",
+      "category": "fasteners",
+      "description": "This small clip holds a hose, wire or pipe in place. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0295"
+      ]
+    },
+    {
+      "id": "fasteners-front-of-bank-2",
+      "label": "Fasteners · front of bank 2",
+      "category": "fasteners",
+      "description": "These bolts and nuts hold nearby parts to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0076",
+        "mesh01-island0078",
+        "mesh01-island0133",
+        "mesh01-island0134",
+        "mesh01-island0136",
+        "mesh01-island0138",
+        "mesh01-island0140",
+        "mesh01-island0142",
+        "mesh01-island0143"
+      ]
+    },
+    {
+      "id": "fasteners-top-centre",
+      "label": "Fasteners · top centre",
+      "category": "fasteners",
+      "description": "These bolts and nuts hold nearby parts to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0043",
+        "mesh01-island0044",
+        "mesh01-island0045",
+        "mesh01-island0046",
+        "mesh01-island0047",
+        "mesh01-island0048",
+        "mesh01-island0169"
+      ]
+    },
+    {
+      "id": "fittings-centre-of-bank-2",
+      "label": "Fittings · centre of bank 2",
+      "category": "fasteners",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0198",
+        "mesh01-island0202",
+        "mesh01-island0203",
+        "mesh01-island0224",
+        "mesh01-island0606",
+        "mesh01-island0607",
+        "mesh01-island0608",
+        "mesh01-island0609",
+        "mesh01-island0610",
+        "mesh01-island0611"
+      ]
+    },
+    {
+      "id": "fittings-front-of-bank-1",
+      "label": "Fittings · front of bank 1",
+      "category": "fasteners",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0248"
+      ]
+    },
+    {
+      "id": "fittings-front-of-bank-2",
+      "label": "Fittings · front of bank 2",
+      "category": "fasteners",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0189",
+        "mesh01-island0229",
+        "mesh01-island0256"
+      ]
+    },
+    {
+      "id": "fittings-front-top",
+      "label": "Fittings · front top",
+      "category": "fasteners",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0164",
+        "mesh01-island0165",
+        "mesh01-island0166",
+        "mesh01-island0167",
+        "mesh01-island0168"
+      ]
+    },
+    {
+      "id": "fittings-front-top-of-bank-1",
+      "label": "Fittings · front top of bank 1",
+      "category": "fasteners",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.32,
+      "ids": [
+        "cp-0-179",
+        "mesh01-island0041",
+        "mesh01-island0042",
+        "mesh01-island0110",
+        "mesh01-island0112",
+        "mesh01-island0181",
+        "mesh01-island0182",
+        "mesh01-island0185",
+        "mesh01-island0204",
+        "mesh01-island0215",
+        "mesh01-island0222",
+        "mesh01-island0240",
+        "mesh01-island0254",
+        "mesh01-island0255",
+        "mesh01-island0257",
+        "mesh01-island0370",
+        "mesh01-island0371",
+        "mesh01-island0372",
+        "mesh01-island0373",
+        "mesh01-island0602",
+        "mesh01-island0605",
+        "mesh02-island0141",
+        "mesh02-island0157",
+        "mesh02-island0208",
+        "mesh02-island0209",
+        "mesh02-island0217",
+        "mesh02-island0218"
+      ]
+    },
+    {
+      "id": "fittings-front-top-of-bank-2",
+      "label": "Fittings · front top of bank 2",
+      "category": "fasteners",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0217",
+        "mesh02-island0137",
+        "mesh02-island0206"
+      ]
+    },
+    {
+      "id": "fittings-rear",
+      "label": "Fittings · rear",
+      "category": "fasteners",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0199",
+        "mesh01-island0210"
+      ]
+    },
+    {
+      "id": "fittings-rear-of-bank-1",
+      "label": "Fittings · rear of bank 1",
+      "category": "fasteners",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0067",
+        "mesh01-island0174",
+        "mesh01-island0221",
+        "mesh01-island0511",
+        "mesh01-island0590",
+        "mesh01-island0591",
+        "mesh02-island0171",
+        "mesh02-island0191",
+        "mesh02-island0192",
+        "mesh02-island0193"
+      ]
+    },
+    {
+      "id": "fittings-rear-of-bank-2",
+      "label": "Fittings · rear of bank 2",
+      "category": "fasteners",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0220",
+        "mesh01-island0232",
+        "mesh01-island0592",
+        "mesh02-island0078",
+        "mesh02-island0169",
+        "mesh02-island0177",
+        "mesh02-island0179",
+        "mesh02-island0181"
+      ]
+    },
+    {
+      "id": "fittings-rear-top-centre",
+      "label": "Fittings · rear top centre",
+      "category": "fasteners",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0068",
+        "mesh01-island0104",
+        "mesh01-island0162",
+        "mesh01-island0212",
+        "mesh01-island0247",
+        "mesh01-island0518",
+        "mesh01-island0520",
+        "mesh01-island0521",
+        "mesh01-island0524",
+        "mesh02-island0076",
+        "mesh02-island0077",
+        "mesh02-island0111",
+        "mesh02-island0174",
+        "mesh02-island0189",
+        "mesh02-island0194",
+        "mesh02-island0227"
+      ]
+    },
+    {
+      "id": "fittings-rear-top-of-bank-1",
+      "label": "Fittings · rear top of bank 1",
+      "category": "fasteners",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0214"
+      ]
+    },
+    {
+      "id": "grommets-top-of-heads",
+      "label": "Grommets · top of heads",
+      "category": "fasteners",
+      "description": "These soft rings sit on top of the heads. Grommets isolate and seal fasteners or covers. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0099",
+        "mesh01-island0100",
+        "mesh01-island0101",
+        "mesh01-island0102",
+        "mesh01-island0103",
+        "mesh01-island0127",
+        "mesh01-island0128",
+        "mesh01-island0129",
+        "mesh01-island0130",
+        "mesh01-island0131"
+      ]
+    },
+    {
+      "id": "hose-clamps-rear-of-bank-2",
+      "label": "Hose clamps · rear of bank 2",
+      "category": "fasteners",
+      "description": "This flexible hose carries fluid or air between engine components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0195",
+        "mesh02-island0196",
+        "mesh02-island0197",
+        "mesh02-island0198",
+        "mesh02-island0199",
+        "mesh02-island0200"
+      ]
+    },
+    {
+      "id": "hose-clamps-rear-top-of-bank-2",
+      "label": "Hose clamps · rear top of bank 2",
+      "category": "fasteners",
+      "description": "This flexible hose carries fluid or air between engine components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0117",
+        "mesh02-island0118"
+      ]
+    },
+    {
+      "id": "nuts-centre",
+      "label": "Nuts · centre",
+      "category": "fasteners",
+      "description": "These hex nuts hold covers and fittings in place. Tightening specifications are not part of the model.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0193",
+        "mesh01-island0197",
+        "mesh01-island0228",
+        "mesh01-island0238"
+      ]
+    },
+    {
+      "id": "nuts-front",
+      "label": "Nuts · front",
+      "category": "fasteners",
+      "description": "These hex nuts hold covers and fittings in place. Tightening specifications are not part of the model.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0010",
+        "mesh01-island0031",
+        "mesh01-island0035",
+        "mesh01-island0183"
+      ]
+    },
+    {
+      "id": "nuts-top-of-heads",
+      "label": "Nuts · top of heads",
+      "category": "fasteners",
+      "description": "These hex nuts hold covers and fittings in place. Tightening specifications are not part of the model.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0194",
+        "mesh01-island0200",
+        "mesh01-island0208",
+        "mesh01-island0213",
+        "mesh01-island0218",
+        "mesh01-island0225",
+        "mesh01-island0231",
+        "mesh01-island0236",
+        "mesh01-island0243"
+      ]
+    },
+    {
+      "id": "pin-rear-of-bank-1",
+      "label": "Pin · rear of bank 1",
+      "category": "fasteners",
+      "description": "This short pin locates or joins two parts. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0172"
+      ]
+    },
+    {
+      "id": "rivet-heads-front-top",
+      "label": "Rivet heads · front top",
+      "category": "fasteners",
+      "description": "These small domed heads hold thin parts together. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0077",
+        "mesh01-island0079",
+        "mesh01-island0132",
+        "mesh01-island0135",
+        "mesh01-island0137",
+        "mesh01-island0139",
+        "mesh01-island0141"
+      ]
+    },
+    {
+      "id": "rivet-heads-rear",
+      "label": "Rivet heads · rear",
+      "category": "fasteners",
+      "description": "These small domed heads hold thin parts together. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0170",
+        "mesh01-island0171",
+        "mesh01-island0177",
+        "mesh01-island0178"
+      ]
+    },
+    {
+      "id": "screw-heads-front-of-bank-2",
+      "label": "Screw heads · front of bank 2",
+      "category": "fasteners",
+      "description": "These are the visible heads of screws that hold covers and parts in place. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0095",
+        "mesh01-island0096",
+        "mesh01-island0097",
+        "mesh01-island0098"
+      ]
+    },
+    {
+      "id": "screw-heads-front-top",
+      "label": "Screw heads · front top",
+      "category": "fasteners",
+      "description": "These are the visible heads of screws that hold covers and parts in place. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0109",
+        "mesh01-island0113",
+        "mesh01-island0114"
+      ]
+    },
+    {
+      "id": "screw-heads-rear-top",
+      "label": "Screw heads · rear top",
+      "category": "fasteners",
+      "description": "These are the visible heads of screws that hold covers and parts in place. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0080",
+        "mesh01-island0081",
+        "mesh01-island0082",
+        "mesh01-island0083",
+        "mesh01-island0084",
+        "mesh01-island0085"
+      ]
+    },
+    {
+      "id": "screw-heads-top-cover",
+      "label": "Screw heads · top cover",
+      "category": "fasteners",
+      "description": "These are the visible heads of screws that hold covers and parts in place. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0105",
+        "mesh01-island0106",
+        "mesh01-island0107",
+        "mesh01-island0108"
+      ]
+    },
+    {
+      "id": "seal-ring-bank-1-side",
+      "label": "Seal ring · bank 1 side",
+      "category": "fasteners",
+      "description": "These thin rings sit at joints between parts. Seal rings and O-rings stop leaks at connections. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0071"
+      ]
+    },
+    {
+      "id": "seal-ring-bank-2-side",
+      "label": "Seal ring · bank 2 side",
+      "category": "fasteners",
+      "description": "These thin rings sit at joints between parts. Seal rings and O-rings stop leaks at connections. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0361"
+      ]
+    },
+    {
+      "id": "seal-ring-front-top",
+      "label": "Seal ring · front top",
+      "category": "fasteners",
+      "description": "These thin rings sit at joints between parts. Seal rings and O-rings stop leaks at connections. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0074"
+      ]
+    },
+    {
+      "id": "seal-rings-front",
+      "label": "Seal rings · front",
+      "category": "fasteners",
+      "description": "These thin rings sit at joints between parts. Seal rings and O-rings stop leaks at connections. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0304",
+        "mesh01-island0305",
+        "mesh01-island0307"
+      ]
+    },
+    {
+      "id": "seal-rings-front-of-bank-1",
+      "label": "Seal rings · front of bank 1",
+      "category": "fasteners",
+      "description": "These thin rings sit at joints between parts. Seal rings and O-rings stop leaks at connections. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0187",
+        "mesh02-island0104",
+        "mesh02-island0106"
+      ]
+    },
+    {
+      "id": "seal-rings-front-of-bank-2",
+      "label": "Seal rings · front of bank 2",
+      "category": "fasteners",
+      "description": "These thin rings sit at joints between parts. Seal rings and O-rings stop leaks at connections. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0214",
+        "mesh02-island0215"
+      ]
+    },
+    {
+      "id": "seal-rings-lower-front",
+      "label": "Seal rings · lower front",
+      "category": "fasteners",
+      "description": "These thin rings sit at joints between parts. Seal rings and O-rings stop leaks at connections. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0100",
+        "mesh02-island0102"
+      ]
+    },
+    {
+      "id": "small-fasteners-bank-1-side",
+      "label": "Small fasteners · bank 1 side",
+      "category": "fasteners",
+      "description": "These bolts and nuts hold nearby parts to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0176",
+        "mesh01-island0252",
+        "mesh01-island0253"
+      ]
+    },
+    {
+      "id": "small-hardware-rear-centre",
+      "label": "Small hardware · rear centre",
+      "category": "fasteners",
+      "description": "These small threaded pieces hold fittings and covers in place. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "cp-0-204",
+        "cp-0-232",
+        "mesh01-island0040",
+        "mesh01-island0086",
+        "mesh01-island0087",
+        "mesh01-island0088",
+        "mesh01-island0226"
+      ]
+    },
+    {
+      "id": "small-plates-top",
+      "label": "Small plates · top",
+      "category": "fasteners",
+      "description": "These small flat plates are read as labels or shims. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0225",
+        "mesh02-island0226"
+      ]
+    },
+    {
+      "id": "small-plates-top-of-heads",
+      "label": "Small plates · top of heads",
+      "category": "fasteners",
+      "description": "These small flat plates are read as labels or shims. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0133",
+        "mesh02-island0136"
+      ]
+    },
+    {
+      "id": "washer-front-top",
+      "label": "Washer · front top",
+      "category": "fasteners",
+      "description": "This flat ring spreads the load of a nut or bolt. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0204"
+      ]
+    },
+    {
+      "id": "washers-front",
+      "label": "Washers · front",
+      "category": "fasteners",
+      "description": "These flat rings spread the load of a nut or bolt. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0160",
+        "mesh02-island0167"
+      ]
+    },
+    {
+      "id": "washers-front-top",
+      "label": "Washers · front top",
+      "category": "fasteners",
+      "description": "These flat rings spread the load of a nut or bolt. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0201",
+        "mesh02-island0203"
+      ]
+    },
+    {
+      "id": "breather-pipe-bank-1",
+      "label": "Breather pipe · bank 1",
+      "category": "hoses-and-lines",
+      "description": "This pipe runs over the top of one bank. Its route fits a crankcase breather that returns vapours to the intake. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0530"
+      ]
+    },
+    {
+      "id": "breather-pipe-bank-2",
+      "label": "Breather pipe · bank 2",
+      "category": "hoses-and-lines",
+      "description": "This pipe runs over the top of one bank. Its route fits a crankcase breather that returns vapours to the intake. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0531"
+      ]
+    },
+    {
+      "id": "cap-front-top-of-bank-1",
+      "label": "Cap · front top of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This cap closes off an opening at the end of a pipe or housing. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0105"
+      ]
+    },
+    {
+      "id": "corrugated-hose-front-of-bank-1",
+      "label": "Corrugated hose · front of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This ribbed flexible hose bends without collapsing. Corrugated hoses usually carry air or breather gases. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0496"
+      ]
+    },
+    {
+      "id": "corrugated-hose-front-of-bank-2",
+      "label": "Corrugated hose · front of bank 2",
+      "category": "hoses-and-lines",
+      "description": "This ribbed flexible hose bends without collapsing. Corrugated hoses usually carry air or breather gases. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0497"
+      ]
+    },
+    {
+      "id": "corrugated-hose-rear-of-bank-1",
+      "label": "Corrugated hose · rear of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This ribbed flexible hose bends without collapsing. Corrugated hoses usually carry air or breather gases. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0498",
+        "mesh01-island0499"
+      ]
+    },
+    {
+      "id": "corrugated-hose-rear-top",
+      "label": "Corrugated hose · rear top",
+      "category": "hoses-and-lines",
+      "description": "This ribbed flexible hose bends without collapsing. Corrugated hoses usually carry air or breather gases. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0500"
+      ]
+    },
+    {
+      "id": "fitting-front-centre",
+      "label": "Fitting · front centre",
+      "category": "hoses-and-lines",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0374"
+      ]
+    },
+    {
+      "id": "fitting-front-top-of-bank-2",
+      "label": "Fitting · front top of bank 2",
+      "category": "hoses-and-lines",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0205"
+      ]
+    },
+    {
+      "id": "fitting-rear-centre",
+      "label": "Fitting · rear centre",
+      "category": "hoses-and-lines",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0170"
+      ]
+    },
+    {
+      "id": "fitting-rear-of-bank-2",
+      "label": "Fitting · rear of bank 2",
+      "category": "hoses-and-lines",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0212"
+      ]
+    },
+    {
+      "id": "fitting-rear-top-of-bank-1",
+      "label": "Fitting · rear top of bank 1",
+      "category": "hoses-and-lines",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0037"
+      ]
+    },
+    {
+      "id": "fitting-rear-top-of-bank-2",
+      "label": "Fitting · rear top of bank 2",
+      "category": "hoses-and-lines",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0173"
+      ]
+    },
+    {
+      "id": "fittings-rear-centre",
+      "label": "Fittings · rear centre",
+      "category": "hoses-and-lines",
+      "description": "These small connectors join pipes, hoses or sensors to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0065",
+        "mesh01-island0172",
+        "mesh01-island0173"
+      ]
+    },
+    {
+      "id": "hose-elbow-rear-top-of-bank-2",
+      "label": "Hose elbow · rear top of bank 2",
+      "category": "hoses-and-lines",
+      "description": "This flexible hose carries fluid or air between engine components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0506"
+      ]
+    },
+    {
+      "id": "hose-t-fitting-front-of-bank-2",
+      "label": "Hose T-fitting · front of bank 2",
+      "category": "hoses-and-lines",
+      "description": "This T-shaped fitting splits one hose into two. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0570"
+      ]
+    },
+    {
+      "id": "hose-t-fitting-rear-of-bank-1",
+      "label": "Hose T-fitting · rear of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This T-shaped fitting splits one hose into two. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0512"
+      ]
+    },
+    {
+      "id": "hose-bank-1-side",
+      "label": "Hose · bank 1 side",
+      "category": "hoses-and-lines",
+      "description": "This flexible hose carries fluid or air between engine components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0571"
+      ]
+    },
+    {
+      "id": "hose-front-of-bank-1",
+      "label": "Hose · front of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This flexible hose carries fluid or air between engine components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.47,
+      "ids": [
+        "mesh01-island0513",
+        "mesh01-island0572"
+      ]
+    },
+    {
+      "id": "hose-front-top",
+      "label": "Hose · front top",
+      "category": "hoses-and-lines",
+      "description": "This flexible hose carries fluid or air between engine components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0516"
+      ]
+    },
+    {
+      "id": "hose-front-top-of-bank-2",
+      "label": "Hose · front top of bank 2",
+      "category": "hoses-and-lines",
+      "description": "This flexible hose carries fluid or air between engine components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0574"
+      ]
+    },
+    {
+      "id": "hose-rear-of-bank-2",
+      "label": "Hose · rear of bank 2",
+      "category": "hoses-and-lines",
+      "description": "This flexible hose carries fluid or air between engine components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.42,
+      "ids": [
+        "mesh01-island0507",
+        "mesh01-island0508",
+        "mesh01-island0514",
+        "mesh01-island0575"
+      ]
+    },
+    {
+      "id": "hose-rear-top",
+      "label": "Hose · rear top",
+      "category": "hoses-and-lines",
+      "description": "This flexible hose carries fluid or air between engine components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.38,
+      "ids": [
+        "mesh01-island0509",
+        "mesh01-island0576",
+        "mesh01-island0577"
+      ]
+    },
+    {
+      "id": "hose-rear-top-of-bank-2",
+      "label": "Hose · rear top of bank 2",
+      "category": "hoses-and-lines",
+      "description": "This flexible hose carries fluid or air between engine components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0579"
+      ]
+    },
+    {
+      "id": "hose-top-of-bank-1",
+      "label": "Hose · top of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This flexible hose carries fluid or air between engine components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.47,
+      "ids": [
+        "mesh01-island0573",
+        "mesh01-island0578"
+      ]
+    },
+    {
+      "id": "hose-top-of-bank-2",
+      "label": "Hose · top of bank 2",
+      "category": "hoses-and-lines",
+      "description": "This flexible hose carries fluid or air between engine components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0515",
+        "mesh01-island0517"
+      ]
+    },
+    {
+      "id": "pipe-connector-front-of-bank-2",
+      "label": "Pipe connector · front of bank 2",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0162"
+      ]
+    },
+    {
+      "id": "pipe-connectors-rear-of-bank-1",
+      "label": "Pipe connectors · rear of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0066",
+        "mesh01-island0175",
+        "mesh01-island0179"
+      ]
+    },
+    {
+      "id": "pipe-coupling-front-top",
+      "label": "Pipe coupling · front top",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0308"
+      ]
+    },
+    {
+      "id": "pipe-coupling-front-top-of-bank-1",
+      "label": "Pipe coupling · front top of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0292"
+      ]
+    },
+    {
+      "id": "pipe-elbow-front-of-bank-2",
+      "label": "Pipe elbow · front of bank 2",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0299"
+      ]
+    },
+    {
+      "id": "pipe-elbow-front-top",
+      "label": "Pipe elbow · front top",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.38,
+      "ids": [
+        "mesh01-island0303",
+        "mesh01-island0306",
+        "mesh01-island0311"
+      ]
+    },
+    {
+      "id": "pipe-elbow-lower-bank-1",
+      "label": "Pipe elbow · lower bank 1",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0565",
+        "mesh01-island0566"
+      ]
+    },
+    {
+      "id": "pipe-elbow-rear",
+      "label": "Pipe elbow · rear",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0312"
+      ]
+    },
+    {
+      "id": "pipe-fitting-bank-1-side",
+      "label": "Pipe fitting · bank 1 side",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0186",
+        "mesh01-island0301",
+        "mesh02-island0103"
+      ]
+    },
+    {
+      "id": "pipe-fitting-front-of-bank-2-low",
+      "label": "Pipe fitting · front of bank 2 low",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0064",
+        "mesh01-island0313",
+        "mesh01-island0314",
+        "mesh02-island0098"
+      ]
+    },
+    {
+      "id": "pipe-flange-front-of-bank-2",
+      "label": "Pipe flange · front of bank 2",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0366"
+      ]
+    },
+    {
+      "id": "pipe-flange-front-top",
+      "label": "Pipe flange · front top",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0365"
+      ]
+    },
+    {
+      "id": "pipe-flange-rear",
+      "label": "Pipe flange · rear",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0337"
+      ]
+    },
+    {
+      "id": "pipe-bank-1-side",
+      "label": "Pipe · bank 1 side",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0564"
+      ]
+    },
+    {
+      "id": "pipe-bank-2-side",
+      "label": "Pipe · bank 2 side",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0310"
+      ]
+    },
+    {
+      "id": "pipe-front-lower-centre",
+      "label": "Pipe · front lower centre",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0567"
+      ]
+    },
+    {
+      "id": "pipe-front-of-bank-1",
+      "label": "Pipe · front of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0322"
+      ]
+    },
+    {
+      "id": "pipe-front-top",
+      "label": "Pipe · front top",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0107"
+      ]
+    },
+    {
+      "id": "pipe-front-top-of-bank-1",
+      "label": "Pipe · front top of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "cp-0-238",
+        "mesh01-island0560"
+      ]
+    },
+    {
+      "id": "pipe-front-top-of-bank-2",
+      "label": "Pipe · front top of bank 2",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0302"
+      ]
+    },
+    {
+      "id": "pipe-rear-centre",
+      "label": "Pipe · rear centre",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0528",
+        "mesh01-island0533"
+      ]
+    },
+    {
+      "id": "pipe-top-of-bank-1",
+      "label": "Pipe · top of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0309"
+      ]
+    },
+    {
+      "id": "pipes-rear-top-centre",
+      "label": "Pipes · rear top centre",
+      "category": "hoses-and-lines",
+      "description": "This rigid pipe or pipe section carries fluid or air between components. What it carries is not stated by the model. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0522",
+        "mesh01-island0523",
+        "mesh01-island0529",
+        "mesh01-island0532",
+        "mesh01-island0543",
+        "mesh01-island0561",
+        "mesh01-island0562",
+        "mesh01-island0563"
+      ]
+    },
+    {
+      "id": "rubber-boot-rear-of-bank-1",
+      "label": "Rubber boot · rear of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This flexible rubber boot covers a joint or connection. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0527"
+      ]
+    },
+    {
+      "id": "tube-front-of-bank-1",
+      "label": "Tube · front of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This thin tube carries fluid or air between components. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0300"
+      ]
+    },
+    {
+      "id": "valley-pipe-couplings",
+      "label": "Valley pipe couplings",
+      "category": "hoses-and-lines",
+      "description": "This part sits in the valley between the two banks. Fittings and housings here usually carry coolant or route pipes between the banks. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "cp-2-107",
+        "mesh02-island0112",
+        "mesh02-island0115",
+        "mesh02-island0219",
+        "mesh02-island0220",
+        "mesh02-island0221",
+        "mesh02-island0222"
+      ]
+    },
+    {
+      "id": "valley-pipes",
+      "label": "Valley pipes",
+      "category": "hoses-and-lines",
+      "description": "This part sits in the valley between the two banks. Fittings and housings here usually carry coolant or route pipes between the banks. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0535",
+        "mesh01-island0536",
+        "mesh01-island0537",
+        "mesh01-island0538",
+        "mesh01-island0539",
+        "mesh01-island0540"
+      ]
+    },
+    {
+      "id": "y-hose-front-top-of-bank-1",
+      "label": "Y-hose · front top of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This Y-shaped hose joins three connections. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0510"
+      ]
+    },
+    {
+      "id": "coil-seal-cups-bank-1",
+      "label": "Coil seal cups · bank 1",
+      "category": "ignition",
+      "description": "These shallow cups sit around the coil positions on one bank. They are read as seals around the plug wells. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0038",
+        "mesh02-island0039"
+      ]
+    },
+    {
+      "id": "coil-seal-cups-bank-2",
+      "label": "Coil seal cups · bank 2",
+      "category": "ignition",
+      "description": "These shallow cups sit around the coil positions on one bank. They are read as seals around the plug wells. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0046",
+        "mesh02-island0047"
+      ]
+    },
+    {
+      "id": "ignition-coil-bases-bank-1",
+      "label": "Ignition coil bases · bank 1",
+      "category": "ignition",
+      "description": "These mounting pieces sit under the ignition coils on one head. They locate each coil over its spark plug well. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0328",
+        "mesh01-island0329",
+        "mesh01-island0330"
+      ]
+    },
+    {
+      "id": "ignition-coil-bases-bank-2",
+      "label": "Ignition coil bases · bank 2",
+      "category": "ignition",
+      "description": "These mounting pieces sit under the ignition coils on one head. They locate each coil over its spark plug well. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0325",
+        "mesh01-island0326",
+        "mesh01-island0327"
+      ]
+    },
+    {
+      "id": "ignition-coil-connector-caps-bank-1",
+      "label": "Ignition coil connector caps · bank 1",
+      "category": "ignition",
+      "description": "These small parts sit where the wiring meets each ignition coil on one head. A coil connector carries the switching signal from the engine computer. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0011",
+        "mesh02-island0012",
+        "mesh02-island0013"
+      ]
+    },
+    {
+      "id": "ignition-coil-connector-caps-bank-2",
+      "label": "Ignition coil connector caps · bank 2",
+      "category": "ignition",
+      "description": "These small parts sit where the wiring meets each ignition coil on one head. A coil connector carries the switching signal from the engine computer. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0008",
+        "mesh02-island0009",
+        "mesh02-island0010"
+      ]
+    },
+    {
+      "id": "ignition-coil-connectors-bank-1",
+      "label": "Ignition coil connectors · bank 1",
+      "category": "ignition",
+      "description": "These small parts sit where the wiring meets each ignition coil on one head. A coil connector carries the switching signal from the engine computer. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0003",
+        "mesh02-island0005",
+        "mesh02-island0006"
+      ]
+    },
+    {
+      "id": "ignition-coil-connectors-bank-2",
+      "label": "Ignition coil connectors · bank 2",
+      "category": "ignition",
+      "description": "These small parts sit where the wiring meets each ignition coil on one head. A coil connector carries the switching signal from the engine computer. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0002",
+        "mesh02-island0004",
+        "mesh02-island0007"
+      ]
+    },
+    {
+      "id": "ignition-coils-bank-1",
+      "label": "Ignition coils · bank 1",
+      "category": "ignition",
+      "description": "These red coil bodies stand in a row on top of one cylinder head, one per cylinder. An ignition coil raises battery voltage high enough to fire a spark plug. Internal windings are not modelled separately.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh02-island0027",
+        "mesh02-island0028",
+        "mesh02-island0029"
+      ]
+    },
+    {
+      "id": "ignition-coils-bank-2",
+      "label": "Ignition coils · bank 2",
+      "category": "ignition",
+      "description": "These red coil bodies stand in a row on top of one cylinder head, one per cylinder. An ignition coil raises battery voltage high enough to fire a spark plug. Internal windings are not modelled separately.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh02-island0024",
+        "mesh02-island0025",
+        "mesh02-island0026"
+      ]
+    },
+    {
+      "id": "ignition-coil-cover-bank-1",
+      "label": "Ignition-coil cover · bank 1",
+      "category": "ignition",
+      "description": "This red cover sits along the top of one cylinder head over the ignition coils. It protects the coil area and gives the top of the engine a finished look. The label is a visual interpretation, not an authored part name.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh02-island0030"
+      ]
+    },
+    {
+      "id": "ignition-coil-cover-bank-2",
+      "label": "Ignition-coil cover · bank 2",
+      "category": "ignition",
+      "description": "This red cover sits along the top of one cylinder head over the ignition coils. It protects the coil area and gives the top of the engine a finished look. The label is a visual interpretation, not an authored part name.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh02-island0031"
+      ]
+    },
+    {
+      "id": "spark-plug-boots-bank-1",
+      "label": "Spark plug boots · bank 1",
+      "category": "ignition",
+      "description": "These short tubes sit between each ignition coil and the head on one bank. A boot seals the spark plug well and insulates the high-voltage connection. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0319",
+        "mesh01-island0320",
+        "mesh01-island0321"
+      ]
+    },
+    {
+      "id": "spark-plug-boots-bank-2",
+      "label": "Spark plug boots · bank 2",
+      "category": "ignition",
+      "description": "These short tubes sit between each ignition coil and the head on one bank. A boot seals the spark plug well and insulates the high-voltage connection. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0316",
+        "mesh01-island0317",
+        "mesh01-island0318"
+      ]
+    },
+    {
+      "id": "spark-plug-tubes-bank-1",
+      "label": "Spark plug tubes · bank 1",
+      "category": "ignition",
+      "description": "These cylindrical pieces line up with each coil on one bank. Plug tubes guide the coil down to the spark plug through the valve cover. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0035",
+        "mesh02-island0036"
+      ]
+    },
+    {
+      "id": "spark-plug-tubes-bank-2",
+      "label": "Spark plug tubes · bank 2",
+      "category": "ignition",
+      "description": "These cylindrical pieces line up with each coil on one bank. Plug tubes guide the coil down to the spark plug through the valve cover. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0040",
+        "mesh02-island0041",
+        "mesh02-island0042"
+      ]
+    },
+    {
+      "id": "engine-top-cover-panel",
+      "label": "Engine top cover panel",
+      "category": "intake",
+      "description": "This large panel covers the top of the engine. Engine covers tidy the appearance and damp noise. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0020"
+      ]
+    },
+    {
+      "id": "intake-inlet-cone",
+      "label": "Intake inlet cone",
+      "category": "intake",
+      "description": "This cone-shaped inlet leads air into the intake. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0331"
+      ]
+    },
+    {
+      "id": "intake-manifold-lower",
+      "label": "Intake manifold · lower",
+      "category": "intake",
+      "description": "This casting beneath the upper intake sits in the valley between the banks. It is read as the lower intake manifold, which carries air from the plenum to the cylinder heads.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0128"
+      ]
+    },
+    {
+      "id": "intake-manifold-upper",
+      "label": "Intake manifold · upper",
+      "category": "intake",
+      "description": "This large shaped chamber on top of the engine is read as the upper intake manifold. An intake manifold spreads incoming air evenly to each cylinder.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "intake-plenum-cover-rear",
+      "label": "Intake plenum cover · rear",
+      "category": "intake",
+      "description": "This cover closes the rear of the intake chamber. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0021"
+      ]
+    },
+    {
+      "id": "filler-cap-rear-of-bank-1",
+      "label": "Filler cap · rear of bank 1",
+      "category": "lubrication",
+      "description": "This part at the rear of bank 1 has the shape of a filler neck or cap. A filler lets fluid be topped up. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0277"
+      ]
+    },
+    {
+      "id": "filler-neck-rear-of-bank-1",
+      "label": "Filler neck · rear of bank 1",
+      "category": "lubrication",
+      "description": "This part at the rear of bank 1 has the shape of a filler neck or cap. A filler lets fluid be topped up. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0278",
+        "mesh02-island0019",
+        "mesh02-island0119"
+      ]
+    },
+    {
+      "id": "oil-cooler-bank-1-side",
+      "label": "Oil cooler · bank 1 side",
+      "category": "lubrication",
+      "description": "This finned unit on the bank 1 side is read as an oil cooler. An oil cooler helps keep engine oil within its working temperature. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "oilfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0158"
+      ]
+    },
+    {
+      "id": "alternator-mounting-strap",
+      "label": "Alternator mounting strap",
+      "category": "mounting-and-brackets",
+      "description": "This strap holds the alternator to the side of the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0097"
+      ]
+    },
+    {
+      "id": "bracket-bank-2-side",
+      "label": "Bracket · bank 2 side",
+      "category": "mounting-and-brackets",
+      "description": "This bracket holds another component to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0296"
+      ]
+    },
+    {
+      "id": "bracket-front-centre",
+      "label": "Bracket · front centre",
+      "category": "mounting-and-brackets",
+      "description": "This bracket holds another component to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0291"
+      ]
+    },
+    {
+      "id": "bracket-front-of-bank-1-low",
+      "label": "Bracket · front of bank 1 low",
+      "category": "mounting-and-brackets",
+      "description": "This bracket holds another component to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "cp-0-33"
+      ]
+    },
+    {
+      "id": "bracket-front-top-of-bank-2",
+      "label": "Bracket · front top of bank 2",
+      "category": "mounting-and-brackets",
+      "description": "This bracket holds another component to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0285",
+        "mesh01-island0286",
+        "mesh01-island0315",
+        "mesh02-island0202"
+      ]
+    },
+    {
+      "id": "bracket-rear-of-bank-2",
+      "label": "Bracket · rear of bank 2",
+      "category": "mounting-and-brackets",
+      "description": "This bracket holds another component to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0287",
+        "mesh01-island0288",
+        "mesh02-island0168"
+      ]
+    },
+    {
+      "id": "bracket-rear-top-centre",
+      "label": "Bracket · rear top centre",
+      "category": "mounting-and-brackets",
+      "description": "This bracket holds another component to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0116"
+      ]
+    },
+    {
+      "id": "bracket-top-of-bank-1",
+      "label": "Bracket · top of bank 1",
+      "category": "mounting-and-brackets",
+      "description": "This bracket holds another component to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0132",
+        "mesh02-island0134"
+      ]
+    },
+    {
+      "id": "bracket-top-of-bank-2",
+      "label": "Bracket · top of bank 2",
+      "category": "mounting-and-brackets",
+      "description": "This bracket holds another component to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0135"
+      ]
+    },
+    {
+      "id": "metal-rods-front-of-bank-2",
+      "label": "Metal rods · front of bank 2",
+      "category": "mounting-and-brackets",
+      "description": "These thin rods at the front of bank 2 are read as support rods or dipstick-style rods. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh02-island0165",
+        "mesh02-island0166"
+      ]
+    },
+    {
+      "id": "rear-corner-bracket-plate-bank-1",
+      "label": "Rear corner bracket plate · bank 1",
+      "category": "mounting-and-brackets",
+      "description": "This bracket holds another component to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0324"
+      ]
+    },
+    {
+      "id": "rear-corner-bracket-plate-bank-2",
+      "label": "Rear corner bracket plate · bank 2",
+      "category": "mounting-and-brackets",
+      "description": "This bracket holds another component to the engine. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0323"
+      ]
+    },
+    {
+      "id": "crankshaft-rear-hub",
+      "label": "Crankshaft rear hub",
+      "category": "output-side",
+      "description": "These round pieces sit on the crankshaft axis at the rear, behind the drive plate. They are read as the crankshaft flange and its seal area. Internal crankshaft geometry is not visible.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.42,
+      "ids": [
+        "mesh01-island0196",
+        "mesh01-island0207",
+        "mesh01-island0211",
+        "mesh01-island0219",
+        "mesh01-island0230",
+        "mesh01-island0234",
+        "mesh01-island0239",
+        "mesh01-island0245",
+        "mesh01-island0351",
+        "mesh02-island0065",
+        "mesh02-island0079",
+        "mesh02-island0080",
+        "mesh02-island0224"
+      ]
+    },
+    {
+      "id": "drive-plate",
+      "label": "Drive plate",
+      "category": "output-side",
+      "description": "This thin circular plate at the rear of the engine carries the toothed ring gear. A drive plate (flexplate) passes crankshaft rotation toward an automatic transmission. Transmission fit is not specified by the model.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh02-island0053"
+      ]
+    },
+    {
+      "id": "drive-plate-adapter-rings",
+      "label": "Drive plate adapter rings",
+      "category": "output-side",
+      "description": "These rings sit at the centre of the drive plate where it meets the crankshaft. They locate and clamp the plate. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.38,
+      "ids": [
+        "mesh01-island0360",
+        "mesh02-island0066"
+      ]
+    },
+    {
+      "id": "rear-engine-plate",
+      "label": "Rear engine plate",
+      "category": "output-side",
+      "description": "This large flat plate at the rear of the block lies between the engine and where a transmission would bolt on. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0126"
+      ]
+    },
+    {
+      "id": "rear-engine-plate-lower-section",
+      "label": "Rear engine plate · lower section",
+      "category": "output-side",
+      "description": "This large flat plate at the rear of the block lies between the engine and where a transmission would bolt on. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0127"
+      ]
+    },
+    {
+      "id": "toothed-ring-gear",
+      "label": "Toothed ring gear",
+      "category": "output-side",
+      "description": "The teeth on this ring around the drive plate give the starter motor something to engage. During cranking, the starter pinion turns the ring gear and with it the crankshaft.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh02-island0052"
+      ]
+    },
+    {
+      "id": "display-base",
+      "label": "Display base",
+      "category": "stand-or-display-base",
+      "description": "This flat plate under the engine looks like a stand or skid for display. It is not an engine component.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh02-island0129"
+      ]
+    },
+    {
+      "id": "rear-head-cover-bank-1",
+      "label": "Rear head cover · bank 1",
+      "category": "valve-train-covers",
+      "description": "This large black cover closes the rear end of one cylinder head. It encloses the end of the valve-train area. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0051"
+      ]
+    },
+    {
+      "id": "rear-head-cover-bank-2",
+      "label": "Rear head cover · bank 2",
+      "category": "valve-train-covers",
+      "description": "This large black cover closes the rear end of one cylinder head. It encloses the end of the valve-train area. Its name follows its visible shape, material and position in the assembly; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0050"
+      ]
+    },
+    {
+      "id": "timing-cover",
+      "label": "Timing cover",
+      "category": "valve-train-covers",
+      "description": "This large cover encloses the front of the engine where the timing drive normally sits. It keeps oil in and dirt out of the timing chain or belt. The drive behind it is not modelled.",
+      "source": "timing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh02-island0124"
+      ]
+    }
+  ]
+}

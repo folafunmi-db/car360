@@ -1,0 +1,127 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "h1-bulb",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 11,
+  "components": [
+    {
+      "id": "insulator-block",
+      "label": "Insulator block",
+      "category": "electrical-and-wiring",
+      "description": "This small black block sits at the back of the base by the terminal. It likely insulates the terminal from the metal frame. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "spade-terminal",
+      "label": "Spade terminal",
+      "category": "electrical-and-wiring",
+      "description": "This flat metal tab sticks out of the back of the base. The headlight connector pushes onto it to supply power to the filament.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "bulb-base-frame",
+      "label": "Bulb base frame",
+      "category": "lighting",
+      "description": "This open metal frame forms the body of the bulb base behind the glass. It holds the glass, the flange and the terminal together. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "envelope-tip-seal",
+      "label": "Envelope tip seal",
+      "category": "lighting",
+      "description": "This tiny dome sits at the very tip of the glass envelope. It is likely the sealed tip left from making the bulb. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh02-island0002"
+      ]
+    },
+    {
+      "id": "filament",
+      "label": "Filament",
+      "category": "lighting",
+      "description": "This tiny tungsten coil sits inside the glass on two thin leads. It glows white-hot when current flows, making the light.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "filament-support-leads",
+      "label": "Filament support leads",
+      "category": "lighting",
+      "description": "These two straight wires run inside the glass from the base to the filament. They carry current to the filament and hold it in place.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0006",
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "glass-envelope",
+      "label": "Glass envelope",
+      "category": "lighting",
+      "description": "This clear glass tube with a flattened sealed end holds the filament. It contains the halogen gas and lets the light out.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "lead-clamps",
+      "label": "Lead clamps",
+      "category": "lighting",
+      "description": "These two small box shapes sit on the lead wires inside the base. They likely join the leads to the terminals. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0008",
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "mounting-flange",
+      "label": "Mounting flange",
+      "category": "lighting",
+      "description": "This flat plate with locating notches sits around the base. It sets the filament in the right place in the headlight reflector and is held by a spring clip.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    }
+  ]
+}

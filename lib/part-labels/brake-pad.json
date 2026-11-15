@@ -1,0 +1,47 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "brake-pad",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 3,
+  "components": [
+    {
+      "id": "anti-noise-shim",
+      "label": "Anti-noise shim",
+      "category": "braking",
+      "description": "This very thin sheet covers the back face of the backing plate, with small tabs along one edge. Shims like this damp vibration and reduce brake squeal. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "backing-plate",
+      "label": "Backing plate",
+      "category": "braking",
+      "description": "This flat steel plate with ears and holes at both ends is the pad's backbone. The friction material is bonded to it, and the caliper pistons push on it to press the pad against the disc.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "cp-0-2"
+      ]
+    },
+    {
+      "id": "friction-material",
+      "label": "Friction material",
+      "category": "braking",
+      "description": "This thick block with chamfered ends and a centre slot sits on the face of the backing plate. It is the wearing part that rubs on the brake disc and turns motion into heat.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "cp-0-3"
+      ]
+    }
+  ]
+}

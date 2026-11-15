@@ -1,0 +1,68 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "strut-top-mount",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 12,
+  "components": [
+    {
+      "id": "flange-bolts-inner-ring",
+      "label": "Flange bolts · inner ring",
+      "category": "fasteners",
+      "description": "Three bolts with flanged round heads stand around the central slot of the plate. Bolts here usually hold the adjustable strut-top carrier in its set position. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "cp-0-10",
+        "cp-0-8",
+        "cp-0-9"
+      ]
+    },
+    {
+      "id": "hex-bolts-plate-rim",
+      "label": "Hex bolts · plate rim",
+      "category": "fasteners",
+      "description": "Four hex-head bolts pass through the outer ring of the plate. They clamp the camber plate to the body's strut tower. Bolt lengths and sizes are not given by the model.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "cp-0-2",
+        "cp-0-4",
+        "cp-0-6",
+        "cp-0-7"
+      ]
+    },
+    {
+      "id": "washers-plate-edge",
+      "label": "Washers · plate edge",
+      "category": "fasteners",
+      "description": "Flat round washers sit at the plate's bolt holes around its rim. Washers spread the clamping load of a bolt or nut over a wider area. These are grouped by area with the matching washers.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "cp-0-1",
+        "cp-0-12",
+        "cp-0-3",
+        "cp-0-5"
+      ]
+    },
+    {
+      "id": "camber-plate",
+      "label": "Camber plate",
+      "category": "suspension",
+      "description": "A round, flat machined plate with a central slotted opening and a ring of bolt holes. It holds the top of the strut to the body and lets the strut top be moved to adjust camber. The model title names it as a strut top mount or camber plate.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "cp-0-11"
+      ]
+    }
+  ]
+}

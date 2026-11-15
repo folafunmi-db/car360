@@ -1,0 +1,49 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "air-filter",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 5,
+  "components": [
+    {
+      "id": "filter-support-frame",
+      "label": "Filter support frame",
+      "category": "intake",
+      "description": "This black lattice frame runs around the pleats and across them in two bars, with short legs underneath. It holds the pleated medium in shape so it does not collapse under airflow.",
+      "source": "filter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "pleated-filter-medium",
+      "label": "Pleated filter medium",
+      "category": "intake",
+      "description": "The three panels of tightly folded pleats form the filtering surface in the middle of the element. Air passes through the pleated medium, which traps dust and other airborne particles before they reach the engine.",
+      "source": "filter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "perimeter-seal",
+      "label": "Perimeter seal",
+      "category": "seals-and-gaskets",
+      "description": "This soft rounded-rectangle ring runs around the outer edge of the element. It presses against the air box so unfiltered air cannot bypass the pleats.",
+      "source": "filter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    }
+  ]
+}

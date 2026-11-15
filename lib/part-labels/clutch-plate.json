@@ -1,0 +1,271 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "clutch-plate",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 71,
+  "components": [
+    {
+      "id": "hub-bushings",
+      "label": "Hub bushings",
+      "category": "bearings-and-bushings",
+      "description": "These two flanged rings sit round the hub on each side of the disc. They likely centre the retainer plates on the hub. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0013",
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "cushion-spring-segments",
+      "label": "Cushion spring segments",
+      "category": "drivetrain",
+      "description": "This ring of wavy steel segments sits between the two friction facings at the outer edge of the disc. It cushions engagement so the clutch takes up drive smoothly.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "friction-facings",
+      "label": "Friction facings",
+      "category": "drivetrain",
+      "description": "These two large flat rings form the outer faces of the disc. They grip the flywheel and pressure plate when the clutch is engaged.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0006",
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "friction-washer-lower",
+      "label": "Friction washer · lower",
+      "category": "drivetrain",
+      "description": "This thin steel ring with four tabs sits round the hub on one side. It likely adds friction to damp spring movement. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "friction-washer-upper",
+      "label": "Friction washer · upper",
+      "category": "drivetrain",
+      "description": "This thin steel ring with four tabs sits round the hub on the other side. It likely adds friction to damp spring movement. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "hub-flange",
+      "label": "Hub flange",
+      "category": "drivetrain",
+      "description": "This flat steel plate with four large windows sits between the retainer plates around the hub. It pushes against the torsion springs as drive is taken up. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "hub-stop-blocks",
+      "label": "Hub stop blocks",
+      "category": "drivetrain",
+      "description": "These eight small blocks sit near the hub between the spring windows. They likely limit hub travel. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0015",
+        "mesh01-island0016",
+        "mesh01-island0017",
+        "mesh01-island0018",
+        "mesh01-island0019",
+        "mesh01-island0020",
+        "mesh01-island0021",
+        "mesh01-island0022"
+      ]
+    },
+    {
+      "id": "retainer-plate-lower",
+      "label": "Retainer plate · lower",
+      "category": "drivetrain",
+      "description": "This stamped steel plate with four spring windows sits on one face of the disc centre. Together with its partner it holds the torsion springs in place.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "retainer-plate-upper",
+      "label": "Retainer plate · upper",
+      "category": "drivetrain",
+      "description": "This stamped steel plate with four spring windows sits on the other face of the disc centre. Together with its partner it holds the torsion springs in place.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "splined-hub",
+      "label": "Splined hub",
+      "category": "drivetrain",
+      "description": "This short thick hub at the centre has internal splines. It slides onto the gearbox input shaft and passes drive into it.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0067"
+      ]
+    },
+    {
+      "id": "spring-seats",
+      "label": "Spring seats",
+      "category": "drivetrain",
+      "description": "These four small box-like pieces sit at the ends of the torsion spring windows. They likely seat the spring ends. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0063",
+        "mesh01-island0064",
+        "mesh01-island0065",
+        "mesh01-island0066"
+      ]
+    },
+    {
+      "id": "torsion-springs-inner",
+      "label": "Torsion springs · inner",
+      "category": "drivetrain",
+      "description": "These four smaller coil springs sit inside the large torsion springs. They add a second stage of spring rate to the damper.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0009",
+        "mesh01-island0010",
+        "mesh01-island0011",
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "torsion-springs-outer",
+      "label": "Torsion springs · outer",
+      "category": "drivetrain",
+      "description": "These four large coil springs sit in the windows round the hub. They soak up torque shocks between engine and gearbox.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0068",
+        "mesh01-island0069",
+        "mesh01-island0070",
+        "mesh01-island0071"
+      ]
+    },
+    {
+      "id": "facing-rivets",
+      "label": "Facing rivets",
+      "category": "fasteners",
+      "description": "These sixteen small rivets sit in rings round the facing area. They fasten the friction facings to the cushion segments.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0039",
+        "mesh01-island0040",
+        "mesh01-island0041",
+        "mesh01-island0042",
+        "mesh01-island0043",
+        "mesh01-island0044",
+        "mesh01-island0045",
+        "mesh01-island0046",
+        "mesh01-island0047",
+        "mesh01-island0048",
+        "mesh01-island0049",
+        "mesh01-island0050",
+        "mesh01-island0051",
+        "mesh01-island0052",
+        "mesh01-island0053",
+        "mesh01-island0054"
+      ]
+    },
+    {
+      "id": "rivet-head-caps",
+      "label": "Rivet head caps",
+      "category": "fasteners",
+      "description": "These sixteen tiny steel discs sit at the rivet positions on the facings. They likely form the rivet heads or washers. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0023",
+        "mesh01-island0024",
+        "mesh01-island0025",
+        "mesh01-island0026",
+        "mesh01-island0027",
+        "mesh01-island0028",
+        "mesh01-island0029",
+        "mesh01-island0030",
+        "mesh01-island0031",
+        "mesh01-island0032",
+        "mesh01-island0033",
+        "mesh01-island0034",
+        "mesh01-island0035",
+        "mesh01-island0036",
+        "mesh01-island0037",
+        "mesh01-island0038"
+      ]
+    },
+    {
+      "id": "stop-pins",
+      "label": "Stop pins",
+      "category": "fasteners",
+      "description": "These eight waisted pieces sit between the spring windows. They likely join the two retainer plates and limit how far the hub can twist. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0055",
+        "mesh01-island0056",
+        "mesh01-island0057",
+        "mesh01-island0058",
+        "mesh01-island0059",
+        "mesh01-island0060",
+        "mesh01-island0061",
+        "mesh01-island0062"
+      ]
+    }
+  ]
+}

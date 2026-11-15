@@ -1,0 +1,86 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "belt-tensioner",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 6,
+  "components": [
+    {
+      "id": "pivot-end-cap",
+      "label": "Pivot end cap",
+      "category": "accessory-drive",
+      "description": "This shallow steel cup sits at the bottom of the spring housing. It likely closes the pivot end of the tensioner. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh02-island0003"
+      ]
+    },
+    {
+      "id": "pulley-spacer",
+      "label": "Pulley spacer",
+      "category": "accessory-drive",
+      "description": "This stepped steel collar sits between the arm and the pulley under the pulley bolt. It likely spaces the pulley bearing off the arm. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0004"
+      ]
+    },
+    {
+      "id": "tensioner-arm",
+      "label": "Tensioner arm",
+      "category": "accessory-drive",
+      "description": "This flat steel plate sits on top of the spring housing and swings out under the pulley. The spring turns it to press the pulley against the belt.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh02-island0002"
+      ]
+    },
+    {
+      "id": "tensioner-base",
+      "label": "Tensioner base",
+      "category": "accessory-drive",
+      "description": "This steel body has a cylindrical spring housing and a triangular mounting flange with bolt holes. It bolts to the engine and holds the spring that loads the arm.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "tensioner-pulley",
+      "label": "Tensioner pulley",
+      "category": "accessory-drive",
+      "description": "This grooved, ribbed wheel sits on the offset arm of the tensioner. The drive belt runs over its outer surface, and the pulley spins on a bearing while the arm presses it into the belt.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "cp-2-1"
+      ]
+    },
+    {
+      "id": "pulley-bolt",
+      "label": "Pulley bolt",
+      "category": "fasteners",
+      "description": "This flanged hex-head bolt sits in the centre of the pulley. It secures the pulley to the tensioner arm and acts as its axle.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    }
+  ]
+}

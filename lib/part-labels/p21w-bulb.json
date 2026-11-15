@@ -1,0 +1,76 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "p21w-bulb",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 8,
+  "components": [
+    {
+      "id": "base-contact",
+      "label": "Base contact",
+      "category": "electrical-and-wiring",
+      "description": "A small domed metal pad on the closed end of the lamp base. On a single-contact bayonet bulb this button touches the socket's spring contact to complete the circuit. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "glass-envelope",
+      "label": "Glass envelope",
+      "category": "lighting",
+      "description": "The rounded clear glass bulb that fits into the metal base. It seals the filament away from the air so it does not burn out. The neck of the glass is set into the base.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "lamp-filament",
+      "label": "Lamp filament",
+      "category": "lighting",
+      "description": "A tiny coiled wire, about 9 mm long, sits near the centre of the glass bulb. Current heats the coil until it glows white and gives off light. It is held between the lead wires.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "lead-wires-and-supports",
+      "label": "Lead wires and supports",
+      "category": "lighting",
+      "description": "Thin bent wires run from the base up into the glass toward the filament. They carry current to the filament and hold it in position inside the bulb. The separate wire pieces are grouped together here.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "metal-lamp-base",
+      "label": "Metal lamp base",
+      "category": "lighting",
+      "description": "The short aluminium cylinder at the closed end of the bulb, with a small locating pin on its side. It holds the bulb in its socket and forms one electrical contact. The pin and holder design follow the usual bayonet bulb layout.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    }
+  ]
+}

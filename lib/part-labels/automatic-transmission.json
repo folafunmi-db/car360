@@ -1,0 +1,357 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "automatic-transmission",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 73,
+  "components": [
+    {
+      "id": "connector-plug-side-of-case",
+      "label": "Connector plug · side of case",
+      "category": "electrical-and-wiring",
+      "description": "This black mushroom-shaped fitting sits on the side of the case. It is likely the electrical pass-through plug for the gearbox control wiring. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0085"
+      ]
+    },
+    {
+      "id": "bolt-threads-pan-flange",
+      "label": "Bolt threads · pan flange",
+      "category": "fasteners",
+      "description": "These short threaded pieces sit along the pan and lower case. They are the visible shanks of the flange bolts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0010",
+        "mesh01-island0011",
+        "mesh01-island0012",
+        "mesh01-island0013",
+        "mesh01-island0014",
+        "mesh01-island0015",
+        "mesh01-island0016",
+        "mesh01-island0017",
+        "mesh01-island0018",
+        "mesh01-island0023",
+        "mesh01-island0025",
+        "mesh01-island0026"
+      ]
+    },
+    {
+      "id": "case-bolts",
+      "label": "Case bolts",
+      "category": "fasteners",
+      "description": "These hex bolt heads sit at the joints around the case. They hold the case sections together.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0029",
+        "mesh01-island0030",
+        "mesh01-island0039",
+        "mesh01-island0047",
+        "mesh01-island0051",
+        "mesh01-island0052",
+        "mesh01-island0054",
+        "mesh01-island0056"
+      ]
+    },
+    {
+      "id": "hex-plug-side-of-case",
+      "label": "Hex plug · side of case",
+      "category": "fasteners",
+      "description": "This short hex plug sits on the side of the case near the front. It likely closes a test or fluid port. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0078"
+      ]
+    },
+    {
+      "id": "oil-pan-bolts",
+      "label": "Oil pan bolts",
+      "category": "fasteners",
+      "description": "These hex bolt heads run around the flange of the oil pan. They clamp the pan to the bottom of the case.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0028",
+        "mesh01-island0031",
+        "mesh01-island0032",
+        "mesh01-island0033",
+        "mesh01-island0034",
+        "mesh01-island0035",
+        "mesh01-island0036",
+        "mesh01-island0037",
+        "mesh01-island0038",
+        "mesh01-island0040",
+        "mesh01-island0041",
+        "mesh01-island0042",
+        "mesh01-island0043",
+        "mesh01-island0044",
+        "mesh01-island0045",
+        "mesh01-island0046",
+        "mesh01-island0048"
+      ]
+    },
+    {
+      "id": "plug-side-of-case",
+      "label": "Plug · side of case",
+      "category": "fasteners",
+      "description": "This small red flanged cap sits on the side of the case, mostly hidden behind the casing ribs. It looks like a fill, vent or test-port plug of the kind used on gearbox cases. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0001"
+      ]
+    },
+    {
+      "id": "washer-rear-of-case",
+      "label": "Washer · rear of case",
+      "category": "fasteners",
+      "description": "This flat washer sits on the side of the case near the rear. It likely sits under a plug or bolt. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0050"
+      ]
+    },
+    {
+      "id": "port-cap-side-of-case",
+      "label": "Port cap · side of case",
+      "category": "housings-and-casings",
+      "description": "This black round cap sits on the side of the case towards the rear. It likely closes a port or sensor opening. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0086"
+      ]
+    },
+    {
+      "id": "transmission-case",
+      "label": "Transmission case",
+      "category": "housings-and-casings",
+      "description": "This large ribbed aluminium casting runs from the bell housing at the front to the tail housing at the rear. It holds the gearsets, clutches and fluid of the automatic gearbox.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "cp-0-4"
+      ]
+    },
+    {
+      "id": "breather-cap",
+      "label": "Breather cap",
+      "category": "lubrication",
+      "description": "This red cap sits on the breather vent on top of the case. It keeps water and dirt out of the vent.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0087"
+      ]
+    },
+    {
+      "id": "breather-vent",
+      "label": "Breather vent",
+      "category": "lubrication",
+      "description": "This small ribbed nipple sits on top of the case. A breather lets air out of the gearbox as the fluid heats and cools.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0060"
+      ]
+    },
+    {
+      "id": "drain-plug",
+      "label": "Drain plug",
+      "category": "lubrication",
+      "description": "This small hex plug sits on the oil pan. It is used to drain the transmission fluid. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0061"
+      ]
+    },
+    {
+      "id": "fill-plug-side-of-case",
+      "label": "Fill plug · side of case",
+      "category": "lubrication",
+      "description": "This large flanged hex plug sits low on the side of the case. It likely closes a fluid fill or check port. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0049"
+      ]
+    },
+    {
+      "id": "oil-pan",
+      "label": "Oil pan",
+      "category": "lubrication",
+      "description": "This shallow pressed-steel tray bolts to the underside of the case. It holds the transmission fluid and covers the valve body.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0080"
+      ]
+    },
+    {
+      "id": "two-hole-bracket-side-of-case",
+      "label": "Two-hole bracket · side of case",
+      "category": "mounting-and-brackets",
+      "description": "This small black bracket with two round eyes sits on the side of the case. It likely carries a cable, harness or sensor. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0081"
+      ]
+    },
+    {
+      "id": "rear-seal-output-shaft",
+      "label": "Rear seal · output shaft",
+      "category": "seals-and-gaskets",
+      "description": "This black ring sits at the rear of the tail housing around the output shaft. It likely keeps fluid in and dirt out where the shaft leaves the case. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0088"
+      ]
+    },
+    {
+      "id": "seat-disc-connector-plug",
+      "label": "Seat disc · connector plug",
+      "category": "seals-and-gaskets",
+      "description": "This flat black disc sits under the connector plug on the side of the case. It likely marks the seal face of the fitting. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0082"
+      ]
+    },
+    {
+      "id": "seat-discs-bracket",
+      "label": "Seat discs · bracket",
+      "category": "seals-and-gaskets",
+      "description": "These two flat black discs sit under the two-hole bracket on the side of the case. They likely mark the seal or contact faces of the bracket. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0083",
+        "mesh01-island0084"
+      ]
+    },
+    {
+      "id": "converter-pilot-hub",
+      "label": "Converter pilot hub",
+      "category": "transmission",
+      "description": "This flared steel boss sticks out of the centre of the torque converter face. The pilot centres the converter in the engine crankshaft. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "converter-rivets",
+      "label": "Converter rivets",
+      "category": "transmission",
+      "description": "These small flat discs are spaced around the front face of the torque converter. They likely are rivets or weld pads on the converter shell. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0062",
+        "mesh01-island0063",
+        "mesh01-island0064",
+        "mesh01-island0065",
+        "mesh01-island0066",
+        "mesh01-island0067",
+        "mesh01-island0068",
+        "mesh01-island0069",
+        "mesh01-island0070",
+        "mesh01-island0071",
+        "mesh01-island0072",
+        "mesh01-island0073",
+        "mesh01-island0074",
+        "mesh01-island0075",
+        "mesh01-island0076",
+        "mesh01-island0077"
+      ]
+    },
+    {
+      "id": "output-shaft",
+      "label": "Output shaft",
+      "category": "transmission",
+      "description": "This splined shaft sticks out of the rear tail housing. On an automatic gearbox the output shaft carries drive from the gearsets to the propeller shaft or transfer case. The source mesh calls it only \"shaft\"; its role follows its splined end and rear position.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "pilot-cap-converter",
+      "label": "Pilot cap · converter",
+      "category": "transmission",
+      "description": "This small glossy disc sits at the very tip of the converter pilot hub. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0059"
+      ]
+    },
+    {
+      "id": "torque-converter",
+      "label": "Torque converter",
+      "category": "transmission",
+      "description": "This large round drum sits inside the bell housing at the front of the gearbox. The torque converter couples the engine to the transmission through fluid.",
+      "source": "transmission",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "cp-0-1"
+      ]
+    }
+  ]
+}

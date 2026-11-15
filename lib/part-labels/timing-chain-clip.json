@@ -1,0 +1,21 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "timing-chain-clip",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 1,
+  "components": [
+    {
+      "id": "timing-drive-retaining-clip",
+      "label": "Timing drive retaining clip",
+      "category": "fasteners",
+      "description": "This small formed steel clip has a raised bridge with two holes and flat feet at each end. It belongs to the engine timing-drive hardware and holds a neighbouring part in place. The exact mating hardware is not established by this model.",
+      "source": "timing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

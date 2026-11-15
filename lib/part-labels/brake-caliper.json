@@ -1,0 +1,293 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "brake-caliper",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 45,
+  "components": [
+    {
+      "id": "bleed-screw-cap-orange",
+      "label": "Bleed screw cap · orange",
+      "category": "braking",
+      "description": "This small orange domed cap sits on the lower bleed fitting. It protects the bleed nipple from dirt. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "bleed-screw-dust-cap",
+      "label": "Bleed screw dust cap",
+      "category": "braking",
+      "description": "This small black rubber cap sits over the bleed screw at the top end of the caliper. It keeps dirt and water out of the bleed nipple.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0027"
+      ]
+    },
+    {
+      "id": "bleed-screw-lower",
+      "label": "Bleed screw · lower",
+      "category": "braking",
+      "description": "This small hex fitting screws into the caliper body at the lower end. A bleed screw lets trapped air and old fluid be let out of the caliper. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0016"
+      ]
+    },
+    {
+      "id": "bleed-screw-upper",
+      "label": "Bleed screw · upper",
+      "category": "braking",
+      "description": "This small hex bleed fitting screws into the top end of the caliper under the black dust cap. It lets trapped air be bled out of the caliper.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0045"
+      ]
+    },
+    {
+      "id": "caliper-body",
+      "label": "Caliper body",
+      "category": "braking",
+      "description": "The large blue-and-silver cast body wraps over the rotor with an open window for the pads and piston bores on both sides. It holds the pistons and carries the clamping load when the brakes are applied.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "pad-pin-guide-sleeve",
+      "label": "Pad pin guide sleeve",
+      "category": "braking",
+      "description": "This hollow D-section piece stands upright near one end of the pad window, around the shorter pad pin. It likely guides or covers the pad retaining pin. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "pad-pin-plugs",
+      "label": "Pad pin plugs",
+      "category": "braking",
+      "description": "These two small blue cup-shaped plugs sit at the ends of the pad pin bores on the caliper sides. They likely cap or retain the pad pins. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0007",
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "pad-retaining-pin-end",
+      "label": "Pad retaining pin · end",
+      "category": "braking",
+      "description": "This short steel rod runs through the D-section sleeve at one end of the pad window. It likely holds the pads in place in the caliper. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0044"
+      ]
+    },
+    {
+      "id": "pad-retaining-pins",
+      "label": "Pad retaining pins",
+      "category": "braking",
+      "description": "These two long slim steel pins run across the pad window between the caliper halves. They hold the brake pads in the caliper.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0046",
+        "mesh01-island0047"
+      ]
+    },
+    {
+      "id": "pad-retaining-springs",
+      "label": "Pad retaining springs",
+      "category": "braking",
+      "description": "These two shaped steel spring plates sit across the pad window on each side of the caliper. They press the pads down to stop them rattling.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0037",
+        "mesh01-island0041"
+      ]
+    },
+    {
+      "id": "pistons",
+      "label": "Pistons",
+      "category": "braking",
+      "description": "These eight round grey faces sit in the piston bores, four on each side of the pad window. Hydraulic pressure pushes the pistons out to press the pads onto the rotor.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0019",
+        "mesh01-island0020",
+        "mesh01-island0021",
+        "mesh01-island0022",
+        "mesh01-island0023",
+        "mesh01-island0024",
+        "mesh01-island0025",
+        "mesh01-island0026"
+      ]
+    },
+    {
+      "id": "caliper-bridge-bolt-sleeves",
+      "label": "Caliper bridge bolt sleeves",
+      "category": "fasteners",
+      "description": "These four short steel cylinders sit in the bolt bosses joining the two caliper halves. They likely form the bridge bolts or their sleeves. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "crossover-pipe-nuts",
+      "label": "Crossover pipe nuts",
+      "category": "fasteners",
+      "description": "These two small blue hex nuts sit at the ends of the crossover pipe. They clamp the pipe into the caliper halves. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0010",
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "sealing-washer-bleed-fitting",
+      "label": "Sealing washer · bleed fitting",
+      "category": "fasteners",
+      "description": "This thin steel washer sits at a fitting on the lower end of the caliper. It likely seals the fitting against the body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "spring-cup-washers",
+      "label": "Spring cup washers",
+      "category": "fasteners",
+      "description": "These four small dished steel cups sit at the pad window edges on both sides of the caliper. They likely retain the pad springs or pins. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0038",
+        "mesh01-island0039",
+        "mesh01-island0040",
+        "mesh01-island0043"
+      ]
+    },
+    {
+      "id": "spring-cup-washers-small",
+      "label": "Spring cup washers · small",
+      "category": "fasteners",
+      "description": "These two tiny dished steel cups sit at the ends of the pad springs and pins. They likely retain the springs or pins. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0036",
+        "mesh01-island0042"
+      ]
+    },
+    {
+      "id": "crossover-brake-pipe",
+      "label": "Crossover brake pipe",
+      "category": "hoses-and-lines",
+      "description": "This thin bent blue tube runs round the end of the caliper from one half to the other. It carries brake fluid between the inner and outer piston banks. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "crossover-pipe-stub",
+      "label": "Crossover pipe stub",
+      "category": "hoses-and-lines",
+      "description": "This short straight blue rod sits at the end of the caliper next to the crossover pipe. It likely forms the straight end of that fluid line where it enters the body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0018"
+      ]
+    },
+    {
+      "id": "caliper-mounting-bracket",
+      "label": "Caliper mounting bracket",
+      "category": "mounting-and-brackets",
+      "description": "This long cast bracket runs along one side of the caliper with bolt holes at each end. It likely bolts the caliper to the steering knuckle or hub carrier. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "brake",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "piston-dust-seals",
+      "label": "Piston dust seals",
+      "category": "seals-and-gaskets",
+      "description": "These eight thin black rings sit round the pistons where they leave the bores. They keep dirt out of the piston bores. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0028",
+        "mesh01-island0029",
+        "mesh01-island0030",
+        "mesh01-island0031",
+        "mesh01-island0032",
+        "mesh01-island0033",
+        "mesh01-island0034",
+        "mesh01-island0035"
+      ]
+    }
+  ]
+}

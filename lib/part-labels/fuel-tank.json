@@ -1,0 +1,25 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "fuel-tank",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 5,
+  "components": [
+    {
+      "id": "fuel-tank",
+      "label": "Fuel tank",
+      "category": "fuel",
+      "description": "This black moulded tank has a flat top with a pump opening and a filler pipe curving out of one corner. It stores the fuel and feeds the fuel pump. The model shows it as one unit.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005"
+      ]
+    }
+  ]
+}

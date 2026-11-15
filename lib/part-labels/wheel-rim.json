@@ -1,0 +1,22 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "wheel-rim",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 2,
+  "components": [
+    {
+      "id": "wheel-rim",
+      "label": "Wheel rim",
+      "category": "wheels-and-tyres",
+      "description": "A deep stainless steel wheel barrel with flanged lips on both edges and a spoked centre face set inside. The rim holds the tyre and bolts to the hub so the wheel can carry the car. The barrel and spoke face are one selection in this model.",
+      "source": "wheel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002"
+      ]
+    }
+  ]
+}

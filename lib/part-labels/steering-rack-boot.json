@@ -1,0 +1,21 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "steering-rack-boot",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 1,
+  "components": [
+    {
+      "id": "steering-rack-boot",
+      "label": "Steering rack boot",
+      "category": "steering",
+      "description": "This black rubber bellows has many concertina folds, a wide collar at one end and a narrow neck at the other. It keeps dirt and moisture away from the rack-end joint area and flexes as the rack moves. Hidden internals are not inferred.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

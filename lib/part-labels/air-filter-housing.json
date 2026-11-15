@@ -1,0 +1,62 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "air-filter-housing",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 6,
+  "components": [
+    {
+      "id": "housing-fastener",
+      "label": "Housing fastener",
+      "category": "fasteners",
+      "description": "This hex-headed threaded fastener sits on the outside of the air cleaner housing. It holds an attachment or the lid to the box so the filter stays sealed.",
+      "source": "filter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "housing-retaining-clip",
+      "label": "Housing retaining clip",
+      "category": "fasteners",
+      "description": "This curved spring clip hooks over the joint between the lid and the lower box on the side of the housing. Clips like this hold the lid shut so the filter element can be reached without tools.",
+      "source": "filter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "small-grommet-and-locating-pins",
+      "label": "Small grommet and locating pins",
+      "category": "fasteners",
+      "description": "A small ring and two short pins sit on the outside of the air cleaner housing, near the outlet and the side clips. Pieces like these usually seal a port or locate the lid on the box. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "filter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "air-cleaner-housing",
+      "label": "Air cleaner housing",
+      "category": "intake",
+      "description": "This large ribbed plastic box with a round inlet duct and a lid holds the engine air filter. Outside air enters through the duct, passes through the filter element inside and leaves clean through the outlet to the engine.",
+      "source": "filter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

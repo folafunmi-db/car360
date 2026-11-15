@@ -1,0 +1,21 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "crank-sprocket",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 1,
+  "components": [
+    {
+      "id": "crankshaft-timing-sprocket",
+      "label": "Crankshaft timing sprocket",
+      "category": "block-and-heads",
+      "description": "This flat toothed wheel has a central bore and a pattern of lightening cut-outs in its web. It fits on the front of the crankshaft and drives the timing chain that turns the camshafts.",
+      "source": "timing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "cp-0-1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "rear-fender",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 1,
+  "components": [
+    {
+      "id": "rear-wing-fender",
+      "label": "Rear wing / fender",
+      "category": "body-panels",
+      "description": "This panel encloses the body area beside the rear wheel. The wheel opening provides clearance around the rear wheel. Panel construction varies between vehicles.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+/* Dev-only label review page (app/dev/labels).
+   Controls reuse the app's own classes from app/globals.css (search-input, context-toggle/switch,
+   component-groups, geometry-list, explode-slider, viewport-part-actions, selected-detail, SystemFilter).
+   This file only lays them out, plus a text button styled like the app's bordered buttons. */
+.lr-shell{max-width:1760px;margin:auto;padding:20px 24px 40px;color:var(--ink)}
+.lr-header{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.lr-header h1{margin:6px 0 0}
+.lr-progress{display:flex;flex-direction:column;gap:4px;font-size:calc(12px * var(--text-scale,1));color:var(--muted)}
+.lr-progress strong{color:var(--ink);font-weight:550;font-size:calc(14px * var(--text-scale,1))}
+.lr-model{display:flex;flex-direction:column;gap:6px;width:min(280px,100%)}
+.lr-model .system-filter{margin:0}
+.lr-warn{color:var(--accent)}
+.lr-ok{color:#53ae89}
+
+/* Bordered and accent buttons, matching .directory-empty button and .download-current>button. */
+.lr-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lr-actions>button,.lr-button{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--surface);font-size:calc(12px * var(--text-scale,1));white-space:nowrap}
+.lr-actions>button:hover:not(:disabled),.lr-button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.lr-actions>button.primary{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
+.lr-actions>button.primary:hover:not(:disabled){border-color:var(--accent)}
+.lr-actions>.lr-link{border:0;background:none;padding:0 4px;color:var(--muted);font-size:calc(11px * var(--text-scale,1))}
+
+.lr-status{margin:12px 0 0}
+.lr-status.error{border-color:var(--accent)}
+.lr-status ul,.lr-errors ul{margin:8px 0 0;padding-left:18px;max-height:200px;overflow:auto;font-size:calc(11px * var(--text-scale,1));color:var(--muted)}
+.lr-errors summary{cursor:pointer;color:var(--accent);font-size:calc(12px * var(--text-scale,1))}
+
+.lr-grid{display:grid;grid-template-columns:320px minmax(0,1fr) 380px;margin-top:16px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);box-shadow:var(--shadow);overflow:hidden;height:max(640px,calc(100dvh - 150px))}
+.lr-list{border-right:1px solid var(--line);padding:20px 16px;display:flex;flex-direction:column;gap:12px;min-height:0;overflow:hidden}
+.lr-list .component-groups{margin:0;flex:1;min-height:0;display:flex;flex-direction:column}
+.lr-list .component-groups>div{max-height:none;flex:1;overflow:auto}
+.lr-list .context-toggle{padding-block:2px}
+
+.lr-view{display:flex;flex-direction:column;min-width:0;min-height:0;border-right:1px solid var(--line);overflow-y:auto}
+.lr-viewer{position:relative;flex:1 0 420px;min-height:420px;background:var(--surface)}
+.lr-viewer .viewport-part-actions{top:40px}
+.lr-view .inspection-controls{padding:18px 20px}
+.lr-clicked{padding:0 20px 18px}
+.lr-clicked .selected-detail{margin:0}
+.lr-clicked .selected-detail>p{margin:8px 0 12px}
+
+.lr-editor{padding:20px;overflow-y:auto;min-height:0;display:flex;flex-direction:column;gap:16px}
+.lr-editor .component-intro h3{margin:6px 0 0}
+.lr-field{display:flex;flex-direction:column;gap:7px}
+.lr-field .system-filter{margin:0}
+/* Several pickers stack in one column: lift the open one above its neighbours. */
+.lr-shell .system-filter:focus-within,.lr-shell .system-filter:has([aria-expanded=true]){z-index:30}
+.lr-picker{display:flex;gap:8px;align-items:stretch}
+.lr-picker>.system-filter,.lr-picker>.search-input{flex:1;min-width:0;margin:0}
+.lr-textarea{align-items:stretch}
+.lr-textarea textarea{width:100%;border:0;outline:none;background:transparent;color:var(--ink);font:inherit;font-size:calc(12px * var(--text-scale,1));line-height:1.6;resize:vertical}
+.lr-editor .geometry-list{max-height:320px}
+.lr-editor .geometry-list>button[aria-pressed=true]{color:var(--accent)}
+.lr-shell code{font:calc(11px * var(--text-scale,1)) 'IBM Plex Mono',monospace}
+
+@media(max-width:1200px){.lr-grid{grid-template-columns:280px minmax(0,1fr);height:auto}.lr-list{max-height:720px}.lr-view{overflow:visible}.lr-editor{grid-column:1/-1;border-top:1px solid var(--line);max-height:none}}
+@media(max-width:760px){.lr-shell{padding:16px}.lr-grid{display:flex;flex-direction:column;height:auto}.lr-list{max-height:420px;border-right:0;border-bottom:1px solid var(--line)}.lr-view{border-right:0}.lr-viewer{min-height:360px}}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "rocker-arm",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 2,
+  "components": [
+    {
+      "id": "rocker-arm",
+      "label": "Rocker arm",
+      "category": "valve-train-covers",
+      "description": "This short cast lever has a pivot bore and a roller in the middle and a pad at one end. A rocker arm is pushed by the camshaft or a pushrod and swings to press the valve open.",
+      "source": "cam",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002"
+      ]
+    }
+  ]
+}

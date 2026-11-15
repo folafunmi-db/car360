@@ -1,0 +1,47 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "rear-door",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 3,
+  "components": [
+    {
+      "id": "door-outer-skin",
+      "label": "Door outer skin",
+      "category": "body-panels",
+      "description": "The smooth outer panel of the rear door, with a door handle recess and the window frame along the top. It forms the visible painted surface of the car's side. The outer skin is folded around the inner panel at its edges.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "door-inner-panel",
+      "label": "Door inner panel",
+      "category": "structure-and-frame",
+      "description": "The pressed inner panel behind the outer skin, with large access openings, mounting holes and the window frame. It gives the door its strength and carries the lock, window regulator, speaker and trim. Those fittings are not part of this model.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "door-reinforcement-bracket",
+      "label": "Door reinforcement bracket",
+      "category": "structure-and-frame",
+      "description": "A narrow slotted steel strip about 410 mm tall sits inside the door near its middle. A strip like this stiffens the door shell or carries fittings mounted inside it. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    }
+  ]
+}

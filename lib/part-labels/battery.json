@@ -1,0 +1,124 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "battery",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 20,
+  "components": [
+    {
+      "id": "battery-terminals",
+      "label": "Battery terminals",
+      "category": "electrical-and-wiring",
+      "description": "These two round lead posts stand up from the top cover at opposite corners. The car's positive and negative cables clamp onto them to take power from the battery.",
+      "source": "battery",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0012",
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "battery-case-and-cover",
+      "label": "Battery case and cover",
+      "category": "housings-and-casings",
+      "description": "This black box with a ribbed base and a flat top cover forms the outside of the battery. It holds the battery contents and carries the terminals, caps and handle.",
+      "source": "battery",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0007",
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "carrying-handle",
+      "label": "Carrying handle",
+      "category": "housings-and-casings",
+      "description": "This U-shaped black handle lies flat in a recess on the top cover. It folds up so the heavy battery can be lifted in and out of the car.",
+      "source": "battery",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "label-markings-side",
+      "label": "Label markings · side",
+      "category": "housings-and-casings",
+      "description": "These thin white flat shapes lie on the surface of the side label panel on one long side of the case. They look like printed symbols or warning graphics rather than separate parts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "battery",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0015",
+        "mesh01-island0016",
+        "mesh01-island0017",
+        "mesh01-island0018",
+        "mesh01-island0019"
+      ]
+    },
+    {
+      "id": "side-label-panel",
+      "label": "Side label panel",
+      "category": "housings-and-casings",
+      "description": "This flat glossy black rectangle sits on one long side of the battery case. It looks like the printed label or sticker area that shows the brand and ratings. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "battery",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "vent-caps",
+      "label": "Vent caps",
+      "category": "housings-and-casings",
+      "description": "This row of six round caps sits in the top cover of the battery. Caps like these close the filler openings and let gas escape while keeping dirt out.",
+      "source": "battery",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "handle-pivot-pin",
+      "label": "Handle pivot pin",
+      "category": "mounting-and-brackets",
+      "description": "This short straight rod lies across the top cover under the carrying handle. It likely forms the pin the handle pivots on when it is lifted. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "battery",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "terminal-seal-rings",
+      "label": "Terminal seal rings",
+      "category": "seals-and-gaskets",
+      "description": "These two notched black rings sit around the base of each terminal post on the top cover. They likely seal the posts where they pass through the cover. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "battery",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0009",
+        "mesh01-island0010"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "adjustable-end-link",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 13,
+  "components": [
+    {
+      "id": "hex-collars-housing-necks",
+      "label": "Hex collars · housing necks",
+      "category": "fasteners",
+      "description": "These larger hex rings with a flange sit where the rod enters each ball-joint housing. They give a spanner grip for holding the joint while adjusting. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-3",
+        "cp-0-9"
+      ]
+    },
+    {
+      "id": "jam-nuts-rod-ends",
+      "label": "Jam nuts · rod ends",
+      "category": "fasteners",
+      "description": "These thin hex nuts sit on the threaded ends of the link rod next to each housing. Tightening them against the housing locks the chosen link length in place.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "cp-0-2",
+        "cp-0-8"
+      ]
+    },
+    {
+      "id": "adjustable-link-rod",
+      "label": "Adjustable link rod",
+      "category": "suspension",
+      "description": "This long rod with threaded, waisted ends joins the two ball-joint heads. Screwing it in or out of the ends changes the link length, which sets the anti-roll bar position between the bar and the suspension.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "cp-0-13"
+      ]
+    },
+    {
+      "id": "ball-studs",
+      "label": "Ball studs",
+      "category": "suspension",
+      "description": "These two threaded studs with a collar stick out sideways from the ball-joint housings. They bolt through the anti-roll bar at one end and the strut or control arm at the other.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "cp-0-1",
+        "cp-0-7"
+      ]
+    },
+    {
+      "id": "ball-joint-end-caps",
+      "label": "Ball-joint end caps",
+      "category": "suspension",
+      "description": "These thin discs close the outer faces of the two ball-joint housings. They likely seal the joint and keep dirt out. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-10",
+        "cp-0-4"
+      ]
+    },
+    {
+      "id": "ball-joint-housings",
+      "label": "Ball-joint housings",
+      "category": "suspension",
+      "description": "These two cylindrical heads at each end of the rod hold the ball joints. They let the link swivel as the suspension moves while still carrying the anti-roll bar load.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "cp-0-12",
+        "cp-0-6"
+      ]
+    },
+    {
+      "id": "ball-joint-socket-cups",
+      "label": "Ball-joint socket cups",
+      "category": "suspension",
+      "description": "These stepped cups sit inside each ball-joint housing on the stud side, mostly hidden by the housing. They appear to hold the ball of the stud in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "chassis",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-11",
+        "cp-0-5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "head-gasket",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 3,
+  "components": [
+    {
+      "id": "head-gasket",
+      "label": "Head gasket",
+      "category": "seals-and-gaskets",
+      "description": "This thin flat sheet has four large cylinder bores in a row plus smaller holes for bolts, oil and coolant. It sits between the cylinder block and the head and seals combustion pressure, oil and coolant.",
+      "source": "gasket",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "metal-eyelets-side-edge",
+      "label": "Metal eyelets · side edge",
+      "category": "seals-and-gaskets",
+      "description": "These two small gold rings sit in holes near the edge of the gasket. They likely reinforce a passage or locating hole so the gasket edge is not crushed. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "gasket",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003"
+      ]
+    }
+  ]
+}

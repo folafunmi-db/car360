@@ -1,0 +1,75 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "timing-chain-tensioner",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 7,
+  "components": [
+    {
+      "id": "chain-contact-surfaces",
+      "label": "Chain contact surfaces",
+      "category": "accessory-drive",
+      "description": "The long wear surfaces guide the chain along the tensioning assembly.",
+      "source": "timing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0007",
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "guide-arms",
+      "label": "Guide arms",
+      "category": "accessory-drive",
+      "description": "These elongated supports locate the chain contact surfaces.",
+      "source": "timing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "tensioning-spring",
+      "label": "Tensioning spring",
+      "category": "accessory-drive",
+      "description": "The formed spring supplies a loading force within the tensioning assembly.",
+      "source": "timing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "pivot-hardware",
+      "label": "Pivot hardware",
+      "category": "fasteners",
+      "description": "These cylindrical hardware regions support the guide-arm attachments.",
+      "source": "timing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "tensioner-carrier-plate",
+      "label": "Tensioner carrier plate",
+      "category": "mounting-and-brackets",
+      "description": "This large ribbed cast plate carries the guide arms, pivots and spring. It bolts to the engine and holds the tensioner parts in place beside the chain. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "timing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "cp-0-5"
+      ]
+    }
+  ]
+}

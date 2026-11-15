@@ -1,0 +1,151 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "fuel-filter",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 11,
+  "components": [
+    {
+      "id": "base-plate",
+      "label": "Base plate",
+      "category": "fuel",
+      "description": "This flat plate with a ring of round holes closes the open end of the can. Fuel enters through the holes and leaves through the centre.",
+      "source": "fuelfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "cp-0-5"
+      ]
+    },
+    {
+      "id": "centre-collar",
+      "label": "Centre collar",
+      "category": "fuel",
+      "description": "This flanged collar sits at the centre of the base plate. It likely holds the threaded centre bush. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuelfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "cp-0-8"
+      ]
+    },
+    {
+      "id": "centre-tube",
+      "label": "Centre tube",
+      "category": "fuel",
+      "description": "This flanged tube runs down from the centre hole into the can. It likely carries clean fuel out of the element. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuelfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-0-11"
+      ]
+    },
+    {
+      "id": "element-end-disc",
+      "label": "Element end disc",
+      "category": "fuel",
+      "description": "This flat thin disc sits inside the can below the base. It likely forms an end cap of the filter element. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuelfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "filter-canister",
+      "label": "Filter canister",
+      "category": "fuel",
+      "description": "This painted steel can forms the outside of the spin-on filter, with grip flutes near the closed end. It holds the filter element and fuel.",
+      "source": "fuelfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "gasket-retainer-inner",
+      "label": "Gasket retainer · inner",
+      "category": "fuel",
+      "description": "This thin ring sits on the base plate inside the outer retainer. It likely bounds the gasket groove. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuelfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-6"
+      ]
+    },
+    {
+      "id": "gasket-retainer-outer",
+      "label": "Gasket retainer · outer",
+      "category": "fuel",
+      "description": "This thin ring sits on the base just inside the gasket. It likely holds the gasket in its groove. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuelfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-10"
+      ]
+    },
+    {
+      "id": "inner-baffle-plate",
+      "label": "Inner baffle plate",
+      "category": "fuel",
+      "description": "This dished plate sits just under the base plate inside the can. It likely spreads incoming fuel round the element. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "fuelfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "rolled-seam-rim",
+      "label": "Rolled seam rim",
+      "category": "fuel",
+      "description": "This ring runs round the open end of the can. It is where the can is crimped onto the base plate.",
+      "source": "fuelfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "threaded-centre-bush",
+      "label": "Threaded centre bush",
+      "category": "fuel",
+      "description": "This threaded sleeve sits in the centre hole of the base plate. It screws the filter onto its mounting head.",
+      "source": "fuelfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "cp-0-9"
+      ]
+    },
+    {
+      "id": "base-gasket",
+      "label": "Base gasket",
+      "category": "seals-and-gaskets",
+      "description": "This ring sits on the base plate near its outer edge. It seals the filter against its mounting head.",
+      "source": "gasket",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "cp-0-7"
+      ]
+    }
+  ]
+}

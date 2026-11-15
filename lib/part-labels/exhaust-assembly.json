@@ -1,0 +1,245 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "exhaust-assembly",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 69,
+  "components": [
+    {
+      "id": "tailpipe-tip-lettering",
+      "label": "Tailpipe tip lettering",
+      "category": "body-panels",
+      "description": "These tiny raised letter shapes sit on each of the four tailpipe tips. They are embossed branding on the tip trims and play no part in the gas flow. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-38",
+        "cp-0-39",
+        "cp-0-40",
+        "cp-0-41",
+        "cp-0-42",
+        "cp-0-43",
+        "cp-0-44",
+        "cp-0-45",
+        "cp-0-46",
+        "cp-0-47",
+        "cp-0-48",
+        "cp-0-49",
+        "cp-0-50",
+        "cp-0-51",
+        "cp-0-52",
+        "cp-0-53",
+        "cp-0-54",
+        "cp-0-55",
+        "cp-0-56",
+        "cp-0-57",
+        "cp-0-58",
+        "cp-0-59",
+        "cp-0-60",
+        "cp-0-61",
+        "cp-0-62",
+        "cp-0-63",
+        "cp-0-64",
+        "cp-0-65",
+        "cp-0-66",
+        "cp-0-67",
+        "cp-0-68",
+        "cp-0-69"
+      ]
+    },
+    {
+      "id": "centre-silencer",
+      "label": "Centre silencer",
+      "category": "exhaust",
+      "description": "This oval drum sits in the middle of the run between the front pipe and the rear section. It damps exhaust noise part way along the system.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "cp-0-25"
+      ]
+    },
+    {
+      "id": "front-pipe",
+      "label": "Front pipe",
+      "category": "exhaust",
+      "description": "This bent pipe with a flat flange at its end is the front of the system. It takes gas from the engine side and feeds the centre silencer.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "cp-0-18"
+      ]
+    },
+    {
+      "id": "inlet-screen-front-flange",
+      "label": "Inlet screen · front flange",
+      "category": "exhaust",
+      "description": "This thin perforated disc sits at the open end of the front pipe flange. It may be a screen or a simplified gasket face. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "cp-0-5"
+      ]
+    },
+    {
+      "id": "rear-pipe-and-silencer-box-1",
+      "label": "Rear pipe and silencer box · 1",
+      "category": "exhaust",
+      "description": "This long bent pipe carries one of the twin rear silencer boxes and runs up to the tailpipes. The rear box quietens the exhaust before it leaves the car. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "cp-0-19"
+      ]
+    },
+    {
+      "id": "rear-pipe-and-silencer-box-2",
+      "label": "Rear pipe and silencer box · 2",
+      "category": "exhaust",
+      "description": "This curved pipe carries the second rear silencer box and leads to the other pair of tailpipes. The rear box quietens the exhaust before it leaves the car. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "cp-0-17"
+      ]
+    },
+    {
+      "id": "tailpipe-elbows",
+      "label": "Tailpipe elbows",
+      "category": "exhaust",
+      "description": "These two right-angle bends turn the rear pipes towards the tailpipe tips. They route the gas out to the back of the car.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "cp-0-15",
+        "cp-0-21"
+      ]
+    },
+    {
+      "id": "tailpipe-tip-liners",
+      "label": "Tailpipe tip liners",
+      "category": "exhaust",
+      "description": "These four plain sleeves sit inside the tailpipe tips. They form the inner wall of each outlet. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "tailpipe-tips",
+      "label": "Tailpipe tips",
+      "category": "exhaust",
+      "description": "These four short round trims form the visible exhaust outlets at the rear. They finish the pipes where the gas leaves the car.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "cp-0-34",
+        "cp-0-35",
+        "cp-0-36",
+        "cp-0-37"
+      ]
+    },
+    {
+      "id": "hanger-nuts",
+      "label": "Hanger nuts",
+      "category": "fasteners",
+      "description": "These two hex nuts sit on the hanger cages by the rear pipes. They secure the hanger studs.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "cp-0-23",
+        "cp-0-6"
+      ]
+    },
+    {
+      "id": "hanger-rivets-inner",
+      "label": "Hanger rivets · inner",
+      "category": "fasteners",
+      "description": "These small flat-headed pins pair with the domed pins on the boxes and pipes. They likely are the other half of the rivets that fix hangers or shields. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "cp-0-10",
+        "cp-0-11",
+        "cp-0-14",
+        "cp-0-26",
+        "cp-0-29",
+        "cp-0-30",
+        "cp-0-33",
+        "cp-0-7"
+      ]
+    },
+    {
+      "id": "hanger-rivets-outer",
+      "label": "Hanger rivets · outer",
+      "category": "fasteners",
+      "description": "These small domed pins sit on the exhaust boxes and pipes. They likely fix hanger brackets or shields. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "cp-0-12",
+        "cp-0-13",
+        "cp-0-27",
+        "cp-0-28",
+        "cp-0-31",
+        "cp-0-32",
+        "cp-0-8",
+        "cp-0-9"
+      ]
+    },
+    {
+      "id": "hanger-bracket-plates",
+      "label": "Hanger bracket plates",
+      "category": "mounting-and-brackets",
+      "description": "These two pressed plates with bolt tabs sit beside the rear silencer boxes. They likely carry the hangers that hold the boxes to the body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-0-16",
+        "cp-0-24"
+      ]
+    },
+    {
+      "id": "pipe-hanger-cages",
+      "label": "Pipe hanger cages",
+      "category": "mounting-and-brackets",
+      "description": "These two open round cages with a stud sit around the rear pipes. They likely clamp the pipe and hang it from the body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "cp-0-20",
+        "cp-0-22"
+      ]
+    }
+  ]
+}

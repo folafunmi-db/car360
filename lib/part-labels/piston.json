@@ -1,0 +1,106 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "piston",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 14,
+  "components": [
+    {
+      "id": "compression-rings",
+      "label": "Compression rings",
+      "category": "block-and-heads",
+      "description": "These two split rings sit near the crown and limit combustion-gas leakage along the cylinder wall.",
+      "source": "rings",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "connecting-rod",
+      "label": "Connecting rod",
+      "category": "block-and-heads",
+      "description": "This long rod joins the piston pin area to the crankshaft big-end area, transferring force between them.",
+      "source": "piston",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "oil-control-ring-assembly",
+      "label": "Oil control ring assembly",
+      "category": "block-and-heads",
+      "description": "The two thin rails and corrugated expander form the visible lower ring assembly, which regulates the oil film.",
+      "source": "rings",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "piston-body",
+      "label": "Piston body",
+      "category": "block-and-heads",
+      "description": "The crown receives combustion pressure; the skirt guides the piston in its bore. Both belong to this connected body region.",
+      "source": "piston",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "piston-pin-region",
+      "label": "Piston pin region",
+      "category": "block-and-heads",
+      "description": "These coaxial hollow cylindrical regions sit across the piston’s pin bore. The pin connection allows the connecting rod to pivot.",
+      "source": "piston",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0007",
+        "mesh01-island0008",
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "connecting-rod-fasteners",
+      "label": "Connecting rod fasteners",
+      "category": "fasteners",
+      "description": "The two visible hex-headed fasteners secure the connecting rod’s lower joint.",
+      "source": "piston",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh02-island0002",
+        "mesh02-island0003"
+      ]
+    },
+    {
+      "id": "piston-pin-retaining-clips",
+      "label": "Piston pin retaining clips",
+      "category": "fasteners",
+      "description": "These two thin rings sit at each end of the pin bore in the piston. They stop the piston pin sliding out and scoring the cylinder wall.",
+      "source": "piston",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "cp-2-10",
+        "cp-2-11"
+      ]
+    }
+  ]
+}

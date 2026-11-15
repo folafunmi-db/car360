@@ -1,0 +1,64 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "oil-filter",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 8,
+  "components": [
+    {
+      "id": "filter-bowl",
+      "label": "Filter bowl",
+      "category": "lubrication",
+      "description": "This deep round cup hangs under the head and has a small hole in its base. A bowl like this holds the filter element and collects sediment.",
+      "source": "oilfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "filter-head",
+      "label": "Filter head",
+      "category": "lubrication",
+      "description": "This cast top block carries the threaded inlet and outlet ports across its width and three plugged bosses on its top face. The bowl screws or clamps under it, and oil passes through it into and out of the filter.",
+      "source": "oilfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "hex-plugs-head",
+      "label": "Hex plugs · head",
+      "category": "lubrication",
+      "description": "These hex-headed plugs close the three bosses on top of the head. Plugs like these close spare ports or allow venting and gauge fitting. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "oilfilter",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "plug-sealing-washers",
+      "label": "Plug sealing washers",
+      "category": "seals-and-gaskets",
+      "description": "These thin flat rings sit under the hex plugs on top of the head. Washers like these seal each plug against the casting. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "cp-0-6",
+        "cp-0-7",
+        "cp-0-8"
+      ]
+    }
+  ]
+}

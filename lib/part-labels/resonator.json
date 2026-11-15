@@ -1,0 +1,21 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "resonator",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 1,
+  "components": [
+    {
+      "id": "exhaust-resonator",
+      "label": "Exhaust resonator",
+      "category": "exhaust",
+      "description": "This short chrome tube with a wider barrel in the middle sits in the exhaust pipe. The barrel cancels certain sound frequencies so the exhaust drones less, without blocking flow as much as a full silencer.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

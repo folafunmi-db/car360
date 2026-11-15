@@ -1,0 +1,575 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "supercharger",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 135,
+  "components": [
+    {
+      "id": "injector-connectors",
+      "label": "Injector connectors",
+      "category": "electrical-and-wiring",
+      "description": "Eight black T-shaped plugs sit on top of the injector bodies along each side. Connectors like these carry the electrical signal that opens each injector. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0158",
+        "mesh01-island0161",
+        "mesh01-island0162",
+        "mesh01-island0163",
+        "mesh01-island0168",
+        "mesh01-island0170",
+        "mesh01-island0171",
+        "mesh01-island0172"
+      ]
+    },
+    {
+      "id": "bolt-heads-lid-flange",
+      "label": "Bolt heads · lid flange",
+      "category": "fasteners",
+      "description": "Ten flanged round heads sit in a row along the joint below the lid. They hold the case sections together. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "cp-0-106",
+        "cp-0-108",
+        "cp-0-110",
+        "cp-0-112",
+        "cp-0-32",
+        "cp-0-83",
+        "cp-0-85",
+        "cp-0-87",
+        "cp-0-89",
+        "cp-0-99"
+      ]
+    },
+    {
+      "id": "cap-washers-lid-corners",
+      "label": "Cap washers · lid corners",
+      "category": "fasteners",
+      "description": "Four small flanged caps sit on the twin bosses at the lid corners. They look like washers or caps under the boss nuts. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0029",
+        "mesh01-island0044",
+        "mesh01-island0064",
+        "mesh01-island0067"
+      ]
+    },
+    {
+      "id": "flange-nuts-lid-edge",
+      "label": "Flange nuts · lid edge",
+      "category": "fasteners",
+      "description": "Eight flanged hex nuts sit along both long edges of the lid. They hold the lid down on the case. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "cp-0-46",
+        "cp-0-47",
+        "cp-0-48",
+        "cp-0-49",
+        "cp-0-50",
+        "cp-0-51",
+        "cp-0-52",
+        "cp-0-53"
+      ]
+    },
+    {
+      "id": "injector-retaining-nuts",
+      "label": "Injector retaining nuts",
+      "category": "fasteners",
+      "description": "Eight hex rings sit along the fuel rails, one at each injector position. They look like nuts or cups that hold the injectors to the rail. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0017",
+        "mesh01-island0103",
+        "mesh01-island0104",
+        "mesh01-island0105",
+        "mesh01-island0119",
+        "mesh01-island0139",
+        "mesh01-island0140",
+        "mesh01-island0141"
+      ]
+    },
+    {
+      "id": "nut-inlet-housing",
+      "label": "Nut · inlet housing",
+      "category": "fasteners",
+      "description": "A small hex nut sits low on the side of the inlet housing. It fixes a bracket or stud there. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0106"
+      ]
+    },
+    {
+      "id": "nuts-bypass-actuator",
+      "label": "Nuts · bypass actuator",
+      "category": "fasteners",
+      "description": "Three tiny nuts sit on the bypass actuator on the side of the inlet housing. They fix the actuator parts in place. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0153",
+        "mesh01-island0154",
+        "mesh01-island0155"
+      ]
+    },
+    {
+      "id": "nuts-end-cover",
+      "label": "Nuts · end cover",
+      "category": "fasteners",
+      "description": "Small hex nuts sit on the end cover opposite the inlet. They hold the cover to the case. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0084",
+        "mesh01-island0085",
+        "mesh01-island0086",
+        "mesh01-island0087",
+        "mesh01-island0088"
+      ]
+    },
+    {
+      "id": "nuts-lid-corners",
+      "label": "Nuts · lid corners",
+      "category": "fasteners",
+      "description": "Four hex nuts sit on the twin bosses at the lid corners near the inlet end. They fix the bosses or the lid at those points. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0028",
+        "mesh01-island0045",
+        "mesh01-island0046",
+        "mesh01-island0063"
+      ]
+    },
+    {
+      "id": "nuts-throttle-body",
+      "label": "Nuts · throttle body",
+      "category": "fasteners",
+      "description": "Small hex nuts sit on the throttle body flange. They clamp the throttle body to its adapter. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0107",
+        "mesh01-island0109",
+        "mesh01-island0180",
+        "mesh01-island0181"
+      ]
+    },
+    {
+      "id": "ribbed-sleeves-base-flange",
+      "label": "Ribbed sleeves · base flange",
+      "category": "fasteners",
+      "description": "Thirteen short ribbed spools sit along the lower flanges of the unit. They may be isolating bolt sleeves or port seals where the unit meets the engine. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0026",
+        "mesh01-island0027",
+        "mesh01-island0068",
+        "mesh01-island0069",
+        "mesh01-island0070",
+        "mesh01-island0071",
+        "mesh01-island0072",
+        "mesh01-island0074",
+        "mesh01-island0075",
+        "mesh01-island0076",
+        "mesh01-island0077",
+        "mesh01-island0078",
+        "mesh01-island0079"
+      ]
+    },
+    {
+      "id": "small-caps-side-flange",
+      "label": "Small caps · side flange",
+      "category": "fasteners",
+      "description": "Four small cup-shaped caps sit on the side flanges of the unit. They may be bolt caps or blanking plugs. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0019",
+        "mesh01-island0090",
+        "mesh01-island0121",
+        "mesh01-island0126"
+      ]
+    },
+    {
+      "id": "small-corner-fittings-end-face",
+      "label": "Small corner fittings · end face",
+      "category": "fasteners",
+      "description": "Four tiny chrome fittings sit at the corners of the end face opposite the inlet. They may be small studs, dowels or plugs. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0023",
+        "mesh01-island0041",
+        "mesh01-island0042",
+        "mesh01-island0142"
+      ]
+    },
+    {
+      "id": "socket-plugs-throttle-body",
+      "label": "Socket plugs · throttle body",
+      "category": "fasteners",
+      "description": "Two small round plugs with hex sockets sit on the throttle body housing. They look like socket screws or blanking plugs. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0111",
+        "mesh01-island0112"
+      ]
+    },
+    {
+      "id": "washer-throttle-body",
+      "label": "Washer · throttle body",
+      "category": "fasteners",
+      "description": "A small thick washer sits beside the throttle body mounting. It sits under a fastener head. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0025"
+      ]
+    },
+    {
+      "id": "washers-lid-flange",
+      "label": "Washers · lid flange",
+      "category": "fasteners",
+      "description": "Ten small flat washers sit under the bolt heads along the lid joint. They spread the clamping load of the bolts. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0013",
+        "mesh01-island0092",
+        "mesh01-island0095",
+        "mesh01-island0098",
+        "mesh01-island0101",
+        "mesh01-island0115",
+        "mesh01-island0128",
+        "mesh01-island0131",
+        "mesh01-island0134",
+        "mesh01-island0137"
+      ]
+    },
+    {
+      "id": "wire-clips-throttle-body",
+      "label": "Wire clips · throttle body",
+      "category": "fasteners",
+      "description": "Small bent wire or strap clips sit around the throttle body and its adapter. Clips like this hold hoses or wiring in place. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0143",
+        "mesh01-island0144",
+        "mesh01-island0152"
+      ]
+    },
+    {
+      "id": "bypass-valve-actuator",
+      "label": "Bypass valve actuator",
+      "category": "forced-induction",
+      "description": "A small bracket, rod, castellated collar, dish and cover sit together on the side of the inlet housing. A unit like this usually opens a bypass valve that vents boost when it is not needed. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "cp-0-38",
+        "cp-0-6",
+        "mesh01-island0009",
+        "mesh01-island0039",
+        "mesh01-island0061"
+      ]
+    },
+    {
+      "id": "inlet-housing",
+      "label": "Inlet housing",
+      "category": "forced-induction",
+      "description": "A chrome and black cast housing with an angled neck sits at the pulley end of the unit, under the lid. It carries the throttle body and leads air into the supercharger. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "cp-0-3"
+      ]
+    },
+    {
+      "id": "supercharger-drive-pulley",
+      "label": "Supercharger drive pulley",
+      "category": "forced-induction",
+      "description": "A ribbed pulley with spoked centre sits on a short shaft at the inlet end of the unit. The engine's accessory belt turns this pulley to drive the supercharger.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh02-island0001",
+        "mesh02-island0002",
+        "mesh02-island0003",
+        "mesh02-island0004",
+        "mesh02-island0005",
+        "mesh02-island0006",
+        "mesh02-island0007"
+      ]
+    },
+    {
+      "id": "supercharger-lid",
+      "label": "Supercharger lid",
+      "category": "forced-induction",
+      "description": "The large smooth domed cover forms the whole top of the unit, with bolt bosses along its edges. Lids like this close the top of the supercharger and its charge-air cooler space. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "cp-0-1"
+      ]
+    },
+    {
+      "id": "fuel-injectors",
+      "label": "Fuel injectors",
+      "category": "fuel",
+      "description": "Eight chrome and black bodies with a hex top and a side loop sit along the fuel rails, four per side. Injectors like these spray fuel into each intake port. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "cp-0-10",
+        "cp-0-17",
+        "cp-0-18",
+        "cp-0-19",
+        "cp-0-20",
+        "cp-0-26",
+        "cp-0-27",
+        "cp-0-28"
+      ]
+    },
+    {
+      "id": "fuel-rails",
+      "label": "Fuel rails",
+      "category": "fuel",
+      "description": "Two long chrome tubes run along each lower side of the unit, with a bent end fitting. Rails like this carry fuel to the injectors on each cylinder bank. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "cp-0-12",
+        "cp-0-22"
+      ]
+    },
+    {
+      "id": "lid-mounting-frame",
+      "label": "Lid mounting frame",
+      "category": "housings-and-casings",
+      "description": "A rectangular steel frame sits under the edge of the lid, around the top of the case. It forms the joint face between the lid and the case below. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "port-ring-end-cover",
+      "label": "Port ring · end cover",
+      "category": "housings-and-casings",
+      "description": "A small thick ring sits low on the end cover opposite the inlet. It may be a port collar or a seal ring. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0149"
+      ]
+    },
+    {
+      "id": "rear-end-cover",
+      "label": "Rear end cover",
+      "category": "housings-and-casings",
+      "description": "A chrome shell with an oval bolted cover closes the end of the case opposite the drive pulley. Covers like this close the end of the supercharger case. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0011",
+        "mesh01-island0024"
+      ]
+    },
+    {
+      "id": "lower-manifold-runner-sections",
+      "label": "Lower manifold runner sections",
+      "category": "intake",
+      "description": "Two long chrome and steel castings run along the lower sides of the unit, with a row of port openings. They carry boosted air down to the cylinder head ports on each bank. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0004",
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "port-ring-inlet-housing",
+      "label": "Port ring · inlet housing",
+      "category": "intake",
+      "description": "A short thick ring sits on the side of the inlet housing. It may be a hose port collar or a seal ring. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0020"
+      ]
+    },
+    {
+      "id": "throttle-actuator-cover",
+      "label": "Throttle actuator cover",
+      "category": "intake",
+      "description": "A small black cover with a boss sits on the side of the throttle body. It likely covers the throttle motor or position sensor. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "throttle-body",
+      "label": "Throttle body",
+      "category": "intake",
+      "description": "A round cast ring with a side motor housing sits at the mouth of the inlet neck. A throttle body like this controls how much air the engine draws in.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0160"
+      ]
+    },
+    {
+      "id": "throttle-body-adapter",
+      "label": "Throttle body adapter",
+      "category": "intake",
+      "description": "A short chrome duct with a square bolt flange joins the throttle body to the inlet neck. Adapters like this connect the throttle to the inlet housing. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0176"
+      ]
+    },
+    {
+      "id": "throttle-plate",
+      "label": "Throttle plate",
+      "category": "intake",
+      "description": "A round flat disc with a shaft across its face sits inside the bore of the throttle body. It turns to open or close the air passage.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0179"
+      ]
+    },
+    {
+      "id": "throttle-shaft",
+      "label": "Throttle shaft",
+      "category": "intake",
+      "description": "A thin straight rod runs across the throttle bore. It carries the throttle plate and turns it. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0178"
+      ]
+    },
+    {
+      "id": "fuel-rail-brackets",
+      "label": "Fuel rail brackets",
+      "category": "mounting-and-brackets",
+      "description": "Four bent strap brackets sit along the sides of the unit near the fuel rails. Brackets like this hold the rails to the manifold. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "fuel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0018",
+        "mesh01-island0089",
+        "mesh01-island0120",
+        "mesh01-island0125"
+      ]
+    },
+    {
+      "id": "small-bracket-inlet-side",
+      "label": "Small bracket · inlet side",
+      "category": "mounting-and-brackets",
+      "description": "A small chrome bracket with a flat plate and a tube sits on the side of the inlet housing. It likely holds a hose or wiring. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0060"
+      ]
+    },
+    {
+      "id": "twin-mounting-bosses-lid-corners",
+      "label": "Twin mounting bosses · lid corners",
+      "category": "mounting-and-brackets",
+      "description": "Two black blocks with twin round posts sit at the corners of the lid near the inlet end. They may be mounts for engine covers or wiring. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "supercharger",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0156",
+        "mesh01-island0177"
+      ]
+    }
+  ]
+}

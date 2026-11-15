@@ -1,0 +1,258 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "wheel-hub",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 34,
+  "components": [
+    {
+      "id": "hub-bearing-housing",
+      "label": "Hub bearing housing",
+      "category": "bearings-and-bushings",
+      "description": "The main cast body of the hub, with a square bolt-on flange and a round barrel below it. It holds the wheel bearing and bolts to the steering knuckle or axle carrier. The bearing balls and races inside it are not modelled.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "inner-bearing-race",
+      "label": "Inner bearing race",
+      "category": "bearings-and-bushings",
+      "description": "A plain band ring sits inside the hub's centre bore. It looks like the inner race of the wheel bearing that the hub turns on. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "thrust-washer-hub-centre",
+      "label": "Thrust washer · hub centre",
+      "category": "bearings-and-bushings",
+      "description": "A flat washer ring sits around the hub's centre bore at the top. A washer here spaces the bearing parts and spreads the load. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "hub-flange",
+      "label": "Hub flange",
+      "category": "drivetrain",
+      "description": "A flat round flange with a large centre bore and six stud holes forms the wheel side of the hub. The wheel and brake rotor bolt against this face and turn with it. The wheel studs pass through its holes.",
+      "source": "wheel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "abs-sensor-cable",
+      "label": "ABS sensor cable",
+      "category": "electrical-and-wiring",
+      "description": "A black cable loops around the hub housing toward the wheel speed sensor. It carries the sensor's signal to the car's ABS control unit. It is modelled in several sections that together make one cable run.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.58,
+      "ids": [
+        "mesh01-island0016",
+        "mesh01-island0017",
+        "mesh01-island0018",
+        "mesh01-island0019",
+        "mesh01-island0020"
+      ]
+    },
+    {
+      "id": "abs-sensor-connector",
+      "label": "ABS sensor connector",
+      "category": "electrical-and-wiring",
+      "description": "A black plug body hangs at the free end of the sensor cable. It connects the wheel speed sensor to the car's wiring harness. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0030"
+      ]
+    },
+    {
+      "id": "cable-clips-abs-lead",
+      "label": "Cable clips · ABS lead",
+      "category": "electrical-and-wiring",
+      "description": "Small black clips with ridged plugs sit along the sensor cable around the hub. Clips like these push into holes and hold the cable in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0032",
+        "mesh01-island0033",
+        "mesh01-island0034"
+      ]
+    },
+    {
+      "id": "metal-cable-sleeves",
+      "label": "Metal cable sleeves",
+      "category": "electrical-and-wiring",
+      "description": "Small chrome tubes sit on the sensor cable near the connector and along its run. Sleeves like these protect or crimp the cable where it bends or is held. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0026",
+        "mesh01-island0027",
+        "mesh01-island0028",
+        "mesh01-island0029"
+      ]
+    },
+    {
+      "id": "snap-ring",
+      "label": "Snap ring",
+      "category": "fasteners",
+      "description": "A thin flat ring with small tabs and holes sits near the top of the hub centre. A snap ring like this holds the bearing in its housing. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "cable-bracket-tabs",
+      "label": "Cable bracket tabs",
+      "category": "mounting-and-brackets",
+      "description": "Small grey tabs with holes sit on the hub housing along the cable path. Tabs like these hold the cable clips or sensor in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0021",
+        "mesh01-island0022",
+        "mesh01-island0023"
+      ]
+    },
+    {
+      "id": "bearing-seal-face-upper",
+      "label": "Bearing seal face · upper",
+      "category": "seals-and-gaskets",
+      "description": "A flat stainless steel ring sits on the top face of the hub around the centre bore. It is likely the outer face of the bearing seal, which keeps grease in and dirt out. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "bearing-seal-lower",
+      "label": "Bearing seal · lower",
+      "category": "seals-and-gaskets",
+      "description": "A short steel band ring sits inside the lower end of the hub barrel. A seal here keeps grease in the bearing on the inner side. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0024"
+      ]
+    },
+    {
+      "id": "bearing-seal-upper",
+      "label": "Bearing seal · upper",
+      "category": "seals-and-gaskets",
+      "description": "A glossy lipped ring sits at the top of the hub around the centre bore. A seal like this keeps grease in the bearing and dirt out. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0015"
+      ]
+    },
+    {
+      "id": "dust-shield-ring",
+      "label": "Dust shield ring",
+      "category": "seals-and-gaskets",
+      "description": "A thin grey ring sits around the upper edge of the hub housing. A ring here usually keeps dirt and water away from the bearing seal. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "outer-seal-ring-upper",
+      "label": "Outer seal ring · upper",
+      "category": "seals-and-gaskets",
+      "description": "A very thin steel ring sits on the top face of the hub around the bearing. It is likely part of the bearing's seal set. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "seal-ring-lower-outer",
+      "label": "Seal ring · lower outer",
+      "category": "seals-and-gaskets",
+      "description": "A thin steel ring sits around the hub barrel below the bolt-on flange. It is likely part of the seal set on the inner side of the bearing. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0025"
+      ]
+    },
+    {
+      "id": "abs-wheel-speed-sensor",
+      "label": "ABS wheel speed sensor",
+      "category": "sensors-and-control",
+      "description": "A black moulded sensor body sits at the edge of the hub housing where the cable starts. A wheel speed sensor reads the turning hub so the ABS can tell if a wheel is locking. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0031"
+      ]
+    },
+    {
+      "id": "wheel-studs",
+      "label": "Wheel studs",
+      "category": "wheels-and-tyres",
+      "description": "Six threaded studs with round heads stand out from the hub flange. The wheel is placed over them and held by wheel nuts. Thread sizes are not given by the model.",
+      "source": "wheel",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0006",
+        "mesh01-island0007"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "spark-plug",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 5,
+  "components": [
+    {
+      "id": "electrode-tip",
+      "label": "Electrode tip",
+      "category": "ignition",
+      "description": "These two small pieces sit at the firing end of the plug, beyond the threads. They form the electrode tip where the spark jumps the gap to light the fuel and air.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "spark-plug-shell",
+      "label": "Spark plug shell",
+      "category": "ignition",
+      "description": "This metal shell has a hex for a socket and a long threaded section below it. It screws the plug into the cylinder head and acts as the ground path.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0003",
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "terminal-and-insulator",
+      "label": "Terminal and insulator",
+      "category": "ignition",
+      "description": "This upper section has a terminal nut on the end and a ribbed insulator body behind it. The coil boot pushes onto the terminal, and the ribs lengthen the path so the high voltage does not leak to the shell.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

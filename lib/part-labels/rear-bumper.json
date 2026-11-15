@@ -1,0 +1,21 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "rear-bumper",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 1,
+  "components": [
+    {
+      "id": "rear-bumper-cover",
+      "label": "Rear bumper cover",
+      "category": "body-panels",
+      "description": "This long curved black panel wraps around the rear of the car and returns at both corners. The cover gives the rear its outer shape and carries attachment edges. Its hidden impact structure is not established by the cover model.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

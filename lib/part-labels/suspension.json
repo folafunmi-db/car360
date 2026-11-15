@@ -1,0 +1,155 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "suspension",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 15,
+  "components": [
+    {
+      "id": "flanged-nuts-top-mount",
+      "label": "Flanged nuts · top mount",
+      "category": "fasteners",
+      "description": "These hex nuts with a built-in washer fit on the top mount studs. They clamp the strut's upper mount to the car body.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0009",
+        "mesh01-island0011",
+        "mesh01-island0015"
+      ]
+    },
+    {
+      "id": "mounting-studs-top-mount",
+      "label": "Mounting studs · top mount",
+      "category": "fasteners",
+      "description": "These threaded studs stick up from the upper mount plate. They pass through the car body and take nuts that hold the strut in place.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0008",
+        "mesh01-island0010",
+        "mesh01-island0014"
+      ]
+    },
+    {
+      "id": "piston-rod-nut",
+      "label": "Piston rod nut",
+      "category": "fasteners",
+      "description": "This flanged hex nut sits at the centre of the top mount on the rod end. It holds the damper rod to the upper mount.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "coil-spring",
+      "label": "Coil spring",
+      "category": "suspension",
+      "description": "This helical spring supports load and stores elastic energy when compressed. It allows wheel movement relative to the body; the damper controls how quickly that movement occurs.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "damper-tube",
+      "label": "Damper tube",
+      "category": "suspension",
+      "description": "This plain round tube runs down through the spring to the lower mounting eye. It holds the damper oil and the moving piston rod that control spring motion.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "lower-mounting-eye",
+      "label": "Lower mounting eye",
+      "category": "suspension",
+      "description": "This eye-shaped mount provides an attachment point at the bottom of the suspension unit. A mounting eye transfers load through its mounting hardware; exact bushings and vehicle fitment are not verified.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "lower-spring-seat",
+      "label": "Lower spring seat",
+      "category": "suspension",
+      "description": "The circular lower seat supports and locates the coil spring. The spring bears against the seat as the suspension compresses and rebounds.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "piston-rod-threaded-end",
+      "label": "Piston rod threaded end",
+      "category": "suspension",
+      "description": "This short threaded stud sits at the centre of the top mount. It is likely the top of the damper piston rod. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "top-mount-washer",
+      "label": "Top mount washer",
+      "category": "suspension",
+      "description": "This thin round disc sits at the centre of the top mount. It likely spreads the load of the rod nut on the mount. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "upper-spring-seat-mount",
+      "label": "Upper spring seat / mount",
+      "category": "suspension",
+      "description": "This upper plate-shaped region helps locate and support the top of the spring and strut assembly. Loads transfer toward the vehicle body through the upper mounting arrangement.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "upper-strut-body",
+      "label": "Upper strut body",
+      "category": "suspension",
+      "description": "This stepped central region forms part of the upper strut body and its support geometry. It lies within the spring and upper mounting area. The exact internal piston, seals, and load path cannot be verified from this external mesh.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "front-door",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 8,
+  "components": [
+    {
+      "id": "door-outer-skin",
+      "label": "Door outer skin",
+      "category": "body-panels",
+      "description": "The smooth outer panel of the front door, with the window frame along the top. It forms the visible painted surface of the car's side. The outer skin is folded around the inner panel at its edges.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "threaded-studs",
+      "label": "Threaded studs",
+      "category": "fasteners",
+      "description": "Short threaded rods about 50 mm long sit beside the two Z-brackets inside the door. Studs like these let brackets and fittings be bolted to the door shell. Their name follows their visible shape; the source model does not name them.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0005",
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "z-bracket-lower",
+      "label": "Z-bracket · lower",
+      "category": "mounting-and-brackets",
+      "description": "A small Z-shaped bent bracket sits inside the door at mid height, next to a threaded stud. Brackets like this carry fittings mounted inside the door shell. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "z-bracket-upper",
+      "label": "Z-bracket · upper",
+      "category": "mounting-and-brackets",
+      "description": "A small Z-shaped bent bracket sits inside the door above the lower one, next to a threaded stud. Brackets like this carry fittings mounted inside the door shell. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "door-inner-panel",
+      "label": "Door inner panel",
+      "category": "structure-and-frame",
+      "description": "The pressed inner panel behind the outer skin, with large access openings, mounting holes and the window frame. It gives the door its strength and carries the lock, window regulator, speaker and trim. Those fittings are not part of this model.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "door-reinforcement-strip-lower",
+      "label": "Door reinforcement strip · lower",
+      "category": "structure-and-frame",
+      "description": "A long, thin strip about 654 mm long runs across the lower part of the door between the skins. Strips like this stiffen the door and may help resist side impacts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "door-reinforcement-strip-upper",
+      "label": "Door reinforcement strip · upper",
+      "category": "structure-and-frame",
+      "description": "A long, thin strip about 654 mm long runs across the door just above the lower strip. Strips like this stiffen the door and may help resist side impacts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    }
+  ]
+}

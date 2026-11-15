@@ -1,0 +1,242 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "rear-coilover",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 30,
+  "components": [
+    {
+      "id": "bolts-upper-mounting-plate",
+      "label": "Bolts · upper mounting plate",
+      "category": "fasteners",
+      "description": "Four short hex bolts pass through the upper mounting plate. They hold the plate to the top mount and the body. Bolt sizes are not given by the model.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0025",
+        "mesh01-island0031",
+        "mesh01-island0033",
+        "mesh01-island0035"
+      ]
+    },
+    {
+      "id": "nuts-reservoir-clamp",
+      "label": "Nuts · reservoir clamp",
+      "category": "fasteners",
+      "description": "Small hex nuts sit at the ends of the clamp that joins the reservoir to the damper. They tighten the clamp around the damper body. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0016",
+        "mesh01-island0017"
+      ]
+    },
+    {
+      "id": "nuts-top-mount",
+      "label": "Nuts · top mount",
+      "category": "fasteners",
+      "description": "A small hex nut sits on the top mount just under the upper mounting plate. It holds the top mount parts to the plate. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0026"
+      ]
+    },
+    {
+      "id": "small-fasteners-top-mount",
+      "label": "Small fasteners · top mount",
+      "category": "fasteners",
+      "description": "Five very small bolts, nuts and fragments sit around the top mounting plate. They are the small hardware that holds the top mount parts together. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0024",
+        "mesh01-island0027",
+        "mesh01-island0028",
+        "mesh01-island0029",
+        "mesh01-island0030"
+      ]
+    },
+    {
+      "id": "washers-upper-mounting-plate",
+      "label": "Washers · upper mounting plate",
+      "category": "fasteners",
+      "description": "Two flat washers sit under bolt heads on the upper mounting plate. Washers spread the clamping load of a bolt over a wider area. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0032",
+        "mesh01-island0034"
+      ]
+    },
+    {
+      "id": "lower-mounting-bracket",
+      "label": "Lower mounting bracket",
+      "category": "mounting-and-brackets",
+      "description": "A forked bracket with a cross hole at the bottom of the damper, made of three joined pieces. This bracket provides the lower suspension attachment to the wheel carrier or control arm. The bolt that passes through it is not modelled.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "cp-0-2",
+        "mesh01-island0022",
+        "mesh01-island0023"
+      ]
+    },
+    {
+      "id": "reservoir-clamp-bracket",
+      "label": "Reservoir clamp bracket",
+      "category": "mounting-and-brackets",
+      "description": "A ring clamp with a side ear wraps around the damper body partway down. It joins the remote reservoir to the damper so the two move together. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "upper-mounting-plate",
+      "label": "Upper mounting plate",
+      "category": "mounting-and-brackets",
+      "description": "A flat shaped plate with bolt holes sits at the very top of the unit. This plate attaches the suspension unit toward the body at the strut tower. Its shape and position are reviewed by hand.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "top-mount-seal",
+      "label": "Top mount seal",
+      "category": "seals-and-gaskets",
+      "description": "A thin flat gasket ring follows the outline of the top mount just under the upper mounting plate. A seal or pad here sits between the mount and the body to keep out water and stop squeaks. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "coil-springs",
+      "label": "Coil springs",
+      "category": "suspension",
+      "description": "Two steel coil springs are wound around the damper, a long main spring and a shorter one below it. They store energy as the suspension compresses and hold the car up at its ride height. Their shapes and grouping are reviewed by hand.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0010",
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "damper-body-and-rod",
+      "label": "Damper body and rod",
+      "category": "suspension",
+      "description": "The long central piece with the damper tube, threaded body and the rod rising through the springs. The damper slows suspension movement so the wheel does not keep bouncing. Valves and oil inside the tube are not modelled.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "cp-0-7"
+      ]
+    },
+    {
+      "id": "damper-end-cap",
+      "label": "Damper end cap",
+      "category": "suspension",
+      "description": "A short round cap sits on the lower end of the damper body just above the bottom bracket. It closes the end of the damper tube. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0021"
+      ]
+    },
+    {
+      "id": "damping-adjuster-knob",
+      "label": "Damping adjuster knob",
+      "category": "suspension",
+      "description": "A small six-lobed knob sits on the bottom of the remote reservoir. Knobs like this let the owner change the damping stiffness by hand. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0020"
+      ]
+    },
+    {
+      "id": "remote-reservoir-body",
+      "label": "Remote reservoir body",
+      "category": "suspension",
+      "description": "A separate cylinder about 155 mm long stands beside the lower damper body. A remote reservoir gives the damper extra room for oil and gas so it stays consistent when hot. Its internal gas and oil layout is not modelled.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "cp-0-11",
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "spring-adjustment-collar",
+      "label": "Spring adjustment collar",
+      "category": "suspension",
+      "description": "A ridged ring sits on the threaded damper body under the lower coil spring. A collar like this sets the height of the lower spring seat and so the ride height. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "cp-0-1"
+      ]
+    },
+    {
+      "id": "top-mount-housing",
+      "label": "Top mount housing",
+      "category": "suspension",
+      "description": "A shaped block with a round seat sits between the upper mounting plate and the upper spring seat. It holds the top of the damper rod and passes load into the mounting plate. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "upper-spring-seat",
+      "label": "Upper spring seat",
+      "category": "suspension",
+      "description": "A round dished seat sits under the top mount and caps the upper end of the coil spring. It supports the spring at the upper end and keeps it centred on the damper. Its shape and position are reviewed by hand.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    }
+  ]
+}

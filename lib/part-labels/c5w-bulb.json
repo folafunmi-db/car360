@@ -1,0 +1,76 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "c5w-bulb",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 8,
+  "components": [
+    {
+      "id": "end-caps",
+      "label": "End caps",
+      "category": "lighting",
+      "description": "These two pointed metal caps close each end of the festoon bulb. They press into spring contacts in the lamp holder and carry current to the filament.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0004",
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "filament",
+      "label": "Filament",
+      "category": "lighting",
+      "description": "This thin wire runs along the centre of the glass tube between the two lead wires. When current flows through it, it heats up and glows to give the bulb its light.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "glass-end-seals",
+      "label": "Glass end seals",
+      "category": "lighting",
+      "description": "These two short cylinders sit just inside each end cap where the glass tube ends. They appear to be the sealed ends of the glass that the caps are fitted over. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0003",
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "glass-envelope",
+      "label": "Glass envelope",
+      "category": "lighting",
+      "description": "This clear glass tube forms the middle of the festoon bulb. It seals the filament away from air so it can glow without burning out.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh02-island0001"
+      ]
+    },
+    {
+      "id": "lead-wires",
+      "label": "Lead wires",
+      "category": "lighting",
+      "description": "These two thin bent wires run from the end caps toward the filament inside the glass. They carry current to the filament and hold it in place.",
+      "source": "bulb",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0005"
+      ]
+    }
+  ]
+}

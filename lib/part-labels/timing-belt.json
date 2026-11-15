@@ -1,0 +1,21 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "timing-belt",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 1,
+  "components": [
+    {
+      "id": "timing-belt",
+      "label": "Timing belt",
+      "category": "accessory-drive",
+      "description": "This toothed black rubber loop wraps around the crankshaft and camshaft sprockets. Its teeth keep the camshafts turning in step with the crankshaft so the valves open at the right moment.",
+      "source": "timingbelt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.95,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

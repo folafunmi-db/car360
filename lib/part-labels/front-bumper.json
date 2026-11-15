@@ -1,0 +1,74 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "front-bumper",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 6,
+  "components": [
+    {
+      "id": "front-bumper-cover",
+      "label": "Front bumper cover",
+      "category": "body-panels",
+      "description": "This large painted shell wraps across the front of the car and around both corners, with openings for the grilles and lower intakes. It gives the nose its outer shape and carries the trim pieces around it.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "lower-corner-inserts",
+      "label": "Lower corner inserts",
+      "category": "body-panels",
+      "description": "Two matching black inserts sit in the lower corner openings at each side of the bumper. Inserts like these hold fog lamps or act as air-intake trims. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0004",
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "lower-grille-mesh",
+      "label": "Lower grille mesh",
+      "category": "body-panels",
+      "description": "A flat black honeycomb mesh fills the wide lower opening in the middle of the bumper. It lets cooling air reach the radiator while keeping out stones and debris.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "upper-grille-surround",
+      "label": "Upper grille surround",
+      "category": "body-panels",
+      "description": "A glossy black oval frame sits in the upper opening of the bumper. A surround like this frames the main grille and gives the front its styling. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "upper-trim-strip",
+      "label": "Upper trim strip",
+      "category": "body-panels",
+      "description": "A long, narrow grey strip curves across the top edge of the bumper above the upper grille opening. Strips like this finish the joint between the bumper and the bonnet or grille. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    }
+  ]
+}

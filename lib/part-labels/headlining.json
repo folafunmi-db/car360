@@ -1,0 +1,21 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "headlining",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 1,
+  "components": [
+    {
+      "id": "headlining",
+      "label": "Headlining",
+      "category": "interior-and-controls",
+      "description": "This large fabric-covered panel lines the underside of the roof inside the car, with a cut-out for a sunroof and openings for lights and fittings. It hides the roof metal and wiring and helps with insulation and noise.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    }
+  ]
+}

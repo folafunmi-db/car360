@@ -1,0 +1,51 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "bonnet",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 7,
+  "components": [
+    {
+      "id": "bonnet-inner-frame",
+      "label": "Bonnet inner frame",
+      "category": "body-panels",
+      "description": "This stamped panel with raised ribs and cut-outs sits directly under the outer skin. An inner frame like this stiffens the bonnet and carries the hinge and latch mounts.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "bonnet-outer-skin",
+      "label": "Bonnet outer skin",
+      "category": "body-panels",
+      "description": "This large smooth curved panel forms the visible top of the bonnet. It covers the engine bay and shapes the front of the car.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "latch-reinforcement",
+      "label": "Latch reinforcement",
+      "category": "structure-and-frame",
+      "description": "This narrow channel-section strip sits at the front edge under the bonnet, with tiny fixing points beside it. A strip like this stiffens the area where the bonnet latch striker mounts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "body",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0004",
+        "mesh01-island0005",
+        "mesh01-island0007"
+      ]
+    }
+  ]
+}

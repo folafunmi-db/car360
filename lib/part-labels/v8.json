@@ -1,0 +1,1211 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "v8",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 267,
+  "components": [
+    {
+      "id": "accessory-pulley-front-lower-of-bank-1",
+      "label": "Accessory pulley · front lower of bank 1",
+      "category": "accessory-drive",
+      "description": "This black grooved pulley and its thin face discs sit low at the front of bank 1. It drives an accessory such as a pump or compressor from the belt. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh02-island0006",
+        "mesh02-island0007",
+        "mesh02-island0008",
+        "mesh02-island0009"
+      ]
+    },
+    {
+      "id": "accessory-pulley-front-of-bank-1",
+      "label": "Accessory pulley · front of bank 1",
+      "category": "accessory-drive",
+      "description": "This black grooved pulley with a long hub sits mid-height at the front of bank 1. It is driven by the belt and turns an accessory behind it. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "accessory-pulley-front-of-bank-2",
+      "label": "Accessory pulley · front of bank 2",
+      "category": "accessory-drive",
+      "description": "This black grooved pulley with a long hub sits mid-height at the front of bank 2. It is driven by the belt and turns an accessory behind it. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh08-island0002"
+      ]
+    },
+    {
+      "id": "accessory-pulley-front-upper-centre",
+      "label": "Accessory pulley · front upper centre",
+      "category": "accessory-drive",
+      "description": "This large black pulley with a long hub sits high in the centre of the front of the engine. A pulley here often drives the water pump. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh04-island0005"
+      ]
+    },
+    {
+      "id": "alternator-stator-windings",
+      "label": "Alternator stator windings",
+      "category": "accessory-drive",
+      "description": "These two copper rings sit inside the alternator housing low at the front of bank 2. Copper rings like this model the stator windings that generate current. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0219",
+        "mesh03-island0220"
+      ]
+    },
+    {
+      "id": "alternator-front-of-bank-2",
+      "label": "Alternator · front of bank 2",
+      "category": "accessory-drive",
+      "description": "These steel housings, the black pulley and the inner rings form the alternator low at the front of bank 2. The belt spins the alternator, which charges the battery and powers the car's electrics. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh03-island0003",
+        "mesh03-island0005",
+        "mesh03-island0121",
+        "mesh03-island0217",
+        "mesh03-island0218",
+        "mesh07-island0001",
+        "mesh07-island0002"
+      ]
+    },
+    {
+      "id": "belt-tensioner-pulley-front-top",
+      "label": "Belt tensioner pulley · front top",
+      "category": "accessory-drive",
+      "description": "This black pulley with a long hub sits at the top of the front belt run. A pulley in this position usually belongs to the tensioner or an idler that keeps the belt tight. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh10-island0001"
+      ]
+    },
+    {
+      "id": "crankshaft-pulley",
+      "label": "Crankshaft pulley",
+      "category": "accessory-drive",
+      "description": "This large round pulley with a long hub sits at the bottom centre of the front of the engine on the crankshaft axis. It drives the accessory belt and often includes a vibration damper. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh09-island0007"
+      ]
+    },
+    {
+      "id": "drive-belt",
+      "label": "Drive belt",
+      "category": "accessory-drive",
+      "description": "This long black ribbed belt snakes round the pulleys at the front of the engine. The crankshaft pulley drives it, and it turns the alternator, pumps and other accessories.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh11-island0001"
+      ]
+    },
+    {
+      "id": "idler-pulley-face-front-top-of-bank-1",
+      "label": "Idler pulley face · front top of bank 1",
+      "category": "accessory-drive",
+      "description": "This thin white disc sits at the top front of bank 1, beside a short rod and two nuts. It looks like the face of a smooth idler pulley in the belt path. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh03-island0007"
+      ]
+    },
+    {
+      "id": "idler-pulley-front-of-bank-1",
+      "label": "Idler pulley · front of bank 1",
+      "category": "accessory-drive",
+      "description": "This smooth black pulley with a long hub sits at the front of bank 1, mid-height. An idler pulley guides the belt round the other pulleys. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh05-island0002"
+      ]
+    },
+    {
+      "id": "engine-block-heads-and-intake",
+      "label": "Engine block, heads and intake",
+      "category": "block-and-heads",
+      "description": "This single large casting combines the cylinder block, both cylinder heads and the ribbed intake manifold on top of the vee. In the real engine these are separate parts that hold the cylinders, valves and air passages; the source model joins them into one piece.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh03-island0262"
+      ]
+    },
+    {
+      "id": "coolant-pipe-front",
+      "label": "Coolant pipe · front",
+      "category": "cooling",
+      "description": "This steel branched pipe curves round the front top of the engine with a side branch. It looks like a coolant pipe that links the water pump to the heads or radiator hose. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "cooling",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0004"
+      ]
+    },
+    {
+      "id": "coil-wire-leads-bank-1",
+      "label": "Coil wire leads · bank 1",
+      "category": "electrical-and-wiring",
+      "description": "These short coloured tube pieces sit by the ignition coils on top of each bank. They look like the ends of wire leads at the coil connectors. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0155",
+        "mesh03-island0156",
+        "mesh03-island0157",
+        "mesh03-island0158",
+        "mesh03-island0168",
+        "mesh03-island0169",
+        "mesh03-island0170",
+        "mesh03-island0171",
+        "mesh03-island0194",
+        "mesh03-island0195",
+        "mesh03-island0196"
+      ]
+    },
+    {
+      "id": "coil-wire-leads-bank-2",
+      "label": "Coil wire leads · bank 2",
+      "category": "electrical-and-wiring",
+      "description": "These short coloured tube pieces sit by the ignition coils on top of each bank. They look like the ends of wire leads at the coil connectors. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0151",
+        "mesh03-island0152",
+        "mesh03-island0153",
+        "mesh03-island0154",
+        "mesh03-island0164",
+        "mesh03-island0165",
+        "mesh03-island0166",
+        "mesh03-island0190",
+        "mesh03-island0192"
+      ]
+    },
+    {
+      "id": "wire-clips-bank-1",
+      "label": "Wire clips · bank 1",
+      "category": "electrical-and-wiring",
+      "description": "These small red C-shaped clips sit along the valve covers, one per cylinder. They look like clips that hold the ignition leads in place. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0148",
+        "mesh03-island0150",
+        "mesh03-island0160",
+        "mesh03-island0162"
+      ]
+    },
+    {
+      "id": "wire-clips-bank-2",
+      "label": "Wire clips · bank 2",
+      "category": "electrical-and-wiring",
+      "description": "These small red C-shaped clips sit along the valve covers, one per cylinder. They look like clips that hold the ignition leads in place. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0147",
+        "mesh03-island0149",
+        "mesh03-island0159",
+        "mesh03-island0161"
+      ]
+    },
+    {
+      "id": "wire-rear-of-bank-2",
+      "label": "Wire · rear of bank 2",
+      "category": "electrical-and-wiring",
+      "description": "This short yellow rod sits at the rear side of bank 2. It looks like a short wire lead or sensor cable. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh03-island0167"
+      ]
+    },
+    {
+      "id": "exhaust-manifold-bank-1",
+      "label": "Exhaust manifold · bank 1",
+      "category": "exhaust",
+      "description": "This grey cast manifold runs along the outer side of the bank, with four runners from the cylinders merging into one outlet flange. It collects exhaust gas from the cylinders and sends it into the exhaust pipe.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh03-island0223"
+      ]
+    },
+    {
+      "id": "exhaust-manifold-bank-2",
+      "label": "Exhaust manifold · bank 2",
+      "category": "exhaust",
+      "description": "This grey cast manifold runs along the outer side of the bank, with four runners from the cylinders merging into one outlet flange. It collects exhaust gas from the cylinders and sends it into the exhaust pipe.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh03-island0222"
+      ]
+    },
+    {
+      "id": "alternator-through-bolts",
+      "label": "Alternator through-bolts",
+      "category": "fasteners",
+      "description": "These four thin rods run lengthwise through the alternator. Through-bolts like these clamp the alternator's front and rear housings together. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh03-island0198",
+        "mesh03-island0199",
+        "mesh03-island0200",
+        "mesh03-island0201"
+      ]
+    },
+    {
+      "id": "ball-studs-valve-covers-bank-1",
+      "label": "Ball studs · valve covers · bank 1",
+      "category": "fasteners",
+      "description": "These small ball-headed studs sit on top of the valve covers. Ball studs like this usually take press-on engine cover mounts. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0120"
+      ]
+    },
+    {
+      "id": "ball-studs-valve-covers-bank-2",
+      "label": "Ball studs · valve covers · bank 2",
+      "category": "fasteners",
+      "description": "These small ball-headed studs sit on top of the valve covers. Ball studs like this usually take press-on engine cover mounts. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0118"
+      ]
+    },
+    {
+      "id": "bolt-front-pulley-of-bank-1",
+      "label": "Bolt · front pulley of bank 1",
+      "category": "fasteners",
+      "description": "This flanged bolt head sits at the centre of the grooved pulley at the front of bank 1. It holds the pulley on its shaft. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "bolt-front-pulley-of-bank-2",
+      "label": "Bolt · front pulley of bank 2",
+      "category": "fasteners",
+      "description": "This flanged bolt head sits at the front of bank 2 near the accessory pulley there. It holds a pulley or its mount in place. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0069"
+      ]
+    },
+    {
+      "id": "bolts-crankshaft-pulley",
+      "label": "Bolts · crankshaft pulley",
+      "category": "fasteners",
+      "description": "These flanged bolt heads sit at the front of the crankshaft pulley. They hold the pulley to the nose of the crankshaft. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh09-island0005",
+        "mesh09-island0010"
+      ]
+    },
+    {
+      "id": "bolts-drive-plate",
+      "label": "Bolts · drive plate",
+      "category": "fasteners",
+      "description": "These six flanged bolts sit in a ring on the drive plate at the rear of the engine. They fix the drive plate to the crankshaft or its adapter. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh03-island0079",
+        "mesh03-island0080",
+        "mesh03-island0081",
+        "mesh03-island0082",
+        "mesh03-island0083",
+        "mesh03-island0084"
+      ]
+    },
+    {
+      "id": "bolts-front-cover",
+      "label": "Bolts · front cover",
+      "category": "fasteners",
+      "description": "These flanged bolts sit across the front of the engine round the timing cover and accessory mounts. They fix the covers and accessories to the block. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0048",
+        "mesh03-island0049",
+        "mesh03-island0050",
+        "mesh03-island0051",
+        "mesh03-island0065",
+        "mesh03-island0070",
+        "mesh03-island0071",
+        "mesh03-island0072",
+        "mesh03-island0073",
+        "mesh03-island0074",
+        "mesh03-island0078",
+        "mesh04-island0001",
+        "mesh04-island0003",
+        "mesh04-island0004",
+        "mesh09-island0001",
+        "mesh09-island0002",
+        "mesh09-island0003",
+        "mesh09-island0004",
+        "mesh09-island0006",
+        "mesh09-island0008",
+        "mesh09-island0009",
+        "mesh09-island0011"
+      ]
+    },
+    {
+      "id": "bolts-front-lower-pulley-of-bank-1",
+      "label": "Bolts · front lower pulley of bank 1",
+      "category": "fasteners",
+      "description": "These flanged and threaded bolts and tiny rivets sit on the pulley low at the front of bank 1. They hold the pulley and its face discs on the hub. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh02-island0001",
+        "mesh02-island0002",
+        "mesh02-island0003",
+        "mesh02-island0004",
+        "mesh02-island0005",
+        "mesh03-island0076"
+      ]
+    },
+    {
+      "id": "bolts-idler-pulley-mount",
+      "label": "Bolts · idler pulley mount",
+      "category": "fasteners",
+      "description": "These three flanged bolts sit round the flange of the idler pulley mount. They fix the mount to the front of the engine. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0045",
+        "mesh03-island0046",
+        "mesh03-island0047"
+      ]
+    },
+    {
+      "id": "bolts-valve-cover-ends-bank-1",
+      "label": "Bolts · valve cover ends · bank 1",
+      "category": "fasteners",
+      "description": "These flanged bolts sit at the front and rear ends of the valve covers. They fix the covers and nearby brackets to the heads. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0032",
+        "mesh03-island0033",
+        "mesh03-island0035",
+        "mesh03-island0036",
+        "mesh03-island0038",
+        "mesh03-island0039",
+        "mesh03-island0041",
+        "mesh03-island0042"
+      ]
+    },
+    {
+      "id": "bolts-valve-cover-ends-bank-2",
+      "label": "Bolts · valve cover ends · bank 2",
+      "category": "fasteners",
+      "description": "These flanged bolts sit at the front and rear ends of the valve covers. They fix the covers and nearby brackets to the heads. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0034",
+        "mesh03-island0037",
+        "mesh03-island0040",
+        "mesh03-island0043"
+      ]
+    },
+    {
+      "id": "fittings-front-of-bank-1",
+      "label": "Fittings · front of bank 1",
+      "category": "fasteners",
+      "description": "These threaded hex plugs and nuts sit low at the front of bank 1. They look like plugs or fittings screwed into the block or covers. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0044",
+        "mesh03-island0077"
+      ]
+    },
+    {
+      "id": "fittings-front-of-bank-2",
+      "label": "Fittings · front of bank 2",
+      "category": "fasteners",
+      "description": "These threaded hex fittings and nuts sit at the front of bank 2. They look like plugs or fittings screwed into the block or covers. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0066",
+        "mesh03-island0067",
+        "mesh03-island0068"
+      ]
+    },
+    {
+      "id": "nut-alternator-pulley",
+      "label": "Nut · alternator pulley",
+      "category": "fasteners",
+      "description": "This flanged nut sits on the front of the alternator shaft. It holds the alternator pulley on its shaft. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh07-island0003"
+      ]
+    },
+    {
+      "id": "nut-front-top-centre",
+      "label": "Nut · front top centre",
+      "category": "fasteners",
+      "description": "This small flanged nut sits at the very front of the engine near the top centre. It fastens a bracket or pipe there. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0075"
+      ]
+    },
+    {
+      "id": "nuts-cylinder-heads-bank-1",
+      "label": "Nuts · cylinder heads · bank 1",
+      "category": "fasteners",
+      "description": "These plain hex nuts sit along the sides of the heads below the valve covers. They fasten covers, manifolds or brackets to the heads. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0024",
+        "mesh03-island0025",
+        "mesh03-island0026",
+        "mesh03-island0027",
+        "mesh03-island0028",
+        "mesh03-island0029",
+        "mesh03-island0030",
+        "mesh03-island0031",
+        "mesh03-island0058",
+        "mesh03-island0060",
+        "mesh03-island0062",
+        "mesh03-island0064"
+      ]
+    },
+    {
+      "id": "nuts-cylinder-heads-bank-2",
+      "label": "Nuts · cylinder heads · bank 2",
+      "category": "fasteners",
+      "description": "These plain hex nuts sit along the sides of the heads below the valve covers. They fasten covers, manifolds or brackets to the heads. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0016",
+        "mesh03-island0017",
+        "mesh03-island0018",
+        "mesh03-island0019",
+        "mesh03-island0020",
+        "mesh03-island0021",
+        "mesh03-island0022",
+        "mesh03-island0023",
+        "mesh03-island0057",
+        "mesh03-island0059",
+        "mesh03-island0061",
+        "mesh03-island0063"
+      ]
+    },
+    {
+      "id": "nuts-drive-plate",
+      "label": "Nuts · drive plate",
+      "category": "fasteners",
+      "description": "These hex nuts sit round the centre of the drive plate at the rear of the engine. They clamp the drive plate to the crankshaft hub. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh06-island0003",
+        "mesh06-island0005",
+        "mesh06-island0006",
+        "mesh06-island0007",
+        "mesh06-island0008",
+        "mesh06-island0009"
+      ]
+    },
+    {
+      "id": "nuts-exhaust-manifold-bank-1",
+      "label": "Nuts · exhaust manifold · bank 1",
+      "category": "fasteners",
+      "description": "These flanged nuts sit low along the sides of the engine near the exhaust manifolds. They likely clamp the manifolds or their outlet flanges. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0086",
+        "mesh03-island0088",
+        "mesh03-island0090",
+        "mesh03-island0092"
+      ]
+    },
+    {
+      "id": "nuts-exhaust-manifold-bank-2",
+      "label": "Nuts · exhaust manifold · bank 2",
+      "category": "fasteners",
+      "description": "These flanged nuts sit low along the sides of the engine near the exhaust manifolds. They likely clamp the manifolds or their outlet flanges. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "exhaust",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0085",
+        "mesh03-island0087",
+        "mesh03-island0089",
+        "mesh03-island0091"
+      ]
+    },
+    {
+      "id": "nuts-front-top-of-bank-1",
+      "label": "Nuts · front top of bank 1",
+      "category": "fasteners",
+      "description": "These two small nuts sit on the rod at the top front of bank 1. They secure the pulley or tensioner rod. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0204",
+        "mesh03-island0205"
+      ]
+    },
+    {
+      "id": "nuts-ignition-coils-bank-1",
+      "label": "Nuts · ignition coils · bank 1",
+      "category": "fasteners",
+      "description": "These black flanged nuts sit on the coil packs on top of the valve covers. They hold the coils down. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0123",
+        "mesh03-island0125",
+        "mesh03-island0127"
+      ]
+    },
+    {
+      "id": "nuts-ignition-coils-bank-2",
+      "label": "Nuts · ignition coils · bank 2",
+      "category": "fasteners",
+      "description": "These black flanged nuts sit on the coil packs on top of the valve covers. They hold the coils down. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0122",
+        "mesh03-island0124",
+        "mesh03-island0126"
+      ]
+    },
+    {
+      "id": "nuts-lower-block",
+      "label": "Nuts · lower block",
+      "category": "fasteners",
+      "description": "These flanged nuts sit low on the sides of the block above the oil pan. They fasten lower covers or brackets to the block. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0008",
+        "mesh03-island0009",
+        "mesh03-island0010",
+        "mesh03-island0012",
+        "mesh03-island0013",
+        "mesh03-island0014",
+        "mesh03-island0015"
+      ]
+    },
+    {
+      "id": "nuts-oil-pan",
+      "label": "Nuts · oil pan",
+      "category": "fasteners",
+      "description": "These flanged nuts sit on the underside of the engine at the oil pan. They help hold the pan to the block. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0093",
+        "mesh03-island0094",
+        "mesh03-island0095",
+        "mesh03-island0096"
+      ]
+    },
+    {
+      "id": "nuts-rear-top",
+      "label": "Nuts · rear top",
+      "category": "fasteners",
+      "description": "These small hex nuts sit at the rear top of both banks. They fasten covers or brackets at the back of the heads. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0052",
+        "mesh03-island0053",
+        "mesh03-island0054",
+        "mesh03-island0055",
+        "mesh03-island0056"
+      ]
+    },
+    {
+      "id": "nuts-valve-covers-bank-1",
+      "label": "Nuts · valve covers · bank 1",
+      "category": "fasteners",
+      "description": "These flanged nuts sit round the edges of the valve covers. They clamp the covers to the cylinder heads. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh03-island0107",
+        "mesh03-island0108",
+        "mesh03-island0109",
+        "mesh03-island0110",
+        "mesh03-island0111",
+        "mesh03-island0112",
+        "mesh03-island0113",
+        "mesh03-island0114",
+        "mesh03-island0115",
+        "mesh03-island0116"
+      ]
+    },
+    {
+      "id": "nuts-valve-covers-bank-2",
+      "label": "Nuts · valve covers · bank 2",
+      "category": "fasteners",
+      "description": "These flanged nuts sit round the edges of the valve covers. They clamp the covers to the cylinder heads. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh03-island0097",
+        "mesh03-island0098",
+        "mesh03-island0099",
+        "mesh03-island0100",
+        "mesh03-island0101",
+        "mesh03-island0102",
+        "mesh03-island0103",
+        "mesh03-island0104",
+        "mesh03-island0105",
+        "mesh03-island0106"
+      ]
+    },
+    {
+      "id": "plug-rear-of-bank-2-low",
+      "label": "Plug · rear of bank 2 low",
+      "category": "fasteners",
+      "description": "This flanged hex cap sits low at the rear of bank 2 near the oil pan. It looks like a drain or blanking plug. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0011"
+      ]
+    },
+    {
+      "id": "pulley-bolts-front-upper-centre",
+      "label": "Pulley bolts · front upper centre",
+      "category": "fasteners",
+      "description": "These two flanged bolts sit on the front upper centre pulley. They fasten the pulley to its hub. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh05-island0001",
+        "mesh08-island0001"
+      ]
+    },
+    {
+      "id": "pulley-washer-front-upper-centre",
+      "label": "Pulley washer · front upper centre",
+      "category": "fasteners",
+      "description": "This thin steel disc sits on the face of the front upper centre pulley. It works as a large washer under the pulley bolts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh04-island0002"
+      ]
+    },
+    {
+      "id": "small-caps-valve-covers-bank-1",
+      "label": "Small caps · valve covers · bank 1",
+      "category": "fasteners",
+      "description": "These tiny blue dots sit in rows along the top of each valve cover. They look like small caps or plugs over the cover fixings. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0212",
+        "mesh03-island0213",
+        "mesh03-island0214",
+        "mesh03-island0215",
+        "mesh03-island0216"
+      ]
+    },
+    {
+      "id": "small-caps-valve-covers-bank-2",
+      "label": "Small caps · valve covers · bank 2",
+      "category": "fasteners",
+      "description": "These tiny blue dots sit in rows along the top of each valve cover. They look like small caps or plugs over the cover fixings. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0208",
+        "mesh03-island0209",
+        "mesh03-island0210",
+        "mesh03-island0211"
+      ]
+    },
+    {
+      "id": "pipe-fitting-front-of-bank-1",
+      "label": "Pipe fitting · front of bank 1",
+      "category": "hoses-and-lines",
+      "description": "This short glossy flared sleeve sits low at the front of bank 1. It looks like a hose spigot or pipe fitting. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0206"
+      ]
+    },
+    {
+      "id": "pipe-fitting-front-top-of-bank-2",
+      "label": "Pipe fitting · front top of bank 2",
+      "category": "hoses-and-lines",
+      "description": "This short glossy tube with a stepped end sits at the front top of bank 2. It looks like a hose spigot or pipe fitting. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0197"
+      ]
+    },
+    {
+      "id": "pipe-front-top-of-bank-2",
+      "label": "Pipe · front top of bank 2",
+      "category": "hoses-and-lines",
+      "description": "This thin glossy tube sits at the front top of bank 2 near the other fitting. It looks like a short pipe or hose stub. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0207"
+      ]
+    },
+    {
+      "id": "ignition-coil-bases-bank-1",
+      "label": "Ignition coil bases · bank 1",
+      "category": "ignition",
+      "description": "These rough black blocks sit below the coil packs along each valve cover, one per cylinder. They look like the coil mounting bases or connector bodies. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0139",
+        "mesh03-island0141",
+        "mesh03-island0143",
+        "mesh03-island0145"
+      ]
+    },
+    {
+      "id": "ignition-coil-bases-bank-2",
+      "label": "Ignition coil bases · bank 2",
+      "category": "ignition",
+      "description": "These rough black blocks sit below the coil packs along each valve cover, one per cylinder. They look like the coil mounting bases or connector bodies. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0138",
+        "mesh03-island0140",
+        "mesh03-island0142",
+        "mesh03-island0144"
+      ]
+    },
+    {
+      "id": "ignition-coils-bank-1",
+      "label": "Ignition coils · bank 1",
+      "category": "ignition",
+      "description": "These black boxy coil packs sit in a row on top of each valve cover, one per cylinder. An ignition coil turns battery voltage into the high voltage that fires the spark plug. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh03-island0131",
+        "mesh03-island0133",
+        "mesh03-island0135",
+        "mesh03-island0137"
+      ]
+    },
+    {
+      "id": "ignition-coils-bank-2",
+      "label": "Ignition coils · bank 2",
+      "category": "ignition",
+      "description": "These black boxy coil packs sit in a row on top of each valve cover, one per cylinder. An ignition coil turns battery voltage into the high voltage that fires the spark plug. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh03-island0130",
+        "mesh03-island0132",
+        "mesh03-island0134",
+        "mesh03-island0136"
+      ]
+    },
+    {
+      "id": "spark-plug-boots-bank-1",
+      "label": "Spark plug boots · bank 1",
+      "category": "ignition",
+      "description": "These small black capsule shapes sit low along the side of each head, one per cylinder. They look like the rubber boots where the leads join the spark plugs. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0173",
+        "mesh03-island0175",
+        "mesh03-island0177",
+        "mesh03-island0179"
+      ]
+    },
+    {
+      "id": "spark-plug-boots-bank-2",
+      "label": "Spark plug boots · bank 2",
+      "category": "ignition",
+      "description": "These small black capsule shapes sit low along the side of each head, one per cylinder. They look like the rubber boots where the leads join the spark plugs. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0172",
+        "mesh03-island0174",
+        "mesh03-island0176",
+        "mesh03-island0178"
+      ]
+    },
+    {
+      "id": "spark-plug-wires-bank-1",
+      "label": "Spark plug wires · bank 1",
+      "category": "ignition",
+      "description": "These thin black curved leads run from the top of each bank down the side of the head towards the exhaust side, one per cylinder. They look like spark plug leads carrying high voltage from the coils to the plugs. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0183",
+        "mesh03-island0185",
+        "mesh03-island0187",
+        "mesh03-island0189"
+      ]
+    },
+    {
+      "id": "spark-plug-wires-bank-2",
+      "label": "Spark plug wires · bank 2",
+      "category": "ignition",
+      "description": "These thin black curved leads run from the top of each bank down the side of the head towards the exhaust side, one per cylinder. They look like spark plug leads carrying high voltage from the coils to the plugs. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "plug",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0182",
+        "mesh03-island0184",
+        "mesh03-island0186",
+        "mesh03-island0188",
+        "mesh03-island0191",
+        "mesh03-island0193"
+      ]
+    },
+    {
+      "id": "dipstick-handle-top-of-bank-1",
+      "label": "Dipstick handle · top of bank 1",
+      "category": "lubrication",
+      "description": "This yellow loop sits at the top of bank 1. Yellow loop handles like this usually belong to the oil dipstick used to check the oil level. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0163"
+      ]
+    },
+    {
+      "id": "filler-cap-top-of-bank-2",
+      "label": "Filler cap · top of bank 2",
+      "category": "lubrication",
+      "description": "This black ribbed cap sits on a neck at the top of bank 2. It closes the oil filler where fresh oil is poured into the engine. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "cp-0-144"
+      ]
+    },
+    {
+      "id": "oil-pan",
+      "label": "Oil pan",
+      "category": "lubrication",
+      "description": "This grey pressed sump closes the bottom of the block. It holds the engine oil that the oil pump draws up and sends round the engine. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh03-island0221"
+      ]
+    },
+    {
+      "id": "pulley-mounting-boss-front-of-bank-1",
+      "label": "Pulley mounting boss · front of bank 1",
+      "category": "mounting-and-brackets",
+      "description": "This steel flanged cone sits behind the idler pulley at the front of bank 1. It looks like the mounting boss that holds the pulley's spindle off the engine. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0006"
+      ]
+    },
+    {
+      "id": "tensioner-rod-front-top-of-bank-1",
+      "label": "Tensioner rod · front top of bank 1",
+      "category": "mounting-and-brackets",
+      "description": "This short steel rod sits at the top front of bank 1 next to the white pulley disc. It looks like a pivot or adjuster rod for a belt tensioner. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "belt",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh03-island0001"
+      ]
+    },
+    {
+      "id": "crankshaft-rear-hub",
+      "label": "Crankshaft rear hub",
+      "category": "output-side",
+      "description": "These short tube pieces sit at the very centre of the drive plate. They look like the crankshaft's rear spigot and the sleeve that pilots the torque converter. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0202",
+        "mesh03-island0203"
+      ]
+    },
+    {
+      "id": "drive-plate",
+      "label": "Drive plate",
+      "category": "output-side",
+      "description": "This chrome disc with large cut-outs bolts to the rear of the crankshaft. A drive plate carries engine torque to the torque converter of an automatic gearbox and carries the starter ring gear.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh06-island0001"
+      ]
+    },
+    {
+      "id": "drive-plate-adapter-rings",
+      "label": "Drive plate adapter rings",
+      "category": "output-side",
+      "description": "These flat steel rings sit at the centre of the drive plate on the crankshaft axis. They look like spacer or adapter rings that locate the drive plate on the crankshaft. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh06-island0004",
+        "mesh06-island0010"
+      ]
+    },
+    {
+      "id": "drive-plate-hub-plate",
+      "label": "Drive plate hub plate",
+      "category": "output-side",
+      "description": "This smaller steel plate with tabs sits at the centre of the drive plate. It looks like a reinforcing or adapter plate between the crankshaft and the drive plate. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "clutch",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh03-island0002"
+      ]
+    },
+    {
+      "id": "toothed-ring-gear",
+      "label": "Toothed ring gear",
+      "category": "output-side",
+      "description": "This black toothed ring runs round the edge of the drive plate at the rear of the engine. The starter motor pinion meshes with it to crank the engine.",
+      "source": "electrical",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh06-island0002"
+      ]
+    },
+    {
+      "id": "seal-ring-dipstick",
+      "label": "Seal ring · dipstick",
+      "category": "seals-and-gaskets",
+      "description": "This black rubber washer sits under the yellow handle at the top of bank 1. It seals the dipstick in its tube. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0181"
+      ]
+    },
+    {
+      "id": "valve-cover-bank-1",
+      "label": "Valve cover · bank 1",
+      "category": "valve-train-covers",
+      "description": "This orange cast cover sits on top of cylinder bank 1, with mounting points for the ignition coils. It seals the top of the head over the camshafts and valve gear and keeps oil inside.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh03-island0225"
+      ]
+    },
+    {
+      "id": "valve-cover-bank-2",
+      "label": "Valve cover · bank 2",
+      "category": "valve-train-covers",
+      "description": "This orange cast cover sits on top of cylinder bank 2, with mounting points for the ignition coils. It seals the top of the head over the camshafts and valve gear and keeps oil inside.",
+      "source": "engine",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh03-island0224"
+      ]
+    }
+  ]
+}

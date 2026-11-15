@@ -1,0 +1,129 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "side-mirror",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 13,
+  "components": [
+    {
+      "id": "bolt-sleeves",
+      "label": "Bolt sleeves",
+      "category": "fasteners",
+      "description": "These short flanged metal sleeves sit in the mounting base. They likely guide the bolts and stop the plastic base from being crushed. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0002",
+        "mesh01-island0003",
+        "mesh01-island0005"
+      ]
+    },
+    {
+      "id": "mounting-bolts",
+      "label": "Mounting bolts",
+      "category": "fasteners",
+      "description": "These hex-headed steel bolts sit in the mounting base at the foot of the arm. They fix the mirror to the door.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0004",
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "arm-joint-cover",
+      "label": "Arm joint cover",
+      "category": "glazing-and-mirrors",
+      "description": "This curved cup sits where the arm meets the back of the mirror head. It likely covers the joint between the head and the arm. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0010"
+      ]
+    },
+    {
+      "id": "mirror-arm",
+      "label": "Mirror arm",
+      "category": "glazing-and-mirrors",
+      "description": "This angled tube joins the mirror head to the base on the door. It holds the head out from the body so the driver can see past the car.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0013"
+      ]
+    },
+    {
+      "id": "mirror-cover",
+      "label": "Mirror cover",
+      "category": "glazing-and-mirrors",
+      "description": "This rounded glossy black shell forms the outer back of the mirror head. It shields the glass and its housing from wind and weather and gives the mirror its shape.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.85,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    },
+    {
+      "id": "mirror-glass",
+      "label": "Mirror glass",
+      "category": "glazing-and-mirrors",
+      "description": "This flat reflective plate fills the open face of the mirror head. It gives the driver a view of the road behind and beside the car.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "mirror-housing-frame",
+      "label": "Mirror housing frame",
+      "category": "glazing-and-mirrors",
+      "description": "This dark rimmed frame sits behind the glass inside the cover. It holds the mirror glass in place within the head.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "mounting-base",
+      "label": "Mounting base",
+      "category": "mounting-and-brackets",
+      "description": "This round dished plate sits at the foot of the mirror arm. It forms the part that sits against the door and carries the mounting bolts. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "mounting-plate",
+      "label": "Mounting plate",
+      "category": "mounting-and-brackets",
+      "description": "This flat round plate with several holes and edge tabs sits inside the mounting base. The holes let the bolts and any wiring pass through to the door. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mirror",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0012"
+      ]
+    }
+  ]
+}

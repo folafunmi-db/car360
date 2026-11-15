@@ -1,0 +1,258 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "transfer-case",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 22,
+  "components": [
+    {
+      "id": "output-bearing-retainer-ring",
+      "label": "Output bearing retainer ring",
+      "category": "bearings-and-bushings",
+      "description": "This thin flat ring sits round the lower output where it leaves the case. It likely retains a bearing or seal. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0001"
+      ]
+    },
+    {
+      "id": "side-output-thrust-washer",
+      "label": "Side output thrust washer",
+      "category": "bearings-and-bushings",
+      "description": "This thin steel washer sits next to the side output seal. It likely spaces or takes thrust on the shaft. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "bearing",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0034"
+      ]
+    },
+    {
+      "id": "side-output-stub-tube",
+      "label": "Side output stub tube",
+      "category": "drivetrain",
+      "description": "This short steel tube sticks out at the centre of the three-arm flange. It likely forms the shaft spigot that centres the flange. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0004"
+      ]
+    },
+    {
+      "id": "splined-coupling-gears",
+      "label": "Splined coupling gears",
+      "category": "drivetrain",
+      "description": "These two short toothed rings sit round the shaft ends where the drive enters and leaves the case. They look like splined couplings or gears that connect the transfer case shafts to the gearbox and propeller shafts; the source mesh names them only \"gear\".",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh04-island0001",
+        "mesh04-island0002"
+      ]
+    },
+    {
+      "id": "splined-output-shaft-1",
+      "label": "Splined output shaft · 1",
+      "category": "drivetrain",
+      "description": "This splined steel shaft end sticks out of one end of the case. A propeller shaft slides onto splines like these to take drive away from the transfer case. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh02-island0002"
+      ]
+    },
+    {
+      "id": "splined-output-sleeve-2",
+      "label": "Splined output sleeve · 2",
+      "category": "drivetrain",
+      "description": "This hollow splined sleeve sits at the opposite end of the case from the other shaft end. It looks like an internally splined coupling that joins a shaft to the transfer case. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "three-arm-output-flange",
+      "label": "Three-arm output flange",
+      "category": "drivetrain",
+      "description": "This triangular flange with three bolt holes sits on the side of the case. A propeller shaft or flexible coupling bolts to a flange like this. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh03-island0005"
+      ]
+    },
+    {
+      "id": "case-flange-nuts",
+      "label": "Case flange nuts",
+      "category": "fasteners",
+      "description": "These three hex flange nuts sit on studs round the case joints. They hold the case parts together. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh03-island0018",
+        "mesh03-island0023",
+        "mesh03-island0024"
+      ]
+    },
+    {
+      "id": "side-output-circlip",
+      "label": "Side output circlip",
+      "category": "fasteners",
+      "description": "This open steel ring with lug holes sits on the side output behind the flange. A circlip like this holds a bearing or flange on the shaft.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh03-island0006"
+      ]
+    },
+    {
+      "id": "breather-tube",
+      "label": "Breather tube",
+      "category": "hoses-and-lines",
+      "description": "This small steel tube stands on top of the case. It likely vents air from the case as it heats and cools. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0033"
+      ]
+    },
+    {
+      "id": "breather-cap",
+      "label": "Breather cap",
+      "category": "housings-and-casings",
+      "description": "This small black cap sits over the breather tube on top of the case. It lets air out while keeping water and dirt out. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh03-island0027"
+      ]
+    },
+    {
+      "id": "rear-case-cover",
+      "label": "Rear case cover",
+      "category": "housings-and-casings",
+      "description": "This ribbed cast cover bolts to the end of the main housing round the lower output shaft. It closes the case and supports the output shaft. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh03-island0009"
+      ]
+    },
+    {
+      "id": "side-cover-plate",
+      "label": "Side cover plate",
+      "category": "housings-and-casings",
+      "description": "This round cast plate with bolt lugs closes the side opening of the case. It likely carries a shaft bearing for the side output. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh03-island0002"
+      ]
+    },
+    {
+      "id": "transfer-case-main-housing",
+      "label": "Transfer case main housing",
+      "category": "housings-and-casings",
+      "description": "The large cast aluminium half of the case carries the input opening, side flange face and mounting bosses. It holds the gears or chain that split drive between the front and rear axles.",
+      "source": "drive",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.8,
+      "ids": [
+        "mesh03-island0010"
+      ]
+    },
+    {
+      "id": "sealing-ring-1",
+      "label": "Sealing ring · 1",
+      "category": "seals-and-gaskets",
+      "description": "This thin ring sits hidden round the splined sleeve where it leaves the case. It likely acts as a seal or retaining ring at the shaft opening. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0001"
+      ]
+    },
+    {
+      "id": "sealing-ring-2",
+      "label": "Sealing ring · 2",
+      "category": "seals-and-gaskets",
+      "description": "This second thin ring sits next to the first at the same shaft opening. It likely acts as a seal or retaining ring at the shaft opening. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "side-cover-gasket",
+      "label": "Side cover gasket",
+      "category": "seals-and-gaskets",
+      "description": "This thin black outline follows the edge of the side cover plate where it meets the case. It seals the joint so oil cannot leak.",
+      "source": "gasket",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.65,
+      "ids": [
+        "mesh03-island0032"
+      ]
+    },
+    {
+      "id": "side-output-dust-disc",
+      "label": "Side output dust disc",
+      "category": "seals-and-gaskets",
+      "description": "This thin flat disc sits behind the side output flange. It likely shields the seal from dirt. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh03-island0035"
+      ]
+    },
+    {
+      "id": "side-output-oil-seal",
+      "label": "Side output oil seal",
+      "category": "seals-and-gaskets",
+      "description": "This grey lipped ring sits round the side output inside the cover. It keeps oil in the case where the shaft leaves it. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "seal",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh03-island0007"
+      ]
+    }
+  ]
+}

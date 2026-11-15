@@ -18,3 +18,6 @@ out/
 # Temporary manual font audit routes (never deploy)
 /public/__font-audit.html
 /public/__font-proof/
+
+# Part-labelling renders and intermediate data (large, regenerable)
+/artifacts/part-labels/

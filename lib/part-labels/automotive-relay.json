@@ -1,0 +1,109 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "automotive-relay",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 17,
+  "components": [
+    {
+      "id": "terminal-strip",
+      "label": "Terminal strip",
+      "category": "electrical-and-wiring",
+      "description": "A long flat metal strip runs right through the relay body and sticks out on both sides. Strips like this usually carry current in and out as terminals. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "relay",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0016"
+      ]
+    },
+    {
+      "id": "rivet-heads-enclosure-corners",
+      "label": "Rivet heads · enclosure corners",
+      "category": "fasteners",
+      "description": "Eight small domed heads sit at the corners of the enclosure, where the side panels meet the mounting plates. They look like rivet or screw heads that hold the case together. Their name follows their visible shape and position; the source model does not name them.",
+      "source": "relay",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0005",
+        "mesh01-island0006",
+        "mesh01-island0007",
+        "mesh01-island0008",
+        "mesh01-island0009",
+        "mesh01-island0010",
+        "mesh01-island0011",
+        "mesh01-island0012"
+      ]
+    },
+    {
+      "id": "relay-enclosure",
+      "label": "Relay enclosure",
+      "category": "housings-and-casings",
+      "description": "The rectangular box-shaped case forms the outside of the relay, with ribbed side panels. It protects and supports the relay assembly. Internal switching components are not identified from these exterior pieces.",
+      "source": "relay",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0001",
+        "mesh01-island0002",
+        "mesh01-island0003"
+      ]
+    },
+    {
+      "id": "round-boss-end-face",
+      "label": "Round boss · end face",
+      "category": "housings-and-casings",
+      "description": "A small round disc with a raised rim sits on one end face of the enclosure. It may be a moulded boss or a marker on the case. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "relay",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0015"
+      ]
+    },
+    {
+      "id": "latch-tab-mounting-plate",
+      "label": "Latch tab · mounting plate",
+      "category": "mounting-and-brackets",
+      "description": "A small tapered tab with a rounded end sits beside one mounting plate at the side of the case. Tabs like this usually latch or locate the relay in its socket or holder. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "relay",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0017"
+      ]
+    },
+    {
+      "id": "locating-pin-end-face",
+      "label": "Locating pin · end face",
+      "category": "mounting-and-brackets",
+      "description": "A tiny short cylinder sits on the outside of one end face, near the projecting mounting tab. Small pins like this usually locate the part during fitting. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "relay",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.3,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "relay-mounting-plates",
+      "label": "Relay mounting plates",
+      "category": "mounting-and-brackets",
+      "description": "Two flat slotted plates sit at the top and bottom of the case, each with a tab that sticks out to one side. They provide mechanical attachment surfaces for fixing the relay in place.",
+      "source": "relay",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0013",
+        "mesh01-island0014"
+      ]
+    }
+  ]
+}

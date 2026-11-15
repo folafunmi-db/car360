@@ -1,0 +1,229 @@
+{
+  "$schema": "../../docs/part-labelling/labels.schema.json",
+  "assetId": "front-coilover",
+  "inventoryRevision": "e52172290393dde80e8d383861db94b8d0e92ec3",
+  "partCount": 29,
+  "components": [
+    {
+      "id": "bolts-top-mount",
+      "label": "Bolts · top mount",
+      "category": "fasteners",
+      "description": "These hex bolts pass through the upper mounting plate. They fix the top of the coilover to the car body.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0025",
+        "mesh01-island0029",
+        "mesh01-island0031",
+        "mesh01-island0033",
+        "mesh01-island0035"
+      ]
+    },
+    {
+      "id": "nuts-reservoir-clamp",
+      "label": "Nuts · reservoir clamp",
+      "category": "fasteners",
+      "description": "These small hex nuts sit by the clamp between the damper body and the remote reservoir. They likely tighten the clamp. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0016",
+        "mesh01-island0017"
+      ]
+    },
+    {
+      "id": "piston-rod-top-nut",
+      "label": "Piston rod top nut",
+      "category": "fasteners",
+      "description": "This hex nut sits at the top of the piston rod above the upper mount. It holds the damper rod to the top mount.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.5,
+      "ids": [
+        "mesh01-island0026"
+      ]
+    },
+    {
+      "id": "washers-top-mount",
+      "label": "Washers · top mount",
+      "category": "fasteners",
+      "description": "These flat washers sit under the bolt heads on the upper mounting plate. They spread the clamping load of the mounting bolts.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "mesh01-island0024",
+        "mesh01-island0027",
+        "mesh01-island0028",
+        "mesh01-island0030",
+        "mesh01-island0032",
+        "mesh01-island0034"
+      ]
+    },
+    {
+      "id": "reservoir-mounting-clamp",
+      "label": "Reservoir mounting clamp",
+      "category": "mounting-and-brackets",
+      "description": "This ring clamp with a side arm holds the remote reservoir to the damper body. It keeps the reservoir steady as the suspension moves.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.55,
+      "ids": [
+        "mesh01-island0006"
+      ]
+    },
+    {
+      "id": "upper-mount-housing",
+      "label": "Upper mount housing",
+      "category": "mounting-and-brackets",
+      "description": "This block sits under the upper mounting plate at the top of the piston rod. It likely holds the top bearing or bushing that lets the coilover pivot. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0008"
+      ]
+    },
+    {
+      "id": "upper-mounting-plate",
+      "label": "Upper mounting plate",
+      "category": "mounting-and-brackets",
+      "description": "This shaped plate at the very top of the coilover bolts to the car body. It carries the whole spring and damper load into the chassis.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0004"
+      ]
+    },
+    {
+      "id": "top-mount-gasket",
+      "label": "Top mount gasket",
+      "category": "seals-and-gaskets",
+      "description": "This thin rounded-rectangle frame sits just under the upper mounting plate. It likely seals or cushions the mount against the body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "mount",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.4,
+      "ids": [
+        "mesh01-island0009"
+      ]
+    },
+    {
+      "id": "coil-springs",
+      "label": "Coil springs",
+      "category": "suspension",
+      "description": "The two visible helical spring regions store energy under suspension load.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.9,
+      "ids": [
+        "mesh01-island0010",
+        "mesh01-island0011"
+      ]
+    },
+    {
+      "id": "damper-body-and-threaded-sleeve",
+      "label": "Damper body and threaded sleeve",
+      "category": "suspension",
+      "description": "This long assembly forms the damper body, with a threaded sleeve for the spring collars and the piston rod rising through the spring. It controls how fast the suspension moves. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "cp-0-7"
+      ]
+    },
+    {
+      "id": "lower-body-end-cap",
+      "label": "Lower body end cap",
+      "category": "suspension",
+      "description": "This shallow disc sits inside the lower end of the damper body, mostly hidden. It likely closes the bottom of the body. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.35,
+      "ids": [
+        "mesh01-island0021"
+      ]
+    },
+    {
+      "id": "lower-mounting-eye",
+      "label": "Lower mounting eye",
+      "category": "suspension",
+      "description": "This round eye with a side boss sits at the bottom of the damper. It bolts the coilover to the lower suspension arm or knuckle.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.6,
+      "ids": [
+        "cp-0-2",
+        "mesh01-island0022",
+        "mesh01-island0023"
+      ]
+    },
+    {
+      "id": "remote-reservoir",
+      "label": "Remote reservoir",
+      "category": "suspension",
+      "description": "This separate cylinder sits beside the damper body, held by a clamp. It holds extra damper oil and gas so the damper runs cooler and more consistently.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "cp-0-10"
+      ]
+    },
+    {
+      "id": "reservoir-adjuster-knob",
+      "label": "Reservoir adjuster knob",
+      "category": "suspension",
+      "description": "This star-shaped knob sits at the lower end of the remote reservoir. Knobs like this usually adjust damping force by hand. Its name follows its visible shape and position; the source model does not name it.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.45,
+      "ids": [
+        "mesh01-island0020"
+      ]
+    },
+    {
+      "id": "spring-adjustment-collars",
+      "label": "Spring adjustment collars",
+      "category": "suspension",
+      "description": "These ring-shaped collars locate the spring support on the threaded body. No adjustment range is supplied by the model.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.7,
+      "ids": [
+        "mesh01-island0002"
+      ]
+    },
+    {
+      "id": "upper-spring-seat",
+      "label": "Upper spring seat",
+      "category": "suspension",
+      "description": "This domed cap sits at the top of the coil spring under the mount. It locates the spring and passes its load into the upper mount.",
+      "source": "strut",
+      "evidence": "visual interpretation",
+      "reviewed": false,
+      "confidence": 0.75,
+      "ids": [
+        "mesh01-island0007"
+      ]
+    }
+  ]
+}
