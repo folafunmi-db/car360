@@ -5,7 +5,7 @@ import {Text,useI18n} from '@/components/i18n';
 import {useCallback,useEffect,useRef,useState} from 'react';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
-import {ArrowUpRight,Play,Pause,RotateCcw,ChevronLeft,ChevronRight,ScanLine,Focus,X,Moon,Sun,Maximize2,Minimize2} from 'lucide-react';
+import {ArrowUpRight,Play,Pause,RotateCcw,ChevronLeft,ChevronRight,ScanLine,Focus,X,Maximize2,Minimize2} from 'lucide-react';
 import {useWorkspaceFullscreen} from './use-workspace-fullscreen';
 import LanguagePicker from './language-picker';
 import HandControls from './hand-controls';
@@ -13,7 +13,7 @@ import AccessibilitySettings from './accessibility-settings';
 import {upcomingModels} from '@/lib/walkthrough-preview.mjs';
 import {walkthroughSteps} from '@/lib/walkthrough.mjs';
 import {prefersReducedMotion} from '@/lib/accessibility.mjs';
-import {THEME_KEY} from '@/lib/theme.mjs';
+import {ThemeButton,useTheme} from '@/components/theme-button';
 import {assemblies} from '@/lib/catalog';
 import type {TourStatus} from './walkthrough-scene';
 const Scene=dynamic(()=>import('./walkthrough-scene'),{ssr:false,loading:()=> <div className="tour-starting"><Text value={"Preparing the walkthrough…"}/></div>});
@@ -21,20 +21,21 @@ const initialStatus:TourStatus={elapsed:0,ready:false,percent:0,error:null};
 export default function Walkthrough(){
  const {t}=useI18n();
  const {workspace,expanded,toggleFullscreen,enterFullscreen,exitFullscreen}=useWorkspaceFullscreen();
- const [step,setStep]=useState(0),[playing,setPlaying]=useState(false),[focus,setFocus]=useState(0),[retry,setRetry]=useState(0),[status,setStatus]=useState(initialStatus),[dark,setDark]=useState(false);
+ const [step,setStep]=useState(0),[playing,setPlaying]=useState(false),[focus,setFocus]=useState(0),[retry,setRetry]=useState(0),[status,setStatus]=useState(initialStatus);
+ const theme=useTheme();
  const [selected,setSelected]=useState<string|null>(null);
  const stageRef=useRef<HTMLDivElement>(null);
  function revealStage(){if(window.matchMedia('(max-width: 750px)').matches)stageRef.current?.scrollIntoView({behavior:prefersReducedMotion()?'auto':'smooth',block:'start'});}
  const chapter=walkthroughSteps[step],currentIds=[...new Set(chapter.models.map(model=>model.id))],upcomingIds=[...new Set(upcomingModels(walkthroughSteps,step).map(model=>model.id))],finished=step===walkthroughSteps.length-1&&status.elapsed>=chapter.duration;
- useEffect(()=>{setDark(document.documentElement.dataset.theme==='dark');},[]);
+ 
  const onStatus=useCallback((value:TourStatus)=>{setStatus(value);if(value.error)setPlaying(false);},[]);
  const onInspect=useCallback(()=>setPlaying(false),[]);
  const selectPart=useCallback((id:string|null)=>{setSelected(id);if(id)setPlaying(false);},[]);
  const onComplete=useCallback(()=>{setSelected(null);if(step===walkthroughSteps.length-1)setPlaying(false);else{setStatus(initialStatus);setStep(step+1);}},[step]);
  function choose(index:number){if(index===step)return;setSelected(null);revealStage();setStep(index);setStatus(current=>({...initialStatus,error:current.error}));}
  function play(){if(!playing)revealStage();if(finished){choose(0);setPlaying(true);}else{setPlaying(value=>!value);if(!playing)setFocus(value=>value+1);}}
- function toggleTheme(){const value=!dark;setDark(value);document.documentElement.dataset.theme=value?'dark':'light';try{localStorage.setItem(THEME_KEY,value?'dark':'light');}catch{}}
- return <div className="site-shell walkthrough-page"><header className="site-header"><Link href="/" className="brand" aria-label={t("Car360 home")}><span className="brand-symbol"><svg className="brand-car" viewBox="0 0 64 48" fill="none" aria-hidden="true"><path d="M6 29h5a6 6 0 0 0 12 0 6 6 0 0 0-12 0 6 6 0 0 0 12 0h18a6 6 0 0 0 12 0 6 6 0 0 0-12 0 6 6 0 0 0 12 0h5c2 0 3-1 3-3v-1c0-3-3-5-7-6l-9-2c-5-4-9-7-16-7-8 0-12 4-17 10l-6 2c-2 1-3 3-3 5 0 1 1 2 3 2Z" pathLength="1"/></svg></span><Text value={"car"}/><span className="brand-numeral">360</span><span className="brand-period">.</span></Link><div className="header-actions"><Link href="/" className="directory-back"><Text value={"Home"}/></Link><LanguagePicker/><AccessibilitySettings/><button className="icon-btn" onClick={toggleTheme} aria-label={t(dark?'Use light theme':'Use dark theme')}>{dark?<Sun size={18}/>:<Moon size={18}/>}</button></div></header>
+ 
+ return <div className="site-shell walkthrough-page"><header className="site-header"><Link href="/" className="brand" aria-label={t("Car360 home")}><span className="brand-symbol"><svg className="brand-car" viewBox="0 0 64 48" fill="none" aria-hidden="true"><path d="M6 29h5a6 6 0 0 0 12 0 6 6 0 0 0-12 0 6 6 0 0 0 12 0h18a6 6 0 0 0 12 0 6 6 0 0 0-12 0 6 6 0 0 0 12 0h5c2 0 3-1 3-3v-1c0-3-3-5-7-6l-9-2c-5-4-9-7-16-7-8 0-12 4-17 10l-6 2c-2 1-3 3-3 5 0 1 1 2 3 2Z" pathLength="1"/></svg></span><Text value={"car"}/><span className="brand-numeral">360</span><span className="brand-period">.</span></Link><div className="header-actions"><Link href="/" className="directory-back"><Text value={"Home"}/></Link><LanguagePicker/><AccessibilitySettings/><ThemeButton theme={theme}/></div></header>
   <main><section className="tour-intro"><div><span className="eyebrow"><span className="tiny-line"/><Text value={"THE CAR, IN MOTION"}/></span><h1><Text value={"From ignition to motion"}/><span className="accent">.</span></h1><p><Text value={"A journey through the parts that turn a start request into movement."}/></p></div><span className="tour-format"><ScanLine size={16}/><Text value={"X-RAY WALKTHROUGH"}/></span></section>
   <div className="tour-workspace" role="region" aria-label={t("Ignition to motion walkthrough")} ref={workspace} data-expanded={expanded||undefined}><div className="tour-stage" ref={stageRef}><div className="tour-stage-top"><span className="mono"><span className="live-dot"/><Text value={status.error?'VIEW UNAVAILABLE':!status.ready?'PREPARING VIEW':playing?'PLAYING':finished?'COMPLETE':'PAUSED'}/></span><div className="tour-viewport-tools"><HandControls benchmarkKey="walkthrough" expanded={expanded} onOpen={enterFullscreen} onClose={exitFullscreen} workspace={workspace} ready={status.ready}/><button className="icon-btn tour-fullscreen" onClick={toggleFullscreen} aria-label={t(expanded?'Exit full screen':'Enter full screen')} title={t(expanded?'Exit full screen':'Enter full screen')} aria-pressed={expanded}>{expanded?<Minimize2 size={17}/>:<Maximize2 size={17}/>}</button></div></div>
    <Scene key={retry} selected={selected} onSelect={selectPart} step={step} playing={playing} body={true} focus={focus} retry={retry} onStatus={onStatus} onComplete={onComplete} onInspect={onInspect}/>

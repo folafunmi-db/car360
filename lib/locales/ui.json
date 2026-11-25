@@ -467,6 +467,12 @@
     "de": "Dunkles Design verwenden",
     "pt": "Usar tema escuro"
   },
+  "Follow system theme": {
+    "es": "Seguir el tema del sistema",
+    "fr": "Suivre le thème du système",
+    "de": "Systemdesign verwenden",
+    "pt": "Seguir o tema do sistema"
+  },
   "Named groups": {
     "es": "Grupos de piezas",
     "fr": "Groupes de pièces",
