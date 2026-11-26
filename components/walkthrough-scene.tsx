@@ -3,6 +3,7 @@ import {useI18n} from './i18n';
 import {useEffect,useRef} from 'react';
 import * as THREE from 'three';
 import {OutlinePass} from 'three/examples/jsm/postprocessing/OutlinePass.js';
+import {FullScreenQuad} from 'three/examples/jsm/postprocessing/Pass.js';
 import {walkthroughSelectionObjects,pickWalkthroughPart,isWalkthroughClick} from '@/lib/walkthrough-selection.mjs';
 import {attachHandCamera} from '@/lib/hand-camera.mjs';
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
@@ -33,7 +34,7 @@ export default function WalkthroughScene(props:Props){
   let detachHands:(()=>void)|undefined;
   let renderer:THREE.WebGLRenderer|undefined,controls:OrbitControls|undefined,environment:THREE.WebGLRenderTarget|undefined,observer:ResizeObserver|undefined,intersection:IntersectionObserver|undefined,themeObserver:MutationObserver|undefined;
   let visible=true,stage=walkthroughSteps[latest.current.step],currentGroup=new THREE.Group(),releases:Array<()=>void>=[],spinners:THREE.Group[]=[],flowCurve:THREE.CatmullRomCurve3|undefined,arrows:THREE.Mesh[]=[],flowGroup=new THREE.Group();
-  let selectionTarget:THREE.WebGLRenderTarget|undefined,selectionOutline:OutlinePass|undefined;
+  let selectionTarget:THREE.WebGLRenderTarget|undefined,selectionOutline:OutlinePass|undefined,selectionOverlay:FullScreenQuad|undefined;
   let down:{pointerId:number;clientX:number;clientY:number}|null=null;
   let previewGroup=new THREE.Group(),previewReleases:Array<()=>void>=[],previewIndex=-1,previewReady=false;
   const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(38,1,.003,80),target=new THREE.Vector3(...stage.target);
@@ -76,6 +77,8 @@ export default function WalkthroughScene(props:Props){
     selectionOutline.overlayMaterial.blending=THREE.NormalBlending;
     selectionOutline.overlayMaterial.fragmentShader=selectionOutline.overlayMaterial.fragmentShader.replace('gl_FragColor = finalColor;','gl_FragColor = vec4(edgeValue.rgb / max(edgeValue.a, 0.00001), clamp(finalColor.a, 0.0, 1.0));\n#include <colorspace_fragment>');
     selectionOutline.overlayMaterial.toneMapped=false;
+    // OutlinePass no longer exposes its full-screen quad; draw the edge layer with our own.
+    selectionOverlay=new FullScreenQuad(selectionOutline.overlayMaterial);
    }
    if(selectionOutline)selectionOutline.selectedObjects=objects;
    if(changed)ensureSelectionVisible(objects);
@@ -138,7 +141,7 @@ export default function WalkthroughScene(props:Props){
     selectionOutline.render(renderer,selectionTarget,selectionTarget,0,false);
     renderer.setRenderTarget(null);renderer.render(scene,camera);
     const autoClear=renderer.autoClear;renderer.autoClear=false;
-    try{selectionOutline.fsQuad.material=selectionOutline.overlayMaterial;selectionOutline.fsQuad.render(renderer);}finally{renderer.autoClear=autoClear;}
+    try{selectionOverlay?.render(renderer);}finally{renderer.autoClear=autoClear;}
    }else renderer.render(scene,camera);
    if(now-lastReport>180){lastReport=now;report();}
    if(!loading&&elapsed>=stage.duration&&!completed){completed=true;report();latest.current.onComplete();}
@@ -157,7 +160,7 @@ export default function WalkthroughScene(props:Props){
    detachHands=attachHandCamera(host.current!,camera,controls,()=>{move=null;latest.current.onInspect();invalidate();});
    api.current={select:updateSelection,go:index=>{void go(index);},focus,invalidate,body:show=>{body.group.visible=show;invalidate();}};body.group.visible=latest.current.body;void go(latest.current.step);
   }catch{latest.current.onStatus({elapsed:0,ready:false,percent:0,error:'The 3D view needs WebGL. You can still follow every chapter below.'});}
-  return()=>{disposed=true;serial++;api.current=null;detachHands?.();cancelAnimationFrame(raf);window.clearInterval(loadTimer);stopPolicy();document.removeEventListener('visibilitychange',visibility);observer?.disconnect();intersection?.disconnect();themeObserver?.disconnect();controls?.dispose();renderer?.domElement.removeEventListener('pointerdown',pointerDown);renderer?.domElement.removeEventListener('pointerup',pointerUp);renderer?.domElement.removeEventListener('pointercancel',pointerCancel);selectionOutline?.dispose();selectionTarget?.dispose();clearModels();clearPreview();disposeGroup(flowGroup,true);disposeGroup(body.group,true);grid.geometry.dispose();gridMaterial.dispose();environment?.dispose();renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();};
+  return()=>{disposed=true;serial++;api.current=null;detachHands?.();cancelAnimationFrame(raf);window.clearInterval(loadTimer);stopPolicy();document.removeEventListener('visibilitychange',visibility);observer?.disconnect();intersection?.disconnect();themeObserver?.disconnect();controls?.dispose();renderer?.domElement.removeEventListener('pointerdown',pointerDown);renderer?.domElement.removeEventListener('pointerup',pointerUp);renderer?.domElement.removeEventListener('pointercancel',pointerCancel);selectionOutline?.dispose();selectionOverlay?.dispose();selectionTarget?.dispose();clearModels();clearPreview();disposeGroup(flowGroup,true);disposeGroup(body.group,true);grid.geometry.dispose();gridMaterial.dispose();environment?.dispose();renderer?.dispose();renderer?.forceContextLoss();renderer?.domElement.remove();};
  },[]);
  useEffect(()=>{host.current?.querySelector('canvas')?.setAttribute('aria-label',t('Interactive car walkthrough. Drag to orbit; click a part to highlight its name.'));},[t]);
  return <div className="tour-three-host" ref={host}/>;
