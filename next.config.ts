@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next';
+import {securityHeaders} from './lib/security-headers.mjs';
 const config: NextConfig = {
  compiler:{
   async runAfterProductionCompile({projectDir,distDir}){
@@ -12,6 +13,7 @@ const config: NextConfig = {
   const paths=['/models/:path*','/textures/:path*'];
   const production=process.env.NODE_ENV==='production';
   return [
+   {source:'/:path*',headers:securityHeaders({production,posthogHost:process.env.NEXT_PUBLIC_POSTHOG_HOST||undefined})},
    {source:'/fonts/:file(car360-.*\\.woff2)',headers:[{key:'Cache-Control',value:production?'public, max-age=31536000, immutable':'no-cache'}]},
    {source:'/offline-worker.js',headers:[{key:'Cache-Control',value:'no-cache'},{key:'Service-Worker-Allowed',value:'/'}]},
    {source:'/offline-manifest.json',headers:[{key:'Cache-Control',value:'no-cache'}]},
