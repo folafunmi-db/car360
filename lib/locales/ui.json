@@ -2212,5 +2212,41 @@
     "fr": "Fermer l’exemple de geste",
     "de": "Gestenbeispiel schließen",
     "pt": "Fechar exemplo de gesto"
+  },
+  "Buy me a malt": {
+    "es": "Invítame a una malta",
+    "fr": "Offrez-moi une boisson maltée",
+    "de": "Spendier mir ein Malzgetränk",
+    "pt": "Me pague uma malta"
+  },
+  "Support Car360": {
+    "es": "Apoya Car360",
+    "fr": "Soutenez Car360",
+    "de": "Car360 unterstützen",
+    "pt": "Apoie o Car360"
+  },
+  "Enjoying Car360?": {
+    "es": "¿Te gusta Car360?",
+    "fr": "Car360 vous plaît ?",
+    "de": "Gefällt dir Car360?",
+    "pt": "Gostando do Car360?"
+  },
+  "Support this independent project with a small tip.": {
+    "es": "Apoya este proyecto independiente con una pequeña propina.",
+    "fr": "Soutenez ce projet indépendant avec un petit pourboire.",
+    "de": "Unterstütze dieses unabhängige Projekt mit einem kleinen Trinkgeld.",
+    "pt": "Apoie este projeto independente com uma pequena contribuição."
+  },
+  "Malt is a soft drink — think “buy me a coffee.”": {
+    "es": "La malta es una bebida sin alcohol: es como invitarme a un café.",
+    "fr": "Le malt est une boisson sans alcool : c’est comme m’offrir un café.",
+    "de": "Malz ist ein alkoholfreies Getränk – so ähnlich wie „Spendier mir einen Kaffee“.",
+    "pt": "Malta é uma bebida sem álcool — é como me pagar um café."
+  },
+  "(opens in a new tab)": {
+    "es": "(se abre en una pestaña nueva)",
+    "fr": "(s’ouvre dans un nouvel onglet)",
+    "de": "(öffnet in einem neuen Tab)",
+    "pt": "(abre em uma nova aba)"
   }
 }
